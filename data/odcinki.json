@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T11:19:05+00:00",
+  "updated": "2026-11-30T11:34:26+00:00",
   "items": [
     {
       "id": "2bpzonNJG4s",
@@ -51,10 +51,10 @@
       "start": "2:04",
       "start_s": 124,
       "start_url": "https://youtu.be/S4RcvMaqM3U?t=124",
-      "summary": "Odcinek krytykuje kurs randkowy Oja Angeli, ujawniając jego sprzeczne, pseudonaukowe i zyskowne podejście do relacji. Główny wniosek: jej porady szkodzą kobietom, promując nierówność zamiast równości w związkach.",
+      "summary": "Odcinek krytykuje kurs randkowy Oj Angeli, ujawniając jego sprzeczne, pseudonaukowe i zyskowne podejście do relacji. Główny wniosek: jej porady szkodzą kobietom, promując nierówność zamiast równości w związkach.",
       "title_answer": "",
       "clickbait": "trochę",
-      "clickbait_note": "Tytuł obiecuje, że kurs pokaże, jakim mężczyzną musisz być, ale odcinek analizuje, że Oja Angela nie jest hejterką, a jej strategia opiera się na kontrowersjach dla zysku.",
+      "clickbait_note": "Tytuł obiecuje, że kurs pokaże, jakim mężczyzną musisz być, ale odcinek analizuje, że Oj Angela nie jest hejterką, a jej strategia opiera się na kontrowersjach dla zysku.",
       "published": "2026-11-29T12:17:00+00:00",
       "highlights": [
         {
@@ -133,33 +133,34 @@
       "start": "2:10",
       "start_s": 130,
       "start_url": "https://youtu.be/3YVkFFw1ycc?t=130",
-      "summary": "Odcinek analizuje rosyjską strategię salami wobec Europy, zmiany w strukturze NATO oraz reaktywną strategię Polski na eskalacje. Kluczowym wnioskiem jest, że brak strategicznego myślenia Polski zwiększa jej podatność na dalsze agresje Rosji.",
-      "description_match": "czesciowa",
-      "missing_from_description": "Analiza reaktywnej strategii Polski na eskalacje oraz rozmowy Finlandii i Norwegii z Putinem, które są kluczowe dla rozumienia sytuacji.",
+      "summary": "Odcinek analizuje rosyjską strategię salami wobec Europy, koncentrując się na reakcjach państw bałtyckich i polskiej strategii obronnej. Kluczowym wnioskiem jest brak strategicznego myślenia Polski wobec eskalacji Rosji, co prowadzi do zależności od NATO zamiast budowy własnych zdolności obronnych.",
+      "title_answer": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł precyzyjnie odzwierciedla tematykę dyskusji bez przesady.",
       "published": "2026-11-26T20:30:49+00:00",
       "highlights": [
         {
           "t": "3:45",
           "url": "https://youtu.be/3YVkFFw1ycc?t=225",
-          "topic": "Finlandia i Norwegia rozmawiały z Putinem o deeskalacji na Bałtyku.",
+          "topic": "Finlandia i Norwegia rozmawiają z Putinem o deeskalacji na Bałtyku",
           "replayed": false
         },
         {
-          "t": "12:37",
-          "url": "https://youtu.be/3YVkFFw1ycc?t=757",
-          "topic": "Atak na statek Sparta testował scenariusz eskalacji na Bałtyku.",
+          "t": "12:07",
+          "url": "https://youtu.be/3YVkFFw1ycc?t=727",
+          "topic": "Szwecja i Dania krytykują Norwegię i Finlandię za deeskalację",
           "replayed": false
         },
         {
-          "t": "22:05",
-          "url": "https://youtu.be/3YVkFFw1ycc?t=1325",
-          "topic": "Polska reaguje reaktywnie na rosyjskie eskalacje bez strategicznego planu.",
+          "t": "17:22",
+          "url": "https://youtu.be/3YVkFFw1ycc?t=1042",
+          "topic": "Polska reaguje reaktywnie, nie proaktywnie na strategię salami Rosji",
           "replayed": false
         },
         {
-          "t": "36:45",
-          "url": "https://youtu.be/3YVkFFw1ycc?t=2205",
-          "topic": "NATO nie może być tylko wiarygodne bez realnych działań.",
+          "t": "24:09",
+          "url": "https://youtu.be/3YVkFFw1ycc?t=1449",
+          "topic": "Rosja modyfikuje strategię salami, Polska nie rozwija zdolności strategicznych",
           "replayed": false
         }
       ]
@@ -173,33 +174,34 @@
       "start": "2:03",
       "start_s": 123,
       "start_url": "https://youtu.be/u8cq86zEHdo?t=123",
-      "summary": "Odcinek wyjaśnia, że kryzys męskości wynika z braku jasnych ról dla mężczyzn w nowoczesnym świecie, a nie z tego, że kobiety nie potrzebują mężczyzn. Najważniejszy wniosek to konieczność dostosowania się do zmieniających się norm społecznych.",
-      "description_match": "czesciowa",
-      "missing_from_description": "Odcinek nie twierdzi, że kobiety nie potrzebują mężczyzn, lecz że mężczyźni nie radzą sobie z nowymi rolami społecznymi.",
+      "summary": "Odcinek wyjaśnia, że kryzys męskości wynika z trudności mężczyzn w dostosowaniu się do zmieniających się ról społecznych, a nie z braku potrzeby kobiet. Kluczowym wnioskiem jest konieczność adaptacji mężczyzn do nowych warunków, a nie oskarżanie kobiet lub powrót do tradycji.",
+      "title_answer": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł sugeruje, że kobiety nie potrzebują mężczyzn, podczas gdy odcinek wyjaśnia, że to zmiana ról, a nie brak potrzeby.",
       "published": "2026-11-26T18:04:57+00:00",
       "highlights": [
         {
           "t": "2:00",
           "url": "https://youtu.be/u8cq86zEHdo?t=120",
-          "topic": "Kobiety radzą sobie bez mężczyzn, ale mężczyźni są zagubieni",
+          "topic": "Kobiety radzą sobie bez mężczyzn w nowoczesnym świecie",
           "replayed": false
         },
         {
           "t": "15:00",
           "url": "https://youtu.be/u8cq86zEHdo?t=900",
-          "topic": "Mężczyźni czują się zagubieni z powodu braku jasnych celów",
+          "topic": "Mężczyźni tracą orientację w zmieniających się rolach społecznych",
           "replayed": false
         },
         {
           "t": "24:30",
           "url": "https://youtu.be/u8cq86zEHdo?t=1470",
-          "topic": "Ekonomiczne wyzwania utrudniają budowanie niezależności",
+          "topic": "Młodzi mężczyźni mają trudności z pracą i mieszkaniami",
           "replayed": false
         },
         {
           "t": "32:30",
           "url": "https://youtu.be/u8cq86zEHdo?t=1950",
-          "topic": "Partnerstwo wymaga współpracy, nie sztywnych ról",
+          "topic": "Partnerstwo wymaga współpracy, nie tradycyjnych ról",
           "replayed": false
         }
       ]
@@ -207,39 +209,40 @@
     {
       "id": "xCeWiYxyxZw",
       "channel": "Marcin Iwuć",
-      "title": "Cała moja strategia inwestycyjna mieści się na serwetce",
+      "title": "Myślisz, że wytrzymasz krach? Odwaga znika po pierwszych 10% spadku",
       "duration": 2751,
       "url": "https://youtu.be/xCeWiYxyxZw",
       "start": "0:00",
       "start_s": 0,
       "start_url": "https://youtu.be/xCeWiYxyxZw?t=0",
-      "summary": "Odcinek przedstawia, że skuteczna strategia inwestycyjna to prosta, zapisana formuła z trzema elementami: o sobie, portfelu i rytuałach. Najważniejszy wniosek to wytrzymywanie spadków dzięki zapisanej strategii, a nie poszukiwanie 'gorących tipów'.",
-      "description_match": "wysoka",
-      "missing_from_description": "Brakuje konkretnego podziału portfela (60% ETF globalne, 30% obligacje EDO, 10% złoto) oraz psychologicznych narzędzi jak list do siebie w kryzysie.",
+      "summary": "Odcinek podkreśla, że kluczowe jest stworzenie własnej strategii inwestycyjnej, która uwzględnia osobiste ryzyko i długoterminowe cele. Najważniejszy wniosek to przygotowanie się na spadki rynku, a nie próba przewidywania rynku.",
+      "title_answer": "Nie, większość inwestorów traci odwagę już po pierwszych 10% spadku, dlatego strategia jest kluczowa.",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł obiecuje sensacyjną prawdę o utracie odwagi po 10% spadku, która jest potwierdzona w odcinku, ale forma jest przesadzona.",
       "published": "2026-11-26T16:50:18+00:00",
       "highlights": [
         {
-          "t": "13:13",
-          "url": "https://youtu.be/xCeWiYxyxZw?t=793",
-          "topic": "Strategia na serwetce: prostota wygrywa w inwestowaniu",
+          "t": "8:00",
+          "url": "https://youtu.be/xCeWiYxyxZw?t=480",
+          "topic": "Jak obliczyć maksymalne spadki portfela i przygotować się na kryzys",
           "replayed": false
         },
         {
           "t": "16:30",
           "url": "https://youtu.be/xCeWiYxyxZw?t=990",
-          "topic": "Polskie obligacje EDO i złoto jako stabilizatory w kryzysie",
+          "topic": "Dlaczego obligacje EDO i złoto stabilizują portfel w kryzysie",
           "replayed": false
         },
         {
           "t": "28:48",
           "url": "https://youtu.be/xCeWiYxyxZw?t=1728",
-          "topic": "Żelazne zasady rebalansowania podczas spadków rynku",
+          "topic": "Żelazne zasady rebalansowania portfela podczas spadków",
           "replayed": false
         },
         {
           "t": "30:13",
           "url": "https://youtu.be/xCeWiYxyxZw?t=1813",
-          "topic": "List do siebie na wypadek paniki rynkowej",
+          "topic": "List do siebie na wypadek paniki rynkowej: narzędzie emocjonalne",
           "replayed": false
         }
       ]
@@ -247,39 +250,40 @@
     {
       "id": "GVDXAkTcIQs",
       "channel": "Przemek Górczyk Podcast",
-      "title": "#613 Dlaczego Ten Kto Chce Za Dużo Przegrywa? Hitler Nie Miał Szans Wygrać Wojny - Norbert Bączyk",
+      "title": "#613 Czy USA Zainspirowały Hitlera Do Holocaustu? Jak Zmuszano Ludzi Do Zabijania? - Norbert Bączyk",
       "duration": 6518,
       "url": "https://youtu.be/GVDXAkTcIQs",
       "start": "3:14",
       "start_s": 194,
       "start_url": "https://youtu.be/GVDXAkTcIQs?t=194",
-      "summary": "Odcinek analizuje, dlaczego Hitler nie mógł wygrać II wojny światowej, podkreślając, że Niemcy byli zbyt ambitni i niepohamowani, co prowadziło do klęski. Kluczowy wniosek to, że Hitler nie miał szans na zwycięstwo ze względu na brak zasobów i niepohamowane cele, które prowadziły do systemowego ludobójstwa i strategii, które były niezgodne z potencjałem Niemiec.",
-      "description_match": "wysoka",
-      "missing_from_description": "Opis nie zawiera informacji o tym, że Polacy nie są współodpowiedzialni za holokaust, ale byli ofiarami systemu niemieckiego.",
+      "summary": "Odcinek analizuje strategię Hitlera w II wojnie światowej, podkreślając, że Niemcy nie mogli wygrać wojny ze względu na brak surowców, brak ludzi i niepohamowanie celów. Najważniejszy wniosek to, że Niemcy, a nie Polacy, są głównymi odpowiedzialnymi za ludobójstwo i holokaust.",
+      "title_answer": "Odcinek nie odpowiada na pytanie o wpływ USA na Holocaust. Hitler podziwiał Stany Zjednoczone i ich historię z Indianami, ale nie było to zainspirowanie do Holocaustu.",
+      "clickbait": "tak",
+      "clickbait_note": "Tytuł obiecuje analizę wpływu USA na Holocaust, podczas gdy odcinek mówi tylko o tym, że Hitler podziwiał Stany Zjednoczone i ich historię z Indianami, ale nie sugeruje, że USA zainspirowały Hitlera do Holocaustu.",
       "published": "2026-11-26T15:58:16+00:00",
       "highlights": [
         {
-          "t": "13:12",
-          "url": "https://youtu.be/GVDXAkTcIQs?t=792",
-          "topic": "Niemcy byli za silni na Europę, ale za słabi na świat",
-          "replayed": false
-        },
-        {
-          "t": "54:11",
-          "url": "https://youtu.be/GVDXAkTcIQs?t=3251",
-          "topic": "Plan głodowy operacji Barbarossa przewidywał śmierć 20 milionów ludzi",
-          "replayed": false
-        },
-        {
           "t": "1:00:47",
           "url": "https://youtu.be/GVDXAkTcIQs?t=3647",
-          "topic": "Pierwsze ludobójstwo II wojny dotyczyło jeńców Armii Czerwonej",
+          "topic": "Ludobójstwo jeńców Armii Czerwonej",
+          "replayed": false
+        },
+        {
+          "t": "1:12:17",
+          "url": "https://youtu.be/GVDXAkTcIQs?t=4337",
+          "topic": "Austriackie korzenie nazistowskiej bezwzględności",
           "replayed": false
         },
         {
           "t": "1:38:24",
           "url": "https://youtu.be/GVDXAkTcIQs?t=5904",
-          "topic": "Polacy nie są współodpowiedzialni za holokaust",
+          "topic": "Czy Polacy współodpowiadają za Holokaust",
+          "replayed": false
+        },
+        {
+          "t": "1:46:41",
+          "url": "https://youtu.be/GVDXAkTcIQs?t=6401",
+          "topic": "Polacy w Wehrmachcie",
           "replayed": false
         }
       ]
@@ -290,36 +294,37 @@
       "title": "Jak Rosja prowadzi wojnę (hybrydową) przeciwko Europie.",
       "duration": 3997,
       "url": "https://youtu.be/USQeWw2BTzI",
-      "start": "2:56",
-      "start_s": 176,
-      "start_url": "https://youtu.be/USQeWw2BTzI?t=176",
-      "summary": "Odcinek przedstawia rosyjskie działania hybrydowe przeciwko Europie, pokazując konkretne przykłady dywersji i sabotażu. Najważniejszy wniosek to, że te działania zamiast osłabić Europę, zwiększyły jej jedność i wsparcie dla Ukrainy.",
-      "description_match": "czesciowa",
-      "missing_from_description": "Brak w opisie konkretnych przykładów działań hybrydowych, które są głównym tematem odcinka.",
+      "start": "3:10",
+      "start_s": 190,
+      "start_url": "https://youtu.be/USQeWw2BTzI?t=190",
+      "summary": "Odcinek analizuje hybrydowe działania Rosji przeciwko Europie, w tym sabotaż, cyberataki i dywersje. Kluczowym wnioskiem jest, że te działania mają na celu podział Europy i ograniczenie wsparcia dla Ukrainy, ale Europa zaczyna skutecznie reagować.",
+      "title_answer": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł zgodnie opisuje treść odcinka bez przesady.",
       "published": "2026-11-24T15:00:31+00:00",
       "highlights": [
         {
-          "t": "7:37",
-          "url": "https://youtu.be/USQeWw2BTzI?t=457",
-          "topic": "Paczka z poduszkami jako część dywersji",
+          "t": "7:50",
+          "url": "https://youtu.be/USQeWw2BTzI?t=470",
+          "topic": "Paczka z poduszkami terapeutycznymi z ładunkiem wybuchowym",
           "replayed": false
         },
         {
-          "t": "21:07",
-          "url": "https://youtu.be/USQeWw2BTzI?t=1267",
+          "t": "21:21",
+          "url": "https://youtu.be/USQeWw2BTzI?t=1281",
           "topic": "Świńskie łby pod meczetami w Paryżu",
           "replayed": false
         },
         {
-          "t": "39:49",
-          "url": "https://youtu.be/USQeWw2BTzI?t=2389",
-          "topic": "Atak dronem na lotnisko w Lipsku",
+          "t": "40:00",
+          "url": "https://youtu.be/USQeWw2BTzI?t=2400",
+          "topic": "Atak na dronie na lotnisku Lipsk Halle",
           "replayed": false
         },
         {
-          "t": "45:30",
-          "url": "https://youtu.be/USQeWw2BTzI?t=2730",
-          "topic": "Tankowiec uszkadzający kable podwodne",
+          "t": "45:10",
+          "url": "https://youtu.be/USQeWw2BTzI?t=2710",
+          "topic": "Tankowiec szorujący kotwicą po dnie Bałtyku",
           "replayed": false
         }
       ]
