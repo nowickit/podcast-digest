@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zmiany tytułów · Samo Sedno</title>
+<meta name="description" content="Odcinki podcastów z YouTube, których tytuł zmienił się po publikacji.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="tabs" aria-label="Zakładki"><div class="wide tabs-in"><a class="brand" href="./">Samo Sedno</a><a href="./">O projekcie</a><a href="odcinki.html">Odcinki</a><a href="tytuly.html" aria-current="page">Zmiany tytułów</a></div></nav>
+<div class="wrap">
+  <header class="page">
+    <h1>Zmiany tytułów</h1>
+    <p class="lede">Twórcy zmieniają tytuły po publikacji i testują kilka wersji naraz. Tu widać, jak to wygląda w praktyce.</p>
+  </header>
+  <main>
+    <section>
+      <p>YouTube pozwala twórcom zmieniać tytuł po publikacji i testować kilka wersji naraz (testy A/B), żeby sprawdzić, która częściej się klika. Co godzinę zapisuję tytuły nowych odcinków. Poniżej odcinki, których tytuł się zmienił, z oceną clickbaitu z mojej analizy.</p>
+      <ul class="tchanges" id="tchanges">
+        <li class="tc-empty">Wczytuję listę zmian…</li>
+      </ul>
+      <p class="hint" id="tchanges-updated"></p>
+    </section>
+
+  </main>
+</div>
+
+<div class="wrap">
+  <footer>Samo Sedno · podcast digest</footer>
+</div>
+<script>
+(async () => {
+  const list = document.getElementById("tchanges");
+  const updated = document.getElementById("tchanges-updated");
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  const day = iso => new Date(iso).toLocaleDateString("pl-PL", { day: "2-digit", month: "2-digit" });
+  try {
+    const res = await fetch("data/tytuly.json", { cache: "no-store" });
+    if (!res.ok) throw new Error(res.status);
+    const data = await res.json();
+    list.textContent = "";
+    if (!data.items.length) { list.append(el("li", "tc-empty", "Na razie żaden tytuł się nie zmienił.")); return; }
+    for (const it of data.items) {
+      const li = el("li", "tchange");
+      const head = el("div", "tc-head");
+      head.append(el("strong", null, it.channel), el("span", null, "opublikowany " + day(it.published)));
+      const a = el("a", null, "obejrzyj"); a.href = it.url; a.target = "_blank"; a.rel = "noopener"; head.append(a);
+      li.append(head);
+      const current = it.titles.reduce((m, t) => t.last_seen > m.last_seen ? t : m, it.titles[0]);
+      const ol = el("ol", "tc-versions");
+      for (const t of it.titles) {
+        const row = el("li", t === current ? "current" : "old");
+        const span = day(t.first_seen) === day(t.last_seen) ? day(t.first_seen) : day(t.first_seen) + "–" + day(t.last_seen);
+        const title = el("span", "tc-title", t.title);
+        if (t === current) title.append(el("span", "tc-badge", "obecny"));
+        row.append(el("span", "tc-date", span), title);
+        ol.append(row);
+      }
+      li.append(ol);
+      if (it.clickbait) {
+        const p = el("p", "tc-cb");
+        p.append("Clickbait: ", el("b", it.clickbait.rating, it.clickbait.rating), ". " + (it.clickbait.rating !== "nie" ? it.clickbait.note + " " : ""));
+        p.append(el("span", "hint", "(ocena tytułu „" + it.clickbait.title + "”)"));
+        li.append(p);
+      }
+      list.append(li);
+    }
+    updated.textContent = "Ostatnia aktualizacja: " + new Date(data.updated).toLocaleString("pl-PL", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
+  } catch {
+    list.textContent = "";
+    list.append(el("li", "tc-empty", "Nie udało się wczytać listy zmian. Odśwież stronę za chwilę."));
+  }
+})();
+</script>
+</body>
+</html>

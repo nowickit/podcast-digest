@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Odcinki · Samo Sedno</title>
+<meta name="description" content="Podsumowania nowych odcinków podcastów z YouTube z linkiem do minuty, w której zaczyna się rozmowa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="tabs" aria-label="Zakładki"><div class="wide tabs-in"><a class="brand" href="./">Samo Sedno</a><a href="./">O projekcie</a><a href="odcinki.html" aria-current="page">Odcinki</a><a href="tytuly.html">Zmiany tytułów</a></div></nav>
+<div class="wrap">
+  <header class="page">
+    <h1>Odcinki</h1>
+    <p class="lede">Wszystko, co trafia do maila: kliknij tytuł, żeby zacząć od właściwej rozmowy, po reklamach i zapowiedziach.</p>
+  </header>
+  <main>
+    <section>
+      <div class="filters" id="filters" role="group" aria-label="Filtr kanałów"></div>
+      <div class="episodes" id="episodes"><p class="tc-empty">Wczytuję odcinki…</p></div>
+      <p class="hint" id="episodes-updated"></p>
+    </section>
+  </main>
+</div>
+
+<div class="wrap">
+  <footer>Samo Sedno · podcast digest</footer>
+</div>
+<script>
+(async () => {
+  const box = document.getElementById("episodes"), filters = document.getElementById("filters");
+  const updated = document.getElementById("episodes-updated");
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  const link = (href, text, cls) => { const a = el("a", cls, text); a.href = href; a.target = "_blank"; a.rel = "noopener"; return a; };
+  const day = iso => new Date(iso).toLocaleDateString("pl-PL", { day: "2-digit", month: "2-digit" });
+  const dur = s => { const m = Math.floor((s || 0) / 60); return m >= 60 ? Math.floor(m / 60) + ":" + String(m % 60).padStart(2, "0") + " h" : m + " min"; };
+  const labeled = (label, ...rest) => { const p = el("p"); p.append(el("b", null, label + " "), ...rest); return p; };
+
+  function card(e) {
+    const direct = (e.start_s || 0) <= 5;
+    const art = el("article", "ep");
+    art.append(link(direct ? e.url : e.start_url, e.channel + ": " + e.title, "ep-title"));
+    art.append(el("div", "ep-meta", [dur(e.duration), day(e.published), direct ? "od początku" : "start " + e.start].join(" · ")));
+    art.append(el("p", null, e.summary));
+    if (e.title_answer) art.append(labeled("Odpowiedź na pytanie z tytułu:", e.title_answer));
+    if (e.clickbait) {
+      art.append(labeled("Clickbait:", el("b", "rating " + e.clickbait, e.clickbait), "." + (e.clickbait !== "nie" ? " " + e.clickbait_note : "")));
+    } else if (e.description_match) {
+      const m = { czesciowa: "częściowa" }[e.description_match] || e.description_match;
+      const miss = (e.missing_from_description || "").toLowerCase().replace(/\./g, "").trim() === "nic istotnego" ? "" : " " + e.missing_from_description;
+      art.append(labeled("Opis a treść:", "zgodność " + m + "." + miss));
+    }
+    if (e.highlights && e.highlights.length) {
+      const hp = el("p"); hp.append(el("b", null, "Najciekawsze momenty:")); art.append(hp);
+      const ul = el("ul");
+      for (const h of e.highlights) {
+        const li = el("li", "moments");
+        li.append(link(h.url, h.t), " " + h.topic + (h.replayed ? " 🔥" : ""));
+        ul.append(li);
+      }
+      art.append(ul);
+    }
+    return art;
+  }
+
+  try {
+    const res = await fetch("data/odcinki.json", { cache: "no-store" });
+    if (!res.ok) throw new Error(res.status);
+    const data = await res.json();
+    const channels = [...new Set(data.items.map(e => e.channel))].sort((a, b) => a.localeCompare(b, "pl"));
+    let active = null;
+    function render() {
+      box.textContent = "";
+      const items = data.items.filter(e => !active || e.channel === active);
+      if (!items.length) box.append(el("p", "tc-empty", "Brak odcinków."));
+      items.forEach(e => box.append(card(e)));
+      filters.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", String((c.dataset.ch || null) === active)));
+    }
+    for (const ch of [null, ...channels]) {
+      const b = el("button", "chip", ch || "Wszystkie"); b.type = "button";
+      if (ch) b.dataset.ch = ch;
+      b.addEventListener("click", () => { active = ch; render(); });
+      filters.append(b);
+    }
+    render();
+    updated.textContent = "Ostatnia aktualizacja: " + new Date(data.updated).toLocaleString("pl-PL", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
+  } catch {
+    box.textContent = "";
+    box.append(el("p", "tc-empty", "Nie udało się wczytać odcinków. Odśwież stronę za chwilę."));
+  }
+})();
+</script>
+</body>
+</html>
