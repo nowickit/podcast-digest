@@ -225,3 +225,19 @@ header.page h1 { font-size: clamp(2rem, 6vw, 2.8rem); }
   color: var(--accent); border: 1.5px solid var(--accent); border-radius: 6px;
   padding: 0.15em 0.45em; vertical-align: middle; white-space: nowrap;
 }
+
+/* ---------- twórcy ---------- */
+.creators { display: grid; gap: 1rem; }
+.cr { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1.1rem; display: grid; gap: 0.55rem; }
+.cr-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.2rem 1rem; }
+.cr-head h3 { font-size: 1.1rem; }
+.cr-row { display: grid; grid-template-columns: 8.5rem 1fr; gap: 0.75rem; align-items: center; }
+.cr-label { font-size: 0.85rem; color: var(--muted); }
+.cr-val { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; font-variant-numeric: tabular-nums; }
+.bar { display: flex; flex: 1 1 10rem; min-width: 8rem; max-width: 22rem; height: 1.35rem; border-radius: 4px; overflow: hidden; gap: 2px; }
+.seg { display: grid; place-items: center; font-family: var(--f-mono); font-size: 0.72rem; font-weight: 600; color: var(--surface); }
+.seg-nie { background: var(--content); } .seg-trochę { background: var(--teaser); } .seg-tak { background: var(--ad); }
+.cr-legend i.seg-nie, .cr-legend i.seg-trochę, .cr-legend i.seg-tak { display: inline-block; width: 0.8rem; height: 0.8rem; border-radius: 2px; vertical-align: -0.05rem; margin-right: 0.35rem; }
+.cr-idx { font-family: var(--f-mono); font-size: 0.95rem; }
+.cr-note { margin-left: 9.25rem; }
+@media (max-width: 480px) { .cr-row { grid-template-columns: 1fr; gap: 0.2rem; } .cr-note { margin-left: 0; } }
