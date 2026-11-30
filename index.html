@@ -168,7 +168,7 @@
 </div>
 
 <div class="wrap">
-  <footer>Samo Sedno · podcast digest</footer>
+  <footer>Samo Sedno · podcast digest<span id="visits" hidden> · odwiedziny: <b></b></span></footer>
 </div>
 <script>
 (() => {
@@ -210,6 +210,29 @@ document.getElementById("copy-addr").addEventListener("click", async (e) => {
     status.textContent = "Nie udało się skopiować. Adres: " + addr;
   }
 });
+</script>
+<script>
+// Licznik sesji: raz na sesję przeglądarki wysyłamy sygnał do skryptu na serwerze (bez ciasteczek),
+// a stopka pokazuje łączną liczbę sesji, którą worker co godzinę pobiera z Splunk Observability Cloud.
+(() => {
+  try {
+    if (!sessionStorage.getItem("ss-visit")) {
+      sessionStorage.setItem("ss-visit", "1");
+      const page = location.pathname.split("/").pop().replace(".html", "") || "index";
+      const q = new URLSearchParams({ host: location.hostname, page });
+      navigator.sendBeacon("https://podcast-digest.novvicki.pl/api/visit.php?" + q);
+    }
+  } catch {}
+  fetch("data/stats.json", { cache: "no-store" })
+    .then(r => r.ok ? r.json() : null)
+    .then(d => {
+      if (!d || !d.sessions) return;
+      const v = document.getElementById("visits");
+      v.querySelector("b").textContent = d.sessions.toLocaleString("pl-PL");
+      v.hidden = false;
+    })
+    .catch(() => {});
+})();
 </script>
 </body>
 </html>
