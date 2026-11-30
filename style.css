@@ -257,3 +257,9 @@ main section > .label { color: var(--ad); }
 a { text-underline-offset: 0.15em; }
 .channels input { accent-color: var(--ad); }
 .seg-trochę { color: var(--ink); }  /* czytelna liczba na jasnej szarości */
+
+/* ---------- W skrócie: czerwone akcenty ---------- */
+.sk-arrow { color: var(--ad); font-size: 0.85rem; }
+.sk-title:hover { color: var(--ad); text-decoration-color: var(--ad); }
+.sk-answer b { color: var(--ad); }
+.chip[aria-pressed="true"] { background: var(--ad); border-color: var(--ad); color: #fff; }
