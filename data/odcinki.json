@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T11:34:40+00:00",
+  "updated": "2026-11-30T11:59:32+00:00",
   "items": [
     {
       "id": "2bpzonNJG4s",
@@ -379,33 +379,34 @@
       "start": "0:00",
       "start_s": 0,
       "start_url": "https://youtu.be/qIwuc4ZSCTo?t=0",
-      "summary": "Ten odcinek omawia, dlaczego wielu mężczyzn, mimo pozornie poukładanego życia, czuje się w nim uwięziony, ponieważ żyją życiem zgodnym z oczekiwaniami innych, a nie swoim własnym życiem. Psychiatra Rafał Pniewski wyjaśnia, że wiele mężczyzn jest wychowywanych w sposób, który uniemożliwia im rozpoznanie własnych potrzeb i pragnień. Kluczowym wnioskiem jest, że wolność i odpowiedzialność są niezbędne do budowania prawdziwego życia, a nie realizowania projektu zbudowanego przez innych.",
-      "description_match": "wysoka",
-      "missing_from_description": "nic istotnego",
+      "summary": "Odcinek wyjaśnia, że mężczyźni często żyją życiem zaplanowanym przez innych, nie rozpoznając własnych potrzeb. Kluczowym rozwiązaniem jest budowanie tożsamości poza projektami innych poprzez męskie grupy i samorefleksję.",
+      "title_answer": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł sugeruje drastyczne więzienie, podczas gdy odcinek opisuje subiektywne uczucie uwięzienia w życiu zgodnym z oczekiwaniami.",
       "published": "2026-11-23T18:35:02+00:00",
       "highlights": [
         {
-          "t": "0:00",
-          "url": "https://youtu.be/qIwuc4ZSCTo?t=0",
-          "topic": "Zaczyna się od cytatu znajomej, która mówi, że brak ambicji czyni wolnym, a mężczyzna jest pod presją, by być 'potę' poprzez osiąganie, odwagę, naprawianie samochodów i cieknących kranów.",
+          "t": "8:20",
+          "url": "https://youtu.be/qIwuc4ZSCTo?t=500",
+          "topic": "Rola matki i środowiska w kształtowaniu męskiej tożsamości",
           "replayed": false
         },
         {
-          "t": "4:05",
-          "url": "https://youtu.be/qIwuc4ZSCTo?t=245",
-          "topic": "Omawia się, kto poukładał życie - czy oni sami czy zostało im poukładane, co prowadzi do zrozumienia, że wiele mężczyzn żyje życiem zbudowanym przez innych.",
+          "t": "12:55",
+          "url": "https://youtu.be/qIwuc4ZSCTo?t=775",
+          "topic": "Narcyzm jako źródło projektowania życia przez rodziców",
           "replayed": false
         },
         {
-          "t": "14:28",
-          "url": "https://youtu.be/qIwuc4ZSCTo?t=868",
-          "topic": "Omawia się, że mężczyźni często stają się 'człowiekiem projektem', który nie realizuje siebie, ale realizuje założenia i cel, który został im zdefiniowany od początku.",
+          "t": "16:40",
+          "url": "https://youtu.be/qIwuc4ZSCTo?t=1000",
+          "topic": "Męskie grupy jako przestrzeń dla samorealizacji",
           "replayed": false
         },
         {
-          "t": "22:11",
-          "url": "https://youtu.be/qIwuc4ZSCTo?t=1331",
-          "topic": "Omawia się lęk przed opuszczeniem domu rodzinnego i konsekwencje tego lęku, który uniemożliwia wielu mężczyznom wyjście z 'więzienia' swojego życia.",
+          "t": "58:54",
+          "url": "https://youtu.be/qIwuc4ZSCTo?t=3534",
+          "topic": "Ciągłe udowadnianie wartości poprzez sukcesy",
           "replayed": false
         }
       ]
@@ -454,80 +455,82 @@
     {
       "id": "GCydhE-A15g",
       "channel": "Nie wiem, ale się dowiem!",
-      "title": "Polki nie chcą mieć dzieci I NIKOGO NIE POWINNO TO DZIWIĆ.",
+      "title": "POLKI NIE CHCĄ MIEĆ DZIECI BO SĄ ZBYT WYGODNE? Sprawdziłem to.",
       "duration": 2163,
       "url": "https://youtu.be/GCydhE-A15g",
       "start": "2:33",
       "start_s": 153,
       "start_url": "https://youtu.be/GCydhE-A15g?t=153",
-      "summary": "Odcinek kwestionuje narrację, że Polki nie chcą mieć dzieci z powodu egoizmu, podkreślając, że badania pokazują, że większość młodych Polaków chce mieć dzieci, ale systemowe bariery – trudności w znalezieniu partnera, nierówny podział obowiązków domowych, 'kara za rodzicielstwo' na rynku pracy, zamknięcie porodówek oraz negatywne narracje mediów – uniemożliwiają spełnienie tego pragnienia. Kluczowym wnioskiem jest, że kryzys demograficzny wynika z braku warunków, a nie braku chęci do macierzyństwa.",
-      "description_match": "wysoka",
-      "missing_from_description": "nic istotnego",
+      "summary": "Odcinek pokazuje, że spadek liczby urodzeń w Polsce nie wynika z egoizmu kobiet, ale z systemowych problemów: trudności w znalezieniu partnera, nierównego podziału obowiązków domowych, dyskryminacji na rynku pracy oraz braku infrastruktury dla rodzin. Głównym wnioskiem jest konieczność zmian w polityce prorodzinnej i społeczeństwie, by macierzyństwo stało się realną opcją, a nie wyborem z rezygnacją z własnej przyszłości.",
+      "title_answer": "Nie, kobiety nie unikają dzieci z powodu wygody. Przyczyną jest brak warunków, w których można by je wychować, takie jak nierówny podział obowiązków, dyskryminacja na rynku pracy i brak infrastruktury.",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł sugeruje, że kobiety są zbyt wygodne, ale odcinek wyjaśnia, że przyczyny są systemowe, nie osobiste.",
       "published": "2026-11-22T17:14:57+00:00",
       "highlights": [
         {
-          "t": "6:44",
-          "url": "https://youtu.be/GCydhE-A15g?t=404",
-          "topic": "Badania CBOS z 2025 roku: 86% młodych Polaków uważa, że wychowanie dziecka jest wyzwaniem, ale 90% uważa, że przynosi radość; 75% ma mniej dzieci niż chce.",
-          "replayed": false
+          "t": "4:39",
+          "url": "https://youtu.be/GCydhE-A15g?t=279",
+          "topic": "Badania pokazują, że 86% młodych Polaków chce dzieci, ale nie może ich mieć z powodu wyzwań",
+          "replayed": true
         },
         {
-          "t": "10:41",
-          "url": "https://youtu.be/GCydhE-A15g?t=641",
-          "topic": "Nierówny podział obowiązków domowych (np. 82% prania przez kobiety) oraz 'kara za rodzicielstwo' na rynku pracy, obniżająca szanse na awans i zarobki kobiet.",
-          "replayed": false
+          "t": "10:50",
+          "url": "https://youtu.be/GCydhE-A15g?t=650",
+          "topic": "Kobiety z wyższym wykształceniem trudno znaleźć partnera, a tradycyjny podział obowiązków nie jest akceptowany",
+          "replayed": true
         },
         {
-          "t": "24:32",
-          "url": "https://youtu.be/GCydhE-A15g?t=1472",
-          "topic": "Zamknięcie 26 porodówek w 2022-2024 i 27 w 2025 roku, co prowadzi do braku porodówek w 136 powiatach od 2026.",
-          "replayed": false
+          "t": "17:33",
+          "url": "https://youtu.be/GCydhE-A15g?t=1053",
+          "topic": "Kobiety boją się powrotu do pracy po urlopie macierzyńskim z powodu dyskryminacji",
+          "replayed": true
         },
         {
-          "t": "26:56",
-          "url": "https://youtu.be/GCydhE-A15g?t=1616",
-          "topic": "Skutki wyroku Trybunału Konstytucyjnego z 2020 r. na dostępność opieki porodowej i polityczne spory, które zniechęcają kobiety do zakładania rodzin.",
-          "replayed": false
+          "t": "29:00",
+          "url": "https://youtu.be/GCydhE-A15g?t=1740",
+          "topic": "Wymagane są większe wsparcie dla rodzin, takie jak darmowe żłobki i ulgi dla wielodzietnych",
+          "replayed": true
         }
       ]
     },
     {
       "id": "Ci_FxPH7MTc",
       "channel": "Przemek Górczyk Podcast",
-      "title": "#612 Czego Nie Wiesz o Polskiej Elektrowni Jądrowej? Budowa Elektrowni w Polsce - Zbigniew Wiegner",
+      "title": "#612 Fakty i Mity o Polskiej Elektrowni Jądrowej, Budowa Elektrowni w Polsce - Zbigniew Wiegner",
       "duration": 5191,
       "url": "https://youtu.be/Ci_FxPH7MTc",
       "start": "2:12",
       "start_s": 132,
       "start_url": "https://youtu.be/Ci_FxPH7MTc?t=132",
-      "summary": "Odcinek poświęcony jest budowie pierwszej polskiej elektrowni jądrowej na Pomorzu, z udziałem Zbigniewa Wiegnera, kierownika budowy. Omawiane są szczegóły techniczne budowy, takie jak precyzja w wykonaniu betonu (pół milimetra tolerancji), specjalne materiały (stal jądrowa, beton protekcyjny), logistyka przewozu elementów ważących setki ton, oraz bezpieczeństwo reaktora (bariery bezpieczeństwa, pasywne chłodzenie). Najważniejsze wnioski to: budowa elektrowni jądrowej to ogromna inwestycja wymagająca współpracy tysięcy osób, specjalistycznych materiałów i technologii, a bezpieczeństwo jest zapewnione przez wiele warstw zabezpieczeń.",
-      "description_match": "czesciowa",
-      "missing_from_description": "Opis nie zawiera szczegółów technicznych omawianych w odcinku, takich jak precyzja betonu (pół milimetra tolerancji), specjalne materiały (stal jądrowa, beton protekcyjny), logistyka elementów ważących setki ton, bezpieczeństwo reaktora (bariery bezpieczeństwa, pasywne chłodzenie), oraz informacji o 10 tysiącach pracowników, którzy będą pracować na budowie. Tytuł obiecuje informacje o budowie elektrowni, ale nie zawiera szczegółów technicznych, które są głównym tematem odcinka.",
+      "summary": "Odcinek poświęcony jest budowie pierwszej polskiej elektrowni jądrowej, omawiając techniczne szczegóły, bezpieczeństwo i logistykę. Głównym wnioskiem jest, że projekt wymaga niezwykle wysokich standardów jakości i międzynarodowej współpracy.",
+      "title_answer": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł uczciwie opisuje treść o budowie elektrowni jądrowej i jej aspektach technicznych.",
       "published": "2026-11-22T15:57:17+00:00",
       "highlights": [
         {
-          "t": "16:12",
-          "url": "https://youtu.be/Ci_FxPH7MTc?t=972",
-          "topic": "Jak słońce wpływa na lany beton",
-          "replayed": null
+          "t": "14:09",
+          "url": "https://youtu.be/Ci_FxPH7MTc?t=849",
+          "topic": "Norma NQA-1 reguluje precyzję i bezpieczeństwo w budowie jądrowej",
+          "replayed": false
         },
         {
           "t": "22:52",
           "url": "https://youtu.be/Ci_FxPH7MTc?t=1372",
-          "topic": "Jak montuje się elementy ważące 400 ton",
-          "replayed": null
+          "topic": "Montaż elementów 400-tonowych wymaga specjalnych dźwigów",
+          "replayed": false
         },
         {
-          "t": "25:26",
-          "url": "https://youtu.be/Ci_FxPH7MTc?t=1526",
-          "topic": "Beton protekcyjny w technologii EPR",
-          "replayed": null
+          "t": "25:55",
+          "url": "https://youtu.be/Ci_FxPH7MTc?t=1555",
+          "topic": "Beton protekcyjny w technologii EPR jest poświęcony w awarii",
+          "replayed": false
         },
         {
-          "t": "45:28",
-          "url": "https://youtu.be/Ci_FxPH7MTc?t=2728",
-          "topic": "Reaktor AP1000 i pasywne chłodzenie",
-          "replayed": null
+          "t": "45:37",
+          "url": "https://youtu.be/Ci_FxPH7MTc?t=2737",
+          "topic": "Reaktor AP1000 ma pasywne chłodzenie bez prądu",
+          "replayed": false
         }
       ]
     },
@@ -540,34 +543,29 @@
       "start": "2:41",
       "start_s": 161,
       "start_url": "https://youtu.be/xSbjU2KOPWg?t=161",
-      "summary": "Odcinek analizuje spotkanie Xi, Trumpa i Putina w Szendżen, podkreślając, że nie jest to nowa Jałta, ale strategia Rosji wzmocnienia pozycji dyplomatycznej. Kluczowe są propozycje Rosjan dotyczących architektury bezpieczeństwa, roli USA jako narzędzia negocjacji w Europie oraz rozdźwięk między USA a Europą w kwestii finansowania Ukrainy. Autorzy podkreślają, że wszystkie strony 'blefują', a decyzje będą sprawdzane w 2027 r.",
-      "description_match": "czesciowa",
-      "missing_from_description": "Brak w opisie analizy propozycji kaliningradzkiej, koncepcji 'blefu' w geopolityce, roli USA jako narzędzia negocjacji, oraz wypowiedzi Trumpa do Berlina o redukcji finansowania Ukrainy. Opis zawiera niezwiązane z odcinkiem promocje (np. 'adaptacyjny rój').",
+      "summary": "Odcinek analizuje spotkanie Xi, Trumpa i Putina w Szendżen, podkreślając, że wszystkie strony grają w blefy, a Europa i Ukraina są pośrednio zmuszone do negocjacji bez ich udziału. Kluczowym wnioskiem jest, że Stany Zjednoczone instrumentalizują obecność wojskową w Europie w celu wygrywania nowej równowagi sił z Rosją.",
+      "title_answer": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł dokładnie opisuje temat odcinka bez przesady.",
       "published": "2026-11-20T18:00:10+00:00",
       "highlights": [
         {
-          "t": "3:41",
-          "url": "https://youtu.be/xSbjU2KOPWg?t=221",
-          "topic": "Trumpowska propozycja zakazu proliferacji broni jądrowej i jej znaczenie dla zależności sojuszników od USA",
-          "replayed": false
+          "t": "18:12",
+          "url": "https://youtu.be/xSbjU2KOPWg?t=1092",
+          "topic": "Amerykańska obecność wojskowa w Europie jest narzędziem balansu mocy z Rosją",
+          "replayed": true
         },
         {
-          "t": "7:20",
-          "url": "https://youtu.be/xSbjU2KOPWg?t=440",
-          "topic": "Argument przeciwko 'nowej Jałcie' – Rosja nie jest izolowana, a era wielkich mocarstw się zakończyła",
-          "replayed": false
+          "t": "26:57",
+          "url": "https://youtu.be/xSbjU2KOPWg?t=1617",
+          "topic": "Musk spowolnił Starlink z powodu zagrożeń Rosji dla satelitów",
+          "replayed": true
         },
         {
-          "t": "13:01",
-          "url": "https://youtu.be/xSbjU2KOPWg?t=781",
-          "topic": "Rosja decyduje o tym, czy Europa będzie uczestniczyć w rozmowach na temat Ukrainy",
-          "replayed": false
-        },
-        {
-          "t": "15:36",
-          "url": "https://youtu.be/xSbjU2KOPWg?t=936",
-          "topic": "Propozycja Rosji o ograniczeniu obecności wojsk w Kaliningradzie w zamian za wycofanie NATO z państw po 1997 r.",
-          "replayed": false
+          "t": "38:51",
+          "url": "https://youtu.be/xSbjU2KOPWg?t=2331",
+          "topic": "Protesty w Finlandii przeciwko budowie centrów danych Google",
+          "replayed": true
         }
       ]
     },
@@ -615,34 +613,35 @@
       "start": "3:12",
       "start_s": 192,
       "start_url": "https://youtu.be/884tQHr1G9E?t=192",
-      "summary": "Odcinek krytykuje trendy 'Clean Boy' i 'Almond Girl' na TikToku, które przekształcają zdrowe nawyki w wydawniczy produkt, powodując poczucie winy i niespełnienia. Kluczowe wnioski: marketing wykorzystuje estetykę i jargon (np. w branży materaców), a zbyt silne skupienie na 'idealnym' stylu życia może prowadzić do ortoreksji i przesunięcia celu (zamiast dbania o zdrowie, skupiamy się na procedurze).",
-      "description_match": "wysoka",
-      "missing_from_description": "nic istotnego",
+      "summary": "Odcinek krytykuje idealizowane trendy zdrowego życia na TikToku, pokazując, że ich estetyka prowadzi do negatywnego postrzegania własnego życia. Kluczowy wniosek to konieczność skupienia się na efektach zdrowia, a nie na wyglądzie rutyn.",
+      "title_answer": "Nie, pokolenie Z nie cieszy się z życia w sposób przedstawiany w trendach, ponieważ idealizowane rutyny powodują poczucie winy i niewłaściwe cele.",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł obiecuje, że pokolenie Z będzie idealne, ale odcinek dowodzi, że trendy są przesadzone i szkodliwe.",
       "published": "2026-11-17T16:51:28+00:00",
       "highlights": [
         {
-          "t": "2:42",
-          "url": "https://youtu.be/884tQHr1G9E?t=162",
-          "topic": "Porównanie sceny z 'American Psycho' z TikTokowymi idealnymi rutynami, pokazujące, jak estetyka zastępuje sens",
-          "replayed": false
+          "t": "12:31",
+          "url": "https://youtu.be/884tQHr1G9E?t=751",
+          "topic": "Host czuje się zirytowany nieprawdziwą estetyką TikTokowych rutyn.",
+          "replayed": true
         },
         {
-          "t": "25:29",
-          "url": "https://youtu.be/884tQHr1G9E?t=1529",
-          "topic": "Badanie z 2025 r., które wykazało, że 4 minuty oglądania 'That Girl' filmów pogarszają ocenę własnej samodyscypliny",
-          "replayed": false
+          "t": "17:44",
+          "url": "https://youtu.be/884tQHr1G9E?t=1064",
+          "topic": "Krytyka marketingu materaców z mylącymi nazwami technologii.",
+          "replayed": true
         },
         {
-          "t": "27:32",
-          "url": "https://youtu.be/884tQHr1G9E?t=1652",
-          "topic": "Historia Jordan Younger (blogerka wegańska), która wpadła w ortoreksję z powodu przesadnej kontroli nad odżywianiem",
-          "replayed": false
+          "t": "23:25",
+          "url": "https://youtu.be/884tQHr1G9E?t=1405",
+          "topic": "Bala sprzedaje produkty ze względu na estetykę, nie funkcjonalność.",
+          "replayed": true
         },
         {
-          "t": "16:10",
-          "url": "https://youtu.be/884tQHr1G9E?t=970",
-          "topic": "Analiza branży materaców i manipulacji marketingowej przez techniczne nazwy (np. 'siedem stref podparcia')",
-          "replayed": false
+          "t": "39:22",
+          "url": "https://youtu.be/884tQHr1G9E?t=2362",
+          "topic": "Teoria Roberta K. Mertona o przesunięciu celu w dbaniu o zdrowie.",
+          "replayed": true
         }
       ]
     },
@@ -655,34 +654,35 @@
       "start": "3:20",
       "start_s": 200,
       "start_url": "https://youtu.be/UVm_wdJ1YLg?t=200",
-      "summary": "Odcinek przedstawia rozwój polskich firm w sektorze technologii kosmicznych i obronnych, skupiając się na niszowych przedsiębiorstwach, które tworzą specjalistyczne rozwiązania (np. teleskopy, systemy AI dla satelitów, anteny) i zdobywają globalne kontrakty. Kluczowym wnioskiem jest to, że Polska buduje konkurencyjny przemysł technologiczny, który nie tylko wspiera bezpieczeństwo państwa, ale także integruje się z europejskimi i amerykańskimi programami wojskowymi i kosmicznymi.",
-      "description_match": "wysoka",
-      "missing_from_description": "Opis nie zawiera nazw konkretnych firm (np. Scanway, KP Labs, DataWalk) ani ich projektów (np. teleskopy dla Indii, systemy AI dla satelitów), skupiając się wyłącznie na promocji magazynu 'Prześwity' i partnerów. Tytuł i źródło opisu są zgodne z treścią, ale opis nie odzwierciedla rzeczywistego tematu odcinka.",
+      "summary": "Polskie firmy rozwijają technologie obronne i kosmiczne, konkurując na globalnym rynku dzięki wąskiej specjalizacji. Kluczowym wnioskiem jest, że sukces wynika z współpracy małych przedsiębiorstw, a nie z jednego giganta.",
+      "title_answer": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł sugeruje budowę pełnego przemysłu, podczas gdy odcinek pokazuje rozwijający się sektor z wieloma małymi firmami.",
       "published": "2026-11-17T15:20:25+00:00",
       "highlights": [
         {
-          "t": "0:00",
-          "url": "https://youtu.be/UVm_wdJ1YLg?t=0",
-          "topic": "Rosyjski satelita wojskowy Kosmos 2612 zbliżający się na 160 m do polsko-fińskiego satelity ICEYE X 36, pokazujący rywalizację w kosmosie jako część współczesnej walki militarniej.",
-          "replayed": null
+          "t": "5:54",
+          "url": "https://youtu.be/UVm_wdJ1YLg?t=354",
+          "topic": "Scanway podpisał kontrakt na teleskopy dla indyjskiego Pixel.",
+          "replayed": true
         },
         {
-          "t": "5:23",
-          "url": "https://youtu.be/UVm_wdJ1YLg?t=323",
-          "topic": "Firma Scanway z Wrocławia tworząca teleskopy dla satelitów obserwacyjnych, podpisująca kontrakty z Indiami i Europą, w tym projekt na mapowanie Księżyca dla Intuitive Machines.",
-          "replayed": null
+          "t": "14:14",
+          "url": "https://youtu.be/UVm_wdJ1YLg?t=854",
+          "topic": "ARS Shield AI pracuje nad ochroną satelitów AI i mikrofalami.",
+          "replayed": true
         },
         {
-          "t": "7:26",
-          "url": "https://youtu.be/UVm_wdJ1YLg?t=446",
-          "topic": "Firma KP Labs z Gliwic specjalizująca się w komputerach pokładowych i AI do przetwarzania danych satelitarnych, redukujących potrzebę przesyłania zbędnych obrazów.",
-          "replayed": null
+          "t": "19:55",
+          "url": "https://youtu.be/UVm_wdJ1YLg?t=1195",
+          "topic": "Teldat zaprezentował nową platformę dowodzenia dla wojsk.",
+          "replayed": true
         },
         {
-          "t": "12:08",
-          "url": "https://youtu.be/UVm_wdJ1YLg?t=728",
-          "topic": "Firma Sybilla Technologies z Bydgoszczy monitorująca ruch satelitów i śmieci kosmicznych, posiadająca sieć 71 sensorów na sześciu kontynentach dla klientów takich jak ESA i Airbus.",
-          "replayed": null
+          "t": "25:36",
+          "url": "https://youtu.be/UVm_wdJ1YLg?t=1536",
+          "topic": "Res Quant tworzy kryptografię postkwantową dla satelitów.",
+          "replayed": true
         }
       ]
     },
@@ -695,34 +695,29 @@
       "start": "0:00",
       "start_s": 0,
       "start_url": "https://youtu.be/Fu8P_wcaiM0?t=0",
-      "summary": "Ten odcinek przedstawia ranking najtańszych kont IKE/IKZE w formie rachunków maklerskich z dostępem do giełd zagranicznych. Główna myśl to, że niskie koszty są kluczowe dla efektywności inwestycji, ponieważ nawet małe różnice w opłatach (np. 0,2% vs 2,5% rocznie) mogą znacząco zmniejszyć zyski w długim terminie. Zwycięzcą rankingu jest eMakler (mBank), który oferuje stałe, niskie koszty, podczas gdy konkurencja oferuje promocje, które mogą się skończyć. Autorzy ostrzegają przed kontami z wysokimi opłatami, które mogą kosztować więcej niż oszczędności z podatku.",
-      "description_match": "wysoka",
-      "missing_from_description": "W opisie nie jest podane, że ranking dotyczy wyłącznie kont maklerskich z dostępem do giełd zagranicznych, a nie wszystkich form IKE/IKZE. W opisie jest napisane 'Gdzie założyć IKE lub IKZE', ale w rzeczywistości autorzy ostrzegają przed kontami w formie funduszy inwestycyjnych, DFE itp., które są droższe. W opisie też nie jest podane, że ranking dotyczy tylko kont, które dają dostęp do giełd zagranicznych (a nie tylko polskiej giełdy).",
+      "summary": "Odcinek przedstawia ranking najtańszych kont IKE/IKZE z dostępem do giełd zagranicznych, podkreślając, że najważniejsze jest wybieranie instytucji z stałymi niskimi opłatami, a nie tylko promocjami. Zwycięzcą rankingu 2026 jest eMakler dzięki stałym niskim kosztom wpisanym do tabeli opłat.",
+      "title_answer": "W 2026 najlepszym wyborem jest eMakler, a drugie miejsce zajmuje Bossa. Warto unikać kont z wysokimi minimalnymi prowizjami jak BDM.",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł sugeruje unikanie konkretnych kont, co jest zgodne z treścią, ale przesadzone sformułowanie 'unikaj jak ognia' dodaje emocji bez przesady.",
       "published": "2026-11-16T17:01:39+00:00",
       "highlights": [
         {
-          "t": "1:02",
-          "url": "https://youtu.be/Fu8P_wcaiM0?t=62",
-          "topic": "Porównanie kosztów ETF vs funduszy TFI (0,2% vs 2,5% rocznie) - pokazuje, jak małe różnice w opłatach mogą mieć ogromny wpływ na zyski w długim terminie.",
-          "replayed": null
+          "t": "44:07",
+          "url": "https://youtu.be/Fu8P_wcaiM0?t=2647",
+          "topic": "Prawa ułamkowe w XTB pozwalają na zakup części jednostki ETF",
+          "replayed": true
         },
         {
-          "t": "21:50",
-          "url": "https://youtu.be/Fu8P_wcaiM0?t=1310",
-          "topic": "Koszty przewalutowania - XTB ma wysokie koszty przewalutowania (0,5% + spread), co czyni go droższym niż konkurencja.",
-          "replayed": null
+          "t": "51:27",
+          "url": "https://youtu.be/Fu8P_wcaiM0?t=3087",
+          "topic": "Bossa zapewnia przedłużenie promocji na stałe warunki",
+          "replayed": true
         },
         {
-          "t": "30:38",
-          "url": "https://youtu.be/Fu8P_wcaiM0?t=1838",
-          "topic": "Scenariusze kosztów dla różnych inwestorów - pokazuje, jak koszty różnią się w zależności od kwoty inwestycji i częstotliwości transakcji.",
-          "replayed": null
-        },
-        {
-          "t": "46:13",
-          "url": "https://youtu.be/Fu8P_wcaiM0?t=2773",
-          "topic": "Wyniki rankingu - eMakler (mBank) jest zwycięzcą, ale Bossa jest druga, a XTB trzecia.",
-          "replayed": null
+          "t": "58:15",
+          "url": "https://youtu.be/Fu8P_wcaiM0?t=3495",
+          "topic": "Brak automatycznego inwestowania na kontach IKE/IKZE",
+          "replayed": true
         }
       ]
     },
@@ -735,33 +730,34 @@
       "start": "0:00",
       "start_s": 0,
       "start_url": "https://youtu.be/eDgS8wZKwmk?t=0",
-      "summary": "Odcinek poświęcony jest syndromowi mamusi, gdzie mężczyźni przez całe życie czują się odpowiedzialni za szczęście matki, prowadząc do emocjonalnego uwikłania i braku autonomii. Kluczowe są pojęcia parentyfikacji, trójkąta dramatycznego oraz psychologicznej autonomii, która pozwala na budowanie relacji bez rezygnacji z własnej tożsamości. Głównym wnioskiem jest, że można kochać matkę, nie rezygnując z własnego życia, a relacje stają się głębsze dzięki ustanowieniu granic.",
-      "description_match": "wysoka",
-      "missing_from_description": "Brak omówienia trójkąta dramatycznego oraz szczegółów psychologicznej autonomii, która obejmuje rozpoznawanie własnych potrzeb i granic, a nie tylko niezależność życiową.",
+      "summary": "Odcinek omawia syndrom mamusi, gdzie mężczyźni przez całe życie czują się odpowiedzialni za szczęście matki, prowadząc do emocjonalnego uwikłania. Kluczowy wniosek to, że prawdziwa autonomia polega na budowaniu granic bez poczucia winy i kochaniu matki, nie rezygnując z własnego życia.",
+      "title_answer": "Mężczyzna zaczyna żyć własnym życiem, gdy rozwija autonomię, buduje granice z matką i przestaje czuć się odpowiedzialny za jej emocje.",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł poprawnie odzwierciedla temat odcinka, który wyjaśnia proces osiągania autonomii, a nie obiecuje nagłej zmiany.",
       "published": "2026-11-16T17:00:07+00:00",
       "highlights": [
         {
-          "t": "7:12",
-          "url": "https://youtu.be/eDgS8wZKwmk?t=432",
-          "topic": "Definicja parentyfikacji jako przejęcia przez dziecko funkcji opiekuńczych i emocjonalnych, które powinny należeć do dorosłych.",
+          "t": "4:06",
+          "url": "https://youtu.be/eDgS8wZKwmk?t=246",
+          "topic": "Obraz matki w umyśle syna wpływający na jego życie",
           "replayed": false
         },
         {
-          "t": "10:47",
-          "url": "https://youtu.be/eDgS8wZKwmk?t=647",
-          "topic": "Koncepcja trójkąta dramatycznego opisująca role ratownika, ofiary i prześladowcy w powtarzających się wzorcach relacji.",
+          "t": "4:37",
+          "url": "https://youtu.be/eDgS8wZKwmk?t=277",
+          "topic": "Emocjonalne uwikłanie w zależność od matki",
+          "replayed": false
+        },
+        {
+          "t": "7:12",
+          "url": "https://youtu.be/eDgS8wZKwmk?t=432",
+          "topic": "Parentyfikacja jako dziecko przejmujące role dorosłych",
           "replayed": false
         },
         {
           "t": "14:58",
           "url": "https://youtu.be/eDgS8wZKwmk?t=898",
-          "topic": "Autonomia psychologiczna jako zdolność rozpoznawania własnych uczuć i potrzeb, nie tylko możliwość samodzielnej decyzji.",
-          "replayed": false
-        },
-        {
-          "t": "18:05",
-          "url": "https://youtu.be/eDgS8wZKwmk?t=1085",
-          "topic": "Jak ustanawianie granic głębi relacje, pozwalając na słuchanie bez automatycznego rozwiązywania problemów drugiej osoby.",
+          "topic": "Autonomia jako rozpoznawanie własnych potrzeb",
           "replayed": false
         }
       ]
@@ -775,33 +771,34 @@
       "start": "0:01",
       "start_s": 1,
       "start_url": "https://youtu.be/lmjLBDDTOR0?t=1",
-      "summary": "Odcinek analizuje polsko-ukraiński konflikt historyczny wokół ukraińskiej powstańczej armii (UPA), podkreślając, że dla Polaków UPA kojarzy się z ludobójstwem na Wołyniu (100 tys. ofiar), podczas gdy dla Ukraińców jest symbolem oporu przeciwko Rosji. Kluczowym wnioskiem jest, że Polska nie domaga się 'przebaczenia', ale prawdy historycznej i współpracy w badaniach, by zakończyć 80-letni spór, który zagraża relacjom strategicznym w czasie wojny z Rosją.",
-      "description_match": "czesciowa",
-      "missing_from_description": "Brak w opisie szczegółowej analizy konfliktu historycznego, EU w sprawie akcesji Ukrainy, konkretnych postulatów polskich historyków (np. ekshumacje, nazwanie zbrodni), oraz faktu, że spór nie dotyczy obecnej wojny, lecz historii. Opis nie odzwierciedla głębi analizy i kontekstu politycznego.",
+      "summary": "Odcinek wyjaśnia, że spór o UPA dzieli Polskę i Ukrainę nie ze względu na obecny konflikt z Rosją, ale z powodu nieuznania przez Ukrainę zbrodni na Wołyniu. Kluczowy wniosek to konieczność szczerej historii dla trwałego pojednania obu narodów.",
+      "title_answer": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł uczciwie opisuje temat odcinka bez przesady.",
       "published": "2026-11-14T00:00:00+00:00",
       "highlights": [
         {
           "t": "9:48",
           "url": "https://youtu.be/lmjLBDDTOR0?t=588",
-          "topic": "Zelenski ogłasza projekt ustawy o ukraińskim panteonie narodowym, co Polska odbiera jako eskalację i pytania o możliwość włączenia postaci Bandery i Szuchewycza.",
+          "topic": "Zeleński zapowiada panteon narodowy z Banderą",
           "replayed": true
         },
         {
           "t": "14:28",
           "url": "https://youtu.be/lmjLBDDTOR0?t=868",
-          "topic": "2014 rok: porozumienie Sikorskiego i Sybichy o współpracy w badaniach wołyńskich, które zostało zniszczone dekretem Zelenskiego o nazwaniu jednostki imieniem bohaterów UPA.",
+          "topic": "2014 porozumienie o współpracy historycznej",
           "replayed": true
         },
         {
           "t": "24:23",
           "url": "https://youtu.be/lmjLBDDTOR0?t=1463",
-          "topic": "Historia ukraińskiego resentymentu wobec Polski: wyjaśnienie, że nie jest to 'kolonializm', ale wynik długiej historii napięć od XIX wieku, w tym polityki asymilacyjnej II Rzeczypospolitej.",
+          "topic": "Historia ukraińskiego resentymentu przed wojną",
           "replayed": true
         },
         {
-          "t": "32:15",
-          "url": "https://youtu.be/lmjLBDDTOR0?t=1935",
-          "topic": "Interpretacja polskiej polityki wobec Ukraińców w latach 20. i 30.: nie była 'rosyjską', ale miała błędy, które doprowadziły do wzrostu radykalizmu i przekonania, że Polska blokuje niepodległość.",
+          "t": "37:25",
+          "url": "https://youtu.be/lmjLBDDTOR0?t=2245",
+          "topic": "Polskie akcje odwetowe przeciwko Ukraińcom",
           "replayed": true
         }
       ]

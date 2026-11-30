@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-30T11:43:27+00:00",
+  "updated": "2026-11-30T11:59:32+00:00",
   "items": [
     {
       "channel": "Strategy&Future",
       "episodes": 2,
-      "rated": 1,
+      "rated": 2,
       "clickbait": {
-        "nie": 1,
+        "nie": 2,
         "trochę": 0,
         "tak": 0
       },
@@ -19,28 +19,11 @@
       "avg_duration_s": 2897
     },
     {
-      "channel": "Marcin Iwuć",
-      "episodes": 3,
+      "channel": "Czasem czuły, czasem barbarzyńca",
+      "episodes": 2,
       "rated": 2,
       "clickbait": {
         "nie": 1,
-        "trochę": 1,
-        "tak": 0
-      },
-      "tracked": 7,
-      "title_changed": 2,
-      "direct_starts": 3,
-      "last_published": "2026-11-26T16:50:18+00:00",
-      "clickbait_index": 25,
-      "avg_start_s": 0,
-      "avg_duration_s": 2399
-    },
-    {
-      "channel": "Czasem czuły, czasem barbarzyńca",
-      "episodes": 2,
-      "rated": 1,
-      "clickbait": {
-        "nie": 0,
         "trochę": 1,
         "tak": 0
       },
@@ -48,33 +31,33 @@
       "title_changed": 0,
       "direct_starts": 2,
       "last_published": "2026-11-23T18:35:02+00:00",
-      "clickbait_index": 50,
+      "clickbait_index": 25,
       "avg_start_s": 0,
       "avg_duration_s": 3122
     },
     {
-      "channel": "Good Times Bad Times Polska",
-      "episodes": 4,
-      "rated": 2,
+      "channel": "Marcin Iwuć",
+      "episodes": 3,
+      "rated": 3,
       "clickbait": {
         "nie": 1,
-        "trochę": 0,
-        "tak": 1
+        "trochę": 2,
+        "tak": 0
       },
-      "tracked": 16,
-      "title_changed": 0,
-      "direct_starts": 2,
-      "last_published": "2026-11-27T10:22:34+00:00",
-      "clickbait_index": 50,
-      "avg_start_s": 98,
-      "avg_duration_s": 3059
+      "tracked": 7,
+      "title_changed": 2,
+      "direct_starts": 3,
+      "last_published": "2026-11-26T16:50:18+00:00",
+      "clickbait_index": 33,
+      "avg_start_s": 0,
+      "avg_duration_s": 2399
     },
     {
       "channel": "Przemek Górczyk Podcast",
       "episodes": 3,
-      "rated": 2,
+      "rated": 3,
       "clickbait": {
-        "nie": 1,
+        "nie": 2,
         "trochę": 0,
         "tak": 1
       },
@@ -82,24 +65,41 @@
       "title_changed": 0,
       "direct_starts": 0,
       "last_published": "2026-11-29T15:58:30+00:00",
-      "clickbait_index": 50,
+      "clickbait_index": 33,
       "avg_start_s": 163,
       "avg_duration_s": 5809
     },
     {
+      "channel": "Good Times Bad Times Polska",
+      "episodes": 4,
+      "rated": 4,
+      "clickbait": {
+        "nie": 2,
+        "trochę": 1,
+        "tak": 1
+      },
+      "tracked": 16,
+      "title_changed": 0,
+      "direct_starts": 2,
+      "last_published": "2026-11-27T10:22:34+00:00",
+      "clickbait_index": 38,
+      "avg_start_s": 98,
+      "avg_duration_s": 3059
+    },
+    {
       "channel": "Nie wiem, ale się dowiem!",
       "episodes": 6,
-      "rated": 5,
+      "rated": 6,
       "clickbait": {
         "nie": 0,
-        "trochę": 3,
+        "trochę": 4,
         "tak": 2
       },
       "tracked": 7,
       "title_changed": 2,
       "direct_starts": 0,
       "last_published": "2026-11-29T12:17:00+00:00",
-      "clickbait_index": 70,
+      "clickbait_index": 67,
       "avg_start_s": 162,
       "avg_duration_s": 2364
     }
