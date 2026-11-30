@@ -1,6 +1,88 @@
 {
-  "updated": "2026-11-30T16:57:08+00:00",
+  "updated": "2026-11-30T18:23:34+00:00",
   "items": [
+    {
+      "id": "jv3UzFPNOEI",
+      "channel": "Czasem czuły, czasem barbarzyńca",
+      "title": "Co zrobić, gdy dawne cele tracą moc, a sukces przestaje cieszyć? O przejściu do drugiej połowy życia",
+      "duration": 972,
+      "url": "https://youtu.be/jv3UzFPNOEI",
+      "start": "0:00",
+      "start_s": 0,
+      "start_url": "https://youtu.be/jv3UzFPNOEI?t=0",
+      "summary": "Odcinek omawia przejście do drugiej połowy życia, gdy dotychczasowe cele tracą znaczenie. Kluczowy wniosek to konieczność świadomego przekształcenia życia, a nie ucieczki od obowiązków, przez zastanawianie się nad własnymi potrzebami i tożsamością poza rolami życiowymi.",
+      "title_answer": "Należy zastanowić się nad własnymi potrzebami, zidentyfikować, co jeszcze ma wartość, i świadomie zmienić sposób życia, nie uciekając od obowiązków, ale rozkładając odpowiedzialność inaczej.",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł uczciwie opisuje temat przejścia do drugiej połowy życia i kryzysu po 40. roku życia.",
+      "published": "2026-11-30T17:00:15+00:00",
+      "highlights": [
+        {
+          "t": "1:35",
+          "url": "https://youtu.be/jv3UzFPNOEI?t=95",
+          "topic": "Opis dwóch połówek życia: budowanie tożsamości i znalezienie celu.",
+          "replayed": false
+        },
+        {
+          "t": "3:41",
+          "url": "https://youtu.be/jv3UzFPNOEI?t=221",
+          "topic": "Kwestionowanie granic bezpieczeństwa i osiągnięć w życiu.",
+          "replayed": false
+        },
+        {
+          "t": "6:20",
+          "url": "https://youtu.be/jv3UzFPNOEI?t=380",
+          "topic": "Tożsamość poza rolami życiowymi i rodziną.",
+          "replayed": false
+        },
+        {
+          "t": "10:28",
+          "url": "https://youtu.be/jv3UzFPNOEI?t=628",
+          "topic": "Przyjmowanie smutku z utraconych możliwości i czasu.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "g2MG0I02oSM",
+      "channel": "Marcin Iwuć",
+      "title": "Dlaczego kupujesz rzeczy, których NIE potrzebujesz?",
+      "duration": 1053,
+      "url": "https://youtu.be/g2MG0I02oSM",
+      "start": "0:00",
+      "start_s": 0,
+      "start_url": "https://youtu.be/g2MG0I02oSM?t=0",
+      "summary": "Odcinek wyjaśnia, że impulsywny zakup jest spowodowany mechanizmami dopaminy i marketingu, a nie brakiem woli. Kluczowym rozwiązaniem jest podział wypłaty na stałe wydatki, oszczędności i przyjemności.",
+      "title_answer": "Impulsywny zakup wynika z mechanizmów dopaminy i marketingu, a nie braku potrzeby. Kluczowa strategia to 'Najpierw płacę sobie'.",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł uczciwie opisuje temat o impulsywnych zakupach spowodowanych dopaminą.",
+      "published": "2026-11-30T16:51:23+00:00",
+      "highlights": [
+        {
+          "t": "4:36",
+          "url": "https://youtu.be/g2MG0I02oSM?t=276",
+          "topic": "Pułapka 1: Lampki w mózgu i powiadomienia wywołujące chęć zakupu",
+          "replayed": false
+        },
+        {
+          "t": "7:03",
+          "url": "https://youtu.be/g2MG0I02oSM?t=423",
+          "topic": "Pułapka 2: Działanie dopaminy i huśtawki przyjemności",
+          "replayed": false
+        },
+        {
+          "t": "10:54",
+          "url": "https://youtu.be/g2MG0I02oSM?t=654",
+          "topic": "Pułapka promocji -50% i influencerów",
+          "replayed": false
+        },
+        {
+          "t": "15:30",
+          "url": "https://youtu.be/g2MG0I02oSM?t=930",
+          "topic": "Najważniejszy nawyk: 'Najpierw płacę sobie'",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "HWlRrdNOU3M",
       "channel": "TERAZ WP",
