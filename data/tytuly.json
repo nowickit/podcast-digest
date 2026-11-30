@@ -1,6 +1,29 @@
 {
-  "updated": "2026-11-30T11:59:32+00:00",
+  "updated": "2026-11-30T12:59:39+00:00",
   "items": [
+    {
+      "id": "2bpzonNJG4s",
+      "url": "https://youtu.be/2bpzonNJG4s",
+      "channel": "Przemek Górczyk Podcast",
+      "published": "2026-11-29T15:58:30+00:00",
+      "titles": [
+        {
+          "title": "#614 Skąd w Mężczyznach Tyle Stłumionych Emocji? Jak Stworzyć Coś Śmiesznego? - Piotr Latała",
+          "first_seen": "2026-11-29T16:36:16+00:00",
+          "last_seen": "2026-11-30T11:59:31+00:00"
+        },
+        {
+          "title": "#614 Kto Pokocha Mężczyznę, Który Jest Słaby? Jak Stworzyć Coś Śmiesznego? - Piotr Latała",
+          "first_seen": "2026-11-30T12:59:37+00:00",
+          "last_seen": "2026-11-30T12:59:37+00:00"
+        }
+      ],
+      "clickbait": {
+        "title": "#614 Skąd w Mężczyznach Tyle Stłumionych Emocji? Jak Stworzyć Coś Śmiesznego? - Piotr Latała",
+        "rating": "nie",
+        "note": "Tytuł uczciwie opisuje tematy poruszone w odcinku."
+      }
+    },
     {
       "id": "GCydhE-A15g",
       "url": "https://youtu.be/GCydhE-A15g",
@@ -15,7 +38,7 @@
         {
           "title": "POLKI NIE CHCĄ MIEĆ DZIECI BO SĄ ZBYT WYGODNE? Sprawdziłem to.",
           "first_seen": "2026-11-30T11:01:04+00:00",
-          "last_seen": "2026-11-30T11:59:31+00:00"
+          "last_seen": "2026-11-30T12:59:37+00:00"
         }
       ],
       "clickbait": {
@@ -38,7 +61,7 @@
         {
           "title": "Myślisz, że wytrzymasz krach? Odwaga znika po pierwszych 10% spadku",
           "first_seen": "2026-11-30T11:01:04+00:00",
-          "last_seen": "2026-11-30T11:59:31+00:00"
+          "last_seen": "2026-11-30T12:59:37+00:00"
         }
       ],
       "clickbait": {
@@ -61,7 +84,7 @@
         {
           "title": "Jak nie dać się nabrać na promocje? 5 sposobów",
           "first_seen": "2026-11-30T10:50:42+00:00",
-          "last_seen": "2026-11-30T11:59:31+00:00"
+          "last_seen": "2026-11-30T12:59:37+00:00"
         }
       ],
       "clickbait": {
@@ -84,7 +107,7 @@
         {
           "title": "Całe dni leżą w łóżku, odcinają się od świata, a SMUTEK TO ICH NOWY KOMFORT.",
           "first_seen": "2026-11-30T10:26:19+00:00",
-          "last_seen": "2026-11-30T11:59:31+00:00"
+          "last_seen": "2026-11-30T12:59:37+00:00"
         }
       ],
       "clickbait": {
