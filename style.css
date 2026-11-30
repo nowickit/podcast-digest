@@ -264,8 +264,6 @@ a { text-underline-offset: 0.15em; }
 .sk-answer b { color: var(--ad); }
 .chip[aria-pressed="true"] { background: var(--ad); border-color: var(--ad); color: #fff; }
 
-/* Twórcy: linki do odcinków kanału */
+/* Twórcy: nazwa kanału prowadzi do jego odcinków */
 .cr-link { color: var(--ink); text-decoration: none; }
 .cr-link:hover { color: var(--ad); text-decoration: underline; }
-.cr-more { justify-self: start; font-size: 0.9rem; font-weight: 600; color: var(--ad); text-decoration: none; }
-.cr-more:hover { text-decoration: underline; }
