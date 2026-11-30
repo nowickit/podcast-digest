@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T11:17:34+00:00",
+  "updated": "2026-11-30T11:19:05+00:00",
   "items": [
     {
       "id": "2bpzonNJG4s",
@@ -92,33 +92,34 @@
       "start": "0:01",
       "start_s": 1,
       "start_url": "https://youtu.be/u_Ou800KyOg?t=1",
-      "summary": "Odcinek analizuje transformację gospodarczą Polski w ciągu 30 lat, podkreślając wzrost produktywności godzinowej (przewyższającą Japonię i Koreę), rozwój infrastruktury oraz spadek bezrobocia z 20% do 3%. Kluczowym wnioskiem jest, że sukces Polski wynika z rzeczywistego rozwoju, a nie tylko z funduszy unijnych.",
-      "description_match": "czesciowa",
-      "missing_from_description": "Opis nie wspomina o porównaniu produktywności godzinowej z Japonią, mimo że tytuł obiecuje 'Bogatsi niż Japonia'.",
+      "summary": "Odcinek analizuje 30-letni skok gospodarczy Polski, pokazując, że mimo niskiej bazy w 1990 roku, kraj osiągnął rekordowy wzrost PKB, wyprzedzając sąsiadów i zrównując się z Japonią pod względem produktywności godzinowej. Kluczowym czynnikiem jest nie tylko pomoc Unii Europejskiej, ale przede wszystkim transfer norm, technologii i inwestycje zagraniczne.",
+      "title_answer": "Polska nie jest bogatsza od Japonii w sensie PKB na głowę, ale jej produktywność godzinowa przekracza japońską, co jest kluczowym wskaźnikiem rozwoju.",
+      "clickbait": "tak",
+      "clickbait_note": "Tytuł sugeruje, że Polska jest bogatsza od Japonii, podczas gdy odcinek wyjaśnia, że chodzi o produktywność godzinową, a nie PKB per capita.",
       "published": "2026-11-27T10:22:34+00:00",
       "highlights": [
         {
-          "t": "1:02",
-          "url": "https://youtu.be/u_Ou800KyOg?t=62",
-          "topic": "Rozwój infrastruktury: 5500 km autostrad i wzrost pasażerów lotnisk",
+          "t": "1:03",
+          "url": "https://youtu.be/u_Ou800KyOg?t=63",
+          "topic": "Infrastruktura: 5,5 tys. km autostrad, wzrost liczby pasażerów lotnisk",
           "replayed": false
         },
         {
-          "t": "13:30",
-          "url": "https://youtu.be/u_Ou800KyOg?t=810",
-          "topic": "Produktywność godzinowa Polaków przewyższa Japonię i Koreę",
+          "t": "13:29",
+          "url": "https://youtu.be/u_Ou800KyOg?t=809",
+          "topic": "Produktywność: Polak wytwarza więcej niż Japończyk na godzinę pracy",
           "replayed": false
         },
         {
-          "t": "14:33",
-          "url": "https://youtu.be/u_Ou800KyOg?t=873",
-          "topic": "Fundusze UE to 1,9% PKB, nie decydują o wzroście",
+          "t": "21:48",
+          "url": "https://youtu.be/u_Ou800KyOg?t=1308",
+          "topic": "Eksport: wzrost 10-krotny w 26 lat, 60% eksportu Niemiec",
           "replayed": false
         },
         {
-          "t": "28:39",
-          "url": "https://youtu.be/u_Ou800KyOg?t=1719",
-          "topic": "Spadek bezrobocia z 20% do 3% w 25 lat",
+          "t": "43:41",
+          "url": "https://youtu.be/u_Ou800KyOg?t=2621",
+          "topic": "Bezpieczeństwo: 12 rozbojów na 100 tys. mieszkańców, mniej niż w Niemczech",
           "replayed": false
         }
       ]
