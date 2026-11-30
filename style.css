@@ -221,11 +221,6 @@ header.page h1 { font-size: clamp(2rem, 6vw, 2.8rem); }
 .sk-title:hover { text-decoration: underline; }
 .sk .ep-meta, .sk-answer { margin-left: 1.4rem; }
 .sk-answer { font-size: 0.95rem; }
-.tldr-badge {
-  font-family: var(--f-mono); font-size: 0.4em; font-weight: 600; letter-spacing: 0.04em;
-  color: var(--accent); border: 1.5px solid var(--accent); border-radius: 6px;
-  padding: 0.15em 0.45em; vertical-align: middle; white-space: nowrap;
-}
 
 /* ---------- twórcy ---------- */
 .creators { display: grid; gap: 1rem; }
@@ -251,7 +246,6 @@ main section > .label { color: var(--ad); }
 .steps li::before { border-color: var(--ad); color: var(--ad); }
 .btn.js-signup { background: var(--ad); color: #fff; }
 .btn-ghost { color: var(--ad); box-shadow: inset 0 0 0 1.5px var(--ad); }
-.tldr-badge { color: var(--ad); border-color: var(--ad); }
 
 /* linki w kolorze tekstu: podkreślenie z odstępem */
 a { text-underline-offset: 0.15em; }
