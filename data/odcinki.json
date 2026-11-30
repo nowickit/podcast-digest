@@ -1,6 +1,47 @@
 {
-  "updated": "2026-11-30T15:54:21+00:00",
+  "updated": "2026-11-30T16:57:08+00:00",
   "items": [
+    {
+      "id": "HWlRrdNOU3M",
+      "channel": "TERAZ WP",
+      "title": "Rosja czy NATO? Kto wyznaczy kolejną granicę? Parafianowicz odpowiada na Wasze pytania | Teraz WP",
+      "duration": 2149,
+      "url": "https://youtu.be/HWlRrdNOU3M",
+      "start": "0:03",
+      "start_s": 3,
+      "start_url": "https://youtu.be/HWlRrdNOU3M?t=3",
+      "summary": "Odcinek skupia się na odpowiedziach Parafianowicza na pytania widzów dotyczące przyszłej granicy konfliktu Rosji i NATO. Głównym wnioskiem jest, że Rosja testuje granice NATO poprzez działania hybrydowe, ale pełnoskalowa eskalacja jest mało prawdopodobna dzięki ostrożnej polityce Sojuszu.",
+      "title_answer": "Rosja próbuje wyznaczyć kolejną granicę poprzez testowanie granic NATO, ale NATO unika pełnoskalowej eskalacji, co pozwala Rosji na dalsze eksperymenty.",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł uczciwie opisuje temat, który jest omawiany w odcinku.",
+      "published": "2026-11-30T15:31:52+00:00",
+      "highlights": [
+        {
+          "t": "1:05",
+          "url": "https://youtu.be/HWlRrdNOU3M?t=65",
+          "topic": "Rosja prowadzi działania hybrydowe, ale pełnoskalowa wojna z NATO jest mało prawdopodobna",
+          "replayed": false
+        },
+        {
+          "t": "4:11",
+          "url": "https://youtu.be/HWlRrdNOU3M?t=251",
+          "topic": "Wewnętrzna debata w polskim rządzie na temat zestrzeliwania rakiet nad Ukrainą",
+          "replayed": false
+        },
+        {
+          "t": "10:27",
+          "url": "https://youtu.be/HWlRrdNOU3M?t=627",
+          "topic": "Brak tajnego paktu Rosji z Chinami, które wspierają Rosję jako słabszego partnera",
+          "replayed": false
+        },
+        {
+          "t": "25:08",
+          "url": "https://youtu.be/HWlRrdNOU3M?t=1508",
+          "topic": "NATO monitoruje przestrzeń powietrzną, ale nie skutecznie zestrzeliwuje rakiet",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "rYsNWE8fmrA",
       "channel": "TERAZ WP",
