@@ -3,11 +3,21 @@
 // przeglądarki, a skrypt dodaje 1 do metryki samo_sedno.sessions w Splunk Observability Cloud.
 // Token do wysyłania (tylko ingest) jest w pliku samo-sedno.ini w katalogu domowym hostingu,
 // poza katalogiem strony i poza repozytorium. Nigdy nie trafia do przeglądarki.
+//
+// Prywatność: nie zapisujemy adresu IP ani pełnego identyfikatora przeglądarki. Każdy wymiar
+// ma krótką, zamkniętą listę wartości (to też ogranicza liczbę szeregów czasowych w Splunku).
 
 header('Cache-Control: no-store');
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     http_response_code(405);
+    exit;
+}
+
+$ua = $_SERVER['HTTP_USER_AGENT'] ?? '';
+// boty i podglądy linków (komunikatory, wyszukiwarki) nie są wizytami
+if ($ua === '' || preg_match('/bot|crawl|spider|slurp|preview|facebookexternalhit|headless|lighthouse/i', $ua)) {
+    http_response_code(204);
     exit;
 }
 
@@ -20,16 +30,77 @@ if (!$config || empty($config['splunk_ingest_token'])) {
 $realm = $config['splunk_realm'] ?? 'us1';
 $url = $config['ingest_url'] ?? "https://ingest.$realm.signalfx.com/v2/datapoint";
 
-// tylko znane wartości wymiarów, żeby nikt nie zaśmiecał metryk dowolnymi danymi
-$hosts = ['podcast-digest.novvicki.pl', 'nowickit.github.io'];
-$pages = ['index', 'skrot', 'odcinki', 'tytuly', 'tworcy'];
-$host = in_array($_GET['host'] ?? '', $hosts, true) ? $_GET['host'] : 'inny';
-$page = in_array($_GET['page'] ?? '', $pages, true) ? $_GET['page'] : 'inna';
+function pick(string $value, array $allowed, string $fallback): string {
+    return in_array($value, $allowed, true) ? $value : $fallback;
+}
+
+function first_match(string $text, array $rules, string $fallback): string {
+    foreach ($rules as $pattern => $name) {
+        if (preg_match($pattern, $text)) {
+            return $name;
+        }
+    }
+    return $fallback;
+}
+
+// przeglądarka, system i typ urządzenia z identyfikatora przeglądarki (kolejność reguł ma znaczenie)
+$browser = first_match($ua, [
+    '/FBAN|FBAV|FB_IAB/' => 'facebook',
+    '/Instagram/' => 'instagram',
+    '/Edg(A|iOS)?\//' => 'edge',
+    '/OPR\/|Opera/' => 'opera',
+    '/SamsungBrowser/' => 'samsung',
+    '/Firefox\/|FxiOS/' => 'firefox',
+    '/Chrome\/|CriOS/' => 'chrome',
+    '/Safari\//' => 'safari',
+], 'inna');
+$os = first_match($ua, [
+    '/iPhone|iPad|iPod/' => 'ios',
+    '/Android/' => 'android',
+    '/CrOS/' => 'chromeos',
+    '/Windows/' => 'windows',
+    '/Mac OS X|Macintosh/' => 'macos',
+    '/Linux/' => 'linux',
+], 'inny');
+$device = first_match($ua, [
+    '/iPad|Tablet/' => 'tablet',
+    '/Android(?!.*Mobile)/' => 'tablet',
+    '/Mobi|iPhone|iPod|Android/' => 'mobile',
+], 'desktop');
+
+// skąd przyszła wizyta: strona wysyła tylko nazwę domeny poprzedniej strony
+$ref = strtolower($_GET['ref'] ?? '');
+$referrer = $ref === '' ? 'bezposrednio' : first_match($ref, [
+    '/(^|\.)(novvicki\.pl|nowickit\.github\.io)$/' => 'wewnetrzny',
+    '/(^|\.)google\./' => 'google',
+    '/(^|\.)bing\.com$/' => 'bing',
+    '/(^|\.)duckduckgo\.com$/' => 'duckduckgo',
+    '/(^|\.)messenger\.com$/' => 'messenger',
+    '/(^|\.)(facebook\.com|fb\.com|fb\.me)$/' => 'facebook',
+    '/(^|\.)instagram\.com$/' => 'instagram',
+    '/(^|\.)(linkedin\.com|lnkd\.in)$/' => 'linkedin',
+    '/(^|\.)(t\.co|twitter\.com|x\.com)$/' => 'x',
+    '/(^|\.)(youtube\.com|youtu\.be)$/' => 'youtube',
+    '/(^|\.)github\.com$/' => 'github',
+    '/(^|\.)reddit\.com$/' => 'reddit',
+], 'inny');
+
+$dimensions = [
+    'host' => pick($_GET['host'] ?? '', ['podcast-digest.novvicki.pl', 'nowickit.github.io'], 'inny'),
+    'page' => pick($_GET['page'] ?? '', ['index', 'skrot', 'odcinki', 'tytuly', 'tworcy'], 'inna'),
+    'browser' => $browser,
+    'os' => $os,
+    'device' => $device,
+    'referrer' => $referrer,
+    'lang' => pick($_GET['lang'] ?? '', ['pl', 'en', 'de', 'uk'], 'inny'),
+    'theme' => pick($_GET['theme'] ?? '', ['jasny', 'ciemny'], 'jasny'),
+    'screen' => pick($_GET['screen'] ?? '', ['maly', 'sredni', 'duzy'], 'sredni'),
+];
 
 $body = json_encode(['counter' => [[
     'metric' => 'samo_sedno.sessions',
     'value' => 1,
-    'dimensions' => ['host' => $host, 'page' => $page],
+    'dimensions' => $dimensions,
 ]]]);
 
 $ch = curl_init($url);
