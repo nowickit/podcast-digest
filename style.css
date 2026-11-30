@@ -6,7 +6,7 @@
   --muted: #5a6878;
   --line: #d9dfe7;
   --accent: #1d5f8a;      /* treść / start */
-  --ad: #c4566a;          /* reklama */
+  --ad: #d42a2a;          /* reklama, czerwony akcent marki */
   --teaser: #c08a2e;      /* zapowiedź */
   --content: #2f7f86;     /* treść */
   --code-bg: #e9eef4;
@@ -24,7 +24,7 @@
     --muted: #9aa8b8;
     --line: #2a3644;
     --accent: #6fb3dd;
-    --ad: #e07c8e;
+    --ad: #ff4d4d;
     --teaser: #e0ae57;
     --content: #5fb8bf;
     --code-bg: #1d2834;
@@ -38,7 +38,7 @@
   --muted: #9aa8b8;
   --line: #2a3644;
   --accent: #6fb3dd;
-  --ad: #e07c8e;
+  --ad: #ff4d4d;
   --teaser: #e0ae57;
   --content: #5fb8bf;
   --code-bg: #1d2834;
@@ -241,3 +241,14 @@ header.page h1 { font-size: clamp(2rem, 6vw, 2.8rem); }
 .cr-idx { font-family: var(--f-mono); font-size: 0.95rem; }
 .cr-note { margin-left: 9.25rem; }
 @media (max-width: 480px) { .cr-row { grid-template-columns: 1fr; gap: 0.2rem; } .cr-note { margin-left: 0; } }
+
+/* ---------- czerwone akcenty ---------- */
+.tabs a[aria-current="page"] { border-bottom-color: var(--ad); }
+.tabs .brand::before { content: ""; display: inline-block; width: 0.55em; height: 0.55em; background: var(--ad); border-radius: 2px; margin-right: 0.45em; vertical-align: 0.06em; }
+.red { color: var(--ad); }
+main section > .label { color: var(--ad); }
+.steps li::before { border-color: var(--ad); color: var(--ad); }
+.btn.js-signup { background: var(--ad); color: #fff; }
+.btn-ghost { color: var(--ad); box-shadow: inset 0 0 0 1.5px var(--ad); }
+.tldr { color: var(--ad); border-color: var(--ad); }
+.lede strong { box-shadow: inset 0 -0.18em 0 color-mix(in srgb, var(--ad) 35%, transparent); }
