@@ -85,7 +85,7 @@ header { padding-block: 3.5rem 2.5rem; display: grid; gap: 1.25rem; }
 .track { position: relative; padding-top: 2.1rem; }
 .blocks { display: grid; grid-template-columns: repeat(12, 1fr); gap: 3px; }
 .blk { height: 2.6rem; border-radius: 3px; background: var(--content); opacity: 0.85; }
-.blk.ad { background: var(--ad); opacity: 1; }
+.blk.rek { background: var(--ad); opacity: 1; }  /* nie "ad": blokery reklam ukrywają takie klasy */
 .blk.skip { opacity: 0.35; }
 .ticks { display: grid; grid-template-columns: repeat(12, 1fr); gap: 3px; margin-top: 0.35rem; }
 .ticks span { font-family: var(--f-mono); font-size: 0.68rem; color: var(--muted); font-variant-numeric: tabular-nums; }
@@ -251,4 +251,3 @@ main section > .label { color: var(--ad); }
 .btn.js-signup { background: var(--ad); color: #fff; }
 .btn-ghost { color: var(--ad); box-shadow: inset 0 0 0 1.5px var(--ad); }
 .tldr { color: var(--ad); border-color: var(--ad); }
-.lede strong { box-shadow: inset 0 -0.18em 0 color-mix(in srgb, var(--ad) 35%, transparent); }
