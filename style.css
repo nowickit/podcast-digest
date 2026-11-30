@@ -1,15 +1,16 @@
-/* Layout: jedna kolumna do czytania (~42rem) + szeroka "taśma" osi czasu odcinka w nagłówku */
+/* Paleta: szarości + czerwień jako jedyny kolor.
+   Layout: jedna kolumna do czytania (~42rem) + szeroka "taśma" osi czasu odcinka w nagłówku */
 :root {
-  --paper: #f4f6f9;
+  --paper: #f4f4f4;
   --surface: #ffffff;
-  --ink: #17212c;
-  --muted: #5a6878;
-  --line: #d9dfe7;
-  --accent: #1d5f8a;      /* treść / start */
-  --ad: #d42a2a;          /* reklama, czerwony akcent marki */
-  --teaser: #c08a2e;      /* zapowiedź */
-  --content: #2f7f86;     /* treść */
-  --code-bg: #e9eef4;
+  --ink: #161616;
+  --muted: #5e5e5e;
+  --line: #dadada;
+  --accent: #1c1c1c;      /* linki i zaznaczenia: prawie czarny */
+  --ad: #d42a2a;          /* reklama, clickbait, czerwony akcent marki (jedyny kolor) */
+  --teaser: #9a9a9a;      /* ocena "trochę", podpowiedzi */
+  --content: #4d4d4d;     /* właściwa treść, ocena "nie" */
+  --code-bg: #ebebeb;
 
   --f-display: "Bricolage Grotesque", "Avenir Next", system-ui, sans-serif;
   --f-body: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
@@ -18,30 +19,30 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     color-scheme: dark;
-    --paper: #10161d;
-    --surface: #18212b;
-    --ink: #e4eaf1;
-    --muted: #9aa8b8;
-    --line: #2a3644;
-    --accent: #6fb3dd;
+    --paper: #111111;
+    --surface: #1b1b1b;
+    --ink: #ededed;
+    --muted: #a0a0a0;
+    --line: #2f2f2f;
+    --accent: #f2f2f2;
     --ad: #ff4d4d;
-    --teaser: #e0ae57;
-    --content: #5fb8bf;
-    --code-bg: #1d2834;
+    --teaser: #5c5c5c;
+    --content: #8f8f8f;
+    --code-bg: #222222;
   }
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --paper: #10161d;
-  --surface: #18212b;
-  --ink: #e4eaf1;
-  --muted: #9aa8b8;
-  --line: #2a3644;
-  --accent: #6fb3dd;
+  --paper: #111111;
+  --surface: #1b1b1b;
+  --ink: #ededed;
+  --muted: #a0a0a0;
+  --line: #2f2f2f;
+  --accent: #f2f2f2;
   --ad: #ff4d4d;
-  --teaser: #e0ae57;
-  --content: #5fb8bf;
-  --code-bg: #1d2834;
+  --teaser: #5c5c5c;
+  --content: #8f8f8f;
+  --code-bg: #222222;
 }
 
 * { box-sizing: border-box; }
@@ -251,3 +252,8 @@ main section > .label { color: var(--ad); }
 .btn.js-signup { background: var(--ad); color: #fff; }
 .btn-ghost { color: var(--ad); box-shadow: inset 0 0 0 1.5px var(--ad); }
 .tldr { color: var(--ad); border-color: var(--ad); }
+
+/* linki w kolorze tekstu: podkreślenie z odstępem */
+a { text-underline-offset: 0.15em; }
+.channels input { accent-color: var(--ad); }
+.seg-trochę { color: var(--ink); }  /* czytelna liczba na jasnej szarości */
