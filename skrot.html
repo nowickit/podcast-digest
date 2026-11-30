@@ -102,6 +102,7 @@
         lang: (navigator.language || "").slice(0, 2).toLowerCase(),
         theme: matchMedia("(prefers-color-scheme: dark)").matches ? "ciemny" : "jasny",
         screen: w < 600 ? "maly" : w < 1100 ? "sredni" : "duzy",
+        tz: Intl.DateTimeFormat().resolvedOptions().timeZone || "",
       });
       navigator.sendBeacon("https://podcast-digest.novvicki.pl/api/visit.php?" + q);
     }

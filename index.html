@@ -170,7 +170,7 @@
     <section>
       <span class="label">Prywatność</span>
       <h2>Co liczę na tej stronie</h2>
-      <p>Strona liczy sesje: jedną na wizytę, bez ciasteczek i bez zapisywania adresu IP. Przy sesji zapisuję tylko ogólne kategorie: rodzaj przeglądarki, systemu i urządzenia, język, jasny lub ciemny motyw, przybliżoną szerokość ekranu i to, z jakiej strony przyszła wizyta (np. Google albo Messenger). Nie da się z tego ustalić, kim jesteś.</p>
+      <p>Strona liczy sesje: jedną na wizytę, bez ciasteczek i bez zapisywania adresu IP. Przy sesji zapisuję tylko ogólne kategorie: rodzaj przeglądarki, systemu i urządzenia, język, jasny lub ciemny motyw, przybliżoną szerokość ekranu, kraj odczytany ze strefy czasowej urządzenia i to, z jakiej strony przyszła wizyta (np. Google albo Messenger). Nie da się z tego ustalić, kim jesteś.</p>
     </section>
   </main>
 </div>
@@ -236,6 +236,7 @@ document.getElementById("copy-addr").addEventListener("click", async (e) => {
         lang: (navigator.language || "").slice(0, 2).toLowerCase(),
         theme: matchMedia("(prefers-color-scheme: dark)").matches ? "ciemny" : "jasny",
         screen: w < 600 ? "maly" : w < 1100 ? "sredni" : "duzy",
+        tz: Intl.DateTimeFormat().resolvedOptions().timeZone || "",
       });
       navigator.sendBeacon("https://podcast-digest.novvicki.pl/api/visit.php?" + q);
     }
