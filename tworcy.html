@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
-<link rel="stylesheet" href="style.css?v=202611301352">
+<link rel="stylesheet" href="style.css?v=202611301708">
 </head>
 <body>
 <nav class="tabs" aria-label="Zakładki"><div class="wide tabs-in"><a class="brand" href="./">Samo Sedno</a><a href="./">O projekcie</a><a href="skrot.html">W skrócie</a><a href="odcinki.html">Odcinki</a><a href="tytuly.html">Zmiany tytułów</a><a href="tworcy.html" aria-current="page">Twórcy</a></div></nav>
@@ -52,7 +52,9 @@
   function card(c) {
     const art = el("article", "cr");
     const head = el("div", "cr-head");
-    head.append(el("h3", null, c.channel), el("span", "ep-meta", c.episodes + " " + odc(c.episodes) + (c.last_published ? " · ostatni " + day(c.last_published) : "")));
+    const href = "odcinki.html?kanal=" + encodeURIComponent(c.channel);
+    const h3 = el("h3"); const a = el("a", "cr-link", c.channel); a.href = href; h3.append(a);
+    head.append(h3, el("span", "ep-meta", c.episodes + " " + odc(c.episodes) + (c.last_published ? " · ostatni " + day(c.last_published) : "")));
     art.append(head);
     if (c.rated) {
       const bar = el("span", "bar"); bar.setAttribute("role", "img");
@@ -65,6 +67,7 @@
     }
     art.append(row("Zmiany tytułów", c.title_changed + " z " + c.tracked + " śledzonych"));
     if (c.avg_start_s != null) art.append(row("Do rozmowy", "średnio " + mmss(c.avg_start_s) + " · od razu w " + c.direct_starts + " z " + c.episodes));
+    const more = el("a", "cr-more", "Zobacz odcinki →"); more.href = href; art.append(more);
     return art;
   }
 
