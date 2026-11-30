@@ -129,6 +129,20 @@ ul, ol { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.5rem; }
 .mail-body ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.4rem; }
 .mail-body hr { border: 0; border-top: 1px solid var(--line); margin: 0.4rem 0; width: 100%; }
 .detail { display: grid; gap: 0.35rem; }
+.tchanges { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+.tchange { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1.1rem; display: grid; gap: 0.55rem; }
+.tc-head { display: flex; flex-wrap: wrap; gap: 0.2rem 0.6rem; align-items: baseline; color: var(--muted); font-size: 0.92rem; }
+.tc-head strong { color: var(--ink); font-size: 1rem; }
+.tc-versions { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.4rem; }
+.tc-versions li { display: grid; grid-template-columns: 6.5rem 1fr; gap: 0.6rem; align-items: baseline; }
+.tc-date { font-family: var(--f-mono); font-size: 0.78rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.tc-versions li.old .tc-title { color: var(--muted); text-decoration: line-through; text-decoration-color: var(--line); }
+.tc-versions li.current .tc-title { font-weight: 600; }
+.tc-badge { font-family: var(--f-mono); font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); margin-left: 0.4rem; white-space: nowrap; }
+.tc-cb { font-size: 0.95rem; }
+.tc-cb b.tak { color: var(--ad); } .tc-cb b.trochę { color: var(--teaser); } .tc-cb b.nie { color: var(--content); }
+.tc-empty { color: var(--muted); }
+@media (max-width: 480px) { .tc-versions li { grid-template-columns: 1fr; gap: 0.1rem; } }
 .moments a { font-family: var(--f-mono); font-size: 0.88rem; font-variant-numeric: tabular-nums; margin-right: 0.35rem; }
 
 /* kroki */
@@ -309,6 +323,16 @@ button.btn { font: inherit; font-weight: 600; border: 0; cursor: pointer; }
     </section>
 
     <section>
+      <span class="label">Zmiany tytułów</span>
+      <h2>Twórcy zmieniają tytuły</h2>
+      <p>YouTube pozwala twórcom zmieniać tytuł po publikacji i testować kilka wersji naraz (testy A/B), żeby sprawdzić, która częściej się klika. Co godzinę zapisuję tytuły nowych odcinków. Poniżej odcinki, których tytuł się zmienił, z oceną clickbaitu z mojej analizy.</p>
+      <ul class="tchanges" id="tchanges">
+        <li class="tc-empty">Wczytuję listę zmian…</li>
+      </ul>
+      <p class="hint" id="tchanges-updated"></p>
+    </section>
+
+    <section>
       <span class="label">Jak to działa</span>
       <h2>Skąd wiadomo, gdzie zaczyna się rozmowa</h2>
       <ol class="steps">
@@ -382,6 +406,50 @@ document.getElementById("copy-addr").addEventListener("click", async (e) => {
     status.textContent = "Nie udało się skopiować. Adres: " + addr;
   }
 });
+</script>
+<script>
+(async () => {
+  const list = document.getElementById("tchanges");
+  const updated = document.getElementById("tchanges-updated");
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  const day = iso => new Date(iso).toLocaleDateString("pl-PL", { day: "2-digit", month: "2-digit" });
+  try {
+    const res = await fetch("data/tytuly.json", { cache: "no-store" });
+    if (!res.ok) throw new Error(res.status);
+    const data = await res.json();
+    list.textContent = "";
+    if (!data.items.length) { list.append(el("li", "tc-empty", "Na razie żaden tytuł się nie zmienił.")); return; }
+    for (const it of data.items) {
+      const li = el("li", "tchange");
+      const head = el("div", "tc-head");
+      head.append(el("strong", null, it.channel), el("span", null, "opublikowany " + day(it.published)));
+      const a = el("a", null, "obejrzyj"); a.href = it.url; a.target = "_blank"; a.rel = "noopener"; head.append(a);
+      li.append(head);
+      const current = it.titles.reduce((m, t) => t.last_seen > m.last_seen ? t : m, it.titles[0]);
+      const ol = el("ol", "tc-versions");
+      for (const t of it.titles) {
+        const row = el("li", t === current ? "current" : "old");
+        const span = day(t.first_seen) === day(t.last_seen) ? day(t.first_seen) : day(t.first_seen) + "–" + day(t.last_seen);
+        const title = el("span", "tc-title", t.title);
+        if (t === current) title.append(el("span", "tc-badge", "obecny"));
+        row.append(el("span", "tc-date", span), title);
+        ol.append(row);
+      }
+      li.append(ol);
+      if (it.clickbait) {
+        const p = el("p", "tc-cb");
+        p.append("Clickbait: ", el("b", it.clickbait.rating, it.clickbait.rating), ". " + (it.clickbait.rating !== "nie" ? it.clickbait.note + " " : ""));
+        p.append(el("span", "hint", "(ocena tytułu „" + it.clickbait.title + "”)"));
+        li.append(p);
+      }
+      list.append(li);
+    }
+    updated.textContent = "Ostatnia aktualizacja: " + new Date(data.updated).toLocaleString("pl-PL", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
+  } catch {
+    list.textContent = "";
+    list.append(el("li", "tc-empty", "Nie udało się wczytać listy zmian. Odśwież stronę za chwilę."));
+  }
+})();
 </script>
 </body>
 </html>
