@@ -1,23 +1,6 @@
 {
-  "updated": "2026-11-30T14:09:46+00:00",
+  "updated": "2026-11-30T15:54:21+00:00",
   "items": [
-    {
-      "channel": "Strategy&Future",
-      "episodes": 2,
-      "rated": 2,
-      "clickbait": {
-        "nie": 2,
-        "trochę": 0,
-        "tak": 0
-      },
-      "tracked": 5,
-      "title_changed": 0,
-      "direct_starts": 0,
-      "last_published": "2026-11-26T20:30:49+00:00",
-      "clickbait_index": 0,
-      "avg_start_s": 146,
-      "avg_duration_s": 2897
-    },
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
       "episodes": 2,
@@ -34,40 +17,6 @@
       "clickbait_index": 25,
       "avg_start_s": 0,
       "avg_duration_s": 3122
-    },
-    {
-      "channel": "Marcin Iwuć",
-      "episodes": 3,
-      "rated": 3,
-      "clickbait": {
-        "nie": 1,
-        "trochę": 2,
-        "tak": 0
-      },
-      "tracked": 7,
-      "title_changed": 2,
-      "direct_starts": 3,
-      "last_published": "2026-11-26T16:50:18+00:00",
-      "clickbait_index": 33,
-      "avg_start_s": 0,
-      "avg_duration_s": 2399
-    },
-    {
-      "channel": "Przemek Górczyk Podcast",
-      "episodes": 3,
-      "rated": 3,
-      "clickbait": {
-        "nie": 2,
-        "trochę": 0,
-        "tak": 1
-      },
-      "tracked": 3,
-      "title_changed": 1,
-      "direct_starts": 0,
-      "last_published": "2026-11-29T15:58:30+00:00",
-      "clickbait_index": 33,
-      "avg_start_s": 163,
-      "avg_duration_s": 5809
     },
     {
       "channel": "Good Times Bad Times Polska",
@@ -87,6 +36,23 @@
       "avg_duration_s": 3059
     },
     {
+      "channel": "Marcin Iwuć",
+      "episodes": 3,
+      "rated": 3,
+      "clickbait": {
+        "nie": 1,
+        "trochę": 2,
+        "tak": 0
+      },
+      "tracked": 7,
+      "title_changed": 2,
+      "direct_starts": 3,
+      "last_published": "2026-11-26T16:50:18+00:00",
+      "clickbait_index": 33,
+      "avg_start_s": 0,
+      "avg_duration_s": 2399
+    },
+    {
       "channel": "Nie wiem, ale się dowiem!",
       "episodes": 6,
       "rated": 6,
@@ -102,6 +68,74 @@
       "clickbait_index": 67,
       "avg_start_s": 162,
       "avg_duration_s": 2364
+    },
+    {
+      "channel": "Przemek Górczyk Podcast",
+      "episodes": 3,
+      "rated": 3,
+      "clickbait": {
+        "nie": 2,
+        "trochę": 0,
+        "tak": 1
+      },
+      "tracked": 3,
+      "title_changed": 1,
+      "direct_starts": 0,
+      "last_published": "2026-11-29T15:58:30+00:00",
+      "clickbait_index": 33,
+      "avg_start_s": 163,
+      "avg_duration_s": 5809
+    },
+    {
+      "channel": "Radio Naukowe",
+      "episodes": 2,
+      "rated": 2,
+      "clickbait": {
+        "nie": 1,
+        "trochę": 0,
+        "tak": 1
+      },
+      "tracked": 7,
+      "title_changed": 0,
+      "direct_starts": 0,
+      "last_published": "2026-11-28T09:32:04+00:00",
+      "clickbait_index": 50,
+      "avg_start_s": 99,
+      "avg_duration_s": 4455
+    },
+    {
+      "channel": "Strategy&Future",
+      "episodes": 2,
+      "rated": 2,
+      "clickbait": {
+        "nie": 2,
+        "trochę": 0,
+        "tak": 0
+      },
+      "tracked": 5,
+      "title_changed": 0,
+      "direct_starts": 0,
+      "last_published": "2026-11-26T20:30:49+00:00",
+      "clickbait_index": 0,
+      "avg_start_s": 146,
+      "avg_duration_s": 2897
+    },
+    {
+      "channel": "TERAZ WP",
+      "episodes": 7,
+      "rated": 7,
+      "clickbait": {
+        "nie": 3,
+        "trochę": 3,
+        "tak": 1
+      },
+      "tracked": 8,
+      "title_changed": 0,
+      "direct_starts": 2,
+      "last_published": "2026-11-29T16:00:38+00:00",
+      "clickbait_index": 36,
+      "avg_start_s": 113,
+      "avg_duration_s": 4880
     }
   ]
 }
