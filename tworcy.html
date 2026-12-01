@@ -8,10 +8,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
-<link rel="stylesheet" href="style.css?v=202612011031">
+<link rel="stylesheet" href="style.css?v=202612011049">
 </head>
 <body>
-<nav class="tabs" aria-label="Zakładki"><div class="wide tabs-in"><a class="brand" href="./">Samo Sedno</a><a href="./">O projekcie</a><a href="skrot.html">W skrócie</a><a href="odcinki.html">Odcinki</a><a href="tytuly.html">Zmiany tytułów</a><a href="tworcy.html" aria-current="page">Twórcy</a></div></nav>
+<nav class="tabs" aria-label="Zakładki"><div class="wide tabs-in"><a class="brand" href="./">Samo Sedno</a><a href="./">O projekcie</a><a href="odcinki.html">Odcinki</a><a href="tytuly.html">Zmiany tytułów</a><a href="tworcy.html" aria-current="page">Twórcy</a></div></nav>
+<script>{const t=document.querySelector(".tabs-in"),a=t.querySelector("[aria-current]");if(a&&t.scrollWidth>t.clientWidth)t.scrollLeft=a.offsetLeft-(t.clientWidth-a.offsetWidth)/2;}</script>
 <div class="wrap">
   <header class="page">
     <h1>Twórcy</h1>
@@ -20,15 +21,16 @@
   <main>
     <section>
       <div class="legend cr-legend"><span><i class="seg-nie"></i>nie clickbait</span><span><i class="seg-trochę"></i>trochę</span><span><i class="seg-tak"></i>clickbait</span></div>
+      <p class="hint">Liczby na pasku to odcinki z daną oceną. Procent obok to wskaźnik clickbaitu: „tak” liczy się w całości, „trochę” w połowie, więc 0% oznacza same uczciwe tytuły. Pokazuję go od 5 ocenionych odcinków. <a href="#wskazniki">Więcej o wskaźnikach</a></p>
       <div class="creators" id="creators"><p class="tc-empty">Wczytuję statystykę…</p></div>
       <p class="hint" id="creators-updated"></p>
     </section>
 
-    <section>
+    <section id="wskazniki">
       <span class="label">Jak to liczę</span>
       <h2>Co oznaczają wskaźniki</h2>
       <ul>
-        <li><b>Clickbait:</b> model językowy ocenia tytuł każdego odcinka po obejrzeniu całej transkrypcji: nie, trochę (krzykliwa forma, ale treść się zgadza) albo tak (tytuł obiecuje coś, czego odcinek nie daje). Wskaźnik w procentach liczy „tak” w całości, a „trochę” w połowie. 0% oznacza same uczciwe tytuły.</li>
+        <li><b>Clickbait:</b> model językowy ocenia tytuł każdego odcinka po obejrzeniu całej transkrypcji: nie, trochę (krzykliwa forma, ale treść się zgadza) albo tak (tytuł obiecuje coś, czego odcinek nie daje). Wskaźnik w procentach liczy „tak” w całości, a „trochę” w połowie. 0% oznacza same uczciwe tytuły. Pokazuję go od 5 ocenionych odcinków, bo przy mniejszej liczbie jeden odcinek zmienia wynik o kilkadziesiąt punktów.</li>
         <li><b>Zmiany tytułów:</b> w ilu odcinkach z RSS kanału tytuł zmienił się po publikacji. Śledzę ok. 15 ostatnich odcinków każdego kanału.</li>
         <li><b>Do rozmowy:</b> ile średnio trwają zapowiedzi, czołówka i reklamy, zanim zacznie się właściwa treść.</li>
       </ul>
@@ -38,7 +40,7 @@
 </div>
 
 <div class="wrap">
-  <footer>Samo Sedno · Podcast Digest<span id="visits" hidden> · Odwiedziny: <b></b></span></footer>
+  <footer>Samo Sedno · Podcast Digest · <a href="mailto:podcast-digest@novvicki.pl">podcast-digest@novvicki.pl</a><span id="visits" hidden> · Odwiedziny: <b></b></span></footer>
 </div>
 <script>
 (async () => {
@@ -47,6 +49,7 @@
   const day = iso => new Date(iso).toLocaleDateString("pl-PL", { day: "2-digit", month: "2-digit" });
   const mmss = s => Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
   const odc = n => n === 1 ? "odcinek" : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? "odcinki" : "odcinków";
+  const MIN_RATED = 5;  // od ilu ocenionych odcinków pokazywać procent
   const row = (label, ...content) => { const r = el("div", "cr-row"); r.append(el("span", "cr-label", label)); const v = el("span", "cr-val"); v.append(...content); r.append(v); return r; };
 
   function card(c) {
@@ -60,8 +63,11 @@
       const bar = el("span", "bar"); bar.setAttribute("role", "img");
       bar.setAttribute("aria-label", `nie: ${c.clickbait["nie"]}, trochę: ${c.clickbait["trochę"]}, tak: ${c.clickbait["tak"]}`);
       for (const k of ["nie", "trochę", "tak"]) if (c.clickbait[k]) { const seg = el("span", "seg seg-" + k, String(c.clickbait[k])); seg.style.flex = c.clickbait[k]; bar.append(seg); }
-      art.append(row("Clickbait", bar, el("b", "cr-idx", c.clickbait_index + "%")));
-      if (c.rated < 3) art.append(el("p", "hint cr-note", "Mała próba (ocenionych odcinków: " + c.rated + ")."));
+      // przy małej próbie procent byłby mylący: pokazujemy sam rozkład ocen
+      const enough = c.rated >= MIN_RATED;
+      const idx = enough ? el("b", "cr-idx", c.clickbait_index + "%") : el("span", "hint", "za mało danych");
+      idx.title = enough ? "Wskaźnik clickbaitu: „tak” liczy się w całości, „trochę” w połowie" : "Procent pokazuję od " + MIN_RATED + " ocenionych odcinków";
+      art.append(row("Clickbait", bar, idx));
     } else {
       art.append(row("Clickbait", el("span", "hint", "brak ocen")));
     }

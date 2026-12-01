@@ -8,15 +8,20 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
-<link rel="stylesheet" href="style.css?v=202612011031">
+<link rel="stylesheet" href="style.css?v=202612011049">
 </head>
 <body>
-<nav class="tabs" aria-label="Zakładki"><div class="wide tabs-in"><a class="brand" href="./">Samo Sedno</a><a href="./" aria-current="page">O projekcie</a><a href="skrot.html">W skrócie</a><a href="odcinki.html">Odcinki</a><a href="tytuly.html">Zmiany tytułów</a><a href="tworcy.html">Twórcy</a></div></nav>
+<nav class="tabs" aria-label="Zakładki"><div class="wide tabs-in"><a class="brand" href="./">Samo Sedno</a><a href="./" aria-current="page">O projekcie</a><a href="odcinki.html">Odcinki</a><a href="tytuly.html">Zmiany tytułów</a><a href="tworcy.html">Twórcy</a></div></nav>
+<script>{const t=document.querySelector(".tabs-in"),a=t.querySelector("[aria-current]");if(a&&t.scrollWidth>t.clientWidth)t.scrollLeft=a.offsetLeft-(t.clientWidth-a.offsetWidth)/2;}</script>
 <div class="wrap">
   <header>
     <span class="label">Podcast Digest · raz w tygodniu</span>
     <h1>Samo Sedno</h1>
     <p class="lede">Cotygodniowy mail z nowymi odcinkami podcastów z YouTube. Przy każdym <strong>link do minuty, w której zaczyna się właściwa rozmowa</strong>, już po zapowiedziach i reklamach, krótkie streszczenie i najciekawsze momenty.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#zapis">Zapisz się</a>
+      <a class="btn btn-ghost" href="odcinki.html">Zobacz ostatnie odcinki</a>
+    </div>
   </header>
 </div>
 
@@ -27,20 +32,20 @@
       <span class="label">pierwsze 6 minut, bloki po 30 s</span>
     </div>
     <div class="track">
-      <div class="playhead"><b>start 3:20 <span>→ youtu.be/…?t=200</span></b></div>
+      <div class="playhead"><b>start 3:00 <span>→ youtu.be/…?t=180</span></b></div>
       <div class="blocks">
         <div class="blk skip" title="0:00 wstęp"></div>
-        <div class="blk skip" title="0:31 wstęp"></div>
-        <div class="blk skip" title="1:02 wstęp"></div>
-        <div class="blk skip" title="1:33 wstęp"></div>
-        <div class="blk rek" title="2:19 reklama"></div>
-        <div class="blk rek" title="2:50 reklama"></div>
-        <div class="blk" title="3:20 treść"></div>
-        <div class="blk" title="3:51 treść"></div>
-        <div class="blk" title="4:22 treść"></div>
-        <div class="blk" title="4:53 treść"></div>
-        <div class="blk" title="5:23 treść"></div>
-        <div class="blk" title="5:54 treść"></div>
+        <div class="blk skip" title="0:30 wstęp"></div>
+        <div class="blk skip" title="1:00 wstęp"></div>
+        <div class="blk skip" title="1:30 wstęp"></div>
+        <div class="blk rek" title="2:00 reklama"></div>
+        <div class="blk rek" title="2:30 reklama"></div>
+        <div class="blk" title="3:00 treść"></div>
+        <div class="blk" title="3:30 treść"></div>
+        <div class="blk" title="4:00 treść"></div>
+        <div class="blk" title="4:30 treść"></div>
+        <div class="blk" title="5:00 treść"></div>
+        <div class="blk" title="5:30 treść"></div>
       </div>
       <div class="ticks">
         <span>0:00</span><span>0:30</span><span>1:00</span><span>1:30</span><span>2:00</span><span>2:30</span>
@@ -49,7 +54,7 @@
     </div>
     <div class="legend">
       <span><i style="background:var(--content);opacity:.35"></i>wstęp przed reklamą</span>
-      <span><i style="background:var(--ad)"></i>reklama (2:19–3:20)</span>
+      <span><i style="background:var(--ad)"></i>reklama (2:00–3:00)</span>
       <span><i style="background:var(--content)"></i>właściwa treść</span>
     </div>
   </figure>
@@ -57,42 +62,6 @@
 
 <div class="wrap">
   <main>
-    <section>
-      <span class="label">Dlaczego</span>
-      <h2>Mniej szumu, więcej sedna</h2>
-      <p>Uwielbiam podcasty i cenię ludzi, którzy je tworzą. Długa rozmowa z kimś, kto zna się na rzeczy, to dla mnie jedna z najlepszych rzeczy w internecie. Frustruje mnie jednak słuchanie w kółko tych samych zapowiedzi, czołówek i reklam, zanim rozmowa w ogóle się zacznie.</p>
-      <p>Rozumiem też, skąd biorą się chwytliwe tytuły i miniatury. Algorytm nagradza kliknięcia, a twórcy muszą z czegoś żyć. Wobec widza, który daje odcinkowi godzinę swojego czasu, nie jest to jednak do końca uczciwe, i mamy prawo się przed tym chronić. Dlatego przy każdym odcinku jest ocena, czy tytuł nie jest clickbaitem, a gdy tytuł zadaje pytanie, od razu dostajesz na nie odpowiedź.</p>
-      <p>Jest jeszcze jeden powód. Wchodzę na YouTube, żeby obejrzeć jeden odcinek, a po godzinie oglądam kolejny film podsunięty przez algorytm, którego wcale nie szukałem. Mam nadzieję, że to narzędzie pozwoli na bardziej intencjonalny wybór treści: najpierw czytasz krótkie podsumowanie, decydujesz, co naprawdę chcesz obejrzeć, i trafiasz prosto do właściwego miejsca w odcinku, bez przewijania strony głównej YouTube.</p>
-      <p>Do tego dochodzi niebieska kropka, którą YouTube oznacza kanał z nowymi treściami. Kusi, żeby kliknąć, potem jeszcze „Odwiedź kanał” i zakładkę „Wideo”, żeby w ogóle zobaczyć listę ostatnich nagrań. A wtedy często okazuje się, że nowego odcinka nie ma, bo kropkę zapaliło coś innego: Short, transmisja albo post w zakładce Społeczność. Tutaj dostajesz tylko pełne nowe odcinki, bez szukania.</p>
-    </section>
-
-    <section>
-      <span class="label">Zapis</span>
-      <h2>Wybierz kanały i zapisz się</h2>
-      <p>Zaznacz podcasty, które Cię interesują. Mail przyjdzie tylko z odcinkami z tych kanałów, a w tygodniu bez nowych odcinków nie przyjdzie wcale.</p>
-      <ul class="channels" id="channels">
-        <li><label for="ch-1"><input type="checkbox" id="ch-1" name="kanal" value="Czasem czuły, czasem barbarzyńca" checked><span><strong>Czasem czuły, czasem barbarzyńca</strong><span>psychologia, relacje, męskość</span></span></label></li>
-        <li><label for="ch-2"><input type="checkbox" id="ch-2" name="kanal" value="Good Times Bad Times Polska" checked><span><strong>Good Times Bad Times Polska</strong><span>gospodarka, geopolityka, historia</span></span></label></li>
-        <li><label for="ch-3"><input type="checkbox" id="ch-3" name="kanal" value="Marcin Iwuć" checked><span><strong>Marcin Iwuć</strong><span>finanse osobiste, inwestowanie, IKE i IKZE</span></span></label></li>
-        <li><label for="ch-4"><input type="checkbox" id="ch-4" name="kanal" value="Nie wiem, ale się dowiem!" checked><span><strong>Nie wiem, ale się dowiem!</strong><span>społeczeństwo, praca, pokolenia</span></span></label></li>
-        <li><label for="ch-5"><input type="checkbox" id="ch-5" name="kanal" value="Przemek Górczyk Podcast" checked><span><strong>Przemek Górczyk Podcast</strong><span>długie rozmowy z ekspertami: zdrowie, nauka, technologia</span></span></label></li>
-        <li><label for="ch-6"><input type="checkbox" id="ch-6" name="kanal" value="Radio Naukowe" checked><span><strong>Radio Naukowe</strong><span>rozmowy z naukowcami: historia, przyroda, kosmos, psychologia</span></span></label></li>
-        <li><label for="ch-7"><input type="checkbox" id="ch-7" name="kanal" value="Strategy&amp;Future" checked><span><strong>Strategy&amp;Future</strong><span>geopolityka i strategia</span></span></label></li>
-        <li><label for="ch-8"><input type="checkbox" id="ch-8" name="kanal" value="TERAZ WP" checked><span><strong>TERAZ WP</strong><span>rozmowy i debaty: polityka, historia, gospodarka, nauka</span></span></label></li>
-      </ul>
-      <p>Lista nie jest zamknięta. Jeśli znasz ciekawy podcast na YouTube, napisz, a mogę go dodać.</p>
-      <div class="signup">
-        <p class="addr">Napisz na <a class="js-signup" href="mailto:podcast-digest@novvicki.pl?subject=Zapis%20na%20Samo%20Sedno&amp;body=Cze%C5%9B%C4%87%2C%0D%0A%0D%0Achc%C4%99%20dostawa%C4%87%20podsumowania%20podcast%C3%B3w%20na%20ten%20adres.%0D%0A%0D%0AImi%C4%99%3A%20%0D%0A">podcast-digest@novvicki.pl</a>, a dopiszę Cię do listy.</p>
-        <div class="actions">
-          <a class="btn js-signup" id="btn-mailto" href="mailto:podcast-digest@novvicki.pl?subject=Zapis%20na%20Samo%20Sedno&amp;body=Cze%C5%9B%C4%87%2C%0D%0A%0D%0Achc%C4%99%20dostawa%C4%87%20podsumowania%20podcast%C3%B3w%20na%20ten%20adres.%0D%0A%0D%0AImi%C4%99%3A%20%0D%0A">Zapisz się mailem</a>
-          <a class="btn btn-ghost" id="btn-gmail" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=podcast-digest%40novvicki.pl&amp;su=Zapis%20na%20Samo%20Sedno&amp;body=Cze%C5%9B%C4%87%2C%0A%0Achc%C4%99%20dostawa%C4%87%20podsumowania%20podcast%C3%B3w%20na%20ten%20adres.%0A%0AImi%C4%99%3A%20%0A" target="_blank" rel="noopener">Napisz przez Gmaila</a>
-          <button class="btn btn-ghost" type="button" id="copy-addr" data-addr="podcast-digest@novvicki.pl">Kopiuj adres</button>
-        </div>
-        <p class="hint" id="copy-status" role="status" aria-live="polite">Zaznaczone kanały trafią do treści wiadomości. Jeśli „Zapisz się mailem” nic nie robi, napisz przez Gmaila albo skopiuj adres i wypisz kanały sam.</p>
-        <p>Zmienić kanały albo wypisać się możesz w każdej chwili, pisząc na ten sam adres. Każdy dostaje osobną wiadomość, więc nikt nie widzi adresów innych osób.</p>
-      </div>
-    </section>
-
     <section>
       <span class="label">Co przychodzi mailem</span>
       <h2>Najpierw lista, potem szczegóły</h2>
@@ -126,6 +95,42 @@
       </div>
     </section>
 
+    <section id="zapis">
+      <span class="label">Zapis</span>
+      <h2>Wybierz kanały i zapisz się</h2>
+      <p>Zaznacz podcasty, które Cię interesują. Mail przyjdzie tylko z odcinkami z tych kanałów, a w tygodniu bez nowych odcinków nie przyjdzie wcale.</p>
+      <p class="hint"><button type="button" class="linkbtn" id="toggle-all">Odznacz wszystkie</button></p>
+      <ul class="channels" id="channels">
+        <li><label for="ch-1"><input type="checkbox" id="ch-1" name="kanal" value="Czasem czuły, czasem barbarzyńca" checked><span><strong>Czasem czuły, czasem barbarzyńca</strong><span>psychologia, relacje, męskość</span></span></label></li>
+        <li><label for="ch-2"><input type="checkbox" id="ch-2" name="kanal" value="Good Times Bad Times Polska" checked><span><strong>Good Times Bad Times Polska</strong><span>gospodarka, geopolityka, historia</span></span></label></li>
+        <li><label for="ch-3"><input type="checkbox" id="ch-3" name="kanal" value="Marcin Iwuć" checked><span><strong>Marcin Iwuć</strong><span>finanse osobiste, inwestowanie, IKE i IKZE</span></span></label></li>
+        <li><label for="ch-4"><input type="checkbox" id="ch-4" name="kanal" value="Nie wiem, ale się dowiem!" checked><span><strong>Nie wiem, ale się dowiem!</strong><span>społeczeństwo, praca, pokolenia</span></span></label></li>
+        <li><label for="ch-5"><input type="checkbox" id="ch-5" name="kanal" value="Przemek Górczyk Podcast" checked><span><strong>Przemek Górczyk Podcast</strong><span>długie rozmowy z ekspertami: zdrowie, nauka, technologia</span></span></label></li>
+        <li><label for="ch-6"><input type="checkbox" id="ch-6" name="kanal" value="Radio Naukowe" checked><span><strong>Radio Naukowe</strong><span>rozmowy z naukowcami: historia, przyroda, kosmos, psychologia</span></span></label></li>
+        <li><label for="ch-7"><input type="checkbox" id="ch-7" name="kanal" value="Strategy&amp;Future" checked><span><strong>Strategy&amp;Future</strong><span>geopolityka i strategia</span></span></label></li>
+        <li><label for="ch-8"><input type="checkbox" id="ch-8" name="kanal" value="TERAZ WP" checked><span><strong>TERAZ WP</strong><span>rozmowy i debaty: polityka, historia, gospodarka, nauka</span></span></label></li>
+      </ul>
+      <p>Lista nie jest zamknięta. Jeśli znasz ciekawy podcast na YouTube, napisz, a mogę go dodać.</p>
+      <div class="signup">
+        <p class="addr">Napisz na <a class="js-signup" href="mailto:podcast-digest@novvicki.pl?subject=Zapis%20na%20Samo%20Sedno&amp;body=Cze%C5%9B%C4%87%2C%0D%0A%0D%0Achc%C4%99%20dostawa%C4%87%20podsumowania%20podcast%C3%B3w%20na%20ten%20adres.%0D%0A%0D%0AImi%C4%99%3A%20%0D%0A">podcast-digest@novvicki.pl</a>, a dopiszę Cię do listy.</p>
+        <div class="actions">
+          <a class="btn btn-primary js-signup" id="btn-mailto" href="mailto:podcast-digest@novvicki.pl?subject=Zapis%20na%20Samo%20Sedno">Zapisz się mailem</a>
+        </div>
+        <p class="hint">Nie otwiera się poczta? <a id="btn-gmail" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=podcast-digest%40novvicki.pl&amp;su=Zapis%20na%20Samo%20Sedno" target="_blank" rel="noopener">Napisz przez Gmaila</a> albo <button type="button" class="linkbtn" id="copy-addr" data-addr="podcast-digest@novvicki.pl">skopiuj adres</button>.</p>
+        <p class="hint" id="copy-status" role="status" aria-live="polite"></p>
+        <p>Zmienić kanały albo wypisać się możesz w każdej chwili, pisząc na ten sam adres. Każdy dostaje osobną wiadomość, więc nikt nie widzi adresów innych osób.</p>
+      </div>
+    </section>
+
+    <section>
+      <span class="label">Dlaczego</span>
+      <h2>Mniej szumu, więcej sedna</h2>
+      <p>Uwielbiam podcasty i cenię ludzi, którzy je tworzą. Długa rozmowa z kimś, kto zna się na rzeczy, to dla mnie jedna z najlepszych rzeczy w internecie. Frustruje mnie jednak słuchanie w kółko tych samych zapowiedzi, czołówek i reklam, zanim rozmowa w ogóle się zacznie.</p>
+      <p>Rozumiem też, skąd biorą się chwytliwe tytuły i miniatury. Algorytm nagradza kliknięcia, a twórcy muszą z czegoś żyć. Wobec widza, który daje odcinkowi godzinę swojego czasu, nie jest to jednak do końca uczciwe, i mamy prawo się przed tym chronić. Dlatego przy każdym odcinku jest ocena, czy tytuł nie jest clickbaitem, a gdy tytuł zadaje pytanie, od razu dostajesz na nie odpowiedź.</p>
+      <p>Jest jeszcze jeden powód. Wchodzę na YouTube, żeby obejrzeć jeden odcinek, a po godzinie oglądam kolejny film podsunięty przez algorytm, którego wcale nie szukałem. Mam nadzieję, że to narzędzie pozwoli na bardziej intencjonalny wybór treści: najpierw czytasz krótkie podsumowanie, decydujesz, co naprawdę chcesz obejrzeć, i trafiasz prosto do właściwego miejsca w odcinku, bez przewijania strony głównej YouTube.</p>
+      <p>Do tego dochodzi niebieska kropka, którą YouTube oznacza kanał z nowymi treściami. Kusi, żeby kliknąć, potem jeszcze „Odwiedź kanał” i zakładkę „Wideo”, żeby w ogóle zobaczyć listę ostatnich nagrań. A wtedy często okazuje się, że nowego odcinka nie ma, bo kropkę zapaliło coś innego: Short, transmisja albo post w zakładce Społeczność. Tutaj dostajesz tylko pełne nowe odcinki, bez szukania.</p>
+    </section>
+
     <section>
       <span class="label">Jak to działa</span>
       <h2>Skąd wiadomo, gdzie zaczyna się rozmowa</h2>
@@ -134,7 +139,7 @@
         <li><div><h3>Transkrypcja</h3><p>Pobieram napisy z YouTube, opis i rozdziały, i dzielę rozmowę na bloki po 30 sekund.</p></div></li>
         <li><div><h3>Początek rozmowy</h3><p>Model językowy ocenia każdy blok z pierwszych 12 minut: treść, zapowiedź, reklama, autopromocja albo czołówka. Start to pierwsze 3 minuty treści bez przerwy.</p></div></li>
         <li><div><h3>Streszczenie</h3><p>Na podstawie całej rozmowy powstaje streszczenie, ocena, czy tytuł nie jest clickbaitem, odpowiedź na pytanie z tytułu (gdy je zadaje) i 3–4 najciekawsze momenty z czasem.</p></div></li>
-        <li><div><h3>Mail raz w tygodniu</h3><p>Nowe odcinki z Twoich kanałów z całego tygodnia trafiają do jednego maila. Na bieżąco są też w zakładce <a href="skrot.html">W skrócie</a>.</p></div></li>
+        <li><div><h3>Mail raz w tygodniu</h3><p>Nowe odcinki z Twoich kanałów z całego tygodnia trafiają do jednego maila. Na bieżąco są też w zakładce <a href="odcinki.html">Odcinki</a>.</p></div></li>
       </ol>
     </section>
 
@@ -169,7 +174,7 @@
 </div>
 
 <div class="wrap">
-  <footer>Samo Sedno · Podcast Digest<span id="visits" hidden> · Odwiedziny: <b></b></span></footer>
+  <footer>Samo Sedno · Podcast Digest · <a href="mailto:podcast-digest@novvicki.pl">podcast-digest@novvicki.pl</a><span id="visits" hidden> · Odwiedziny: <b></b></span></footer>
 </div>
 <script>
 (() => {
@@ -177,7 +182,7 @@
   const SUBJECT = "Zapis na Samo Sedno";
   const boxes = [...document.querySelectorAll('input[name="kanal"]')];
   const status = document.getElementById("copy-status");
-  const defaultHint = status.textContent;
+  const toggle = document.getElementById("toggle-all");
 
   function body(nl) {
     const chosen = boxes.filter(b => b.checked).map(b => b.value);
@@ -195,10 +200,16 @@
     document.querySelectorAll(".js-signup").forEach(a => a.href = mailto);
     document.getElementById("btn-gmail").href = gmail;
     ["btn-mailto", "btn-gmail"].forEach(id => document.getElementById(id).setAttribute("aria-disabled", none));
-    status.textContent = none ? "Zaznacz co najmniej jeden kanał." : defaultHint;
+    status.textContent = none ? "Zaznacz co najmniej jeden kanał." : "";
+    toggle.textContent = none ? "Zaznacz wszystkie" : "Odznacz wszystkie";
   }
 
   boxes.forEach(b => b.addEventListener("change", update));
+  toggle.addEventListener("click", () => {
+    const check = !boxes.some(b => b.checked);
+    boxes.forEach(b => b.checked = check);
+    update();
+  });
   update();
 })();
 document.getElementById("copy-addr").addEventListener("click", async (e) => {

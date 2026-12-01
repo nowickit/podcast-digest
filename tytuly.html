@@ -8,18 +8,18 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
-<link rel="stylesheet" href="style.css?v=202612011031">
+<link rel="stylesheet" href="style.css?v=202612011049">
 </head>
 <body>
-<nav class="tabs" aria-label="Zakładki"><div class="wide tabs-in"><a class="brand" href="./">Samo Sedno</a><a href="./">O projekcie</a><a href="skrot.html">W skrócie</a><a href="odcinki.html">Odcinki</a><a href="tytuly.html" aria-current="page">Zmiany tytułów</a><a href="tworcy.html">Twórcy</a></div></nav>
+<nav class="tabs" aria-label="Zakładki"><div class="wide tabs-in"><a class="brand" href="./">Samo Sedno</a><a href="./">O projekcie</a><a href="odcinki.html">Odcinki</a><a href="tytuly.html" aria-current="page">Zmiany tytułów</a><a href="tworcy.html">Twórcy</a></div></nav>
+<script>{const t=document.querySelector(".tabs-in"),a=t.querySelector("[aria-current]");if(a&&t.scrollWidth>t.clientWidth)t.scrollLeft=a.offsetLeft-(t.clientWidth-a.offsetWidth)/2;}</script>
 <div class="wrap">
   <header class="page">
     <h1>Zmiany tytułów</h1>
-    <p class="lede">Twórcy zmieniają tytuły po publikacji i testują kilka wersji naraz. Tu widać, jak to wygląda w praktyce.</p>
+    <p class="lede">Twórcy zmieniają tytuły po publikacji i testują kilka wersji naraz (testy A/B), żeby sprawdzić, która częściej się klika. Co godzinę zapisuję tytuły nowych odcinków. Tu są te, które się zmieniły, z oceną clickbaitu.</p>
   </header>
   <main>
     <section>
-      <p>YouTube pozwala twórcom zmieniać tytuł po publikacji i testować kilka wersji naraz (testy A/B), żeby sprawdzić, która częściej się klika. Co godzinę zapisuję tytuły nowych odcinków. Poniżej odcinki, których tytuł się zmienił, z oceną clickbaitu z mojej analizy.</p>
       <ul class="tchanges" id="tchanges">
         <li class="tc-empty">Wczytuję listę zmian…</li>
       </ul>
@@ -30,7 +30,7 @@
 </div>
 
 <div class="wrap">
-  <footer>Samo Sedno · Podcast Digest<span id="visits" hidden> · Odwiedziny: <b></b></span></footer>
+  <footer>Samo Sedno · Podcast Digest · <a href="mailto:podcast-digest@novvicki.pl">podcast-digest@novvicki.pl</a><span id="visits" hidden> · Odwiedziny: <b></b></span></footer>
 </div>
 <script>
 (async () => {
@@ -57,14 +57,16 @@
         const span = day(t.first_seen) === day(t.last_seen) ? day(t.first_seen) : day(t.first_seen) + "–" + day(t.last_seen);
         const title = el("span", "tc-title", t.title);
         if (t === current) title.append(el("span", "tc-badge", "obecny"));
+        if (it.clickbait && t.title === it.clickbait.title) title.append(el("span", "tc-badge tc-rated", "oceniony"));
         row.append(el("span", "tc-date", span), title);
         ol.append(row);
       }
       li.append(ol);
       if (it.clickbait) {
         const p = el("p", "tc-cb");
-        p.append("Clickbait: ", el("b", it.clickbait.rating, it.clickbait.rating), ". " + (it.clickbait.rating !== "nie" ? it.clickbait.note + " " : ""));
-        p.append(el("span", "hint", "(ocena tytułu „" + it.clickbait.title + "”)"));
+        p.append("Clickbait: ", el("b", it.clickbait.rating, it.clickbait.rating), "." + (it.clickbait.rating !== "nie" ? " " + it.clickbait.note : ""));
+        // gdy oceniony tytuł nie jest na liście wersji (np. drobna różnica w zapisie), podajemy go wprost
+        if (!it.titles.some(t => t.title === it.clickbait.title)) p.append(" ", el("span", "hint", "(ocena tytułu „" + it.clickbait.title + "”)"));
         li.append(p);
       }
       list.append(li);
