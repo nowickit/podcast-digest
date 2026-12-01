@@ -20,8 +20,8 @@
   </header>
   <main>
     <section>
-      <div class="legend cr-legend"><span><i class="seg-nie"></i>nie clickbait</span><span><i class="seg-trochę"></i>trochę</span><span><i class="seg-tak"></i>clickbait</span></div>
-      <p class="hint">Liczby na pasku to odcinki z daną oceną. Procent obok to wskaźnik clickbaitu: „tak” liczy się w całości, „trochę” w połowie, więc 0% oznacza same uczciwe tytuły. Pokazuję go od 5 ocenionych odcinków. <a href="#wskazniki">Więcej o wskaźnikach</a></p>
+      <div class="legend cr-legend"><span><i class="seg-nie"></i>nie clickbait</span><span><i class="seg-trochę"></i>trochę clickbait</span><span><i class="seg-tak"></i>clickbait</span></div>
+      <p class="hint">Liczby na pasku to odcinki z daną oceną. Procent obok to wskaźnik clickbaitu: „clickbait” liczy się w całości, „trochę clickbait” w połowie, więc 0% oznacza same uczciwe tytuły. Pokazuję go od 5 ocenionych odcinków. <a href="#wskazniki">Więcej o wskaźnikach</a></p>
       <div class="creators" id="creators"><p class="tc-empty">Wczytuję statystykę…</p></div>
       <p class="hint" id="creators-updated"></p>
     </section>
@@ -66,7 +66,7 @@
       // przy małej próbie procent byłby mylący: pokazujemy sam rozkład ocen
       const enough = c.rated >= MIN_RATED;
       const idx = enough ? el("b", "cr-idx", c.clickbait_index + "%") : el("span", "hint", "za mało danych");
-      idx.title = enough ? "Wskaźnik clickbaitu: „tak” liczy się w całości, „trochę” w połowie" : "Procent pokazuję od " + MIN_RATED + " ocenionych odcinków";
+      idx.title = enough ? "Wskaźnik clickbaitu: „clickbait” liczy się w całości, „trochę clickbait” w połowie" : "Procent pokazuję od " + MIN_RATED + " ocenionych odcinków";
       art.append(row("Clickbait", bar, idx));
     } else {
       art.append(row("Clickbait", el("span", "hint", "brak ocen")));
