@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-01T17:05:19+00:00",
+  "updated": "2026-12-01T18:08:02+00:00",
   "items": [
+    {
+      "id": "iKE6ytdQIds",
+      "channel": "Nie wiem, ale się dowiem!",
+      "title": "Spektakularny UPADEK Kuby Wojewódzkiego.",
+      "duration": 1879,
+      "url": "https://youtu.be/iKE6ytdQIds",
+      "start": "3:11",
+      "start_s": 191,
+      "start_url": "https://youtu.be/iKE6ytdQIds?t=191",
+      "summary": "Odcinek analizuje, że Kuba Wojewódzki nadal jest popularny, ale stracił wpływ na media i publiczną debatę. Kluczowy wniosek: popularność nie równa się władzy medialnej, a jego dominacja zniknęła wraz z zmianą ekosystemu mediów.",
+      "title_answer": "",
+      "clickbait": "tak",
+      "clickbait_note": "Tytuł obiecuje spektakularny upadek, ale odcinek stwierdza, że Wojewódzki nie upadł, tylko zmienił się sposób jego wpływu.",
+      "thumbnail_text": "KONIEC SHOW",
+      "thumbnail_answer": "Odcinek nie potwierdza 'KONIEC SHOW', twierdząc, że Wojewódzki nadal jest aktywny, ale traci wpływ na media. Jego pozycja to nie upadek, ale zmiana roli w nowym ekosystemie mediów.",
+      "thumbnail_t": "",
+      "thumbnail_link": "",
+      "published": "2026-12-01T17:23:30+00:00",
+      "highlights": [
+        {
+          "t": "14:02",
+          "url": "https://youtu.be/iKE6ytdQIds?t=842",
+          "topic": "Nieudana prowokacja Wojewódzkiego w rozmowie z Stanowskim",
+          "replayed": false
+        },
+        {
+          "t": "3:11",
+          "url": "https://youtu.be/iKE6ytdQIds?t=191",
+          "topic": "Rozstanie z Kędzierskim i zmiana nazwy podcastu",
+          "replayed": false
+        },
+        {
+          "t": "23:51",
+          "url": "https://youtu.be/iKE6ytdQIds?t=1431",
+          "topic": "Odpowiedź na recenzję Książula w restauracji Flaming",
+          "replayed": false
+        },
+        {
+          "t": "22:19",
+          "url": "https://youtu.be/iKE6ytdQIds?t=1339",
+          "topic": "Popularność nie oznacza wpływu w mediach",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "bJVmkAICPWQ",
       "channel": "Good Times Bad Times Polska",
