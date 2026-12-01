@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Twórcy · Samo Sedno</title>
-<meta name="description" content="Statystyka rzetelności kanałów podcastowych z YouTube: clickbait, zmiany tytułów i czas do właściwej rozmowy.">
+<meta name="description" content="Statystyka rzetelności kanałów podcastowych z YouTube: clickbait, zmiany tytułów i miniatur, czas do właściwej rozmowy.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -12,10 +12,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
-<link rel="stylesheet" href="style.css?v=202612011410">
+<link rel="stylesheet" href="style.css?v=202612011455">
 </head>
 <body>
-<nav class="tabs" aria-label="Zakładki"><div class="wide tabs-in"><a class="brand" href="./">Samo Sedno</a><a href="./">O projekcie</a><a href="odcinki.html">Odcinki</a><a href="tytuly.html">Zmiany tytułów</a><a href="tworcy.html" aria-current="page">Twórcy</a></div></nav>
+<nav class="tabs" aria-label="Zakładki"><div class="wide tabs-in"><a class="brand" href="./">Samo Sedno</a><a href="./">O projekcie</a><a href="odcinki.html">Odcinki</a><a href="tytuly.html">Testy A/B</a><a href="tworcy.html" aria-current="page">Twórcy</a></div></nav>
 <script>{const t=document.querySelector(".tabs-in"),a=t.querySelector("[aria-current]");if(a&&t.scrollWidth>t.clientWidth)t.scrollLeft=a.offsetLeft-(t.clientWidth-a.offsetWidth)/2;}</script>
 <div class="wrap">
   <header class="page">
@@ -36,6 +36,7 @@
       <ul>
         <li><b>Clickbait:</b> model językowy ocenia tytuł każdego odcinka po obejrzeniu całej transkrypcji: nie, trochę (krzykliwa forma, ale treść się zgadza) albo tak (tytuł obiecuje coś, czego odcinek nie daje). Wskaźnik w procentach liczy „tak” w całości, a „trochę” w połowie. 0% oznacza same uczciwe tytuły. Pokazuję go od 5 ocenionych odcinków, bo przy mniejszej liczbie jeden odcinek zmienia wynik o kilkadziesiąt punktów.</li>
         <li><b>Zmiany tytułów:</b> w ilu odcinkach z RSS kanału tytuł zmienił się po publikacji. Śledzę ok. 15 ostatnich odcinków każdego kanału.</li>
+        <li><b>Zmiany miniatur:</b> to samo dla miniatur. Liczę od 1 grudnia 2026, kiedy zacząłem je zapisywać. Szczegóły w zakładce <a href="tytuly.html">Testy A/B</a>.</li>
         <li><b>Do rozmowy:</b> ile średnio trwają zapowiedzi, czołówka i reklamy, zanim zacznie się właściwa treść.</li>
       </ul>
       <p>Przy kilku odcinkach to raczej pierwsze wrażenie niż statystyka. Oceny clickbaitu wystawia model, więc mogą się zdarzyć dyskusyjne.</p>
@@ -76,6 +77,7 @@
       art.append(row("Clickbait", el("span", "hint", "brak ocen")));
     }
     art.append(row("Zmiany tytułów", c.title_changed + " z " + c.tracked + " śledzonych"));
+    if (c.thumb_tracked) art.append(row("Zmiany miniatur", c.thumb_changed + " z " + c.thumb_tracked + " śledzonych"));
     if (c.avg_start_s != null) art.append(row("Do rozmowy", "średnio " + mmss(c.avg_start_s) + " · od razu w " + c.direct_starts + " z " + c.episodes));
     return art;
   }

@@ -340,3 +340,13 @@ section[id] { scroll-margin-top: 4.5rem; }
 
 /* link do minuty tematu z miniatury */
 .mono-link { font-family: var(--f-mono); font-size: 0.88em; font-variant-numeric: tabular-nums; }
+
+/* ---------- Testy A/B: wersje miniatur ---------- */
+.tc-single { font-weight: 600; }
+.tc-thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 12rem), 1fr)); gap: 0.75rem; }
+.tc-thumb { margin: 0; display: grid; gap: 0.35rem; align-content: start; }
+.tc-thumb img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; border: 1px solid var(--line); opacity: 0.75; }
+.tc-thumb.current img { opacity: 1; border-color: var(--ink); }
+.tc-thumb figcaption { display: grid; gap: 0.1rem; font-size: 0.88rem; }
+.tc-thumb-text { color: var(--muted); }
+.tc-thumb.current .tc-thumb-text { color: var(--ink); }
