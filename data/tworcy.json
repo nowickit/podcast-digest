@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T13:11:21+00:00",
+  "updated": "2026-12-01T14:11:31+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -40,15 +40,15 @@
       "episodes": 4,
       "rated": 4,
       "clickbait": {
-        "nie": 2,
+        "nie": 1,
         "trochę": 2,
-        "tak": 0
+        "tak": 1
       },
-      "tracked": 8,
+      "tracked": 9,
       "title_changed": 3,
       "direct_starts": 4,
       "last_published": "2026-11-30T16:51:23+00:00",
-      "clickbait_index": 25,
+      "clickbait_index": 50,
       "avg_start_s": 0,
       "avg_duration_s": 2062
     },
@@ -58,14 +58,14 @@
       "rated": 6,
       "clickbait": {
         "nie": 0,
-        "trochę": 4,
-        "tak": 2
+        "trochę": 3,
+        "tak": 3
       },
       "tracked": 7,
       "title_changed": 2,
       "direct_starts": 0,
       "last_published": "2026-11-29T12:17:00+00:00",
-      "clickbait_index": 67,
+      "clickbait_index": 75,
       "avg_start_s": 162,
       "avg_duration_s": 2364
     },
@@ -74,15 +74,15 @@
       "episodes": 3,
       "rated": 3,
       "clickbait": {
-        "nie": 2,
+        "nie": 1,
         "trochę": 0,
-        "tak": 1
+        "tak": 2
       },
       "tracked": 3,
       "title_changed": 1,
       "direct_starts": 0,
       "last_published": "2026-11-29T15:58:30+00:00",
-      "clickbait_index": 33,
+      "clickbait_index": 67,
       "avg_start_s": 163,
       "avg_duration_s": 5809
     },
@@ -125,9 +125,9 @@
       "episodes": 9,
       "rated": 9,
       "clickbait": {
-        "nie": 4,
-        "trochę": 5,
-        "tak": 0
+        "nie": 5,
+        "trochę": 3,
+        "tak": 1
       },
       "tracked": 10,
       "title_changed": 1,
