@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
-<link rel="stylesheet" href="style.css?v=202612011455">
+<link rel="stylesheet" href="style.css?v=202612011820">
 </head>
 <body>
 <nav class="tabs" aria-label="Zakładki"><div class="wide tabs-in"><a class="brand" href="./">Samo Sedno</a><a href="./">O projekcie</a><a href="odcinki.html" aria-current="page">Odcinki</a><a href="testy-ab.html">Testy A/B</a><a href="tworcy.html">Twórcy</a></div></nav>
@@ -31,7 +31,7 @@
 <div class="wrap">
   <header class="page">
     <h1>Odcinki</h1>
-    <p class="lede">Kliknij tytuł, żeby zacząć od właściwej rozmowy, po reklamach i zapowiedziach. „W skrócie” to sama lista z odpowiedziami na pytania z tytułów, „Pełne” to wszystko, co trafia do maila.</p>
+    <p class="lede">Kliknij tytuł, żeby zacząć od właściwej rozmowy, po reklamach i zapowiedziach. „W skrócie” to sama lista z odpowiedziami na pytania z tytułów i miniatur, „Pełne” to wszystko, co trafia do maila. Na start widać dwa ostatnie tygodnie.</p>
   </header>
   <main>
     <section>
@@ -125,12 +125,47 @@
       if (value) u.searchParams.set(key, value); else u.searchParams.delete(key);
       history.replaceState(null, "", u);
     }
+    // odcinki grupujemy tygodniami (od poniedziałku); na start pokazujemy WEEKS_START tygodni,
+    // a przycisk "Pokaż starsze" dokłada po jednym
+    const WEEKS_START = 2;
+    let shownWeeks = WEEKS_START;
+    const monday = d => { const m = new Date(d); m.setHours(0, 0, 0, 0); m.setDate(m.getDate() - (m.getDay() + 6) % 7); return m; };
+    const thisWeek = monday(new Date()).getTime();
+    const odc = n => n === 1 ? "odcinek" : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? "odcinki" : "odcinków";
+    function weekLabel(start) {
+      const diff = Math.round((thisWeek - start.getTime()) / (7 * 864e5));
+      if (diff === 0) return "Ten tydzień";
+      if (diff === 1) return "Poprzedni tydzień";
+      const end = new Date(start); end.setDate(end.getDate() + 6);
+      const f = (d, o) => d.toLocaleDateString("pl-PL", o);
+      return start.getMonth() === end.getMonth()
+        ? f(start, { day: "numeric" }) + "–" + f(end, { day: "numeric", month: "long" })
+        : f(start, { day: "numeric", month: "long" }) + " – " + f(end, { day: "numeric", month: "long" });
+    }
     function render() {
       box.textContent = "";
       box.classList.toggle("skrot", view === "krotko");
       const items = data.items.filter(e => !active || e.channel === active);
       if (!items.length) box.append(el("p", "tc-empty", "Brak odcinków."));
-      items.forEach(e => box.append(view === "krotko" ? compact(e) : card(e)));
+      const weeks = [];
+      for (const e of items) {
+        const start = monday(new Date(e.published));
+        if (!weeks.length || weeks[weeks.length - 1].start.getTime() !== start.getTime()) weeks.push({ start, items: [] });
+        weeks[weeks.length - 1].items.push(e);
+      }
+      for (const w of weeks.slice(0, shownWeeks)) {
+        const h = el("h2", "week-h", weekLabel(w.start));
+        h.append(el("span", "week-n", " · " + w.items.length + " " + odc(w.items.length)));
+        box.append(h);
+        w.items.forEach(e => box.append(view === "krotko" ? compact(e) : card(e)));
+      }
+      const rest = weeks.slice(shownWeeks).reduce((n, w) => n + w.items.length, 0);
+      if (rest) {
+        const more = el("button", "btn btn-ghost more-weeks", "Pokaż starsze (" + rest + " " + odc(rest) + ")");
+        more.type = "button";
+        more.addEventListener("click", () => { shownWeeks += 1; render(); });
+        box.append(more);
+      }
       filters.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", String((c.dataset.ch || null) === active)));
       viewBox.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.view === view)));
     }
@@ -140,7 +175,7 @@
     for (const ch of [null, ...channels]) {
       const b = el("button", "chip", ch || "Wszystkie"); b.type = "button";
       if (ch) b.dataset.ch = ch;
-      b.addEventListener("click", () => { active = ch; render(); setParam("kanal", ch); });
+      b.addEventListener("click", () => { active = ch; shownWeeks = WEEKS_START; render(); setParam("kanal", ch); });
       filters.append(b);
     }
     render();

@@ -350,3 +350,11 @@ section[id] { scroll-margin-top: 4.5rem; }
 .tc-thumb figcaption { display: grid; gap: 0.1rem; font-size: 0.88rem; }
 .tc-thumb-text { color: var(--muted); }
 .tc-thumb.current .tc-thumb-text { color: var(--ink); }
+
+/* ---------- Odcinki: tygodnie ---------- */
+.week-h { font-size: 1.15rem; padding-top: 1.25rem; }
+.week-h:first-child { padding-top: 0.25rem; }
+.week-n { font-family: var(--f-body); font-size: 0.9rem; font-weight: 400; color: var(--muted); }
+.episodes.skrot .week-h { padding-bottom: 0.5rem; border-bottom: 1px solid var(--line); }
+.episodes.skrot { border-top: 0; }
+.more-weeks { justify-self: start; margin-top: 1rem; font: inherit; font-weight: 600; cursor: pointer; background: none; border: 0; }
