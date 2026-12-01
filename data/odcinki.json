@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T21:39:58+00:00",
+  "updated": "2026-12-01T22:13:45+00:00",
   "items": [
     {
       "id": "iKE6ytdQIds",
@@ -100,38 +100,38 @@
       "start": "0:04",
       "start_s": 4,
       "start_url": "https://youtu.be/pYOBF3FKqHk?t=4",
-      "summary": "Odcinek analizuje stabilność polskiej gospodarki, porównując ją z greckim kryzysem, i stwierdza, że 2027 nie będzie rokiem kryzysu, ale kontynuacją stabilnego wzrostu o około 3,5% rocznie. Kluczowy wniosek to brak powtarzalności greckiego scenariusza ze względu na niższy dług publiczny i zrównoważony rozwój sektorów gospodarczych.",
-      "title_answer": "Nie, 2027 nie będzie rokiem kryzysu. Gospodarka będzie kontynuowała stabilny wzrost o około 3,5% rocznie bez powtarzalności greckiego scenariusza.",
+      "summary": "Odcinek omawia perspektywę gospodarki polskiej w 2027 roku, podkreślając brak zagrożenia kryzysu podobnego do greckiego dzięki niższemu długowi publicznemu i spadkowi długu prywatnego. Kluczowym wnioskiem jest stabilność gospodarcza z sektorowymi różnicami, a nie kryzys.",
+      "title_answer": "Odcinek nie podaje konkretnej kwoty, ale radzi trzymać w domu gotówkę na kilka dni kryzysu.",
       "clickbait": "tak",
-      "clickbait_note": "Tytuł sugeruje kryzys w 2027, ale odcinek stwierdza stabilny rozwój bez kryzysu.",
+      "clickbait_note": "Miniatura zapowiada kryzys w 2027, ale odcinek stwierdza brak takiego zagrożenia, co wprowadza widza w błąd.",
       "thumbnail_text": "CZY 2027 BĘDZIE ROKIEM KRYZYSU?",
-      "thumbnail_answer": "Odcinek potwierdza, że 2027 nie będzie kryzysem, ale kontynuacją stabilnego rozwoju gospodarczego z brakiem ogólnej dekoniunktury.",
+      "thumbnail_answer": "Nie, 2027 nie będzie rokiem kryzysu: gospodarka pozostanie stabilna, z różnicami między sektorami.",
       "thumbnail_t": "11:29",
       "thumbnail_link": "https://youtu.be/pYOBF3FKqHk?t=689",
       "published": "2026-12-01T10:57:27+00:00",
       "highlights": [
         {
-          "t": "11:29",
-          "url": "https://youtu.be/pYOBF3FKqHk?t=689",
-          "topic": "Stabilny rozwój gospodarki bez kryzysu w 2027",
+          "t": "1:07",
+          "url": "https://youtu.be/pYOBF3FKqHk?t=67",
+          "topic": "Porównanie długu polskiego z greckim, brak kryzysu",
           "replayed": false
         },
         {
-          "t": "14:05",
-          "url": "https://youtu.be/pYOBF3FKqHk?t=845",
-          "topic": "Analiza sektorów w dekoniunkturze i wzrostu",
+          "t": "12:00",
+          "url": "https://youtu.be/pYOBF3FKqHk?t=720",
+          "topic": "Różnice sektorowe: AGD w recesji, turystyka rośnie",
           "replayed": false
         },
         {
-          "t": "21:19",
-          "url": "https://youtu.be/pYOBF3FKqHk?t=1279",
-          "topic": "Paradoks oszczędzania i wpływ obaw na konsumpcję",
+          "t": "25:29",
+          "url": "https://youtu.be/pYOBF3FKqHk?t=1529",
+          "topic": "Inwestycje w AI zmotywowane instynktami zwierzęcymi",
           "replayed": false
         },
         {
-          "t": "43:11",
-          "url": "https://youtu.be/pYOBF3FKqHk?t=2591",
-          "topic": "Wpływ chińskiego eksportu na polskie branże",
+          "t": "1:14:59",
+          "url": "https://youtu.be/pYOBF3FKqHk?t=4499",
+          "topic": "Gotówka w domu na kilka dni kryzysu, bez konkretnego kwoty",
           "replayed": false
         }
       ]
