@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T15:16:55+00:00",
+  "updated": "2026-12-01T15:28:38+00:00",
   "items": [
     {
       "id": "bJVmkAICPWQ",
@@ -1395,28 +1395,38 @@
       "start": "0:00",
       "start_s": 0,
       "start_url": "https://youtu.be/Fu8P_wcaiM0?t=0",
-      "summary": "Odcinek przedstawia ranking najtańszych kont IKE/IKZE z dostępem do giełd zagranicznych, podkreślając, że najważniejsze jest wybieranie instytucji z stałymi niskimi opłatami, a nie tylko promocjami. Zwycięzcą rankingu 2026 jest eMakler dzięki stałym niskim kosztom wpisanym do tabeli opłat.",
-      "title_answer": "W 2026 najlepszym wyborem jest eMakler, a drugie miejsce zajmuje Bossa. Warto unikać kont z wysokimi minimalnymi prowizjami jak BDM.",
+      "summary": "Odcinek prezentuje ranking najtańszych kont IKE i IKZE z dostępem do giełd zagranicznych, analizując koszty transakcji, przewalutowania i przechowywania. Zwycięzcą rankingu 2026 jest eMakler dzięki stałym niskim opłatom wpisanym do tabeli opłat.",
+      "title_answer": "Najlepszym miejscem na 2026 rok jest eMakler (mBank), który oferuje stałe zerowe prowizje i niskie koszty przewalutowania.",
       "clickbait": "trochę",
-      "clickbait_note": "Tytuł sugeruje unikanie konkretnych kont, co jest zgodne z treścią, ale przesadzone sformułowanie 'unikaj jak ognia' dodaje emocji bez przesady.",
+      "clickbait_note": "Tytuł sugeruje unikanie konkretnych kont, co odcinek potwierdza, ale fraza 'jak ognia' jest lekko przesadzona.",
+      "thumbnail_text": "BĘDZIE ZMIANA NA PODIUM? 2026 RANKING IKE/IKZE",
+      "thumbnail_answer": "Tytuł miniatury pyta o zmianę na podium. Odcinek potwierdza, że eMakler jest zwycięzcą, ale zaznacza, że promocje XTB mogą się skończyć, co wpłynie na przyszłe pozycje. thumbnail_t.",
+      "thumbnail_t": "51:27",
+      "thumbnail_link": "https://youtu.be/Fu8P_wcaiM0?t=3087",
       "published": "2026-11-16T17:01:39+00:00",
       "highlights": [
         {
+          "t": "9:22",
+          "url": "https://youtu.be/Fu8P_wcaiM0?t=562",
+          "topic": "Transfer z TFI na tańsze konto maklerskie",
+          "replayed": true
+        },
+        {
           "t": "44:07",
           "url": "https://youtu.be/Fu8P_wcaiM0?t=2647",
-          "topic": "Prawa ułamkowe w XTB pozwalają na zakup części jednostki ETF",
+          "topic": "Prawa ułamkowe w XTB dla małych inwestycji",
           "replayed": true
         },
         {
           "t": "51:27",
           "url": "https://youtu.be/Fu8P_wcaiM0?t=3087",
-          "topic": "Bossa zapewnia przedłużenie promocji na stałe warunki",
+          "topic": "Zwycięzca rankingu eMakler z potwierdzeniem stałych opłat",
           "replayed": true
         },
         {
           "t": "58:15",
           "url": "https://youtu.be/Fu8P_wcaiM0?t=3495",
-          "topic": "Brak automatycznego inwestowania na kontach IKE/IKZE",
+          "topic": "Żądanie automatycznego inwestowania na kontach IKE",
           "replayed": true
         }
       ]
@@ -1430,34 +1440,38 @@
       "start": "0:00",
       "start_s": 0,
       "start_url": "https://youtu.be/eDgS8wZKwmk?t=0",
-      "summary": "Odcinek omawia syndrom mamusi, gdzie mężczyźni przez całe życie czują się odpowiedzialni za szczęście matki, prowadząc do emocjonalnego uwikłania. Kluczowy wniosek to, że prawdziwa autonomia polega na budowaniu granic bez poczucia winy i kochaniu matki, nie rezygnując z własnego życia.",
-      "title_answer": "Mężczyzna zaczyna żyć własnym życiem, gdy rozwija autonomię, buduje granice z matką i przestaje czuć się odpowiedzialny za jej emocje.",
+      "summary": "Odcinek omawia syndrom mamusi, w którym mężczyźni czują się odpowiedzialni za szczęście matki, prowadząc do emocjonalnego uwikłania. Kluczowy wniosek to rozwijanie autonomii bez poczucia winy, by żyć własnym życiem, nie rezygnując z miłości i troski o bliskich.",
+      "title_answer": "Mężczyzna zaczyna żyć własnym życiem, gdy rozwija autonomię, stawia granice wobec matki i przestaje być odpowiedzialny za jej emocje, zachowując przy tym bliskość i troskę.",
       "clickbait": "nie",
-      "clickbait_note": "Tytuł poprawnie odzwierciedla temat odcinka, który wyjaśnia proces osiągania autonomii, a nie obiecuje nagłej zmiany.",
+      "clickbait_note": "Tytuł i miniatura uczciwie opisują temat syndromu mamusi i rozwijania autonomii, bez przesady.",
+      "thumbnail_text": "SYNDROM MAMUSI JACEK MASŁOWSKI",
+      "thumbnail_answer": "Odcinek omawia syndrom mamusi od początku, wyjaśniając jego przyczyny i skutki. thumbnail_t: [.",
+      "thumbnail_t": "0:00",
+      "thumbnail_link": "https://youtu.be/eDgS8wZKwmk?t=0",
       "published": "2026-11-16T17:00:07+00:00",
       "highlights": [
         {
-          "t": "4:06",
-          "url": "https://youtu.be/eDgS8wZKwmk?t=246",
-          "topic": "Obraz matki w umyśle syna wpływający na jego życie",
+          "t": "7:12",
+          "url": "https://youtu.be/eDgS8wZKwmk?t=432",
+          "topic": "Definicja parentyfikacji i jej skutki w dorosłym życiu",
           "replayed": false
         },
         {
           "t": "4:37",
           "url": "https://youtu.be/eDgS8wZKwmk?t=277",
-          "topic": "Emocjonalne uwikłanie w zależność od matki",
-          "replayed": false
-        },
-        {
-          "t": "7:12",
-          "url": "https://youtu.be/eDgS8wZKwmk?t=432",
-          "topic": "Parentyfikacja jako dziecko przejmujące role dorosłych",
+          "topic": "Emocjonalne uwikłanie w relację z matką, nawet po oddaleniu",
           "replayed": false
         },
         {
           "t": "14:58",
           "url": "https://youtu.be/eDgS8wZKwmk?t=898",
-          "topic": "Autonomia jako rozpoznawanie własnych potrzeb",
+          "topic": "Autonomia psychologiczna jako rozpoznawanie własnych potrzeb",
+          "replayed": false
+        },
+        {
+          "t": "12:53",
+          "url": "https://youtu.be/eDgS8wZKwmk?t=773",
+          "topic": "Trudności w związkach z partnerką z powodu lojalności wobec matki",
           "replayed": false
         }
       ]
@@ -1471,34 +1485,38 @@
       "start": "0:01",
       "start_s": 1,
       "start_url": "https://youtu.be/lmjLBDDTOR0?t=1",
-      "summary": "Odcinek wyjaśnia, że spór o UPA dzieli Polskę i Ukrainę nie ze względu na obecny konflikt z Rosją, ale z powodu nieuznania przez Ukrainę zbrodni na Wołyniu. Kluczowy wniosek to konieczność szczerej historii dla trwałego pojednania obu narodów.",
+      "summary": "Odcinek wyjaśnia historyczne podstawy sporu o rola UPA w polsko-ukraińskich relacjach, podkreślając, że Polska domaga się prawdy historycznej o zbrodniach na Wołyniu, a nie odsłaniania przeszłości. Kluczowy wniosek to, że bez rozliczenia się z historią nie da się zbudować trwałego pojednania, mimo wspólnej walki z Rosją.",
       "title_answer": "",
-      "clickbait": "nie",
-      "clickbait_note": "Tytuł uczciwie opisuje temat odcinka bez przesady.",
+      "clickbait": "tak",
+      "clickbait_note": "Miniatura obiecuje 'definitywny koniec przyjaźni', podczas gdy odcinek podkreśla, że relacje są zanieczyszczone, ale nie są całkowicie zniszczone.",
+      "thumbnail_text": "DEFINITYWNY KONIEC PRZYJAŹNI?",
+      "thumbnail_answer": "Miniatura obiecuje 'definitywny koniec przyjaźni', ale odcinek nie potwierdza tego. Relacje są zanieczyszczone, ale odcinek podkreśla możliwość pojednania. Temat zaczyna się omawiać.",
+      "thumbnail_t": "1:32",
+      "thumbnail_link": "https://youtu.be/lmjLBDDTOR0?t=92",
       "published": "2026-11-14T00:00:00+00:00",
       "highlights": [
         {
           "t": "9:48",
           "url": "https://youtu.be/lmjLBDDTOR0?t=588",
-          "topic": "Zeleński zapowiada panteon narodowy z Banderą",
+          "topic": "Zelenskyy i plan panteonu narodowego z UPA.",
           "replayed": true
         },
         {
           "t": "14:28",
           "url": "https://youtu.be/lmjLBDDTOR0?t=868",
-          "topic": "2014 porozumienie o współpracy historycznej",
+          "topic": "Umowa z 2014 roku o współpracy historycznej.",
           "replayed": true
         },
         {
           "t": "24:23",
           "url": "https://youtu.be/lmjLBDDTOR0?t=1463",
-          "topic": "Historia ukraińskiego resentymentu przed wojną",
+          "topic": "Historia napięć przed II wojną światową.",
           "replayed": true
         },
         {
-          "t": "37:25",
-          "url": "https://youtu.be/lmjLBDDTOR0?t=2245",
-          "topic": "Polskie akcje odwetowe przeciwko Ukraińcom",
+          "t": "32:15",
+          "url": "https://youtu.be/lmjLBDDTOR0?t=1935",
+          "topic": "Polska polityka wobec Ukraińców w latach 20.",
           "replayed": true
         }
       ]
