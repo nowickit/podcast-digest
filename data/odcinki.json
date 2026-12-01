@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-01T14:11:31+00:00",
+  "updated": "2026-12-01T15:16:55+00:00",
   "items": [
+    {
+      "id": "bJVmkAICPWQ",
+      "channel": "Good Times Bad Times Polska",
+      "title": "USA wyciska z Wenezueli ostatnie soki.",
+      "duration": 2111,
+      "url": "https://youtu.be/bJVmkAICPWQ",
+      "start": "0:00",
+      "start_s": 0,
+      "start_url": "https://youtu.be/bJVmkAICPWQ?t=0",
+      "summary": "Odcinek analizuje amerykańską strategię w Wenezueli po usunięciu Maduro, pokazując, że praktyczny układ z Dels Rodriguez nie przynosi oczekiwanej stabilizacji ze względu na brak inwestycji w infrastrukturę i narastający bunt społeczny. Kluczowy wniosek: neokolonialny model bez demokratycznej transformacji prowadzi do kryzysu, który może zburzyć cały układ.",
+      "title_answer": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł obiecuje sensacyjny 'wyciskanie ostatnich soków', ale odcinek skupia się na praktycznych niepowodzeniach strategii, nie na dramatycznych zdarzeniach.",
+      "thumbnail_text": "NEO KOLONIALIZM AMERYKI CARACAS Maracaibo Barquisimeto Valencia Barcelona Maturin ORINOCO OIL BELT Ciudad Guayana Ciudad Bolívar VENEZUELA RODRIGUEZ TRUMP GEORGETOWN OIL PIPELINE GAS PIPELINE MAIN RIVERS",
+      "thumbnail_answer": "Odcinek omawia neokolonializm USA w kontekście kontroli nad ropą w pasie Orinoko, zaczynając od [0:32]. Miniatura poprawnie odzwierciedla temat.",
+      "thumbnail_t": "0:32",
+      "thumbnail_link": "https://youtu.be/bJVmkAICPWQ?t=32",
+      "published": "2026-12-01T14:16:59+00:00",
+      "highlights": [
+        {
+          "t": "1:03",
+          "url": "https://youtu.be/bJVmkAICPWQ?t=63",
+          "topic": "Betancur jako partner USA w sektorze naftowym",
+          "replayed": false
+        },
+        {
+          "t": "14:04",
+          "url": "https://youtu.be/bJVmkAICPWQ?t=844",
+          "topic": "Umowa NABEP i kontrola ropy przez USA",
+          "replayed": false
+        },
+        {
+          "t": "17:13",
+          "url": "https://youtu.be/bJVmkAICPWQ?t=1033",
+          "topic": "Spadek wydobycia ropy w Wenezueli",
+          "replayed": false
+        },
+        {
+          "t": "26:07",
+          "url": "https://youtu.be/bJVmkAICPWQ?t=1567",
+          "topic": "Protesty z powodu blackoutów i inflacji",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "jv3UzFPNOEI",
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -456,34 +501,38 @@
       "start": "0:01",
       "start_s": 1,
       "start_url": "https://youtu.be/u_Ou800KyOg?t=1",
-      "summary": "Odcinek analizuje 30-letni skok gospodarczy Polski, pokazując, że mimo niskiej bazy w 1990 roku, kraj osiągnął rekordowy wzrost PKB, wyprzedzając sąsiadów i zrównując się z Japonią pod względem produktywności godzinowej. Kluczowym czynnikiem jest nie tylko pomoc Unii Europejskiej, ale przede wszystkim transfer norm, technologii i inwestycje zagraniczne.",
-      "title_answer": "Polska nie jest bogatsza od Japonii w sensie PKB na głowę, ale jej produktywność godzinowa przekracza japońską, co jest kluczowym wskaźnikiem rozwoju.",
+      "summary": "Odcinek analizuje ekonomiczną metamorfozę Polski w ciągu 30 lat, podkreślając wzrost produktywności, infrastrukturę i migrację, ale wykazując, że głównym czynnikiem rozwoju były transfer norm instytucjonalnych i inwestycje zagraniczne, a nie fundusze unijne. Polska nie jest bogatsza niż Japonia w PKB na głowę, ale przewyższa ją w produktywności godzinowej.",
+      "title_answer": "Nie, Polska nie jest bogatsza niż Japonia w PKB na głowę, ale jej produktywność godzinowa przewyższa japońską.",
       "clickbait": "tak",
-      "clickbait_note": "Tytuł sugeruje, że Polska jest bogatsza od Japonii, podczas gdy odcinek wyjaśnia, że chodzi o produktywność godzinową, a nie PKB per capita.",
+      "clickbait_note": "Tytuł sugeruje, że Polska jest bogatsza niż Japonia, podczas gdy odcinek wyjaśnia, że chodzi o produktywność, a nie PKB na głowę.",
+      "thumbnail_text": "EKONOMIA POLAND MAXXINGU",
+      "thumbnail_answer": "Tytuł 'Polandmaxing' odnosi się do szybkiego wzrostu gospodarczego Polski. Odcinek wyjaśnia to pojęcie.",
+      "thumbnail_t": "2:06",
+      "thumbnail_link": "https://youtu.be/u_Ou800KyOg?t=126",
       "published": "2026-11-27T10:22:34+00:00",
       "highlights": [
         {
-          "t": "1:03",
-          "url": "https://youtu.be/u_Ou800KyOg?t=63",
-          "topic": "Infrastruktura: 5,5 tys. km autostrad, wzrost liczby pasażerów lotnisk",
+          "t": "2:06",
+          "url": "https://youtu.be/u_Ou800KyOg?t=126",
+          "topic": "Pojęcie Polandmaxingu jako metamorfozy gospodarczej",
+          "replayed": false
+        },
+        {
+          "t": "12:26",
+          "url": "https://youtu.be/u_Ou800KyOg?t=746",
+          "topic": "Polska jako najszybciej rosnąca grupa kupujących nieruchomości w Hiszpanii",
           "replayed": false
         },
         {
           "t": "13:29",
           "url": "https://youtu.be/u_Ou800KyOg?t=809",
-          "topic": "Produktywność: Polak wytwarza więcej niż Japończyk na godzinę pracy",
+          "topic": "Polak wytwarza więcej wartości na godzinę niż Japończyk",
           "replayed": false
         },
         {
-          "t": "21:48",
-          "url": "https://youtu.be/u_Ou800KyOg?t=1308",
-          "topic": "Eksport: wzrost 10-krotny w 26 lat, 60% eksportu Niemiec",
-          "replayed": false
-        },
-        {
-          "t": "43:41",
-          "url": "https://youtu.be/u_Ou800KyOg?t=2621",
-          "topic": "Bezpieczeństwo: 12 rozbojów na 100 tys. mieszkańców, mniej niż w Niemczech",
+          "t": "20:46",
+          "url": "https://youtu.be/u_Ou800KyOg?t=1246",
+          "topic": "Agenda 5 I dla Polski według Marcina Piątkowskiego",
           "replayed": false
         }
       ]
@@ -542,34 +591,38 @@
       "start": "2:10",
       "start_s": 130,
       "start_url": "https://youtu.be/3YVkFFw1ycc?t=130",
-      "summary": "Odcinek analizuje rosyjską strategię salami wobec Europy, koncentrując się na reakcjach państw bałtyckich i polskiej strategii obronnej. Kluczowym wnioskiem jest brak strategicznego myślenia Polski wobec eskalacji Rosji, co prowadzi do zależności od NATO zamiast budowy własnych zdolności obronnych.",
+      "summary": "Odcinek analizuje rosyjską strategię salami wobec Europy, konsekwencje incydentów na Bałtyku i krytykę polskiej strategii reaktywnej. Kluczowy wniosek: Polska nie rozwija własnej zdolności eskalacyjnej, co prowadzi do instrumentalizacji przez sojuszników w ramach koalicji chętnych.",
       "title_answer": "",
       "clickbait": "nie",
-      "clickbait_note": "Tytuł precyzyjnie odzwierciedla tematykę dyskusji bez przesady.",
+      "clickbait_note": "Tytuł dokładnie odzwierciedla temat odcinka, który omawia strategię salami Rosji i przyszłość NATO.",
+      "thumbnail_text": "",
+      "thumbnail_answer": "",
+      "thumbnail_t": "",
+      "thumbnail_link": "",
       "published": "2026-11-26T20:30:49+00:00",
       "highlights": [
         {
-          "t": "3:45",
-          "url": "https://youtu.be/3YVkFFw1ycc?t=225",
-          "topic": "Finlandia i Norwegia rozmawiają z Putinem o deeskalacji na Bałtyku",
-          "replayed": false
-        },
-        {
-          "t": "12:07",
-          "url": "https://youtu.be/3YVkFFw1ycc?t=727",
-          "topic": "Szwecja i Dania krytykują Norwegię i Finlandię za deeskalację",
+          "t": "4:17",
+          "url": "https://youtu.be/3YVkFFw1ycc?t=257",
+          "topic": "Finlandia i Norwegia deeskalują konflikt z Rosją na Bałtyku",
           "replayed": false
         },
         {
           "t": "17:22",
           "url": "https://youtu.be/3YVkFFw1ycc?t=1042",
-          "topic": "Polska reaguje reaktywnie, nie proaktywnie na strategię salami Rosji",
+          "topic": "Polska nie jest samodzielna w konflikcie z Rosją",
           "replayed": false
         },
         {
           "t": "24:09",
           "url": "https://youtu.be/3YVkFFw1ycc?t=1449",
-          "topic": "Rosja modyfikuje strategię salami, Polska nie rozwija zdolności strategicznych",
+          "topic": "Rosja stosuje zmodyfikowaną strategię salami",
+          "replayed": false
+        },
+        {
+          "t": "36:45",
+          "url": "https://youtu.be/3YVkFFw1ycc?t=2205",
+          "topic": "NATO musi skupić się na realnych działaniach, nie tylko wiarygodności",
           "replayed": false
         }
       ]
@@ -583,34 +636,38 @@
       "start": "2:03",
       "start_s": 123,
       "start_url": "https://youtu.be/u8cq86zEHdo?t=123",
-      "summary": "Odcinek wyjaśnia, że kryzys męskości wynika z trudności mężczyzn w dostosowaniu się do zmieniających się ról społecznych, a nie z braku potrzeby kobiet. Kluczowym wnioskiem jest konieczność adaptacji mężczyzn do nowych warunków, a nie oskarżanie kobiet lub powrót do tradycji.",
+      "summary": "Odcinek wyjaśnia, że kryzys męskości wynika z trudności mężczyzn w dostosowaniu się do zmieniających się ról społecznych, a nie z faktu, że kobiety nie potrzebują mężczyzn. Kluczowy wniosek to konieczność zmiany perspektywy mężczyzn, a nie oczekiwanie, że świat wróci do tradycyjnych norm.",
       "title_answer": "",
       "clickbait": "trochę",
-      "clickbait_note": "Tytuł sugeruje, że kobiety nie potrzebują mężczyzn, podczas gdy odcinek wyjaśnia, że to zmiana ról, a nie brak potrzeby.",
+      "clickbait_note": "Tytuł przesadza z naciskiem na 'kobiety nie potrzebują mężczyzn', podczas gdy odcinek wyjaśnia, że chodzi o zmianę oczekiwań, a nie o odrzucenie mężczyzn.",
+      "thumbnail_text": "TO KWESTIA STANDARDOW X ODRZUCONY",
+      "thumbnail_answer": "Odcinek omawia odrzucenie tradycyjnych standardów w sekcji 'Czy mężczyźni są teraz zagubieni?'.",
+      "thumbnail_t": "15:00",
+      "thumbnail_link": "https://youtu.be/u8cq86zEHdo?t=900",
       "published": "2026-11-26T18:04:57+00:00",
       "highlights": [
         {
           "t": "2:00",
           "url": "https://youtu.be/u8cq86zEHdo?t=120",
-          "topic": "Kobiety radzą sobie bez mężczyzn w nowoczesnym świecie",
+          "topic": "Kobiety nie potrzebują mężczyzn z powodu niezależności finansowej.",
           "replayed": false
         },
         {
           "t": "15:00",
           "url": "https://youtu.be/u8cq86zEHdo?t=900",
-          "topic": "Mężczyźni tracą orientację w zmieniających się rolach społecznych",
+          "topic": "Mężczyźni są zagubieni z powodu zmian w rolach społecznych.",
           "replayed": false
         },
         {
           "t": "24:30",
           "url": "https://youtu.be/u8cq86zEHdo?t=1470",
-          "topic": "Młodzi mężczyźni mają trudności z pracą i mieszkaniami",
+          "topic": "Problemy ekonomiczne i edukacyjne mężczyzn w nowym świecie.",
           "replayed": false
         },
         {
           "t": "32:30",
           "url": "https://youtu.be/u8cq86zEHdo?t=1950",
-          "topic": "Partnerstwo wymaga współpracy, nie tradycyjnych ról",
+          "topic": "Partnerstwo wymaga współpracy, nie sztywnych ról.",
           "replayed": false
         }
       ]
@@ -624,34 +681,38 @@
       "start": "2:05",
       "start_s": 125,
       "start_url": "https://youtu.be/TvlsJ0155RE?t=125",
-      "summary": "Odcinek wyjaśnia, że ceny w firmach nie są tylko wynikiem kosztów produkcji, ale są kształtowane przez psychologię klienta. Kluczowym wnioskiem jest, że firmy manipulują percepcją wartości, aby klient płacił więcej, np. poprzez promocje '20% gratis' zamiast '20% taniej'.",
-      "title_answer": "Proces ustalania cen opiera się na trzech elementach: kosztach produkcji, alternatywnych ofertach i percepcji wartości przez klienta. Firmy wykorzystują psychologię, by wpłynąć na decyzje zakupowe.",
-      "clickbait": "nie",
-      "clickbait_note": "Tytuł uczciwie opisuje temat, który odcinek szczegółowo omawia.",
+      "summary": "Odcinek wyjaśnia, że firmy ustalają ceny nie na podstawie kosztów, ale poprzez manipulację percepcją wartości i psychologię konsumenta. Kluczowy wniosek: cena jest jednostką wartości, a nie tylko liczbą.",
+      "title_answer": "Proces ustalania cen opiera się na psychologii konsumenta, nie na kosztach. Firmy tworzą percepcję wartości poprzez promocje, takie jak '20% gratis' zamiast '20% taniej', by zwiększyć sprzedaż.",
+      "clickbait": "tak",
+      "clickbait_note": "Miniatura obiecuje absurdalny temat 'wielki biznes robi nas w konia', który nie jest poruszony w odcinku.",
+      "thumbnail_text": "JAK WIELKI BIZNES ROBI NAS W KONIA",
+      "thumbnail_answer": "Odcinek nie porusza tematu 'wielki biznes robi nas w konia'. Miniatura jest clickbaitem, obiecując absurdalny temat niezgodny z treścią.",
+      "thumbnail_t": "",
+      "thumbnail_link": "",
       "published": "2026-11-26T18:00:29+00:00",
       "highlights": [
         {
           "t": "5:56",
           "url": "https://youtu.be/TvlsJ0155RE?t=356",
-          "topic": "Test na chipsach: jak percepcja wpływa na wybór kupującego.",
+          "topic": "20% gratis vs 20% taniej: która promocja opłaca się firmie?",
           "replayed": false
         },
         {
-          "t": "28:54",
-          "url": "https://youtu.be/TvlsJ0155RE?t=1734",
-          "topic": "Ta sama koszula, różne rabaty: jak sklepy dostosowują oferty.",
+          "t": "21:01",
+          "url": "https://youtu.be/TvlsJ0155RE?t=1261",
+          "topic": "Black Friday: 33% produktów taniej, 22% drożej.",
+          "replayed": false
+        },
+        {
+          "t": "43:54",
+          "url": "https://youtu.be/TvlsJ0155RE?t=2634",
+          "topic": "Luksusowe marki unikają obniżek, by utrzymać prestiż.",
           "replayed": false
         },
         {
           "t": "50:19",
           "url": "https://youtu.be/TvlsJ0155RE?t=3019",
-          "topic": "Apple: strategia cenowa w ekosystemie produktów.",
-          "replayed": false
-        },
-        {
-          "t": "57:07",
-          "url": "https://youtu.be/TvlsJ0155RE?t=3427",
-          "topic": "Abonamenty: dlaczego trudno zrezygnować z subskrypcji.",
+          "topic": "Apple zwiększa zyski przez ekosystem, nie tylko przez telefony.",
           "replayed": false
         }
       ]
@@ -665,34 +726,38 @@
       "start": "0:00",
       "start_s": 0,
       "start_url": "https://youtu.be/xCeWiYxyxZw?t=0",
-      "summary": "Odcinek podkreśla, że kluczowe jest stworzenie własnej strategii inwestycyjnej, która uwzględnia osobiste ryzyko i długoterminowe cele. Najważniejszy wniosek to przygotowanie się na spadki rynku, a nie próba przewidywania rynku.",
-      "title_answer": "Nie, większość inwestorów traci odwagę już po pierwszych 10% spadku, dlatego strategia jest kluczowa.",
+      "summary": "Odcinek podkreśla, że skuteczna strategia inwestycyjna składa się z trzech elementów: samoocena, portfel i rutyny. Kluczowym wnioskiem jest, że zróżnicowany portfel (np. 60% akcji globalnych, 30% obligacji, 10% złota) ogranicza spadki do około 20% w kryzysie, co pozwala uniknąć paniki.",
+      "title_answer": "Nie, większość nie wytrzyma nawet 10% spadku bez paniki.",
       "clickbait": "trochę",
-      "clickbait_note": "Tytuł obiecuje sensacyjną prawdę o utracie odwagi po 10% spadku, która jest potwierdzona w odcinku, ale forma jest przesadzona.",
+      "clickbait_note": "Miniatura obiecuje 30% spadek, ale odcinek pokazuje, że portfel z 60/30/10 spadnie o 20%.",
+      "thumbnail_text": "PRZETRWASZ? -30%",
+      "thumbnail_answer": "Miniatura obiecuje 30% spadek, ale odcinek pokazuje, że portfel z 60/30/10 spadnie o 20%. Temat zaczyna się omawiać o.",
+      "thumbnail_t": "25:21",
+      "thumbnail_link": "https://youtu.be/xCeWiYxyxZw?t=1521",
       "published": "2026-11-26T16:50:18+00:00",
       "highlights": [
         {
           "t": "8:00",
           "url": "https://youtu.be/xCeWiYxyxZw?t=480",
-          "topic": "Jak obliczyć maksymalne spadki portfela i przygotować się na kryzys",
+          "topic": "Maksymalne obsunięcie kapitału: ile wytrzymasz w kryzysie",
           "replayed": false
         },
         {
           "t": "16:30",
           "url": "https://youtu.be/xCeWiYxyxZw?t=990",
-          "topic": "Dlaczego obligacje EDO i złoto stabilizują portfel w kryzysie",
+          "topic": "Polskie obligacje skarbowe i rola złota w kryzysie",
           "replayed": false
         },
         {
           "t": "28:48",
           "url": "https://youtu.be/xCeWiYxyxZw?t=1728",
-          "topic": "Żelazne zasady rebalansowania portfela podczas spadków",
+          "topic": "Rebalansowanie portfela w dołku według ustalonych zasad",
           "replayed": false
         },
         {
           "t": "30:13",
           "url": "https://youtu.be/xCeWiYxyxZw?t=1813",
-          "topic": "List do siebie na wypadek paniki rynkowej: narzędzie emocjonalne",
+          "topic": "List do samego siebie na wypadek paniki rynkowej",
           "replayed": false
         }
       ]
@@ -706,34 +771,38 @@
       "start": "3:14",
       "start_s": 194,
       "start_url": "https://youtu.be/GVDXAkTcIQs?t=194",
-      "summary": "Odcinek analizuje strategię Hitlera w II wojnie światowej, podkreślając, że Niemcy nie mogli wygrać wojny ze względu na brak surowców, brak ludzi i niepohamowanie celów. Najważniejszy wniosek to, że Niemcy, a nie Polacy, są głównymi odpowiedzialnymi za ludobójstwo i holokaust.",
-      "title_answer": "Odcinek nie odpowiada na pytanie o wpływ USA na Holocaust. Hitler podziwiał Stany Zjednoczone i ich historię z Indianami, ale nie było to zainspirowanie do Holocaustu.",
+      "summary": "Odcinek omawia niemiecką strategię w II wojnie światowej, podkreślając, że Hitler nie mógł wygrać wojny ze względu na niepohamowanie celów i brak zasobów. Odcinek również analizuje systemową naturę niemieckiej okupacji Polski i Holokaustu, podkreślając, że Niemcy odpowiadają za ludobójstwo, a nie Polacy.",
+      "title_answer": "Odcinek nie odpowiada na pytanie, czy USA zainspirowały Hitlera do Holocaustu, ponieważ nie porusza tego tematu.",
       "clickbait": "tak",
-      "clickbait_note": "Tytuł obiecuje analizę wpływu USA na Holocaust, podczas gdy odcinek mówi tylko o tym, że Hitler podziwiał Stany Zjednoczone i ich historię z Indianami, ale nie sugeruje, że USA zainspirowały Hitlera do Holocaustu.",
+      "clickbait_note": "Tytuł obiecuje wyjaśnić, czy USA zainspirowały Hitlera do Holocaustu, ale odcinek nie porusza tego tematu w ogóle.",
+      "thumbnail_text": "czy niemcy byli źli czy mieli wyprane mózgi",
+      "thumbnail_answer": "Miniatura sugeruje, że odcinek będzie omawiał, czy Niemcy byli źli z natury, czy mieli wyprane mózgi. Odcinek nie odpowiada na to pytanie w sposób, który sugeruje miniatura. Odcinek wyjaśnia, że Niemcy byli bezwzględni z powodu ich ideologii i systemu, a nie dlatego, że mieli 'wyprane mózgi'. Temat z miniatury nie jest głównym tematem odcinka.",
+      "thumbnail_t": "",
+      "thumbnail_link": "",
       "published": "2026-11-26T15:58:16+00:00",
       "highlights": [
         {
-          "t": "1:00:47",
-          "url": "https://youtu.be/GVDXAkTcIQs?t=3647",
-          "topic": "Ludobójstwo jeńców Armii Czerwonej",
+          "t": "54:11",
+          "url": "https://youtu.be/GVDXAkTcIQs?t=3251",
+          "topic": "Plan głodowy operacji Barbarossa, 20 milionów ludzi umrzeć z głodu.",
           "replayed": false
         },
         {
-          "t": "1:12:17",
-          "url": "https://youtu.be/GVDXAkTcIQs?t=4337",
-          "topic": "Austriackie korzenie nazistowskiej bezwzględności",
+          "t": "1:00:47",
+          "url": "https://youtu.be/GVDXAkTcIQs?t=3647",
+          "topic": "Ludobójstwo jeńców Armii Czerwonej, zamykanie za drutami i patrzenie na śmierć.",
           "replayed": false
         },
         {
           "t": "1:38:24",
           "url": "https://youtu.be/GVDXAkTcIQs?t=5904",
-          "topic": "Czy Polacy współodpowiadają za Holokaust",
+          "topic": "Czy Polacy współodpowiadają za Holokaust, sformułowanie jest fałszywe.",
           "replayed": false
         },
         {
-          "t": "1:46:41",
-          "url": "https://youtu.be/GVDXAkTcIQs?t=6401",
-          "topic": "Polacy w Wehrmachcie",
+          "t": "1:12:17",
+          "url": "https://youtu.be/GVDXAkTcIQs?t=4337",
+          "topic": "Austriackie korzenie nazizmu, Austriacy mieli dwie traumy.",
           "replayed": false
         }
       ]
@@ -747,34 +816,38 @@
       "start": "1:47",
       "start_s": 107,
       "start_url": "https://youtu.be/OuKScrk_whA?t=107",
-      "summary": "Odcinek analizuje teorię o możliwym załamaniu cyrkulacji termohalinowej w Atlantyku, która mogłaby prowadzić do ochłodzenia Europy. Najważniejszy wniosek to, że obecne pomiary nie potwierdzają szybkiego załamania tej cyrkulacji, a przewidywane zmiany będą miały miejsce w przyszłym stuleciu, nie w najbliższym czasie.",
-      "title_answer": "Nie, Europa nie czeka na nową epokę lodowcową w najbliższym czasie. Profesor Piskozub wyjaśnia, że obecne pomiary nie potwierdzają szybkiego załamania cyrkulacji termohalinowej, a przewidywane zmiany będą miały miejsce w przyszłym stuleciu.",
+      "summary": "Odcinek wyjaśnia, że Europa nie doświadczy 'nowej epoki lodowcowej' w najbliższym czasie mimo obaw o zaburzenie cyrkulacji termohalinowej. Najważniejszy wniosek to, że modele prognozujące szybkie osłabienie AMOC nie są potwierdzone obserwacjami, a zmiany klimatyczne będą miały bardziej negatywne skutki z powodu ocieplenia niż ochłodzenia.",
+      "title_answer": "Nie Europa nie czeka nowa epoka lodowcowa w najbliższym czasie. Zaburzenie cyrkulacji termohalinowej może nastąpić w przyszłym stuleciu, ale nie w tym wieku.",
       "clickbait": "tak",
-      "clickbait_note": "Tytuł sugeruje, że Europa może czekać na nową epokę lodowcową, podczas gdy odcinek wyjaśnia, że obecne badania nie potwierdzają takiej możliwości w najbliższym czasie.",
+      "clickbait_note": "Tytuł obiecuje, że Europa może doświadczyć 'nowej epoki lodowcowej', ale odcinek wyjaśnia, że to nie jest prawdopodobne w najbliższym czasie.",
+      "thumbnail_text": "AMOC ZANIKA? CO Z PRĄDEM, KTÓRY OGRZEWA EUROPEĘ prof. Jacek Piskozub RADIO NAUKOWE #328",
+      "thumbnail_answer": "Odcinek wyjaśnia, że AMOC nie zanika w najbliższym czasie, ale może osłabić w przyszłym stuleciu. Temat zaczyna się omawiać.",
+      "thumbnail_t": "1:34",
+      "thumbnail_link": "https://youtu.be/OuKScrk_whA?t=94",
       "published": "2026-11-26T07:00:04+00:00",
       "highlights": [
         {
+          "t": "1:47",
+          "url": "https://youtu.be/OuKScrk_whA?t=107",
+          "topic": "Czy Europa może doświadczyć ochłodzenia z powodu zaburzenia cyrkulacji termohalinowej",
+          "replayed": false
+        },
+        {
           "t": "8:48",
           "url": "https://youtu.be/OuKScrk_whA?t=528",
-          "topic": "Europa jest cieplejsza dzięki cyrkulacji termohalinowej",
+          "topic": "Dlaczego Europa jest cieplejsza niż Ameryka Północna dzięki cyrkulacji termohalinowej",
           "replayed": false
         },
         {
-          "t": "26:04",
-          "url": "https://youtu.be/OuKScrk_whA?t=1564",
-          "topic": "Cyrkulacja termohalinowa transportuje ciepło z południa na północ",
+          "t": "37:10",
+          "url": "https://youtu.be/OuKScrk_whA?t=2230",
+          "topic": "Czy zachodnia Antarktyda może się stopić w ciągu 200 lat",
           "replayed": false
         },
         {
-          "t": "35:59",
-          "url": "https://youtu.be/OuKScrk_whA?t=2159",
-          "topic": "Topnienie lądolodów przyspiesza wzrost poziomu morza",
-          "replayed": false
-        },
-        {
-          "t": "45:47",
-          "url": "https://youtu.be/OuKScrk_whA?t=2747",
-          "topic": "Ludzie nie będą mogli przetrwać w temperaturze 35 stopni wilgotnego termometru",
+          "t": "46:31",
+          "url": "https://youtu.be/OuKScrk_whA?t=2791",
+          "topic": "Granica temperatury wilgotnego termometru, powyżej której ludzie nie mogą przeżyć",
           "replayed": false
         }
       ]
@@ -788,34 +861,38 @@
       "start": "0:04",
       "start_s": 4,
       "start_url": "https://youtu.be/Fai2OxdPswY?t=4",
-      "summary": "Odcinek to dyskusja na temat bezpieczeństwa na drogach w Polsce, zwracająca uwagę na brak konsekwencji dla łamiących przepisy, chaos w znakach drogowych i krytykę systemu pracy dla kurierów. Najważniejszy wniosek to, że problem nie jest tylko w przepisach, ale w mentalności i braku odpowiedzialności społecznej.",
+      "summary": "Odcinek dyskutuje o problemach z przepisami ruchu drogowego w Polsce, zwracając uwagę na brak konsekwencji dla kierowców powodujących śmierć, chaos w znakach drogowych i mentalność, która pozwala na łamanie przepisów bez konsekwencji. Najważniejszy wniosek to, że Polska potrzebuje zmiany mentalności, a nie tylko przepisów, by poprawić bezpieczeństwo na drogach.",
       "title_answer": "",
-      "clickbait": "nie",
-      "clickbait_note": "Tytuł uczciwie opisuje treść odcinka, który dotyczy obywatelskiego nagrywania kierowców i problemów z przepisami drogowymi.",
+      "clickbait": "tak",
+      "clickbait_note": "Miniatura obiecuje temat mandatów zależnych od zarobków, ale odcinek tylko krótko wspomina ten pomysł i nie rozwija go dalej.",
+      "thumbnail_text": "MANDATY ZALEŻNE OD ZAROBKÓW",
+      "thumbnail_answer": "Odcinek krótko wspomina pomysł mandatów zależnych od zarobków (1:03:21), ale nie rozwija tego tematu. Miniatura obiecuje temat, który nie jest głównym przedmiotem odcinka.",
+      "thumbnail_t": "1:03:21",
+      "thumbnail_link": "https://youtu.be/Fai2OxdPswY?t=3801",
       "published": "2026-11-25T21:05:27+00:00",
       "highlights": [
         {
           "t": "1:02:18",
           "url": "https://youtu.be/Fai2OxdPswY?t=3738",
-          "topic": "Kierowcy przekraczający prędkość o 100 km/h są 'zabójcami' i powinni być karani jak za morderstwo.",
+          "topic": "Kierowcy przekraczający prędkość wielokrotnie powinni być traktowani jak mordercy",
           "replayed": false
         },
         {
           "t": "1:05:26",
           "url": "https://youtu.be/Fai2OxdPswY?t=3926",
-          "topic": "Chaos z znakami drogowymi w Polsce, gdzie znaki nie są usuwane po zakończeniu prac budowlanych.",
+          "topic": "Chaos z znakami drogowymi i brak zaufania kierowców do nich",
+          "replayed": false
+        },
+        {
+          "t": "1:07:32",
+          "url": "https://youtu.be/Fai2OxdPswY?t=4052",
+          "topic": "Problemy z przejazdami kolejowymi i wolnym podnoszeniem zapór",
           "replayed": false
         },
         {
           "t": "1:30:35",
           "url": "https://youtu.be/Fai2OxdPswY?t=5435",
-          "topic": "Czy obywatelskie nagrywanie kierowców jest pomocne czy nie?",
-          "replayed": false
-        },
-        {
-          "t": "1:52:17",
-          "url": "https://youtu.be/Fai2OxdPswY?t=6737",
-          "topic": "Warunki pracy kurierów w Polsce w porównaniu z Europą.",
+          "topic": "Obywatelskie nagrywanie kierowców i czy to jest dobre czy złe",
           "replayed": false
         }
       ]
@@ -829,35 +906,39 @@
       "start": "3:09",
       "start_s": 189,
       "start_url": "https://youtu.be/jEGoF2gxePM?t=189",
-      "summary": "Odcinek analizuje strategie Donalda Tuska, wewnętrzne konflikty na prawicy (PiS, Morawiecki, Braun) oraz ich wpływ na wybory 2027. Kluczowym wnioskiem jest, że fragmentacja prawicy, a nie jednolita koalicja, będzie decydować o wyniku wyborów.",
-      "title_answer": "Wewnętrzne konflikty na prawicy, takie jak potencjalna koalicja PiS z Braunem, będą wpływać na wynik wyborów, ale nie będą decydowały jednoznacznie.",
-      "clickbait": "trochę",
-      "clickbait_note": "Tytuł używa 'wojna' jako przesady, choć odcinek omawia raczej polityczne konflikty, nie dosłowną wojnę.",
+      "summary": "Odcinek to rozmowa z prof. Antonim Dudekiem na temat politycznych strategii Donalda Tuska, jego idei i przyszłości polskiej polityki. Najważniejszy wniosek to, że Donald Tusk nie ma jednej stałej idei, ale jest przede wszystkim politykiem, który kieruje się głównie chęcią utrzymania władzy i europejską orientacją Polski.",
+      "title_answer": "Odcinek nie odpowiada na pytanie z tytułu, ponieważ nie omawia 'wojny na prawicy' ani nie mówi o wyborach 2027. Odcinek skupia się na obecnej sytuacji politycznej i strategiach Tuska.",
+      "clickbait": "tak",
+      "clickbait_note": "Tytuł obiecuje analizę 'wojny na prawicy' i jej wpływu na wybory 2027, podczas gdy odcinek nie mówi o 'wojnie na prawicy' i nie omawia wyborów 2027, ale skupia się na obecnej sytuacji politycznej i strategiach Tuska.",
+      "thumbnail_text": "W CO NAPRAWDĘ WIERZY DONALD TUSK?",
+      "thumbnail_answer": "Odcinek pokazuje, że Donald Tusk nie ma jednej stałej idei, ale jest politykiem, który kieruje się głównie chęcią utrzymania władzy i europejską orientacją Polski. Etykieta czasu.",
+      "thumbnail_t": "2:38",
+      "thumbnail_link": "https://youtu.be/jEGoF2gxePM?t=158",
       "published": "2026-11-24T20:39:45+00:00",
       "highlights": [
         {
-          "t": "3:01",
-          "url": "https://youtu.be/jEGoF2gxePM?t=181",
-          "topic": "Tusk i jego proeuropejska ideologia",
-          "replayed": false
+          "t": "8:52",
+          "url": "https://youtu.be/jEGoF2gxePM?t=532",
+          "topic": "Zniszczenie pojęć politycznych w Polsce przez polityków",
+          "replayed": true
         },
         {
-          "t": "20:27",
-          "url": "https://youtu.be/jEGoF2gxePM?t=1227",
-          "topic": "PiS i możliwość koalicji z Grzegorzem Braunem",
-          "replayed": false
+          "t": "26:26",
+          "url": "https://youtu.be/jEGoF2gxePM?t=1586",
+          "topic": "Brak nowych twarzy w partii Morawieckiego",
+          "replayed": true
         },
         {
-          "t": "51:29",
-          "url": "https://youtu.be/jEGoF2gxePM?t=3089",
+          "t": "37:46",
+          "url": "https://youtu.be/jEGoF2gxePM?t=2266",
+          "topic": "Plan prawicy na aresztowanie Tuska po wyborach",
+          "replayed": true
+        },
+        {
+          "t": "52:42",
+          "url": "https://youtu.be/jEGoF2gxePM?t=3162",
           "topic": "Rozwiązanie kryzysu Trybunału Konstytucyjnego",
-          "replayed": false
-        },
-        {
-          "t": "57:04",
-          "url": "https://youtu.be/jEGoF2gxePM?t=3424",
-          "topic": "Szwajcarski model polityczny jako przykład",
-          "replayed": false
+          "replayed": true
         }
       ]
     },
@@ -870,35 +951,39 @@
       "start": "3:10",
       "start_s": 190,
       "start_url": "https://youtu.be/USQeWw2BTzI?t=190",
-      "summary": "Odcinek analizuje hybrydowe działania Rosji przeciwko Europie, w tym sabotaż, cyberataki i dywersje. Kluczowym wnioskiem jest, że te działania mają na celu podział Europy i ograniczenie wsparcia dla Ukrainy, ale Europa zaczyna skutecznie reagować.",
+      "summary": "Odcinek analizuje hybrydowe działania Rosji przeciwko Europie, w tym sabotaż infrastruktury, cyberataki i zatrudnianie agentów jednorazowego użytku. Główny wniosek: Rosja próbuje zniechęcić Europę od wsparcia Ukrainy, ale jej działania zwiększają solidarność sojuszników i wsparcie dla Kijowa.",
       "title_answer": "",
-      "clickbait": "nie",
-      "clickbait_note": "Tytuł zgodnie opisuje treść odcinka bez przesady.",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł obiecuje pełną wojnę, podczas gdy odcinek opisuje hybrydową, a formuła z wielkimi literami jest przesadzona.",
+      "thumbnail_text": "ROSYJSKA WOJNA W CIENIU",
+      "thumbnail_answer": "Miniatura zapowiada 'Rosyjska wojna w cieniu', co odcinek realizuje jako hybrydowa wojna poniżej progu otwartej wojny. Thumbnail_t: [.",
+      "thumbnail_t": "1:01:15",
+      "thumbnail_link": "https://youtu.be/USQeWw2BTzI?t=3675",
       "published": "2026-11-24T15:00:31+00:00",
       "highlights": [
         {
-          "t": "7:50",
-          "url": "https://youtu.be/USQeWw2BTzI?t=470",
-          "topic": "Paczka z poduszkami terapeutycznymi z ładunkiem wybuchowym",
-          "replayed": false
+          "t": "15:10",
+          "url": "https://youtu.be/USQeWw2BTzI?t=910",
+          "topic": "Sieć agentów przekazuje eksplozje przez kilka osób w Europie",
+          "replayed": true
         },
         {
-          "t": "21:21",
-          "url": "https://youtu.be/USQeWw2BTzI?t=1281",
-          "topic": "Świńskie łby pod meczetami w Paryżu",
-          "replayed": false
+          "t": "23:54",
+          "url": "https://youtu.be/USQeWw2BTzI?t=1434",
+          "topic": "Świńskie łby pod meczetami w Paryżu jako dywersja",
+          "replayed": true
         },
         {
-          "t": "40:00",
-          "url": "https://youtu.be/USQeWw2BTzI?t=2400",
-          "topic": "Atak na dronie na lotnisku Lipsk Halle",
-          "replayed": false
+          "t": "30:08",
+          "url": "https://youtu.be/USQeWw2BTzI?t=1808",
+          "topic": "C4 na torach w Polsce, cel: zniszczenie transportu dla Ukrainy",
+          "replayed": true
         },
         {
-          "t": "45:10",
-          "url": "https://youtu.be/USQeWw2BTzI?t=2710",
-          "topic": "Tankowiec szorujący kotwicą po dnie Bałtyku",
-          "replayed": false
+          "t": "35:49",
+          "url": "https://youtu.be/USQeWw2BTzI?t=2149",
+          "topic": "Plan zabójstwa dyrektora firmy zbrojeniowej przez Rosję",
+          "replayed": true
         }
       ]
     },
@@ -908,38 +993,42 @@
       "title": "Całe dni leżą w łóżku, odcinają się od świata, a SMUTEK TO ICH NOWY KOMFORT.",
       "duration": 1675,
       "url": "https://youtu.be/0p3rOeFoeb8",
-      "start": "2:12",
-      "start_s": 132,
-      "start_url": "https://youtu.be/0p3rOeFoeb8?t=132",
-      "summary": "Odcinek analizuje, jak smutek stał się trendem internetowym, przekształcając się w część tożsamości, ale ostrzega przed myleniem romantyzacji cierpienia z prawdziwym leczeniem. Wskazuje, że smutek powinien być chwilowym stanem, a nie domyślnym sposobem życia.",
+      "start": "2:34",
+      "start_s": 154,
+      "start_url": "https://youtu.be/0p3rOeFoeb8?t=154",
+      "summary": "Odcinek analizuje, jak pokolenie Z romantyzuje smutek, przekształcając go w nową tożsamość i trend. Kluczowy wniosek to ostrzeżenie przed przekształceniem smutku w stały tryb życia zamiast akceptacji go jako tymczasowego stanu.",
       "title_answer": "",
-      "clickbait": "tak",
-      "clickbait_note": "Tytuł obiecuje, że smutek jest nowym komfortem, ale odcinek wyjaśnia, że to trend romantyzacji, nie realna forma komfortu.",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł sugeruje, że smutek jest nowym komfortem, podczas gdy odcinek krytykuje to zjawisko jako szkodliwe trendowanie.",
+      "thumbnail_text": "POKOLENIE SMUTKU",
+      "thumbnail_answer": "Odcinek omawia romantyzację smutku jako tożsamości pokolenia Z. Realizuje tezę.",
+      "thumbnail_t": "7:51",
+      "thumbnail_link": "https://youtu.be/0p3rOeFoeb8?t=471",
       "published": "2026-11-24T14:30:18+00:00",
       "highlights": [
         {
-          "t": "2:12",
-          "url": "https://youtu.be/0p3rOeFoeb8?t=132",
-          "topic": "Ewolucja melancholii jako trendu od Tumblr i Lany Del Rey",
-          "replayed": false
+          "t": "5:46",
+          "url": "https://youtu.be/0p3rOeFoeb8?t=346",
+          "topic": "Emocjonalna identyfikacja z estetyką smutku tworząca wspólnotę.",
+          "replayed": true
         },
         {
-          "t": "8:52",
-          "url": "https://youtu.be/0p3rOeFoeb8?t=532",
-          "topic": "Bedroting jako trend leżenia w łóżku zamiast regeneracji",
-          "replayed": false
+          "t": "12:31",
+          "url": "https://youtu.be/0p3rOeFoeb8?t=751",
+          "topic": "Healing era jako estetyka zamiast prawdziwego leczenia.",
+          "replayed": true
         },
         {
-          "t": "14:03",
-          "url": "https://youtu.be/0p3rOeFoeb8?t=843",
-          "topic": "Sadfishing: wykorzystywanie smutku do uzyskania uwagi",
-          "replayed": false
+          "t": "14:35",
+          "url": "https://youtu.be/0p3rOeFoeb8?t=875",
+          "topic": "Sadfishing jako wykorzystywanie cierpienia dla uwagi.",
+          "replayed": true
         },
         {
-          "t": "16:20",
-          "url": "https://youtu.be/0p3rOeFoeb8?t=980",
-          "topic": "Dark Romance i romantyzowanie toksycznych relacji",
-          "replayed": false
+          "t": "17:18",
+          "url": "https://youtu.be/0p3rOeFoeb8?t=1038",
+          "topic": "Dark Romance romantyzujący toksyczne relacje.",
+          "replayed": true
         }
       ]
     },
@@ -952,34 +1041,38 @@
       "start": "0:00",
       "start_s": 0,
       "start_url": "https://youtu.be/qIwuc4ZSCTo?t=0",
-      "summary": "Odcinek wyjaśnia, że mężczyźni często żyją życiem zaplanowanym przez innych, nie rozpoznając własnych potrzeb. Kluczowym rozwiązaniem jest budowanie tożsamości poza projektami innych poprzez męskie grupy i samorefleksję.",
+      "summary": "Mężczyźni często czują się uwięzieni w życiu, które realizują zgodnie z oczekiwaniami innych, a nie swoimi potrzebami. Kluczowym wnioskiem jest rozróżnienie między życiem, które żyjemy, a projektem, który ktoś za nas zaplanował.",
       "title_answer": "",
       "clickbait": "trochę",
-      "clickbait_note": "Tytuł sugeruje drastyczne więzienie, podczas gdy odcinek opisuje subiektywne uczucie uwięzienia w życiu zgodnym z oczekiwaniami.",
+      "clickbait_note": "Tytuł sugeruje dramatyczne uwięzienie, ale odcinek wyjaśnia to psychologicznie bez sensacji.",
+      "thumbnail_text": "WIĘZIÉN (NIE)SWOJEGO ŻYCIA JACEK MASŁOWSKI",
+      "thumbnail_answer": "Mężczyźni czują się uwięzieni, bo żyją życiem zaplanowanym przez innych, a nie swoim. Odcinek realizuje tezę, omawiając źródła takiego stanu i drogę do samorealizacji. thumbnail_t.",
+      "thumbnail_t": "4:06",
+      "thumbnail_link": "https://youtu.be/qIwuc4ZSCTo?t=246",
       "published": "2026-11-23T18:35:02+00:00",
       "highlights": [
         {
-          "t": "8:20",
-          "url": "https://youtu.be/qIwuc4ZSCTo?t=500",
-          "topic": "Rola matki i środowiska w kształtowaniu męskiej tożsamości",
+          "t": "4:15",
+          "url": "https://youtu.be/qIwuc4ZSCTo?t=255",
+          "topic": "Kto naprawdę układa nasze życie?",
           "replayed": false
         },
         {
           "t": "12:55",
           "url": "https://youtu.be/qIwuc4ZSCTo?t=775",
-          "topic": "Narcyzm jako źródło projektowania życia przez rodziców",
+          "topic": "Narcyzm w organizacji osobowości mężczyzn",
           "replayed": false
         },
         {
           "t": "16:40",
           "url": "https://youtu.be/qIwuc4ZSCTo?t=1000",
-          "topic": "Męskie grupy jako przestrzeń dla samorealizacji",
+          "topic": "Męskie kręgi jako przestrzeń dla samorealizacji",
           "replayed": false
         },
         {
           "t": "58:54",
           "url": "https://youtu.be/qIwuc4ZSCTo?t=3534",
-          "topic": "Ciągłe udowadnianie wartości poprzez sukcesy",
+          "topic": "Pułapka ciągłego osiągania sukcesów",
           "replayed": false
         }
       ]
@@ -993,34 +1086,38 @@
       "start": "0:00",
       "start_s": 0,
       "start_url": "https://youtu.be/DdPoXVdCOj0?t=0",
-      "summary": "Odcinek prezentuje 5 metod oceny zakupów przed promocją, w tym obliczanie kosztu jednego użycia, sprawdzanie opinii i ukrytych kosztów, oraz korzystanie z kodów rabatowych. Kluczowy wniosek to to, że droższy produkt może być tańszy w dłuższej perspektywie, jeśli jest używany częściej.",
-      "title_answer": "5 metod oceny zakupów: koszt jednego użycia, opinie, ukryte koszty, używane/wypożyczone, kody rabatowe.",
-      "clickbait": "nie",
-      "clickbait_note": "Tytuł poprawnie opisuje 5 metod oceny zakupów przed promocją.",
+      "summary": "Odcinek wyjaśnia, że droższy produkt może być tańszy w dłuższej perspektywie, jeśli liczy się koszt jednego użycia. Kluczowy wniosek to sprawdzanie rzeczywistej użyteczności i ukrytych kosztów przed zakupem, a nie tylko ceny na metce.",
+      "title_answer": "Nie dać się nabrać na promocje oznacza sprawdzenie kosztu jednego użycia, opinii użytkowników, ukrytych kosztów i porównania z historią cen, zamiast skupiać się na procentowym rabacie.",
+      "clickbait": "trochę",
+      "clickbait_note": "Miniatura obiecuje sensacyjną porównawczą analizę cen, podczas gdy odcinek wyjaśnia metodę oceny kosztu jednego użycia.",
+      "thumbnail_text": "500 zł VS 250 zł DROŻSZE = TAŃSZE?!",
+      "thumbnail_answer": "Odcinek wyjaśnia, że droższy produkt może być tańszy w dłuższej perspektywie, licząc koszt jednego użycia. Temat z miniatury omawiany jest.",
+      "thumbnail_t": "0:00",
+      "thumbnail_link": "https://youtu.be/DdPoXVdCOj0?t=0",
       "published": "2026-11-23T16:48:51+00:00",
       "highlights": [
         {
-          "t": "0:47",
-          "url": "https://youtu.be/DdPoXVdCOj0?t=47",
-          "topic": "Koszt jednego użycia: porównanie ceny z częstotliwością użytkowania.",
-          "replayed": false
-        },
-        {
-          "t": "3:32",
-          "url": "https://youtu.be/DdPoXVdCOj0?t=212",
-          "topic": "Pułapka optymizmu: nie przesadzać z oczekiwaniami na częstotliwość używania.",
+          "t": "1:02",
+          "url": "https://youtu.be/DdPoXVdCOj0?t=62",
+          "topic": "Koszt jednego użycia kurtki vs płaszcza",
           "replayed": false
         },
         {
           "t": "6:36",
           "url": "https://youtu.be/DdPoXVdCOj0?t=396",
-          "topic": "Ukryte koszty: np. filtry dla sprzętu, które zwiększają koszt eksploatacji.",
+          "topic": "Ukryte koszty eksploatacji i zbędne funkcje",
           "replayed": false
         },
         {
-          "t": "11:36",
-          "url": "https://youtu.be/DdPoXVdCOj0?t=696",
-          "topic": "Kody rabatowe: szukanie kodów przez influencerów i aplikacje jak Pepper.",
+          "t": "9:55",
+          "url": "https://youtu.be/DdPoXVdCOj0?t=595",
+          "topic": "Historia cen i porównanie ofert",
+          "replayed": false
+        },
+        {
+          "t": "4:46",
+          "url": "https://youtu.be/DdPoXVdCOj0?t=286",
+          "topic": "Analiza opinii poza opisem producenta",
           "replayed": false
         }
       ]
@@ -1034,34 +1131,38 @@
       "start": "2:33",
       "start_s": 153,
       "start_url": "https://youtu.be/GCydhE-A15g?t=153",
-      "summary": "Odcinek pokazuje, że spadek liczby urodzeń w Polsce nie wynika z egoizmu kobiet, ale z systemowych problemów: trudności w znalezieniu partnera, nierównego podziału obowiązków domowych, dyskryminacji na rynku pracy oraz braku infrastruktury dla rodzin. Głównym wnioskiem jest konieczność zmian w polityce prorodzinnej i społeczeństwie, by macierzyństwo stało się realną opcją, a nie wyborem z rezygnacją z własnej przyszłości.",
-      "title_answer": "Nie, kobiety nie unikają dzieci z powodu wygody. Przyczyną jest brak warunków, w których można by je wychować, takie jak nierówny podział obowiązków, dyskryminacja na rynku pracy i brak infrastruktury.",
-      "clickbait": "trochę",
-      "clickbait_note": "Tytuł sugeruje, że kobiety są zbyt wygodne, ale odcinek wyjaśnia, że przyczyny są systemowe, nie osobiste.",
+      "summary": "Odcinek rozkłada mit, że Polki nie chcą dzieci z powodu wygody, pokazując, że rzeczywiste przeszkody to nierówny podział obowiązków domowych, kara za rodzicielstwo na rynku pracy, brak infrastruktury dla rodzin i polityczne spory. Kluczowy wniosek: kryzys dzietności wynika z systemowych problemów, a nie z wyborów indywidualnych kobiet.",
+      "title_answer": "Nie, Polki nie unikają dzieci z powodu wygody, lecz z powodu braku warunków, w których mogłyby je wychować, takich jak nierówny podział obowiązków, dyskryminacja na rynku pracy i brak infrastruktury.",
+      "clickbait": "tak",
+      "clickbait_note": "Tytuł sugeruje, że kobiety są egoistkami, podczas gdy odcinek dowodzi przeciwnego, pokazując strukturalne przeszkody.",
+      "thumbnail_text": "PSIECZKOLE PROPAGANDA REALIA",
+      "thumbnail_answer": "Miniatura odnosi się do reklamy butiku dla psów, która wykorzystuje negatywną narrację o macierzyństwie. Odcinek omawia ten temat w 32:07, krytykując komercjalizację negatywnej narracji o rodzicielstwie.",
+      "thumbnail_t": "32:07",
+      "thumbnail_link": "https://youtu.be/GCydhE-A15g?t=1927",
       "published": "2026-11-22T17:14:57+00:00",
       "highlights": [
         {
           "t": "4:39",
           "url": "https://youtu.be/GCydhE-A15g?t=279",
-          "topic": "Badania pokazują, że 86% młodych Polaków chce dzieci, ale nie może ich mieć z powodu wyzwań",
+          "topic": "Badanie CEBOS pokazuje, że 86% młodych Polaków chce dzieci mimo wyzwań",
           "replayed": true
         },
         {
           "t": "10:50",
           "url": "https://youtu.be/GCydhE-A15g?t=650",
-          "topic": "Kobiety z wyższym wykształceniem trudno znaleźć partnera, a tradycyjny podział obowiązków nie jest akceptowany",
+          "topic": "71% kobiet z wyższym wykształceniem trudno znaleźć partnera",
           "replayed": true
         },
         {
           "t": "17:33",
           "url": "https://youtu.be/GCydhE-A15g?t=1053",
-          "topic": "Kobiety boją się powrotu do pracy po urlopie macierzyńskim z powodu dyskryminacji",
+          "topic": "Kara za rodzicielstwo na rynku pracy ogranicza kariery kobiet",
           "replayed": true
         },
         {
           "t": "29:00",
           "url": "https://youtu.be/GCydhE-A15g?t=1740",
-          "topic": "Wymagane są większe wsparcie dla rodzin, takie jak darmowe żłobki i ulgi dla wielodzietnych",
+          "topic": "Brak wsparcia państwowego dla rodzin zwiększa lęk przed macierzyństwem",
           "replayed": true
         }
       ]
@@ -1075,34 +1176,38 @@
       "start": "2:12",
       "start_s": 132,
       "start_url": "https://youtu.be/Ci_FxPH7MTc?t=132",
-      "summary": "Odcinek poświęcony jest budowie pierwszej polskiej elektrowni jądrowej, omawiając techniczne szczegóły, bezpieczeństwo i logistykę. Głównym wnioskiem jest, że projekt wymaga niezwykle wysokich standardów jakości i międzynarodowej współpracy.",
+      "summary": "Odcinek opowiada o budowie pierwszej polskiej elektrowni jądrowej, skupiając się na technicznych wyzwaniach, precyzji montażu elementów oraz bezpieczeństwie. Głównym wnioskiem jest, że projekt wymaga międzynarodowej współpracy i ścisłego przestrzegania norm jakościowych jak NQA-1.",
       "title_answer": "",
-      "clickbait": "nie",
-      "clickbait_note": "Tytuł uczciwie opisuje treść o budowie elektrowni jądrowej i jej aspektach technicznych.",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł obiecuje rozstrzygnięcie mitów, ale odcinek skupia się na procesie budowy, nie na kwestiach popularnych błędów.",
+      "thumbnail_text": "Kiedy Popłynie Prąd z Polskiego Atomu",
+      "thumbnail_answer": "Za około 10 lat. Odcinek realizuje obietnicę, wskazując na termin uruchomienia pierwszego bloku w 2033 roku.",
+      "thumbnail_t": "1:07:47",
+      "thumbnail_link": "https://youtu.be/Ci_FxPH7MTc?t=4067",
       "published": "2026-11-22T15:57:17+00:00",
       "highlights": [
         {
           "t": "14:09",
           "url": "https://youtu.be/Ci_FxPH7MTc?t=849",
-          "topic": "Norma NQA-1 reguluje precyzję i bezpieczeństwo w budowie jądrowej",
+          "topic": "Norma jakości NQA-1 dla budowy jądrowej",
           "replayed": false
         },
         {
           "t": "22:52",
           "url": "https://youtu.be/Ci_FxPH7MTc?t=1372",
-          "topic": "Montaż elementów 400-tonowych wymaga specjalnych dźwigów",
-          "replayed": false
-        },
-        {
-          "t": "25:55",
-          "url": "https://youtu.be/Ci_FxPH7MTc?t=1555",
-          "topic": "Beton protekcyjny w technologii EPR jest poświęcony w awarii",
+          "topic": "Montaż elementów 400-tonowych z precyzją do milimetra",
           "replayed": false
         },
         {
           "t": "45:37",
           "url": "https://youtu.be/Ci_FxPH7MTc?t=2737",
-          "topic": "Reaktor AP1000 ma pasywne chłodzenie bez prądu",
+          "topic": "Pasywne chłodzenie reaktora AP1000 przez 72 godziny",
+          "replayed": false
+        },
+        {
+          "t": "59:09",
+          "url": "https://youtu.be/Ci_FxPH7MTc?t=3549",
+          "topic": "Miasteczko 10 tysięcy pracowników na placu budowy",
           "replayed": false
         }
       ]
@@ -1116,29 +1221,39 @@
       "start": "2:41",
       "start_s": 161,
       "start_url": "https://youtu.be/xSbjU2KOPWg?t=161",
-      "summary": "Odcinek analizuje spotkanie Xi, Trumpa i Putina w Szendżen, podkreślając, że wszystkie strony grają w blefy, a Europa i Ukraina są pośrednio zmuszone do negocjacji bez ich udziału. Kluczowym wnioskiem jest, że Stany Zjednoczone instrumentalizują obecność wojskową w Europie w celu wygrywania nowej równowagi sił z Rosją.",
+      "summary": "Odcinek analizuje spotkanie Xi, Trumpa i Putina w Szendżen, stwierdzając, że nie jest to nowa Jałta, ale sygnał zmieniających się dynamik dyplomatycznych. Rosja zyskuje przewagę w negocjacjach, a Europa musi przygotować się na bezpieczny system bezpieczeństwa niezależny od USA, ponieważ wszystkie strony grają w blefy.",
       "title_answer": "",
-      "clickbait": "nie",
-      "clickbait_note": "Tytuł dokładnie opisuje temat odcinka bez przesady.",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł w nagłówku i miniaturze używa wielkich liter i sugeruje sensacyjną analizę spotkania, ale odcinek oferuje zrównoważoną analizę bez sensacyjnych odkryć.",
+      "thumbnail_text": "O SPOTKANIU XI-TRUMP-PUTIN STRATEGY AND FUTURE",
+      "thumbnail_answer": "Odcinek omawia spotkanie w Szendżen, zaczynając od 3:41. Miniatura nie zawiera obietnicy tajemnic, a temat jest zgodny z treścią.",
+      "thumbnail_t": "3:41",
+      "thumbnail_link": "https://youtu.be/xSbjU2KOPWg?t=221",
       "published": "2026-11-20T18:00:10+00:00",
       "highlights": [
         {
           "t": "18:12",
           "url": "https://youtu.be/xSbjU2KOPWg?t=1092",
-          "topic": "Amerykańska obecność wojskowa w Europie jest narzędziem balansu mocy z Rosją",
+          "topic": "USA instrumentalizują obecność wojskową w Polsce w nowej równowadze sił europejskich.",
           "replayed": true
         },
         {
           "t": "26:57",
           "url": "https://youtu.be/xSbjU2KOPWg?t=1617",
-          "topic": "Musk spowolnił Starlink z powodu zagrożeń Rosji dla satelitów",
+          "topic": "Rosjanie mogą zagrozić satelitom Starlinka, co spowodowało spowolnienie usług.",
           "replayed": true
         },
         {
           "t": "38:51",
           "url": "https://youtu.be/xSbjU2KOPWg?t=2331",
-          "topic": "Protesty w Finlandii przeciwko budowie centrów danych Google",
+          "topic": "Społeczny opór przeciwko budowie centrów danych jak rewolucja przemysłowa.",
           "replayed": true
+        },
+        {
+          "t": "40:25",
+          "url": "https://youtu.be/xSbjU2KOPWg?t=2425",
+          "topic": "Wszyscy blefują w 2026 roku, a Rosja i Europa nie akceptują decyzji ponad głowami.",
+          "replayed": false
         }
       ]
     },
@@ -1151,28 +1266,32 @@
       "start": "4:05",
       "start_s": 245,
       "start_url": "https://youtu.be/c0nGWITuobY?t=245",
-      "summary": "Odcinek analizuje, że studia w Polsce straciły część swojej wartości ze względu na przeludnienie na rynku pracy, gdzie coraz więcej absolwentów konkurowa z mniejszą liczbą atrakcyjnych stanowisk. Kluczowym wnioskiem jest, że system edukacji nie dostosował się do zmieniających się potrzeb rynku, a społeczeństwo nadal przekonuje młodych, że studia są jedyną drogą do sukcesu.",
-      "title_answer": "Studia nie są bezużyteczne, ale ich wartość spadła z powodu przeludnienia na rynku pracy i niezgodności z potrzebami rynku. Kluczowe jest rozwijanie praktycznych umiejętności, a nie tylko zdobywanie dyplomów.",
-      "clickbait": "tak",
-      "clickbait_note": "Tytuł obiecuje, że studia są całkowicie bezużyteczne, podczas gdy odcinek wyjaśnia, że ich wartość spadła, ale nadal są statystycznie korzystne.",
+      "summary": "Odcinek analizuje, jak wyższe wykształcenie w Polsce straciło przewagę ze względu na nadmiar absolwentów, co prowadzi do sytuacji, gdy dyplom nie gwarantuje zatrudnienia w zawodzie. Kluczowy wniosek: system edukacyjny nie dostosował się do zmieniających się oczekiwań rynku pracy, a pracodawcy coraz częściej szukają doświadczenia i umiejętności, a nie tylko dyplomu.",
+      "title_answer": "Studia nie są bezużyteczne, ale ich wartość spadła z powodu nadmiaru absolwentów, a pracodawcy coraz częściej oceniają doświadczenie i umiejętności, a nie tylko dyplom.",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł sugeruje, że studia są całkowicie bezużyteczne, podczas gdy odcinek wyjaśnia, że są statystycznie opłacalne, ale ich wartość spadła z powodu nadmiaru absolwentów.",
+      "thumbnail_text": "LinkedIn Kasjer - Sprzedawca 3 godziny temu - Ponad 670 kandydatów Pełny etat - Początkujący 6+ Lat Doświadczenia Wykształcenie wyższe (Wymagane) ??- 31zł/h ELITA NA KASIE CV ODRZUCONY",
+      "thumbnail_answer": "Miniatura przedstawia przykład ogłoszenia o pracę z wysokimi wymaganiami i niskim wynagrodzeniem, który jest omawiany od 4:05. Odcinek wykorzystuje ten przykład do ilustracji problemu zrównoważenia wykształcenia i rynku pracy.",
+      "thumbnail_t": "4:05",
+      "thumbnail_link": "https://youtu.be/c0nGWITuobY?t=245",
       "published": "2026-11-19T14:00:11+00:00",
       "highlights": [
         {
           "t": "6:13",
           "url": "https://youtu.be/c0nGWITuobY?t=373",
-          "topic": "Doktorat z minimalną pensją mimo wysokich kwalifikacji",
+          "topic": "Doktorat w fizyce oferowany minimalną pensję mimo wysokich wymagań.",
           "replayed": true
         },
         {
           "t": "13:57",
           "url": "https://youtu.be/c0nGWITuobY?t=837",
-          "topic": "Wątpliwości, czy studia są konieczne po zakończeniu szkoły",
+          "topic": "Studia postrzegane jako naturalny krok, a nie konieczność.",
           "replayed": true
         },
         {
           "t": "20:42",
           "url": "https://youtu.be/c0nGWITuobY?t=1242",
-          "topic": "Stigma zawodówek jako dla mniej ambitnych",
+          "topic": "Stereotyp, że zawodówka jest dla mniej ambitnych.",
           "replayed": true
         }
       ]
@@ -1186,34 +1305,38 @@
       "start": "3:12",
       "start_s": 192,
       "start_url": "https://youtu.be/884tQHr1G9E?t=192",
-      "summary": "Odcinek krytykuje idealizowane trendy zdrowego życia na TikToku, pokazując, że ich estetyka prowadzi do negatywnego postrzegania własnego życia. Kluczowy wniosek to konieczność skupienia się na efektach zdrowia, a nie na wyglądzie rutyn.",
-      "title_answer": "Nie, pokolenie Z nie cieszy się z życia w sposób przedstawiany w trendach, ponieważ idealizowane rutyny powodują poczucie winy i niewłaściwe cele.",
+      "summary": "Odcinek analizuje, jak trendy wellness na TikToku przekształcają zdrowe nawyki w produkt i symbol statusu, prowadząc do nieuzasadzonego poczucia winy i obsesji. Kluczowy wniosek: dbanie o zdrowie powinno służyć efektom, a nie procedurom, które z czasem stają się ważniejsze od celu.",
+      "title_answer": "Pokolenie Z nie jest niezadowolone z życia, ale porównywanie się do idealizowanych treści na TikToku prowadzi do poczucia, że własne życie jest gorsze.",
       "clickbait": "trochę",
-      "clickbait_note": "Tytuł obiecuje, że pokolenie Z będzie idealne, ale odcinek dowodzi, że trendy są przesadzone i szkodliwe.",
+      "clickbait_note": "Tytuł sugeruje, że pokolenie Z nie cieszy się życiem, ale odcinek wyjaśnia, że problemem jest porównywanie się do wyolbrzymionych treści, a nie brak radości z życia.",
+      "thumbnail_text": "ŻYCIE W OBSESJI",
+      "thumbnail_answer": "Miniatura 'ŻYCIE W OBSESJI' odzwierciedla temat odcinka, który omawia ortoreksję i przesunięcie celu w dbaniu o zdrowie. Zaczyna się omawiać.",
+      "thumbnail_t": "27:32",
+      "thumbnail_link": "https://youtu.be/884tQHr1G9E?t=1652",
       "published": "2026-11-17T16:51:28+00:00",
       "highlights": [
         {
           "t": "12:31",
           "url": "https://youtu.be/884tQHr1G9E?t=751",
-          "topic": "Host czuje się zirytowany nieprawdziwą estetyką TikTokowych rutyn.",
-          "replayed": true
-        },
-        {
-          "t": "17:44",
-          "url": "https://youtu.be/884tQHr1G9E?t=1064",
-          "topic": "Krytyka marketingu materaców z mylącymi nazwami technologii.",
+          "topic": "Porównywanie własnych nieestetycznych nawyków z idealnymi TikTokowymi filmami.",
           "replayed": true
         },
         {
           "t": "23:25",
           "url": "https://youtu.be/884tQHr1G9E?t=1405",
-          "topic": "Bala sprzedaje produkty ze względu na estetykę, nie funkcjonalność.",
+          "topic": "Ewolucja obciążników fitness w biżuterię i całą kolekcję ubrań.",
+          "replayed": true
+        },
+        {
+          "t": "30:36",
+          "url": "https://youtu.be/884tQHr1G9E?t=1836",
+          "topic": "Ocena idealizowanych treści jako 'trochę krincz' i niezgodnych z rzeczywistością.",
           "replayed": true
         },
         {
           "t": "39:22",
           "url": "https://youtu.be/884tQHr1G9E?t=2362",
-          "topic": "Teoria Roberta K. Mertona o przesunięciu celu w dbaniu o zdrowie.",
+          "topic": "Teoria Roberta Mertona o przesunięciu celu w procesie dbania o zdrowie.",
           "replayed": true
         }
       ]
@@ -1227,34 +1350,38 @@
       "start": "3:20",
       "start_s": 200,
       "start_url": "https://youtu.be/UVm_wdJ1YLg?t=200",
-      "summary": "Polskie firmy rozwijają technologie obronne i kosmiczne, konkurując na globalnym rynku dzięki wąskiej specjalizacji. Kluczowym wnioskiem jest, że sukces wynika z współpracy małych przedsiębiorstw, a nie z jednego giganta.",
+      "summary": "Odcinek przedstawia rozwój polskich firm w sektorze obronnym i kosmicznym, podkreślając ich globalną konkurencyjność dzięki specjalizacji. Kluczowym wnioskiem jest, że sukces zależy od kontraktów, skalowalności i integracji z międzynarodowymi systemami.",
       "title_answer": "",
-      "clickbait": "trochę",
-      "clickbait_note": "Tytuł sugeruje budowę pełnego przemysłu, podczas gdy odcinek pokazuje rozwijający się sektor z wieloma małymi firmami.",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura adekwatnie odzwierciedlają temat odcinka bez przesady.",
+      "thumbnail_text": "POLAND CAN INTO SPACE",
+      "thumbnail_answer": "Miniatura obiecuje dostęp do kosmosu, co odcinek realizuje od [0:00] omawiając polskie projekty kosmiczne i satelitarne.",
+      "thumbnail_t": "0:00",
+      "thumbnail_link": "https://youtu.be/UVm_wdJ1YLg?t=0",
       "published": "2026-11-17T15:20:25+00:00",
       "highlights": [
         {
           "t": "5:54",
           "url": "https://youtu.be/UVm_wdJ1YLg?t=354",
-          "topic": "Scanway podpisał kontrakt na teleskopy dla indyjskiego Pixel.",
+          "topic": "Scanway podpisuje kontrakty na teleskopy dla Indii i Europy.",
           "replayed": true
         },
         {
           "t": "14:14",
           "url": "https://youtu.be/UVm_wdJ1YLg?t=854",
-          "topic": "ARS Shield AI pracuje nad ochroną satelitów AI i mikrofalami.",
+          "topic": "ARS Shield AI rozwija ochronę satelitów za pomocą AI.",
           "replayed": true
         },
         {
           "t": "19:55",
           "url": "https://youtu.be/UVm_wdJ1YLg?t=1195",
-          "topic": "Teldat zaprezentował nową platformę dowodzenia dla wojsk.",
+          "topic": "Teldat dostarcza systemy łączności dla armii i NATO.",
           "replayed": true
         },
         {
           "t": "25:36",
           "url": "https://youtu.be/UVm_wdJ1YLg?t=1536",
-          "topic": "Res Quant tworzy kryptografię postkwantową dla satelitów.",
+          "topic": "Res Quant tworzy kryptografię postkwantową dla wojska.",
           "replayed": true
         }
       ]
