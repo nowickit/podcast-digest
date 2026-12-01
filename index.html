@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
-<link rel="stylesheet" href="style.css?v=202612011106">
+<link rel="stylesheet" href="style.css?v=202612011121">
 </head>
 <body>
 <nav class="tabs" aria-label="Zakładki"><div class="wide tabs-in"><a class="brand" href="./">Samo Sedno</a><a href="./" aria-current="page">O projekcie</a><a href="odcinki.html">Odcinki</a><a href="tytuly.html">Zmiany tytułów</a><a href="tworcy.html">Twórcy</a></div></nav>
@@ -98,30 +98,37 @@
     <section id="zapis">
       <span class="label">Zapis</span>
       <h2>Wybierz kanały i zapisz się</h2>
-      <p>Zaznacz podcasty, które Cię interesują. Mail przyjdzie tylko z odcinkami z tych kanałów.</p>
-      <p class="hint"><button type="button" class="linkbtn" id="toggle-all">Odznacz wszystkie</button></p>
-      <ul class="channels" id="channels">
-        <li><label for="ch-1"><input type="checkbox" id="ch-1" name="kanal" value="Czasem czuły, czasem barbarzyńca" checked><span><strong>Czasem czuły, czasem barbarzyńca</strong><span>psychologia, relacje, męskość</span></span></label></li>
-        <li><label for="ch-2"><input type="checkbox" id="ch-2" name="kanal" value="Good Times Bad Times Polska" checked><span><strong>Good Times Bad Times Polska</strong><span>gospodarka, geopolityka, historia</span></span></label></li>
-        <li><label for="ch-3"><input type="checkbox" id="ch-3" name="kanal" value="Marcin Iwuć" checked><span><strong>Marcin Iwuć</strong><span>finanse osobiste, inwestowanie, IKE i IKZE</span></span></label></li>
-        <li><label for="ch-4"><input type="checkbox" id="ch-4" name="kanal" value="Nie wiem, ale się dowiem!" checked><span><strong>Nie wiem, ale się dowiem!</strong><span>społeczeństwo, praca, pokolenia</span></span></label></li>
-        <li><label for="ch-5"><input type="checkbox" id="ch-5" name="kanal" value="Przemek Górczyk Podcast" checked><span><strong>Przemek Górczyk Podcast</strong><span>długie rozmowy z ekspertami: zdrowie, nauka, technologia</span></span></label></li>
-        <li><label for="ch-6"><input type="checkbox" id="ch-6" name="kanal" value="Radio Naukowe" checked><span><strong>Radio Naukowe</strong><span>rozmowy z naukowcami: historia, przyroda, kosmos, psychologia</span></span></label></li>
-        <li><label for="ch-7"><input type="checkbox" id="ch-7" name="kanal" value="Strategy&amp;Future" checked><span><strong>Strategy&amp;Future</strong><span>geopolityka i strategia</span></span></label></li>
-        <li><label for="ch-8"><input type="checkbox" id="ch-8" name="kanal" value="TERAZ WP" checked><span><strong>TERAZ WP</strong><span>rozmowy i debaty: polityka, historia, gospodarka, nauka</span></span></label></li>
-      </ul>
-      <p>Lista nie jest zamknięta. Jeśli znasz ciekawy podcast na YouTube, napisz, a mogę go dodać.</p>
-      <h3>W które dni?</h3>
-      <p>Mail przychodzi o 6:00 rano w zaznaczone dni i zbiera wszystko od poprzedniej wysyłki. Możesz wybrać jeden dzień albo kilka.</p>
-      <div class="days" role="group" aria-label="Dni wysyłki">
-        <label class="day"><input type="checkbox" name="dzien" value="poniedziałek"><span>pn</span></label>
-        <label class="day"><input type="checkbox" name="dzien" value="wtorek"><span>wt</span></label>
-        <label class="day"><input type="checkbox" name="dzien" value="środa"><span>śr</span></label>
-        <label class="day"><input type="checkbox" name="dzien" value="czwartek"><span>cz</span></label>
-        <label class="day"><input type="checkbox" name="dzien" value="piątek"><span>pt</span></label>
-        <label class="day"><input type="checkbox" name="dzien" value="sobota"><span>sb</span></label>
-        <label class="day"><input type="checkbox" name="dzien" value="niedziela" checked><span>nd</span></label>
-      </div>
+      <p>Mail przychodzi tylko z odcinkami z wybranych kanałów, w wybrane dni. Gdy nic nowego się nie pojawi, nie przychodzi.</p>
+      <p class="pick-summary" id="pick-summary" aria-live="polite">Wszystkie kanały (8) · w niedzielę o 6:00</p>
+      <details class="pick" id="pick">
+        <summary>Zmień kanały i dni</summary>
+        <div class="pick-body">
+          <h3>Kanały</h3>
+          <p class="hint"><button type="button" class="linkbtn" id="toggle-all">Odznacz wszystkie</button></p>
+          <ul class="channels" id="channels">
+            <li><label for="ch-1"><input type="checkbox" id="ch-1" name="kanal" value="Czasem czuły, czasem barbarzyńca" checked><span><strong>Czasem czuły, czasem barbarzyńca</strong><span>psychologia, relacje, męskość</span></span></label></li>
+            <li><label for="ch-2"><input type="checkbox" id="ch-2" name="kanal" value="Good Times Bad Times Polska" checked><span><strong>Good Times Bad Times Polska</strong><span>gospodarka, geopolityka, historia</span></span></label></li>
+            <li><label for="ch-3"><input type="checkbox" id="ch-3" name="kanal" value="Marcin Iwuć" checked><span><strong>Marcin Iwuć</strong><span>finanse osobiste, inwestowanie, IKE i IKZE</span></span></label></li>
+            <li><label for="ch-4"><input type="checkbox" id="ch-4" name="kanal" value="Nie wiem, ale się dowiem!" checked><span><strong>Nie wiem, ale się dowiem!</strong><span>społeczeństwo, praca, pokolenia</span></span></label></li>
+            <li><label for="ch-5"><input type="checkbox" id="ch-5" name="kanal" value="Przemek Górczyk Podcast" checked><span><strong>Przemek Górczyk Podcast</strong><span>długie rozmowy z ekspertami: zdrowie, nauka, technologia</span></span></label></li>
+            <li><label for="ch-6"><input type="checkbox" id="ch-6" name="kanal" value="Radio Naukowe" checked><span><strong>Radio Naukowe</strong><span>rozmowy z naukowcami: historia, przyroda, kosmos, psychologia</span></span></label></li>
+            <li><label for="ch-7"><input type="checkbox" id="ch-7" name="kanal" value="Strategy&amp;Future" checked><span><strong>Strategy&amp;Future</strong><span>geopolityka i strategia</span></span></label></li>
+            <li><label for="ch-8"><input type="checkbox" id="ch-8" name="kanal" value="TERAZ WP" checked><span><strong>TERAZ WP</strong><span>rozmowy i debaty: polityka, historia, gospodarka, nauka</span></span></label></li>
+          </ul>
+          <p>Lista nie jest zamknięta. Jeśli znasz ciekawy podcast na YouTube, napisz, a mogę go dodać.</p>
+          <h3>W które dni?</h3>
+          <p>Mail przychodzi o 6:00 rano w zaznaczone dni i zbiera wszystko od poprzedniej wysyłki.</p>
+          <div class="days" role="group" aria-label="Dni wysyłki">
+            <label class="day"><input type="checkbox" name="dzien" value="poniedziałek" data-kiedy="w poniedziałek"><span>pn</span></label>
+            <label class="day"><input type="checkbox" name="dzien" value="wtorek" data-kiedy="we wtorek"><span>wt</span></label>
+            <label class="day"><input type="checkbox" name="dzien" value="środa" data-kiedy="w środę"><span>śr</span></label>
+            <label class="day"><input type="checkbox" name="dzien" value="czwartek" data-kiedy="w czwartek"><span>cz</span></label>
+            <label class="day"><input type="checkbox" name="dzien" value="piątek" data-kiedy="w piątek"><span>pt</span></label>
+            <label class="day"><input type="checkbox" name="dzien" value="sobota" data-kiedy="w sobotę"><span>sb</span></label>
+            <label class="day"><input type="checkbox" name="dzien" value="niedziela" data-kiedy="w niedzielę" checked><span>nd</span></label>
+          </div>
+        </div>
+      </details>
       <div class="signup">
         <p class="addr">Napisz na <a class="js-signup" href="mailto:podcast-digest@novvicki.pl?subject=Zapis%20na%20Samo%20Sedno&amp;body=Cze%C5%9B%C4%87%2C%0D%0A%0D%0Achc%C4%99%20dostawa%C4%87%20podsumowania%20podcast%C3%B3w%20na%20ten%20adres.%0D%0A%0D%0AImi%C4%99%3A%20%0D%0A">podcast-digest@novvicki.pl</a>, a dopiszę Cię do listy.</p>
         <div class="actions">
@@ -195,6 +202,21 @@
   const days = [...document.querySelectorAll('input[name="dzien"]')];
   const status = document.getElementById("copy-status");
   const toggle = document.getElementById("toggle-all");
+  const summary = document.getElementById("pick-summary");
+  const pick = document.getElementById("pick");
+  const kanaly = n => n === 1 ? "kanał" : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? "kanały" : "kanałów";
+
+  // podsumowanie wyboru widoczne także przy zwiniętej liście
+  function describe() {
+    const n = boxes.filter(b => b.checked).length;
+    const chosenDays = days.filter(d => d.checked);
+    const chan = n === boxes.length ? "Wszystkie kanały (" + n + ")" : n ? n + " " + kanaly(n) : "Brak kanałów";
+    const when = chosenDays.length === 7 ? "codziennie"
+      : chosenDays.length === 1 ? chosenDays[0].dataset.kiedy
+      : chosenDays.length ? "w dni: " + chosenDays.map(d => d.nextElementSibling.textContent).join(", ")
+      : "bez dni";
+    return chan + " · " + when + (chosenDays.length ? " o 6:00" : "");
+  }
 
   function body(nl) {
     const chosen = boxes.filter(b => b.checked).map(b => b.value);
@@ -216,6 +238,8 @@
     status.textContent = !boxes.some(b => b.checked) ? "Zaznacz co najmniej jeden kanał."
       : !days.some(d => d.checked) ? "Zaznacz co najmniej jeden dzień." : "";
     toggle.textContent = boxes.some(b => b.checked) ? "Odznacz wszystkie" : "Zaznacz wszystkie";
+    summary.textContent = describe();
+    if (none) pick.open = true;  // brak wyboru: pokaż, co trzeba zaznaczyć
   }
 
   [...boxes, ...days].forEach(b => b.addEventListener("change", update));

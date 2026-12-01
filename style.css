@@ -320,3 +320,20 @@ section[id] { scroll-margin-top: 4.5rem; }
 }
 .day input:checked + span { background: var(--ad); border-color: var(--ad); color: #fff; }
 .day input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* ---------- Zapis: kanały i dni zwinięte, widać samo podsumowanie wyboru ---------- */
+.pick-summary { font-family: var(--f-display); font-size: 1.15rem; font-weight: 500; }
+.pick > summary {
+  list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 0.45rem;
+  font-weight: 600; color: var(--ad); padding-block: 0.2rem;
+}
+.pick > summary::-webkit-details-marker { display: none; }
+.pick > summary::before {
+  content: ""; width: 0; height: 0; border-style: solid; border-width: 0.32rem 0 0.32rem 0.5rem;
+  border-color: transparent transparent transparent currentColor; transition: transform 0.15s;
+}
+.pick[open] > summary::before { transform: rotate(90deg); }
+.pick > summary:hover { text-decoration: underline; text-underline-offset: 0.15em; }
+.pick > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+.pick-body { display: grid; gap: 1rem; padding-top: 1rem; }
+.pick-body h3 { margin-top: 0.4rem; }
