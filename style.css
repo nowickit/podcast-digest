@@ -337,3 +337,6 @@ section[id] { scroll-margin-top: 4.5rem; }
 .pick > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
 .pick-body { display: grid; gap: 1rem; padding-top: 1rem; }
 .pick-body h3 { margin-top: 0.4rem; }
+
+/* link do minuty tematu z miniatury */
+.mono-link { font-family: var(--f-mono); font-size: 0.88em; font-variant-numeric: tabular-nums; }
