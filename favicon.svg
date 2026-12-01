@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>
+    .skip { fill: #bdbdbd; } .rek { fill: #d42a2a; } .tresc { fill: #4d4d4d; } .start { fill: #161616; }
+    @media (prefers-color-scheme: dark) {
+      .skip { fill: #5c5c5c; } .rek { fill: #ff4d4d; } .tresc { fill: #a0a0a0; } .start { fill: #ededed; }
+    }
+  </style>
+  <rect class="skip" x="1.5" y="6" width="8.5" height="20" rx="2"/>
+  <rect class="rek" x="11.75" y="6" width="8.5" height="20" rx="2"/>
+  <rect class="tresc" x="22" y="6" width="8.5" height="20" rx="2"/>
+  <rect class="start" x="20.35" y="2" width="1.5" height="28" rx="0.75"/>
+</svg>
