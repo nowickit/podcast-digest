@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Testy A/B · Samo Sedno</title>
+<meta name="description" content="Odcinki podcastów z YouTube, którym po publikacji zmienił się tytuł albo miniatura (testy A/B).">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Samo Sedno: nowe odcinki" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css?v=202612011455">
+</head>
+<body>
+<nav class="tabs" aria-label="Zakładki"><div class="wide tabs-in"><a class="brand" href="./">Samo Sedno</a><a href="./">O projekcie</a><a href="odcinki.html">Odcinki</a><a href="testy-ab.html" aria-current="page">Testy A/B</a><a href="tworcy.html">Twórcy</a></div></nav>
+<script>{const t=document.querySelector(".tabs-in"),a=t.querySelector("[aria-current]");if(a&&t.scrollWidth>t.clientWidth)t.scrollLeft=a.offsetLeft-(t.clientWidth-a.offsetWidth)/2;}</script>
+<div class="wrap">
+  <header class="page">
+    <h1>Testy A/B</h1>
+    <p class="lede">YouTube pozwala twórcom testować kilka tytułów i miniatur naraz, żeby sprawdzić, która wersja częściej się klika. Co godzinę zapisuję tytuły i miniatury nowych odcinków. Tu są te, które się zmieniły, z oceną clickbaitu. Nie każda zmiana to test: czasem twórca po prostu poprawia tytuł na stałe.</p>
+  </header>
+  <main>
+    <section>
+      <ul class="tchanges" id="tchanges">
+        <li class="tc-empty">Wczytuję testy…</li>
+      </ul>
+      <p class="hint" id="tchanges-updated"></p>
+    </section>
+
+  </main>
+</div>
+
+<div class="wrap">
+  <footer>Samo Sedno · Podcast Digest · <a href="mailto:podcast-digest@novvicki.pl">podcast-digest@novvicki.pl</a> · <a href="https://www.facebook.com/sedno.podcast.digest" rel="noopener">Facebook</a> · <a href="feed.xml">RSS</a><span id="visits" hidden> · Odwiedziny: <b></b></span></footer>
+</div>
+<script>
+(async () => {
+  const list = document.getElementById("tchanges");
+  const updated = document.getElementById("tchanges-updated");
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  const day = iso => new Date(iso).toLocaleDateString("pl-PL", { day: "2-digit", month: "2-digit" });
+  try {
+    const res = await fetch("data/tytuly.json", { cache: "no-store" });
+    if (!res.ok) throw new Error(res.status);
+    const data = await res.json();
+    list.textContent = "";
+    if (!data.items.length) { list.append(el("li", "tc-empty", "Na razie żaden tytuł ani miniatura się nie zmieniły.")); return; }
+    for (const it of data.items) {
+      const li = el("li", "tchange");
+      const head = el("div", "tc-head");
+      head.append(el("strong", null, it.channel), el("span", null, "opublikowany " + day(it.published)));
+      const a = el("a", null, "obejrzyj"); a.href = it.url; a.target = "_blank"; a.rel = "noopener"; head.append(a);
+      li.append(head);
+      const span = v => day(v.first_seen) === day(v.last_seen) ? day(v.first_seen) : day(v.first_seen) + "–" + day(v.last_seen);
+      const latest = arr => arr.reduce((m, v) => v.last_seen > m.last_seen ? v : m, arr[0]);
+      if (it.titles.length > 1) {
+        const current = latest(it.titles);
+        const ol = el("ol", "tc-versions");
+        for (const t of it.titles) {
+          const row = el("li", t === current ? "current" : "old");
+          const title = el("span", "tc-title", t.title);
+          if (t === current) title.append(el("span", "tc-badge", "obecny"));
+          if (it.clickbait && t.title === it.clickbait.title) title.append(el("span", "tc-badge tc-rated", "oceniony"));
+          row.append(el("span", "tc-date", span(t)), title);
+          ol.append(row);
+        }
+        li.append(ol);
+      } else if (it.titles.length) {
+        li.append(el("p", "tc-single", it.titles[0].title));  // zmieniła się tylko miniatura
+      }
+      // kolejne wersje miniatury obok siebie, z datami i napisem odczytanym z obrazka
+      if (it.thumbs && it.thumbs.length > 1) {
+        const current = latest(it.thumbs);
+        const grid = el("div", "tc-thumbs");
+        for (const t of it.thumbs) {
+          const fig = el("figure", "tc-thumb" + (t === current ? " current" : ""));
+          const img = el("img"); img.src = t.src; img.loading = "lazy"; img.width = 320; img.height = 180;
+          img.alt = t.text ? "Miniatura z napisem: " + t.text : "Miniatura";
+          const cap = el("figcaption");
+          const d = el("span", "tc-date", span(t));
+          if (t === current) d.append(el("span", "tc-badge", "obecna"));
+          cap.append(d);
+          if (t.text) cap.append(el("span", "tc-thumb-text", "„" + t.text + "”"));
+          fig.append(img, cap);
+          grid.append(fig);
+        }
+        li.append(grid);
+      }
+      if (it.clickbait) {
+        const p = el("p", "tc-cb");
+        p.append("Clickbait: ", el("b", it.clickbait.rating, it.clickbait.rating), "." + (it.clickbait.rating !== "nie" ? " " + it.clickbait.note : ""));
+        // gdy oceniony tytuł nie jest na liście wersji (np. drobna różnica w zapisie), podajemy go wprost
+        if (!it.titles.some(t => t.title === it.clickbait.title)) p.append(" ", el("span", "hint", "(ocena tytułu „" + it.clickbait.title + "”)"));
+        li.append(p);
+      }
+      list.append(li);
+    }
+    updated.textContent = "Ostatnia aktualizacja: " + new Date(data.updated).toLocaleString("pl-PL", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
+  } catch {
+    list.textContent = "";
+    list.append(el("li", "tc-empty", "Nie udało się wczytać listy zmian. Odśwież stronę za chwilę."));
+  }
+})();
+</script>
+<script>
+// Licznik sesji: raz na sesję przeglądarki wysyłamy sygnał do skryptu na serwerze (bez ciasteczek),
+// a stopka pokazuje łączną liczbę sesji, którą worker co godzinę pobiera z Splunk Observability Cloud.
+(() => {
+  try {
+    if (!sessionStorage.getItem("ss-visit")) {
+      sessionStorage.setItem("ss-visit", "1");
+      const page = location.pathname.split("/").pop().replace(".html", "") || "index";
+      // tylko ogólne kategorie: domena poprzedniej strony, język, motyw i szerokość okna
+      let ref = "";
+      try { ref = document.referrer ? new URL(document.referrer).hostname : ""; } catch {}
+      const w = window.innerWidth;
+      const q = new URLSearchParams({
+        host: location.hostname, page, ref,
+        lang: (navigator.language || "").slice(0, 2).toLowerCase(),
+        theme: matchMedia("(prefers-color-scheme: dark)").matches ? "ciemny" : "jasny",
+        screen: w < 600 ? "maly" : w < 1100 ? "sredni" : "duzy",
+        tz: Intl.DateTimeFormat().resolvedOptions().timeZone || "",
+      });
+      navigator.sendBeacon("https://podcast-digest.novvicki.pl/api/visit.php?" + q);
+    }
+  } catch {}
+  fetch("data/stats.json", { cache: "no-store" })
+    .then(r => r.ok ? r.json() : null)
+    .then(d => {
+      if (!d || !d.sessions) return;
+      const v = document.getElementById("visits");
+      v.querySelector("b").textContent = d.sessions.toLocaleString("pl-PL");
+      v.hidden = false;
+    })
+    .catch(() => {});
+})();
+</script>
+</body>
+</html>
