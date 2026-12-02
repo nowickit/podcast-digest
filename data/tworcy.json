@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T13:53:19+00:00",
+  "updated": "2026-12-02T14:23:49+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -190,6 +190,25 @@
       "clickbait_index": 60,
       "avg_start_s": 83,
       "avg_duration_s": 4803
+    },
+    {
+      "channel": "This Is IT - Maciej Kawecki",
+      "episodes": 1,
+      "rated": 1,
+      "clickbait": {
+        "nie": 0,
+        "trochę": 0,
+        "tak": 1
+      },
+      "tracked": 5,
+      "title_changed": 0,
+      "thumb_tracked": 5,
+      "thumb_changed": 0,
+      "direct_starts": 1,
+      "last_published": "2026-11-27T07:30:32+00:00",
+      "clickbait_index": 100,
+      "avg_start_s": 0,
+      "avg_duration_s": 3475
     }
   ]
 }
