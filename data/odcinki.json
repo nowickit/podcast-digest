@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T18:30:15+00:00",
+  "updated": "2026-12-02T20:34:30+00:00",
   "items": [
     {
       "id": "AqHUAwdxISU",
@@ -42,6 +42,51 @@
           "t": "40:10",
           "url": "https://youtu.be/AqHUAwdxISU?t=2410",
           "topic": "Operacja przeciwdywersyjna na granicy z obwodem królewieckim.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "EPcqlEtQKFM",
+      "channel": "HISTORIA REALNA",
+      "title": "Zatrzymać i zniszczyć! Generał Kukuła ujawnia plan wojny z Rosją! — gen. Bogusław Samol i Zychowicz",
+      "duration": 3866,
+      "url": "https://youtu.be/EPcqlEtQKFM",
+      "start": "3:44",
+      "start_s": 224,
+      "start_url": "https://youtu.be/EPcqlEtQKFM?t=224",
+      "summary": "Odcinek analizuje krytycznie teorię zwycięstwa Polski przedstawioną przez generała Kukułę, podkreślając brak strategii bezpieczeństwa narodowego i niepełną przygotowanie do konfliktu z Rosją. Głównym wnioskiem jest, że teoria jest krokiem w przód, ale nie stanowi kompletnego planu obronnego.",
+      "title_answer": "",
+      "clickbait": "tak",
+      "clickbait_note": "Tytuł obiecuje ukryty plan wojny, podczas gdy odcinek krytycznie analizuje jego słabe strony i brak podstaw.",
+      "thumbnail_text": "SCENARIUSZ WOJNY TEORIA ZWYCIĘSTWA POLSKI NAD ROSJĄ!",
+      "thumbnail_answer": "Miniatura obiecuje scenariusz wojny i teorię zwycięstwa, ale odcinek pokazuje, że teoria jest niepełna i krytycznie analizowana. Nie potwierdza tezy o gotowym planie, a wskazuje na brak strategii bezpieczeństwa narodowego.",
+      "thumbnail_t": "4:17",
+      "thumbnail_link": "https://youtu.be/EPcqlEtQKFM?t=257",
+      "published": "2026-12-02T14:30:53+00:00",
+      "highlights": [
+        {
+          "t": "4:48",
+          "url": "https://youtu.be/EPcqlEtQKFM?t=288",
+          "topic": "Brak strategii bezpieczeństwa narodowego w teorii Kukuły",
+          "replayed": false
+        },
+        {
+          "t": "10:36",
+          "url": "https://youtu.be/EPcqlEtQKFM?t=636",
+          "topic": "Rosja może zostać pokonana konwencjonalnie",
+          "replayed": false
+        },
+        {
+          "t": "12:09",
+          "url": "https://youtu.be/EPcqlEtQKFM?t=729",
+          "topic": "Rosja stosuje przewagę 2-5 razy w ataku",
+          "replayed": false
+        },
+        {
+          "t": "15:47",
+          "url": "https://youtu.be/EPcqlEtQKFM?t=947",
+          "topic": "Polska może walczyć samodzielnie z warunkami",
           "replayed": false
         }
       ]
