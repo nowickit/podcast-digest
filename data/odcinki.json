@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-02T10:46:51+00:00",
+  "updated": "2026-12-02T13:53:19+00:00",
   "items": [
+    {
+      "id": "LquYtD6fUkc",
+      "channel": "HISTORIA REALNA",
+      "title": "Atak na Moskwę! Eskalacja: USA zgodzą się na zestrzeliwanie rakiet nad Ukrainą? — Piotr Zychowicz",
+      "duration": 5558,
+      "url": "https://youtu.be/LquYtD6fUkc",
+      "start": "0:04",
+      "start_s": 4,
+      "start_url": "https://youtu.be/LquYtD6fUkc?t=4",
+      "summary": "Odcinek omawia atak dronowy Ukrainy na Rosję, z 500 dronów skierowanych na Moskwę jako odwet za atak na Kijów, oraz dyskusję o zestrzeliwaniu rakiet nad Ukrainą przez Polskę. Najważniejszy wniosek to, że USA nie zgodzą się na zestrzeliwanie rakiet nad Ukrainą w ramach NATO, ale Polska może to robić w swojej przestrzeni powietrznej.",
+      "title_answer": "Odcinek nie potwierdza, że USA zgodzą się na zestrzeliwanie rakiet nad Ukrainą w ramach NATO. Zamiast tego, Piotr Zychowicz wyjaśnia, że USA nie zgodzą się na to w ramach NATO, ale Polska może to robić w swojej przestrzeni powietrznej.",
+      "clickbait": "tak",
+      "clickbait_note": "Tytuł obiecuje, że odcinek wyjaśni, czy USA zgodzą się na zestrzeliwanie rakiet nad Ukrainą, ale w rzeczywistości odcinek wyjaśnia, że USA nie zgodzą się na to w ramach NATO.",
+      "thumbnail_text": "ODWET UKRAINY 500 DRONÓW NA MOSKWE!",
+      "thumbnail_answer": "Odcinek potwierdza, że Ukraina odpaliła 500 dronów na Moskwę jako odwet za atak Rosji na Kijów. Odcinek podaje szczegóły ataku, w tym liczbę dronów, które zostały zniszczone przez Rosję, oraz skutki ataku na Moskwę.",
+      "thumbnail_t": "6:50",
+      "thumbnail_link": "https://youtu.be/LquYtD6fUkc?t=410",
+      "published": "2026-12-02T08:53:52+00:00",
+      "highlights": [
+        {
+          "t": "5:47",
+          "url": "https://youtu.be/LquYtD6fUkc?t=347",
+          "topic": "Atak dronowy Ukrainy na Rosję z 900-1000 dronów, z których 500 miało uderzyć na Moskwę",
+          "replayed": false
+        },
+        {
+          "t": "16:17",
+          "url": "https://youtu.be/LquYtD6fUkc?t=977",
+          "topic": "Dyskusja o zestrzeliwaniu rakiet przez Polskę i brak zgody USA w ramach NATO",
+          "replayed": false
+        },
+        {
+          "t": "25:11",
+          "url": "https://youtu.be/LquYtD6fUkc?t=1511",
+          "topic": "Teoria zwycięstwa Polski, oparta na konwencjonalnym pokonaniu Rosji",
+          "replayed": false
+        },
+        {
+          "t": "52:13",
+          "url": "https://youtu.be/LquYtD6fUkc?t=3133",
+          "topic": "Wizyta Kim Dzong Una w Chinach i znaczenie tej wizyty",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "iKE6ytdQIds",
       "channel": "Nie wiem, ale się dowiem!",
