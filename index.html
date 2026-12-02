@@ -282,38 +282,19 @@ document.getElementById("copy-addr").addEventListener("click", async (e) => {
   }
 });
 </script>
+<script src="https://novvicki.pl/api/web.js" async></script>
 <script>
-// Licznik sesji: raz na sesję przeglądarki wysyłamy sygnał do skryptu na serwerze (bez ciasteczek),
-// a stopka pokazuje łączną liczbę sesji, którą worker co godzinę pobiera z Splunk Observability Cloud.
-(() => {
-  try {
-    if (!sessionStorage.getItem("ss-visit")) {
-      sessionStorage.setItem("ss-visit", "1");
-      const page = location.pathname.split("/").pop().replace(".html", "") || "index";
-      // tylko ogólne kategorie: domena poprzedniej strony, język, motyw i szerokość okna
-      let ref = "";
-      try { ref = document.referrer ? new URL(document.referrer).hostname : ""; } catch {}
-      const w = window.innerWidth;
-      const q = new URLSearchParams({
-        host: location.hostname, page, ref,
-        lang: (navigator.language || "").slice(0, 2).toLowerCase(),
-        theme: matchMedia("(prefers-color-scheme: dark)").matches ? "ciemny" : "jasny",
-        screen: w < 600 ? "maly" : w < 1100 ? "sredni" : "duzy",
-        tz: Intl.DateTimeFormat().resolvedOptions().timeZone || "",
-      });
-      navigator.sendBeacon("https://podcast-digest.novvicki.pl/api/visit.php?" + q);
-    }
-  } catch {}
-  fetch("data/stats.json", { cache: "no-store" })
-    .then(r => r.ok ? r.json() : null)
-    .then(d => {
-      if (!d || !d.sessions) return;
-      const v = document.getElementById("visits");
-      v.querySelector("b").textContent = d.sessions.toLocaleString("pl-PL");
-      v.hidden = false;
-    })
-    .catch(() => {});
-})();
+// Licznik wspólny dla stron novvicki.pl: web.js zgłasza wizytę do Splunka,
+// count.php zwraca łączną liczbę sesji tej strony (cache 1 minuta).
+fetch("https://novvicki.pl/api/count.php?host=" + location.hostname)
+  .then(r => r.ok ? r.json() : null)
+  .then(d => {
+    if (!d || !d.sessions) return;
+    const v = document.getElementById("visits");
+    v.querySelector("b").textContent = d.sessions.toLocaleString("pl-PL");
+    v.hidden = false;
+  })
+  .catch(() => {});
 </script>
 </body>
 </html>
