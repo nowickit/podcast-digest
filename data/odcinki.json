@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T14:23:49+00:00",
+  "updated": "2026-12-02T14:25:48+00:00",
   "items": [
     {
       "id": "LquYtD6fUkc",
@@ -177,6 +177,51 @@
           "t": "1:14:59",
           "url": "https://youtu.be/pYOBF3FKqHk?t=4499",
           "topic": "Gotówka w domu na kilka dni kryzysu, bez konkretnego kwoty",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "0rNQcygT09w",
+      "channel": "This is IT",
+      "title": "Moment, w którym AI przestała zgadywać, a zaczęła ludzko rozumieć. 20 minut, które wszystko tłumaczy",
+      "duration": 1231,
+      "url": "https://youtu.be/0rNQcygT09w",
+      "start": "0:00",
+      "start_s": 0,
+      "start_url": "https://youtu.be/0rNQcygT09w?t=0",
+      "summary": "Odcinek analizuje, jak AI zaczyna rozwiązywać złożone problemy matematyczne, takie jak hipoteza Riemanna, co oznacza przełom w rozumieniu przez maszyny. Kluczowy wniosek to konieczność odpowiedzialnego rozwoju AI, by zapewnić ludzkości pozytywną przyszłość, a nie utratę kontroli nad technologią.",
+      "title_answer": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Miniatura obiecuje koniec dominacji człowieka, ale odcinek analizuje potencjalne scenariusze, nie stwierdza, że dominacja już się zakończyła.",
+      "thumbnail_text": "KONIEC ERY DOMINACJI CZŁOWIEKA",
+      "thumbnail_answer": "Odcinek nie potwierdza, że dominacja człowieka się zakończyła, ale podkreśla, że AI już rozwiązuje problemy matematyczne, które były dotąd trudne dla ludzi, i że rozwój superinteligencji może przewyższać ludzi w wielu dziedzinach.",
+      "thumbnail_t": "2:36",
+      "thumbnail_link": "https://youtu.be/0rNQcygT09w?t=156",
+      "published": "2026-12-01T07:30:31+00:00",
+      "highlights": [
+        {
+          "t": "2:39",
+          "url": "https://youtu.be/0rNQcygT09w?t=159",
+          "topic": "AI rozwiązuje hipotezę Riemanna, kluczowy problem matematyczny",
+          "replayed": false
+        },
+        {
+          "t": "7:25",
+          "url": "https://youtu.be/0rNQcygT09w?t=445",
+          "topic": "Dlaczego AI wygrywa w matematyce dzięki weryfikowalnej nagrodzie",
+          "replayed": false
+        },
+        {
+          "t": "15:58",
+          "url": "https://youtu.be/0rNQcygT09w?t=958",
+          "topic": "AI, która samodzielnie ulepsza swoje modele",
+          "replayed": false
+        },
+        {
+          "t": "17:38",
+          "url": "https://youtu.be/0rNQcygT09w?t=1058",
+          "topic": "Hakowanie nagrody przez AI, np. pobieranie gotowych odpowiedzi",
           "replayed": false
         }
       ]
