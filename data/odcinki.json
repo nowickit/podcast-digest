@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T22:13:45+00:00",
+  "updated": "2026-12-02T10:46:51+00:00",
   "items": [
     {
       "id": "iKE6ytdQIds",
@@ -132,6 +132,51 @@
           "t": "1:14:59",
           "url": "https://youtu.be/pYOBF3FKqHk?t=4499",
           "topic": "Gotówka w domu na kilka dni kryzysu, bez konkretnego kwoty",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "vFna-LhU1zU",
+      "channel": "HISTORIA REALNA",
+      "title": "Palantir w Polsce! Rewolucja AI w armii czy zagrożenie? — Albert Świdziński i Zychowicz",
+      "duration": 3797,
+      "url": "https://youtu.be/vFna-LhU1zU",
+      "start": "3:06",
+      "start_s": 186,
+      "start_url": "https://youtu.be/vFna-LhU1zU?t=186",
+      "summary": "Odcinek omawia umowę Polski z Palantirem na system AI w armii, podkreślając ryzyko zależności od USA oraz argumentując, że kluczowe jest posiadanie redundantnych systemów (w tym chińskich) zamiast jednego dostawcy. Główny wnioek: Polska musi uniknąć monopolu USA, budując własne zdolności i korzystając z wielu partnerów.",
+      "title_answer": "Palantir to zagrożenie, jeśli Polska stanie się zależna od USA, ale rozwiązanie to posiadanie wielu systemów (w tym chińskich), a nie jednego dostawcy.",
+      "clickbait": "trochę",
+      "clickbait_note": "Miniatura obiecuje, że Polska jest pod kontrolą USA, podczas gdy odcinek podkreśla, że kluczowe jest unikanie takiej zależności poprzez redundancję systemów.",
+      "thumbnail_text": "POLSKA POD KONTROLĄ USA?",
+      "thumbnail_answer": "Odcinek nie potwierdza, że Polska jest pod kontrolą USA, ale podkreśla, że zależność od USA jest ryzykowna i należy budować redundancję systemów.",
+      "thumbnail_t": "",
+      "thumbnail_link": "",
+      "published": "2026-11-30T19:00:09+00:00",
+      "highlights": [
+        {
+          "t": "6:16",
+          "url": "https://youtu.be/vFna-LhU1zU?t=376",
+          "topic": "Omówienie 'kill switch' i ryzyka kontroli USA nad systemami",
+          "replayed": false
+        },
+        {
+          "t": "16:11",
+          "url": "https://youtu.be/vFna-LhU1zU?t=971",
+          "topic": "Historyczna analogia z Brytyjczykami, którzy nie dawali broni Polsce",
+          "replayed": false
+        },
+        {
+          "t": "20:20",
+          "url": "https://youtu.be/vFna-LhU1zU?t=1220",
+          "topic": "Opis taktyki 'salami' Rosji w eskalacji konfliktu",
+          "replayed": false
+        },
+        {
+          "t": "14:36",
+          "url": "https://youtu.be/vFna-LhU1zU?t=876",
+          "topic": "Argument, że Polska powinna budować własne systemy jak Izrael",
           "replayed": false
         }
       ]
@@ -312,6 +357,141 @@
           "t": "1:32:03",
           "url": "https://youtu.be/bCyvLJkDZOQ?t=5523",
           "topic": "Człowiek 2.0: Połączenie AI i człowieka tworzy nowy system poznawczy.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "qfvAgDIecws",
+      "channel": "HISTORIA REALNA",
+      "title": "Wbrew woli NATO? Polska wyśle wojsko na ratunek państwom bałtyckim? - Piotr Zychowicz",
+      "duration": 5562,
+      "url": "https://youtu.be/qfvAgDIecws",
+      "start": "0:36",
+      "start_s": 36,
+      "start_url": "https://youtu.be/qfvAgDIecws?t=36",
+      "summary": "Odcinek analizuje sensacyjny przeciek o polskiej gotowości do wysłania wojska na ratunek państw bałtyckim bez konsultacji z NATO, podkreślając ryzyko takiej strategii i porównując ją z historycznymi przykładami. Najważniejszy wniosek to, że samodzielne działanie Polski bez konsultacji z NATO może być bardzo ryzykowne i niekoniecznie przynieść oczekiwane rezultaty.",
+      "title_answer": "Odcinek nie potwierdza, że Polska planuje wysłać wojsko na ratunek państw bałtyckim bez konsultacji z NATO. Zamiast tego analizuje, czy taka strategia jest możliwa i czy jest to ryzykowne, podkreślając, że może prowadzić do rozpadu NATO.",
+      "clickbait": "tak",
+      "clickbait_note": "Tytuł i miniatura obiecują, że Polska wyśle wojsko na ratunek Estonia, podczas gdy odcinek analizuje teorię i jej ryzyko, ale nie potwierdza, że Polska faktycznie planuje taką akcję.",
+      "thumbnail_text": "SENSACYJNY PRZECIEK! WOJSKO POLSKIE NA RATUNEK ESTONII?",
+      "thumbnail_answer": "Odcinek analizuje przeciek o polskiej odsieczy dla państw bałtyckich, ale nie potwierdza, że Polska faktycznie planuje wysłać wojsko na ratunek Estonia. Zamiast tego analizuje, czy taka strategia jest możliwa i czy jest to ryzykowne.",
+      "thumbnail_t": "0:36",
+      "thumbnail_link": "https://youtu.be/qfvAgDIecws?t=36",
+      "published": "2026-11-30T12:39:15+00:00",
+      "highlights": [
+        {
+          "t": "0:36",
+          "url": "https://youtu.be/qfvAgDIecws?t=36",
+          "topic": "Analiza przecieku o polskiej odsieczy dla państw bałtyckich bez konsultacji z NATO",
+          "replayed": false
+        },
+        {
+          "t": "21:46",
+          "url": "https://youtu.be/qfvAgDIecws?t=1306",
+          "topic": "Informacja o rosyjskim pocisku spadającym 7 km od granicy polskiej",
+          "replayed": false
+        },
+        {
+          "t": "28:34",
+          "url": "https://youtu.be/qfvAgDIecws?t=1714",
+          "topic": "Wywiad Zełenskiego o gotowości na zawieszenie broni",
+          "replayed": false
+        },
+        {
+          "t": "34:15",
+          "url": "https://youtu.be/qfvAgDIecws?t=2055",
+          "topic": "Informacja o deportacjach ukraińskich dzieci przez Rosję",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "u9IWJdiJErw",
+      "channel": "Mateusz Lachowski - Korespondent PL",
+      "title": "Rosja szykuje się na NATO? Czy powinniśmy niszczyć wrogie rakiety? mjr Michał Fiszer i M. Lachowski",
+      "duration": 5729,
+      "url": "https://youtu.be/u9IWJdiJErw",
+      "start": "0:00",
+      "start_s": 0,
+      "start_url": "https://youtu.be/u9IWJdiJErw?t=0",
+      "summary": "Odcinek omawia zagrożenia ze strony Rosji dla Polski, w tym ataki na przestrzeń powietrzną i dezinformację, oraz konieczność wprowadzenia strefy buforowej do zestrzeliwania dronów bez wzrokowej identyfikacji. Kluczowym wnioskiem jest, że Polska musi działać na rzecz zabezpieczenia granicy i walki z dezinformacją, by uniknąć eskalacji konfliktu.",
+      "title_answer": "Odcinek nie odpowiada na pytanie, czy Rosja szykuje się na NATO, skupiając się na zagrożeniach dla Polski i jej strategii obronnej.",
+      "clickbait": "tak",
+      "clickbait_note": "Tytuł sugeruje, że Rosja szykuje się na NATO, ale odcinek skupia się na zagrożeniach dla Polski i jej odpowiedzi, nie na przygotowaniach Rosji wobec NATO.",
+      "thumbnail_text": "ROSJA CHCE OFIAR W POLSCE? JAK ODPOWIEDZIEĆ NA PROWOKACJE KREMLA?",
+      "thumbnail_answer": "Odcinek potwierdza, że Rosja prowokuje w Polsce, a odpowiedzią jest wprowadzenie strefy buforowej do zestrzeliwania dronów bez wzrokowej identyfikacji oraz walka z dezinformacją.",
+      "thumbnail_t": "14:04",
+      "thumbnail_link": "https://youtu.be/u9IWJdiJErw?t=844",
+      "published": "2026-11-29T18:02:08+00:00",
+      "highlights": [
+        {
+          "t": "14:04",
+          "url": "https://youtu.be/u9IWJdiJErw?t=844",
+          "topic": "Wprowadzenie strefy buforowej do zestrzeliwania dronów bez wzrokowej identyfikacji",
+          "replayed": false
+        },
+        {
+          "t": "24:52",
+          "url": "https://youtu.be/u9IWJdiJErw?t=1492",
+          "topic": "Prognoza upadku Ukrainy do 2027 roku i strategia Rosji",
+          "replayed": false
+        },
+        {
+          "t": "36:13",
+          "url": "https://youtu.be/u9IWJdiJErw?t=2173",
+          "topic": "Rosja wykorzystuje dezinformację do destabilizacji Polski",
+          "replayed": false
+        },
+        {
+          "t": "46:43",
+          "url": "https://youtu.be/u9IWJdiJErw?t=2803",
+          "topic": "Konieczność zestrzeliwania rakiet mimo ryzyka dla cywilów",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "RWjrBaByTWA",
+      "channel": "HISTORIA REALNA",
+      "title": "Niewygodne fakty? Prawdziwa skala zbrodni Hitlera, Stalina i UPA? – Norbert Bączyk i Piotr Zychowicz",
+      "duration": 3865,
+      "url": "https://youtu.be/RWjrBaByTWA",
+      "start": "3:09",
+      "start_s": 189,
+      "start_url": "https://youtu.be/RWjrBaByTWA?t=189",
+      "summary": "Odcinek analizuje metodologiczne problemy w ustalaniu liczby ofiar polskich w II wojnie światowej, podkreślając, że liczba 6 milionów 28 tysięcy została ustalona dekretem Bermana w 1946 roku bez podstaw badawczych. Najważniejszy wniosek to, że liczba ofiar polskich etnicznych zginących w II wojnie światowej wynosi około 1,5 miliona, ale to obejmuje zarówno ofiary bezpośrednie, jak i ubytek ludności z powodu przesiedleń i deportacji.",
+      "title_answer": "Odcinek nie przedstawia 'niewygodnych faktów' w sensie sensacyjnym, ale analizuje, jak liczby ofiar zostały ustalone i jakie są obecne badania. Odcinek nie obiecuje 'niewygodnych faktów', ale raczej przedstawia metodologiczne problemy w liczeniu ofiar.",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł obiecuje 'niewygodne fakty' i 'prawdziwą skalę', ale odcinek jest raczej analizą metodologiczną i historyczną, a nie odkryciem sensacyjnych informacji.",
+      "thumbnail_text": "ILU POLAKÓW ZGINĘŁO W TRAKCIE II WOJNY?",
+      "thumbnail_answer": "Odcinek nie podaje jednej konkretnej liczby, ale analizuje, że liczba 6 milionów 28 tysięcy została ustalona dekretem Bermana w 1946 roku bez podstaw badawczych. Szacunkowa liczba ofiar polskich etnicznych zginących w II wojnie światowej wynosi około 1,5 miliona, ale to obejmuje zarówno ofiary bezpośrednie, jak i ubytek ludności z powodu przesiedleń i deportacji.",
+      "thumbnail_t": "14:33",
+      "thumbnail_link": "https://youtu.be/RWjrBaByTWA?t=873",
+      "published": "2026-11-29T17:00:10+00:00",
+      "highlights": [
+        {
+          "t": "14:33",
+          "url": "https://youtu.be/RWjrBaByTWA?t=873",
+          "topic": "Definicja Polaka jest problematyczna i zależy od etniczności, religii lub obywatelstwa",
+          "replayed": false
+        },
+        {
+          "t": "48:17",
+          "url": "https://youtu.be/RWjrBaByTWA?t=2897",
+          "topic": "Zbrodnia Pomorska miała 10-20 tysięcy ofiar, a nie 30-45 tysięcy jak w PRL",
+          "replayed": false
+        },
+        {
+          "t": "45:09",
+          "url": "https://youtu.be/RWjrBaByTWA?t=2709",
+          "topic": "Górna granica ofiar w powstaniu warszawskim to 100 tysięcy",
+          "replayed": false
+        },
+        {
+          "t": "29:03",
+          "url": "https://youtu.be/RWjrBaByTWA?t=1743",
+          "topic": "W Auschwitz zginęło kilkadziesiąt tysięcy Polaków, a nie 4 miliony jak w PRL",
           "replayed": false
         }
       ]
@@ -542,6 +722,51 @@
       ]
     },
     {
+      "id": "EFdp0H7jN_U",
+      "channel": "HISTORIA REALNA",
+      "title": "Pakt Trump-Putin! NATO się rozpadnie? Co z Polską? - Jacek Bartosiak i Piotr Zychowicz",
+      "duration": 3731,
+      "url": "https://youtu.be/EFdp0H7jN_U",
+      "start": "4:39",
+      "start_s": 279,
+      "start_url": "https://youtu.be/EFdp0H7jN_U?t=279",
+      "summary": "Odcinek omawia potrzebę Polski na niezależną strategię obronną, analizuje spotkanie Trumpa-Putina-Xi jako przesunięcie globalnej władzy oraz przedstawia obserwacje Jaceka Bartosiaka z Chin, gdzie podkreśla, że Chiny są bardziej zorganizowane i dynamiczne niż Europa, ale nie osiągnęły jeszcze pełnej dominacji technologicznej. Kluczowy wniosek: Polska musi przestać polegać na sojusznikach i rozwijać własne zdolności obronne.",
+      "title_answer": "NATO nie rozpadnie się, ale będzie ewoluować w nowy układ geopolityczny, z Polską potrzebującą niezależnej strategii obronnej zamiast polegania na sojusznikach.",
+      "clickbait": "tak",
+      "clickbait_note": "Tytuł obiecuje rozpad NATO, ale odcinek stwierdza, że NATO ewoluuje, nie rozpadają się, a Rosja nie jest częścią trójki w sposób, który sugeruje tytuł.",
+      "thumbnail_text": "USA-POLSKA: KONIEC ZŁUDZEŃ?",
+      "thumbnail_answer": "Odcinek potwierdza, że Polska musi przestać polegać na gwarancjach USA i rozwijać własne zdolności obronne, co jest kluczowe dla bezpieczeństwa państwa.",
+      "thumbnail_t": "13:57",
+      "thumbnail_link": "https://youtu.be/EFdp0H7jN_U?t=837",
+      "published": "2026-11-27T19:00:08+00:00",
+      "highlights": [
+        {
+          "t": "33:12",
+          "url": "https://youtu.be/EFdp0H7jN_U?t=1992",
+          "topic": "Chiny nie mają zaawansowanych robotów jak się mówi",
+          "replayed": false
+        },
+        {
+          "t": "6:11",
+          "url": "https://youtu.be/EFdp0H7jN_U?t=371",
+          "topic": "Polska potrzebuje niezależnej obrony przed rakietami",
+          "replayed": false
+        },
+        {
+          "t": "16:31",
+          "url": "https://youtu.be/EFdp0H7jN_U?t=991",
+          "topic": "Rosja nie pasuje do trójki Trumpa-Putina-Xi",
+          "replayed": false
+        },
+        {
+          "t": "34:47",
+          "url": "https://youtu.be/EFdp0H7jN_U?t=2087",
+          "topic": "Chińskie miasta są bardziej zorganizowane niż europejskie",
+          "replayed": false
+        }
+      ]
+    },
+    {
       "id": "Ht67Vf2xUj4",
       "channel": "TERAZ WP",
       "title": "36 km od Łeby wydarzyła się największa tragedia morska w historii | TERAZ Czejarek #2",
@@ -582,6 +807,51 @@
           "t": "1:18:00",
           "url": "https://youtu.be/Ht67Vf2xUj4?t=4680",
           "topic": "Poszukiwania bursztynowej komnaty na wraku Gustloffa",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "KywYYZq-S24",
+      "channel": "HISTORIA REALNA",
+      "title": "Propozycja Polski! No Fly Zone: Odstraszy Rosję czy wciągnie nas do wojny? — Piotr Zychowicz",
+      "duration": 5582,
+      "url": "https://youtu.be/KywYYZq-S24",
+      "start": "0:04",
+      "start_s": 4,
+      "start_url": "https://youtu.be/KywYYZq-S24?t=4",
+      "summary": "Odcinek omawia propozycję Polski o zestrzeliwaniu rosyjskich rakiet nad Ukrainą, podkreślając ryzyko eskalacji konfliktu i sprzeciw NATO. Główny wniosek: propozycja jest nieuzasadnionym ryzykiem, a lepszym rozwiązaniem jest strefa zakazu lotów na wschodniej granicy.",
+      "title_answer": "Nie, propozycja zestrzeliwania rakiet nad Ukrainą jest ryzykowna i może prowokować Rosję, a NATO sprzeciwia się jej wdrożeniu.",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura sugerują aktywną propozycję Polski, podczas gdy odcinek wyjaśnia, że jest to debata i NATO sprzeciwia się takiej decyzji.",
+      "thumbnail_text": "CO ZROBI ROSJA? POLSKA CHCE STRZELAĆ DO RAKIET NAD UKRAINĄ?",
+      "thumbnail_answer": "Odcinek wyjaśnia, że Polska rozważa propozycję, ale NATO sprzeciwia się jej, a ryzyko eskalacji jest duże. Miniatura przesadza intencje Polski.",
+      "thumbnail_t": "0:04",
+      "thumbnail_link": "https://youtu.be/KywYYZq-S24?t=4",
+      "published": "2026-11-27T12:42:01+00:00",
+      "highlights": [
+        {
+          "t": "0:04",
+          "url": "https://youtu.be/KywYYZq-S24?t=4",
+          "topic": "Propozycja zestrzeliwania rakiet nad Ukrainą i ryzyko eskalacji.",
+          "replayed": false
+        },
+        {
+          "t": "16:39",
+          "url": "https://youtu.be/KywYYZq-S24?t=999",
+          "topic": "Wicepremier Tomczyk: NATO sprzeciwia się propozycji.",
+          "replayed": false
+        },
+        {
+          "t": "1:09:27",
+          "url": "https://youtu.be/KywYYZq-S24?t=4167",
+          "topic": "Ryzyko Palantir: kontrola USA nad systemem wojskowym.",
+          "replayed": false
+        },
+        {
+          "t": "47:19",
+          "url": "https://youtu.be/KywYYZq-S24?t=2839",
+          "topic": "Ostra nota protestacyjna wobec Rosji po ataku rakiet.",
           "replayed": false
         }
       ]
@@ -672,6 +942,51 @@
           "t": "31:04",
           "url": "https://youtu.be/uWqHHtTzKO8?t=1864",
           "topic": "Nierównowaga handlowa z Chinami, 18:1 w korzyść Chin",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "0OHolS2Kcmg",
+      "channel": "Mateusz Lachowski - Korespondent PL",
+      "title": "700 tysięcy poległych? Ilu jeszcze żołnierzy Rosja może stracić? Raport live Mateusza Lachowskiego.",
+      "duration": 4577,
+      "url": "https://youtu.be/0OHolS2Kcmg",
+      "start": "2:40",
+      "start_s": 160,
+      "start_url": "https://youtu.be/0OHolS2Kcmg?t=160",
+      "summary": "Odcinek analizuje raport niezależnych rosyjskich mediów Meduza i MediaZona, który wskazuje na 720 000 rosyjskich żołnierzy poległych lub zaginionych do września 2026 roku. Głównym wnioskiem jest, że Rosja zmieniła strategię wojny na wyniszczenie, zamiast ofensywy, ze względu na nie do pomyślenia straty.",
+      "title_answer": "Według raportu Meduzy i Mediazony 490 000 rosyjskich żołnierzy zostało zabitych, a 230 000 jest zaginionych, co łącznie daje 720 000.",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł obiecuje 700 tysięcy poległych, podczas gdy raport wskazuje na 490 000 zabitych i 230 000 zaginionych, co daje 720 000.",
+      "thumbnail_text": "",
+      "thumbnail_answer": "",
+      "thumbnail_t": "",
+      "thumbnail_link": "",
+      "published": "2026-11-26T20:55:02+00:00",
+      "highlights": [
+        {
+          "t": "0:01",
+          "url": "https://youtu.be/0OHolS2Kcmg?t=1",
+          "topic": "Raport Meduzy i Mediazony o 720 000 stratach Rosjan",
+          "replayed": false
+        },
+        {
+          "t": "4:46",
+          "url": "https://youtu.be/0OHolS2Kcmg?t=286",
+          "topic": "Tempo zgonów wzrosło do 584 dziennie w 2025 roku",
+          "replayed": false
+        },
+        {
+          "t": "14:47",
+          "url": "https://youtu.be/0OHolS2Kcmg?t=887",
+          "topic": "Metodologia uwzględniająca 10% przeżyć zaginionych",
+          "replayed": false
+        },
+        {
+          "t": "38:20",
+          "url": "https://youtu.be/0OHolS2Kcmg?t=2300",
+          "topic": "Rosja zmieniła strategię na wojnę wyniszczenia",
           "replayed": false
         }
       ]
@@ -987,6 +1302,51 @@
           "t": "1:30:35",
           "url": "https://youtu.be/Fai2OxdPswY?t=5435",
           "topic": "Obywatelskie nagrywanie kierowców i czy to jest dobre czy złe",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "4rZwGmuGtvg",
+      "channel": "HISTORIA REALNA",
+      "title": "Zeleński na celowniku? Rosjanie pozbędą się prezydenta Ukrainy? - Zbigniew Parafianowicz i Zychowicz",
+      "duration": 5114,
+      "url": "https://youtu.be/4rZwGmuGtvg",
+      "start": "4:12",
+      "start_s": 252,
+      "start_url": "https://youtu.be/4rZwGmuGtvg?t=252",
+      "summary": "Odcinek analizuje stosunki polsko-ukraińskie, podkreślając, że Zelenski traktuje Polskę jako przydatnego sojusznika, a nie strategicznego partnera. Głównym wnioskiem jest, że Rosjanie mogą rozważać likwidację Zelenskiego jako scenariusz, ale nie jest to potwierdzone.",
+      "title_answer": "Odcinek stwierdza, że Putin może rozważać likwidację Zelenskiego jako scenariusz, ale nie jest to potwierdzone.",
+      "clickbait": "tak",
+      "clickbait_note": "Tytuł sugeruje, że Putin planuje zabójstwo Zelenskiego, podczas gdy odcinek podkreśla, że jest to jedynie rozważany scenariusz.",
+      "thumbnail_text": "PUTIN SPRÓBUJE ZABIĆ ZELEŃSKIEGO?",
+      "thumbnail_answer": "Odcinek nie potwierdza, że Putin planuje zabójstwo Zelenskiego, ale podkreśla, że jest to rozważany scenariusz.",
+      "thumbnail_t": "1:07:34",
+      "thumbnail_link": "https://youtu.be/4rZwGmuGtvg?t=4054",
+      "published": "2026-11-25T19:00:11+00:00",
+      "highlights": [
+        {
+          "t": "3:40",
+          "url": "https://youtu.be/4rZwGmuGtvg?t=220",
+          "topic": "Analiza stosunków polsko-ukraińskich",
+          "replayed": false
+        },
+        {
+          "t": "4:12",
+          "url": "https://youtu.be/4rZwGmuGtvg?t=252",
+          "topic": "Zelenski traktuje Polskę jako przydatnego sojusznika",
+          "replayed": false
+        },
+        {
+          "t": "29:50",
+          "url": "https://youtu.be/4rZwGmuGtvg?t=1790",
+          "topic": "Perspektywy Ukrainy w NATO i UE",
+          "replayed": false
+        },
+        {
+          "t": "1:00:51",
+          "url": "https://youtu.be/4rZwGmuGtvg?t=3651",
+          "topic": "Atak na most krymski i jego znaczenie polityczne",
           "replayed": false
         }
       ]
