@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T15:26:09+00:00",
+  "updated": "2026-12-02T18:30:15+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -174,22 +174,22 @@
     },
     {
       "channel": "TERAZ WP",
-      "episodes": 10,
-      "rated": 10,
+      "episodes": 11,
+      "rated": 11,
       "clickbait": {
         "nie": 3,
-        "trochę": 2,
+        "trochę": 3,
         "tak": 5
       },
-      "tracked": 10,
+      "tracked": 11,
       "title_changed": 2,
-      "thumb_tracked": 9,
+      "thumb_tracked": 10,
       "thumb_changed": 0,
-      "direct_starts": 4,
-      "last_published": "2026-12-01T10:57:27+00:00",
-      "clickbait_index": 60,
-      "avg_start_s": 83,
-      "avg_duration_s": 4803
+      "direct_starts": 5,
+      "last_published": "2026-12-02T18:00:38+00:00",
+      "clickbait_index": 59,
+      "avg_start_s": 76,
+      "avg_duration_s": 4654
     },
     {
       "channel": "This Is IT - Maciej Kawecki",

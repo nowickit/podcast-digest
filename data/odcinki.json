@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-02T14:25:48+00:00",
+  "updated": "2026-12-02T18:30:15+00:00",
   "items": [
+    {
+      "id": "AqHUAwdxISU",
+      "channel": "TERAZ WP",
+      "title": "Rosyjskie rakiety, policja i specjalsi. Polska zdała test odporności? | Płk Lewandowski | TERAZ WP",
+      "duration": 3164,
+      "url": "https://youtu.be/AqHUAwdxISU",
+      "start": "0:04",
+      "start_s": 4,
+      "start_url": "https://youtu.be/AqHUAwdxISU?t=4",
+      "summary": "Odcinek analizuje odporność państwa Polski na trzy wydarzenia: zamach w Krakowie, rosyjskie uderzenia powietrzne i operację przeciwdywersyjną. Kluczowy wniosek: Polska nie zdała testu, ale buduje zdolności, szczególnie w obronie przeciwlotniczej, która obecnie ma poważne ograniczenia.",
+      "title_answer": "Nie, Polska nie zdała testu odporności, ponieważ systemy obrony są w trakcie budowy i mają poważne ograniczenia, zwłaszcza w obronie przeciwlotniczej.",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł pyta, czy Polska zdała test, ale odcinek stwierdza, że jest to proces, a nie gotowa odpowiedź.",
+      "thumbnail_text": "POLSKA JEST GOTOWA NA KRYZYS?",
+      "thumbnail_answer": "Odcinek nie potwierdza, że Polska jest gotowa na kryzys, podkreślając, że systemy obrony są w trakcie budowy i mają poważne ograniczenia.",
+      "thumbnail_t": "0:04",
+      "thumbnail_link": "https://youtu.be/AqHUAwdxISU?t=4",
+      "published": "2026-12-02T18:00:38+00:00",
+      "highlights": [
+        {
+          "t": "3:10",
+          "url": "https://youtu.be/AqHUAwdxISU?t=190",
+          "topic": "Analiza zamachu w Krakowie i definicja strzelaniny masowej.",
+          "replayed": false
+        },
+        {
+          "t": "20:46",
+          "url": "https://youtu.be/AqHUAwdxISU?t=1246",
+          "topic": "Statystyki kamizelek i hełmów dla policji w latach 2023-2026.",
+          "replayed": false
+        },
+        {
+          "t": "28:38",
+          "url": "https://youtu.be/AqHUAwdxISU?t=1718",
+          "topic": "Braki w obronie przeciwlotniczej i systemy Patriot.",
+          "replayed": false
+        },
+        {
+          "t": "40:10",
+          "url": "https://youtu.be/AqHUAwdxISU?t=2410",
+          "topic": "Operacja przeciwdywersyjna na granicy z obwodem królewieckim.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "LquYtD6fUkc",
       "channel": "HISTORIA REALNA",
