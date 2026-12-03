@@ -1,6 +1,49 @@
 {
-  "updated": "2026-12-03T08:59:19+00:00",
+  "updated": "2026-12-03T09:59:39+00:00",
   "items": [
+    {
+      "id": "DdPoXVdCOj0",
+      "url": "https://youtu.be/DdPoXVdCOj0",
+      "channel": "Marcin Iwuć",
+      "published": "2026-11-23T16:48:51+00:00",
+      "titles": [
+        {
+          "title": "Jak kupować, żeby nie żałować? 5 sposobów, żeby nie wyrzucać pieniędzy w błoto",
+          "first_seen": "2026-11-23T16:57:31+00:00",
+          "last_seen": "2026-11-23T16:57:31+00:00"
+        },
+        {
+          "title": "Jak nie dać się nabrać na promocje? 5 sposobów",
+          "first_seen": "2026-11-30T10:50:42+00:00",
+          "last_seen": "2026-12-03T08:59:06+00:00"
+        },
+        {
+          "title": "Te zakupy po cichu DRENUJĄ Twój portfel. Jak się przed tym chronić?",
+          "first_seen": "2026-12-03T09:59:24+00:00",
+          "last_seen": "2026-12-03T09:59:24+00:00"
+        }
+      ],
+      "thumbs": [
+        {
+          "src": "media/miniatury/DdPoXVdCOj0_eceacb8bab1a7232.jpg",
+          "text": "DROŻSZE = TANŚZE?!",
+          "first_seen": "2026-12-01T15:28:23+00:00",
+          "last_seen": "2026-12-03T08:59:06+00:00"
+        },
+        {
+          "src": "media/miniatury/DdPoXVdCOj0_7070b3333333575d.jpg",
+          "text": "TAK TRACISZ KAŚĘ",
+          "first_seen": "2026-12-03T09:59:24+00:00",
+          "last_seen": "2026-12-03T09:59:24+00:00"
+        }
+      ],
+      "clickbait": {
+        "title": "Jak nie dać się nabrać na promocje? 5 sposobów",
+        "rating": "trochę",
+        "note": "Miniatura z pytaniami i wielkimi literami jest przesadzona, ale odcinek faktycznie wyjaśnia, że droższe nie zawsze oznacza droższe."
+      },
+      "changed": "2026-12-03T09:59:24+00:00"
+    },
     {
       "id": "2bpzonNJG4s",
       "url": "https://youtu.be/2bpzonNJG4s",
@@ -15,7 +58,7 @@
         {
           "title": "#614 Kto Pokocha Mężczyznę, Który Jest Słaby? Jak Stworzyć Coś Śmiesznego? - Piotr Latała",
           "first_seen": "2026-11-30T12:59:37+00:00",
-          "last_seen": "2026-12-03T08:59:07+00:00"
+          "last_seen": "2026-12-03T09:59:25+00:00"
         }
       ],
       "thumbs": [
@@ -29,7 +72,7 @@
           "src": "media/miniatury/2bpzonNJG4s_676d272727231317.jpg",
           "text": "dlaczego nasi ojcowie nic nie mówili",
           "first_seen": "2026-12-02T20:30:45+00:00",
-          "last_seen": "2026-12-03T08:59:07+00:00"
+          "last_seen": "2026-12-03T09:59:25+00:00"
         }
       ],
       "clickbait": {
@@ -53,7 +96,7 @@
         {
           "title": "\"Gotówka wraca z martwych\". Ile pieniędzy trzymać w domu? I Ignacy Morawski I TERAZ Wyżga #10",
           "first_seen": "2026-12-01T20:34:59+00:00",
-          "last_seen": "2026-12-03T08:59:14+00:00"
+          "last_seen": "2026-12-03T09:59:32+00:00"
         }
       ],
       "thumbs": [],
@@ -83,7 +126,7 @@
         {
           "title": "AI przekracza granicę ludzkiego umysłu. AI vs. hipoteza Riemanna II Duch, Kinas II Teraz WP debata#9",
           "first_seen": "2026-11-30T20:53:47+00:00",
-          "last_seen": "2026-12-03T08:59:14+00:00"
+          "last_seen": "2026-12-03T09:59:32+00:00"
         }
       ],
       "thumbs": [],
@@ -108,7 +151,7 @@
         {
           "title": "Dlaczego kupujesz rzeczy, których NIE potrzebujesz?",
           "first_seen": "2026-11-30T18:21:49+00:00",
-          "last_seen": "2026-12-03T08:59:06+00:00"
+          "last_seen": "2026-12-03T09:59:24+00:00"
         }
       ],
       "thumbs": [],
@@ -133,7 +176,7 @@
         {
           "title": "POLKI NIE CHCĄ MIEĆ DZIECI BO SĄ ZBYT WYGODNE? Sprawdziłem to.",
           "first_seen": "2026-11-30T11:01:04+00:00",
-          "last_seen": "2026-12-03T08:59:10+00:00"
+          "last_seen": "2026-12-03T09:59:28+00:00"
         }
       ],
       "thumbs": [],
@@ -158,7 +201,7 @@
         {
           "title": "Myślisz, że wytrzymasz krach? Odwaga znika po pierwszych 10% spadku",
           "first_seen": "2026-11-30T11:01:04+00:00",
-          "last_seen": "2026-12-03T08:59:06+00:00"
+          "last_seen": "2026-12-03T09:59:24+00:00"
         }
       ],
       "thumbs": [],
@@ -168,31 +211,6 @@
         "note": "Miniatura obiecuje 30% spadek, ale odcinek pokazuje, że portfel z 60/30/10 spadnie o 20%."
       },
       "changed": "2026-11-30T11:01:04+00:00"
-    },
-    {
-      "id": "DdPoXVdCOj0",
-      "url": "https://youtu.be/DdPoXVdCOj0",
-      "channel": "Marcin Iwuć",
-      "published": "2026-11-23T16:48:51+00:00",
-      "titles": [
-        {
-          "title": "Jak kupować, żeby nie żałować? 5 sposobów, żeby nie wyrzucać pieniędzy w błoto",
-          "first_seen": "2026-11-23T16:57:31+00:00",
-          "last_seen": "2026-11-23T16:57:31+00:00"
-        },
-        {
-          "title": "Jak nie dać się nabrać na promocje? 5 sposobów",
-          "first_seen": "2026-11-30T10:50:42+00:00",
-          "last_seen": "2026-12-03T08:59:06+00:00"
-        }
-      ],
-      "thumbs": [],
-      "clickbait": {
-        "title": "Jak nie dać się nabrać na promocje? 5 sposobów",
-        "rating": "trochę",
-        "note": "Miniatura z pytaniami i wielkimi literami jest przesadzona, ale odcinek faktycznie wyjaśnia, że droższe nie zawsze oznacza droższe."
-      },
-      "changed": "2026-11-30T10:50:42+00:00"
     },
     {
       "id": "0p3rOeFoeb8",
@@ -208,7 +226,7 @@
         {
           "title": "Całe dni leżą w łóżku, odcinają się od świata, a SMUTEK TO ICH NOWY KOMFORT.",
           "first_seen": "2026-11-30T10:26:19+00:00",
-          "last_seen": "2026-12-03T08:59:10+00:00"
+          "last_seen": "2026-12-03T09:59:28+00:00"
         }
       ],
       "thumbs": [],
