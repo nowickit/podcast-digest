@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T17:30:33+00:00",
+  "updated": "2026-12-03T21:51:00+00:00",
   "items": [
     {
       "id": "DlTV-UhRU0w",
@@ -44,6 +44,100 @@
           "t": "51:43",
           "url": "https://youtu.be/DlTV-UhRU0w?t=3103",
           "topic": "Kult męczenników jako źródło mocy dla kościoła",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "jcC4i1EeBIg",
+      "channel": "TERAZ WP",
+      "title": "Czego Adam Kornacki nauczył się po latach w \"Zakupie Kontrolowanym\"? | TERAZ Korościel #10",
+      "duration": 5279,
+      "url": "https://youtu.be/jcC4i1EeBIg",
+      "start": "0:04",
+      "start_s": 4,
+      "start_url": "https://youtu.be/jcC4i1EeBIg?t=4",
+      "summary": "Adam Kornacki opowiada o trudnych latach w zawodzie, w tym o oskarżeniach o gwałt, które zostały odrzucone przez sąd, oraz o zmianach w motoryzacji, w tym ekspansji chińskich marek i zmianach gustów polskich kupujących samochody. Najważniejszy wniosek to, że chińskie samochody stają się konkurencją dla europejskich, ale polscy klienci nadal preferują marki niemieckie.",
+      "title_answer": "Adam Kornacki nauczył się, że polscy kupujący samochody zmienili preferencje, zaczynając kupować SUV-y i chińskie marki, a program 'Zakup Kontrolowany' przetrwał dzięki naturalności i adaptacji do zmieniających się trendów.",
+      "title_answer_t": "1:06:21",
+      "title_answer_link": "https://youtu.be/jcC4i1EeBIg?t=3981",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura zgodnie opisują temat odcinka, który faktycznie omawia trudne lata w zawodzie i zmiany w motoryzacji.",
+      "thumbnail_text": "TRUDNE LATA W BRANŻY MOTO",
+      "thumbnail_answer": "Miniatura 'TRUDNE LATA W BRANŻY MOTO' odnosi się do oskarżeń o gwałt, które zostały odrzucone przez sąd. Odcinek potwierdza, że były to trudne lata, ale sąd uniewinnił go, a proces z Gazetą Wyborczą trwa.",
+      "thumbnail_t": "0:04",
+      "thumbnail_link": "https://youtu.be/jcC4i1EeBIg?t=4",
+      "published": "2026-12-03T14:59:21+00:00",
+      "highlights": [
+        {
+          "t": "0:04",
+          "url": "https://youtu.be/jcC4i1EeBIg?t=4",
+          "topic": "Oskarżenia o gwałt i uniewinnienie przez sąd",
+          "replayed": false
+        },
+        {
+          "t": "33:06",
+          "url": "https://youtu.be/jcC4i1EeBIg?t=1986",
+          "topic": "Chińskie samochody jako konkurencja dla europejskich",
+          "replayed": false
+        },
+        {
+          "t": "28:59",
+          "url": "https://youtu.be/jcC4i1EeBIg?t=1739",
+          "topic": "Niechęć do samochodów elektrycznych na trasach",
+          "replayed": false
+        },
+        {
+          "t": "14:00",
+          "url": "https://youtu.be/jcC4i1EeBIg?t=840",
+          "topic": "Debata na temat mitów motoryzacyjnych",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "vPXSfbdfUP4",
+      "channel": "HISTORIA REALNA",
+      "title": "Atak na Kijów! Rosja grozi Polsce w sprawie zestrzeliwania rakiet! — Piotr Zychowicz",
+      "duration": 5793,
+      "url": "https://youtu.be/vPXSfbdfUP4",
+      "start": "0:03",
+      "start_s": 3,
+      "start_url": "https://youtu.be/vPXSfbdfUP4?t=3",
+      "summary": "Odcinek omawia rosyjski atak na Kijów jako zemstę za atak 500 dronów na Moskwę, z 5 ofiarami i 31 rannymi, oraz groźby Rosji dla Polski w sprawie zestrzeliwania rakiet nad Ukrainą. Kluczowym wnioskiem jest, że NATO nie popiera takiego działania, a Polska musi ostrożnie podejść do kwestii zabezpieczenia granicy bez eskalacji konfliktu.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł obiecuje zemstę Putina i Kijów w ogniu, co jest potwierdzone w odcinku, ale skupia się głównie na polskiej reakcji, nie tylko na ataku.",
+      "thumbnail_text": "ZEMSTA PUTINA! KIJÓW W OGNIU!",
+      "thumbnail_answer": "Odcinek potwierdza, że atak na Kijów był zemstą Rosji za atak na Moskwę, z podaniem liczby ofiar i uszkodzeń w centrum miasta.",
+      "thumbnail_t": "7:55",
+      "thumbnail_link": "https://youtu.be/vPXSfbdfUP4?t=475",
+      "published": "2026-12-03T14:48:38+00:00",
+      "highlights": [
+        {
+          "t": "7:55",
+          "url": "https://youtu.be/vPXSfbdfUP4?t=475",
+          "topic": "Rosjanie zniszczyli centrum handlowe i ambasadę niemiecką w Kijowie",
+          "replayed": false
+        },
+        {
+          "t": "17:19",
+          "url": "https://youtu.be/vPXSfbdfUP4?t=1039",
+          "topic": "Rosja grozi Polsce konsekwencjami za zestrzeliwanie rakiet nad Ukrainą",
+          "replayed": false
+        },
+        {
+          "t": "23:34",
+          "url": "https://youtu.be/vPXSfbdfUP4?t=1414",
+          "topic": "Budowa bazy USA w Polsce kosztuje 8,6 mld dolarów i trwa 5-7 lat",
+          "replayed": false
+        },
+        {
+          "t": "56:36",
+          "url": "https://youtu.be/vPXSfbdfUP4?t=3396",
+          "topic": "Testy toksykologiczne w Krakowie niemożliwe z powodu przetoczenia krwi",
           "replayed": false
         }
       ]
@@ -1764,7 +1858,7 @@
     {
       "id": "USQeWw2BTzI",
       "channel": "Good Times Bad Times Polska",
-      "title": "Tak Rosja atakuje Europę. Kulisy tajnej wojny",
+      "title": "Jak Rosja prowadzi wojnę (hybrydową) przeciwko Europie.",
       "duration": 3997,
       "url": "https://youtu.be/USQeWw2BTzI",
       "start": "3:10",
@@ -1779,8 +1873,6 @@
       "thumbnail_t": "1:04",
       "thumbnail_link": "https://youtu.be/USQeWw2BTzI?t=64",
       "published": "2026-11-24T15:00:31+00:00",
-      "original_title": "Jak Rosja prowadzi wojnę (hybrydową) przeciwko Europie.",
-      "title_changed": "2026-12-03T15:59:16+00:00",
       "highlights": [
         {
           "t": "15:10",

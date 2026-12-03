@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T19:39:27+00:00",
+  "updated": "2026-12-03T21:51:00+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -41,22 +41,22 @@
     },
     {
       "channel": "HISTORIA REALNA",
-      "episodes": 8,
-      "rated": 8,
+      "episodes": 9,
+      "rated": 9,
       "clickbait": {
         "nie": 0,
-        "trochę": 3,
+        "trochę": 4,
         "tak": 5
       },
       "tracked": 12,
       "title_changed": 0,
       "thumb_tracked": 12,
       "thumb_changed": 0,
-      "direct_starts": 2,
-      "last_published": "2026-12-02T14:30:53+00:00",
-      "clickbait_index": 81,
-      "avg_start_s": 147,
-      "avg_duration_s": 4634
+      "direct_starts": 3,
+      "last_published": "2026-12-03T14:48:38+00:00",
+      "clickbait_index": 78,
+      "avg_start_s": 131,
+      "avg_duration_s": 4763
     },
     {
       "channel": "Marcin Iwuć",
@@ -174,10 +174,10 @@
     },
     {
       "channel": "TERAZ WP",
-      "episodes": 11,
-      "rated": 11,
+      "episodes": 12,
+      "rated": 12,
       "clickbait": {
-        "nie": 3,
+        "nie": 4,
         "trochę": 3,
         "tak": 5
       },
@@ -185,11 +185,11 @@
       "title_changed": 3,
       "thumb_tracked": 11,
       "thumb_changed": 1,
-      "direct_starts": 5,
-      "last_published": "2026-12-02T18:00:38+00:00",
-      "clickbait_index": 59,
-      "avg_start_s": 76,
-      "avg_duration_s": 4654
+      "direct_starts": 6,
+      "last_published": "2026-12-03T14:59:21+00:00",
+      "clickbait_index": 54,
+      "avg_start_s": 70,
+      "avg_duration_s": 4706
     },
     {
       "channel": "This is IT",
