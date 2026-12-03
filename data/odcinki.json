@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-03T10:07:35+00:00",
+  "updated": "2026-12-03T14:59:10+00:00",
   "items": [
+    {
+      "id": "BTGW084mZSs",
+      "channel": "Nie wiem, ale się dowiem!",
+      "title": "Tak WYKORZYSTUJE SIĘ LUDZI i tworzy z nich dojne krowy.",
+      "duration": 1800,
+      "url": "https://youtu.be/BTGW084mZSs",
+      "start": "0:00",
+      "start_s": 0,
+      "start_url": "https://youtu.be/BTGW084mZSs?t=0",
+      "summary": "Odcinek analizuje zjawisko 'lolka', wykorzystywania ludzi, zwłaszcza osób z niepełnosprawnością, do tworzenia treści internetowych, które są prezentowane jako pomoc, ale w rzeczywistości generują dochody poprzez ich upokarzanie. Kluczowym wnioskiem jest to, że takie praktyki są nieetyczne i wykorzystują bezradność ofiar dla zysku finansowego.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura zgodnie opisują temat, który odcinek szczegółowo omawia, bez przesady lub obietnic nieuzasadnionych.",
+      "thumbnail_text": "BIZNES XXI WIEKU.",
+      "thumbnail_answer": "Odcinek potwierdza, że 'biznes XXI wieku' to wykorzystywanie upokorzeń ludzi do zarabiania na treściach internetowych. Pokazuje to na przykładzie kanału 'Mleczny Człowiek', który monetizował życie Krzysztofa Kononowicza, twierdząc, że finansuje jego opiekę.",
+      "thumbnail_t": "19:45",
+      "thumbnail_link": "https://youtu.be/BTGW084mZSs?t=1185",
+      "published": "2026-12-03T14:15:50+00:00",
+      "highlights": [
+        {
+          "t": "0:00",
+          "url": "https://youtu.be/BTGW084mZSs?t=0",
+          "topic": "Youtuber tatuuje 'KŁAMCA' by wrócić do programu po oskarżeniach o kłamstwo.",
+          "replayed": false
+        },
+        {
+          "t": "1:02",
+          "url": "https://youtu.be/BTGW084mZSs?t=62",
+          "topic": "Streamers jedzą kotią karmę, by nie dać się sprowokować hejterom.",
+          "replayed": false
+        },
+        {
+          "t": "19:45",
+          "url": "https://youtu.be/BTGW084mZSs?t=1185",
+          "topic": "Kanał 'Mleczny Człowiek' zarabia na upokarzaniu Kononowicza, twierdząc, że pomaga mu.",
+          "replayed": false
+        },
+        {
+          "t": "26:28",
+          "url": "https://youtu.be/BTGW084mZSs?t=1588",
+          "topic": "Psycholodzy wyjaśniają 'moral disengagement' w kontekście śmiechu z cudzego nieszczęścia.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "nEDQA4ZZf6g",
       "channel": "Radio Naukowe",
