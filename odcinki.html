@@ -68,14 +68,23 @@
     return p;
   }
 
+  // twórca zmienił tytuł po analizie: pierwotny tytuł i link do historii zmian
+  function origLine(e, cls) {
+    const p = el("p", cls);
+    p.append("Pierwotny tytuł: „" + e.original_title + "”" + (e.title_changed ? " · zmieniony " + day(e.title_changed) : "") + " · ",
+             link("testy-ab.html", "Testy A/B"));
+    return p;
+  }
+
   function compact(e) {
     const direct = (e.start_s || 0) <= 5;
     const row = el("div", "sk");
     const line = el("div", "sk-line");
     line.append(el("span", "sk-arrow", "▶︎"), link(direct ? e.url : e.start_url, e.channel + ": " + e.title, "sk-title"));
     row.append(line, el("div", "ep-meta", [dur(e.duration), day(e.published), direct ? "od początku" : "start " + e.start].join(" · ")));
+    if (e.original_title) row.append(origLine(e, "sk-answer ep-orig"));
     if (e.title_answer) {
-      const p = el("p", "sk-answer"); p.append(el("b", null, "Odpowiedź: "), e.title_answer); row.append(p);
+      const p = el("p", "sk-answer"); p.append(el("b", null, e.original_title ? "Odpowiedź (pierwotny tytuł): " : "Odpowiedź: "), e.title_answer); row.append(p);
     }
     if (e.thumbnail_text) { const p = thumbLine(e, "Miniatura:"); p.className = "sk-answer"; row.append(p); }
     return row;
@@ -86,8 +95,9 @@
     const art = el("article", "ep");
     art.append(link(direct ? e.url : e.start_url, e.channel + ": " + e.title, "ep-title"));
     art.append(el("div", "ep-meta", [dur(e.duration), day(e.published), direct ? "od początku" : "start " + e.start].join(" · ")));
+    if (e.original_title) art.append(origLine(e, "ep-orig"));
     art.append(el("p", null, e.summary));
-    if (e.title_answer) art.append(labeled("Odpowiedź na pytanie z tytułu:", e.title_answer));
+    if (e.title_answer) art.append(labeled(e.original_title ? "Odpowiedź na pytanie z pierwotnego tytułu:" : "Odpowiedź na pytanie z tytułu:", e.title_answer));
     if (e.thumbnail_text) art.append(thumbLine(e, "Miniatura:"));
     if (e.clickbait) {
       art.append(labeled("Clickbait:", el("b", "rating " + e.clickbait, e.clickbait), "." + (e.clickbait !== "nie" ? " " + e.clickbait_note : "")));
