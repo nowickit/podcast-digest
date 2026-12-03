@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-02T20:34:30+00:00",
+  "updated": "2026-12-03T07:43:49+00:00",
   "items": [
+    {
+      "id": "nEDQA4ZZf6g",
+      "channel": "Radio Naukowe",
+      "title": "Nie tylko Gutenberg. Historia książek, druku i cenzury | prof. Grażyna Jurkowlaniec",
+      "duration": 5135,
+      "url": "https://youtu.be/nEDQA4ZZf6g",
+      "start": "1:33",
+      "start_s": 93,
+      "start_url": "https://youtu.be/nEDQA4ZZf6g?t=93",
+      "summary": "Odcinek wyjaśnia, że Johannes Gutenberg nie był pierwszym wynalazcą druku z czcionkami ruchomymi, ponieważ Korea posiadała takie książki z XIV wieku, czyli 100 lat wcześniej. Kluczowym wnioskiem jest, że rozwój druku był procesem zbiorowym, a nie jednoosobowym wynalazkiem.",
+      "title_answer": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Miniatura z nagłówkiem w WIELKICH LITERACH obiecuje sensacyjną prawdę, która jednak jest potwierdzona w odcinku, więc forma jest przesadzona, ale treść zgodna.",
+      "thumbnail_text": "HISTORIA DRUKU GUTENBERG WCALE NIE BYŁ PIERWSZY",
+      "thumbnail_answer": "Odcinek potwierdza, że Korea posiadała czcionki ruchome metalowe w XIV wieku, czyli 100 lat przed Gutenbergem, co jest kluczowym argumentem w dyskusji o niezależnym wynalazku.",
+      "thumbnail_t": "10:18",
+      "thumbnail_link": "https://youtu.be/nEDQA4ZZf6g?t=618",
+      "published": "2026-12-03T07:00:26+00:00",
+      "highlights": [
+        {
+          "t": "10:18",
+          "url": "https://youtu.be/nEDQA4ZZf6g?t=618",
+          "topic": "Korea miała czcionki metalowe 100 lat przed Gutenbergem",
+          "replayed": false
+        },
+        {
+          "t": "44:36",
+          "url": "https://youtu.be/nEDQA4ZZf6g?t=2676",
+          "topic": "Fałszywe adresy wydawnicze do unikania cenzury",
+          "replayed": false
+        },
+        {
+          "t": "51:23",
+          "url": "https://youtu.be/nEDQA4ZZf6g?t=3083",
+          "topic": "Cenzura zmazywania nazwisk autorów w książkach",
+          "replayed": false
+        },
+        {
+          "t": "1:10:10",
+          "url": "https://youtu.be/nEDQA4ZZf6g?t=4210",
+          "topic": "Czytelnicy pisać na marginesach, nie jako uszkodzenie",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "AqHUAwdxISU",
       "channel": "TERAZ WP",
