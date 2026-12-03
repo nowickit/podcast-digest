@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-03T15:59:33+00:00",
+  "updated": "2026-12-03T17:04:39+00:00",
   "items": [
+    {
+      "id": "DlTV-UhRU0w",
+      "channel": "Przemek Górczyk Podcast",
+      "title": "#615 Czego Nie Wiesz o Egzorcyzmach? Co Demon Robił z Opętanym? - prof. Robert Wiśniewski",
+      "duration": 6070,
+      "url": "https://youtu.be/DlTV-UhRU0w",
+      "start": "3:14",
+      "start_s": 194,
+      "start_url": "https://youtu.be/DlTV-UhRU0w?t=194",
+      "summary": "Odcinek omawia wczesne chrześcijaństwo, podkreślając, że demony były postrzegane jako istoty pośrednie między bogami a ludźmi, a granica między modlitwą a magią była płynna. Najważniejszy wniosek to, że chrześcijanie pierwszych wieków używali praktyk magicznych, ale nie rozróżniali ich od modlitw w codziennym życiu.",
+      "title_answer": "Egzorcyzmy wczesnego chrześcijaństwa obejmowały przeprowadzanie pytań opętanym przy grobach męczenników, wierząc, że demony muszą mówić prawdę w miejscu świętej mocy.",
+      "title_answer_t": "46:24",
+      "title_answer_link": "https://youtu.be/DlTV-UhRU0w?t=2784",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura zgodnie opisują temat oczyszczania granicy między modlitwą a magią w wczesnym chrześcijaństwie.",
+      "thumbnail_text": "Jak To Możliwe, Że Chrześcijanie Rzucali Zaklęcia",
+      "thumbnail_answer": "Odcinek potwierdza, że chrześcijanie pierwszych wieków używali praktyk magicznych, ale granica między modlitwą a magią była płynna. Wspomina się o amuletach i zaklęciach, które nie były odróżniane od modlitw.",
+      "thumbnail_t": "27:44",
+      "thumbnail_link": "https://youtu.be/DlTV-UhRU0w?t=1664",
+      "published": "2026-12-03T15:58:11+00:00",
+      "highlights": [
+        {
+          "t": "28:00",
+          "url": "https://youtu.be/DlTV-UhRU0w?t=1680",
+          "topic": "Magia chrześcijańska jako część codzienności",
+          "replayed": false
+        },
+        {
+          "t": "30:23",
+          "url": "https://youtu.be/DlTV-UhRU0w?t=1823",
+          "topic": "Granica między modlitwą a magią w wczesnym chrześcijaństwie",
+          "replayed": false
+        },
+        {
+          "t": "46:24",
+          "url": "https://youtu.be/DlTV-UhRU0w?t=2784",
+          "topic": "Przesłuchiwanie opętanych przy grobach męczenników",
+          "replayed": false
+        },
+        {
+          "t": "51:43",
+          "url": "https://youtu.be/DlTV-UhRU0w?t=3103",
+          "topic": "Kult męczenników jako źródło mocy dla kościoła",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "BTGW084mZSs",
       "channel": "Nie wiem, ale się dowiem!",
