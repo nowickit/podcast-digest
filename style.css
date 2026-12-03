@@ -359,3 +359,17 @@ section[id] { scroll-margin-top: 4.5rem; }
 .episodes.skrot .week-h { padding-bottom: 0.5rem; border-bottom: 1px solid var(--line); }
 .episodes.skrot { border-top: 0; }
 .more-weeks { justify-self: start; margin-top: 1rem; font: inherit; font-weight: 600; cursor: pointer; background: none; border: 0; }
+
+/* Tydzień */
+#weeks { display: grid; gap: 2.5rem; }
+.wk { gap: 0.9rem; }
+.wk-h { margin: 0; }
+.wk .label { margin-top: 0.6rem; }
+.wk-best { margin: 0; padding-left: 1.4rem; display: grid; gap: 1rem; }
+.wk-best li { max-width: 65ch; }
+.wk-best p, .wk-cb p { margin: 0.2rem 0 0; }
+.wk-ep { font-weight: 600; text-decoration: none; overflow-wrap: anywhere; }
+.wk-ep:hover { text-decoration: underline; }
+.wk-q { font-weight: 600; margin: 0; }
+.wk-topic { display: grid; gap: 0.4rem; padding-left: 0.9rem; border-left: 3px solid var(--ad); }
+.wk-voices { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.35rem; }
