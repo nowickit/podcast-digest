@@ -1,0 +1,113 @@
+{
+  "updated": "2026-12-03T11:44:00+00:00",
+  "items": [
+    {
+      "week_start": "2026-11-23",
+      "week_end": "2026-11-29",
+      "episodes": 27,
+      "topics": [
+        {
+          "question": "Jak Polska powinna reagować na agresję Rosji?",
+          "takeaway": "Wszystkie zgadzają się na dyskretne działania, ale różnią się w szczegóły: 3YVkFFw1ycc podkreśla zaufanie sojuszników, KywYYZq-S24 proponuje strefę zakazu lotów, a u9IWJdiJErw konkretnie sugeruje strefę buforową dla dronów.",
+          "voices": [
+            {
+              "id": "3YVkFFw1ycc",
+              "channel": "Strategy&Future",
+              "title": "Stefan, Budzisz, Świdziński | Rosyjska strategia salami wobec Europy i przyszłość NATO | S&F",
+              "url": "https://youtu.be/3YVkFFw1ycc?t=130",
+              "answer_t": "",
+              "answer_link": "",
+              "answer": "Polska nie powinna ogłaszać strefy wpływów, lecz budować ją poprzez dyskretne działania i zaufanie sojuszników."
+            },
+            {
+              "id": "KywYYZq-S24",
+              "channel": "HISTORIA REALNA",
+              "title": "Propozycja Polski! No Fly Zone: Odstraszy Rosję czy wciągnie nas do wojny? — Piotr Zychowicz",
+              "url": "https://youtu.be/KywYYZq-S24",
+              "answer_t": "",
+              "answer_link": "",
+              "answer": "Propozycja zestrzeliwania rakiet nad Ukrainą jest ryzykowna, lepszym rozwiązaniem jest strefa zakazu lotów na wschodniej granicy."
+            },
+            {
+              "id": "u9IWJdiJErw",
+              "channel": "Mateusz Lachowski - Korespondent PL",
+              "title": "Rosja szykuje się na NATO? Czy powinniśmy niszczyć wrogie rakiety? mjr Michał Fiszer i M. Lachowski",
+              "url": "https://youtu.be/u9IWJdiJErw",
+              "answer_t": "",
+              "answer_link": "",
+              "answer": "Polska musi wprowadzić strefę buforową do zestrzeliwania dronów bez wzrokowej identyfikacji i walkę z dezinformacją."
+            }
+          ]
+        },
+        {
+          "question": "Jak firmy ustalają ceny i jak konsument może uniknąć manipulacji?",
+          "takeaway": "Oba odcinki podkreślają, że cena nie odzwierciedla rzeczywistego kosztu, ale DdPoXVdCOj0 skupia się na strategii konsumenta, a TvlsJ0155RE na metodach firm.",
+          "voices": [
+            {
+              "id": "DdPoXVdCOj0",
+              "channel": "Marcin Iwuć",
+              "title": "Jak nie dać się nabrać na promocje? 5 sposobów",
+              "url": "https://youtu.be/DdPoXVdCOj0",
+              "answer_t": "",
+              "answer_link": "",
+              "answer": "Droższy produkt może być tańszy na dłuższą metę, jeśli liczy się koszt jednego użycia i częstotliwość użytkowania."
+            },
+            {
+              "id": "TvlsJ0155RE",
+              "channel": "TERAZ WP",
+              "title": "Jak wygląda proces ustalania cen w firmach? | Maciej Kraus | TERAZ Korościel #9",
+              "url": "https://youtu.be/TvlsJ0155RE?t=125",
+              "answer_t": "",
+              "answer_link": "",
+              "answer": "Firmy ustalają ceny nie na podstawie kosztów, ale poprzez manipulację percepcją wartości i psychologię konsumenta."
+            }
+          ]
+        }
+      ],
+      "best": [
+        {
+          "id": "DdPoXVdCOj0",
+          "channel": "Marcin Iwuć",
+          "title": "Jak nie dać się nabrać na promocje? 5 sposobów",
+          "url": "https://youtu.be/DdPoXVdCOj0",
+          "answer_t": "",
+          "answer_link": "",
+          "why": "Praktyczny poradnik jak oceniać koszty produktów poza ceną.",
+          "question": "Jak nie dać się nabrać na promocje?",
+          "answer": "Nie, droższy produkt może być tańszy na dłuższą metę, jeśli liczy się koszt jednego użycia i uwzględnia się częstotliwość użytkowania."
+        },
+        {
+          "id": "TvlsJ0155RE",
+          "channel": "TERAZ WP",
+          "title": "Jak wygląda proces ustalania cen w firmach? | Maciej Kraus | TERAZ Korościel #9",
+          "url": "https://youtu.be/TvlsJ0155RE?t=125",
+          "answer_t": "",
+          "answer_link": "",
+          "why": "Konkretne wyjaśnienie jak firmy manipulują percepcją wartości.",
+          "question": "Jak wygląda proces ustalania cen w firmach?",
+          "answer": "Proces ustalania cen opiera się na psychologii konsumenta, nie na kosztach. Firmy tworzą percepcję wartości poprzez promocje, takie jak '20% gratis' zamiast '20% taniej', by zwiększyć sprzedaż."
+        },
+        {
+          "id": "xCeWiYxyxZw",
+          "channel": "Marcin Iwuć",
+          "title": "Myślisz, że wytrzymasz krach? Odwaga znika po pierwszych 10% spadku",
+          "url": "https://youtu.be/xCeWiYxyxZw",
+          "answer_t": "",
+          "answer_link": "",
+          "why": "Specyficzna strategia portfela (60/30/10) do minimalizacji strat w kryzysie.",
+          "question": "Myślisz, że wytrzymasz krach?",
+          "answer": "Nie, większość nie wytrzyma nawet 10% spadku bez paniki."
+        }
+      ],
+      "clickbait": {
+        "id": "GVDXAkTcIQs",
+        "channel": "Przemek Górczyk Podcast",
+        "title": "#613 Czy USA Zainspirowały Hitlera Do Holocaustu? Jak Zmuszano Ludzi Do Zabijania? - Norbert Bączyk",
+        "url": "https://youtu.be/GVDXAkTcIQs?t=194",
+        "answer_t": "",
+        "answer_link": "",
+        "why": "Tytuł obiecuje, że USA zainspirowały Hitlera do Holocaustu, podczas gdy odcinek analizuje strategie II wojny światowej bez tego tematu."
+      }
+    }
+  ]
+}
