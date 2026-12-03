@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T11:49:20+00:00",
+  "updated": "2026-12-03T11:49:34+00:00",
   "items": [
     {
       "week_start": "2026-11-23",
@@ -7,8 +7,8 @@
       "episodes": 27,
       "topics": [
         {
-          "question": "Jak Rosja działa przeciwko Europie i jakie powinny być odpowiedzi?",
-          "takeaway": "Wszystkie odcinki potwierdzają agresję Rosji ale różnią się wskazując na wsparcie Ukrainy, niezależną obronę Polski lub strefę buforową.",
+          "question": "Jak Rosja stosuje strategie hybrydowe lub salami wobec Europy?",
+          "takeaway": "Oba odcinki potwierdzają agresywną politykę Rosji, ale pierwszy skupia się na hybrydowych działaniach, drugi na strategii salami.",
           "voices": [
             {
               "id": "USQeWw2BTzI",
@@ -27,40 +27,35 @@
               "answer_t": "",
               "answer_link": "",
               "answer": "Odcinek analizuje rosyjską strategię salami wobec Europy, konsekwencje incydentów na Bałtyku i krytykę polskiej strategii reaktywnej."
-            },
+            }
+          ]
+        },
+        {
+          "question": "Jak firmy manipulują percepcją wartości konsumenta poprzez ceny i promocje?",
+          "takeaway": "Oba podkreślają psychologię konsumenta, ale pierwszy dotyczy promocji, drugi ceny.",
+          "voices": [
             {
-              "id": "KywYYZq-S24",
-              "channel": "HISTORIA REALNA",
-              "title": "Propozycja Polski! No Fly Zone: Odstraszy Rosję czy wciągnie nas do wojny? — Piotr Zychowicz",
-              "url": "https://youtu.be/KywYYZq-S24",
+              "id": "DdPoXVdCOj0",
+              "channel": "Marcin Iwuć",
+              "title": "Jak nie dać się nabrać na promocje? 5 sposobów",
+              "url": "https://youtu.be/DdPoXVdCOj0",
               "answer_t": "",
               "answer_link": "",
-              "answer": "Nie, propozycja zestrzeliwania rakiet nad Ukrainą jest ryzykowna i może prowokować Rosję, a NATO sprzeciwia się jej wdrożeniu."
+              "answer": "Nie, droższy produkt może być tańszy na dłuższą metę, jeśli liczy się koszt jednego użycia i uwzględnia się częstotliwość użytkowania."
             },
             {
-              "id": "u9IWJdiJErw",
-              "channel": "Mateusz Lachowski - Korespondent PL",
-              "title": "Rosja szykuje się na NATO? Czy powinniśmy niszczyć wrogie rakiety? mjr Michał Fiszer i M. Lachowski",
-              "url": "https://youtu.be/u9IWJdiJErw",
+              "id": "TvlsJ0155RE",
+              "channel": "TERAZ WP",
+              "title": "Jak wygląda proces ustalania cen w firmach? | Maciej Kraus | TERAZ Korościel #9",
+              "url": "https://youtu.be/TvlsJ0155RE?t=125",
               "answer_t": "",
               "answer_link": "",
-              "answer": "Odcinek potwierdza, że Rosja prowokuje w Polsce, a odpowiedzią jest wprowadzenie strefy buforowej do zestrzeliwania dronów bez wzrokowej identyfikacji oraz walka z dezinformacją."
+              "answer": "Proces ustalania cen opiera się na psychologii konsumenta, nie na kosztach. Firmy tworzą percepcję wartości poprzez promocje, takie jak '20% gratis' zamiast '20% taniej', by zwiększyć sprzedaż."
             }
           ]
         }
       ],
       "best": [
-        {
-          "id": "DdPoXVdCOj0",
-          "channel": "Marcin Iwuć",
-          "title": "Jak nie dać się nabrać na promocje? 5 sposobów",
-          "url": "https://youtu.be/DdPoXVdCOj0",
-          "answer_t": "",
-          "answer_link": "",
-          "why": "Droższy produkt może być tańszy na dłuższą metę jeśli liczy się koszt jednego użycia i częstotliwość użytkowania.",
-          "question": "Jak nie dać się nabrać na promocje?",
-          "answer": "Nie, droższy produkt może być tańszy na dłuższą metę, jeśli liczy się koszt jednego użycia i uwzględnia się częstotliwość użytkowania."
-        },
         {
           "id": "TvlsJ0155RE",
           "channel": "TERAZ WP",
@@ -68,9 +63,20 @@
           "url": "https://youtu.be/TvlsJ0155RE?t=125",
           "answer_t": "",
           "answer_link": "",
-          "why": "Firmy tworzą percepcję wartości poprzez promocje jak '20% gratis' zamiast '20% taniej' by zwiększyć sprzedaż.",
+          "why": "Firmy tworzą percepcję wartości poprzez promocje, takie jak '20% gratis' zamiast '20% taniej'.",
           "question": "Jak wygląda proces ustalania cen w firmach?",
           "answer": "Proces ustalania cen opiera się na psychologii konsumenta, nie na kosztach. Firmy tworzą percepcję wartości poprzez promocje, takie jak '20% gratis' zamiast '20% taniej', by zwiększyć sprzedaż."
+        },
+        {
+          "id": "xCeWiYxyxZw",
+          "channel": "Marcin Iwuć",
+          "title": "Myślisz, że wytrzymasz krach? Odwaga znika po pierwszych 10% spadku",
+          "url": "https://youtu.be/xCeWiYxyxZw",
+          "answer_t": "",
+          "answer_link": "",
+          "why": "Zróżnicowany portfel (60% akcji, 30% obligacji, 10% złota) ogranicza spadki do 20% w kryzysie.",
+          "question": "Myślisz, że wytrzymasz krach?",
+          "answer": "Nie, większość nie wytrzyma nawet 10% spadku bez paniki."
         },
         {
           "id": "0OHolS2Kcmg",
@@ -79,19 +85,19 @@
           "url": "https://youtu.be/0OHolS2Kcmg?t=160",
           "answer_t": "",
           "answer_link": "",
-          "why": "Rosja straciła 720 tysięcy żołnierzy w Ukrainie do września 2026 roku.",
+          "why": "490 000 zabitych i 230 000 zaginionych rosyjskich żołnierzy, razem 720 000.",
           "question": "700 tysięcy poległych?",
           "answer": "Według raportu Meduzy i Mediazony 490 000 rosyjskich żołnierzy zostało zabitych, a 230 000 jest zaginionych, co łącznie daje 720 000."
         }
       ],
       "clickbait": {
-        "id": "GVDXAkTcIQs",
-        "channel": "Przemek Górczyk Podcast",
-        "title": "#613 Czy USA Zainspirowały Hitlera Do Holocaustu? Jak Zmuszano Ludzi Do Zabijania? - Norbert Bączyk",
-        "url": "https://youtu.be/GVDXAkTcIQs?t=194",
+        "id": "rYsNWE8fmrA",
+        "channel": "TERAZ WP",
+        "title": "Czy Jezus był w Ameryce? Tajemnicza religia, która rządzi USA | Rafał Michalski | TERAZ Giełzak #8",
+        "url": "https://youtu.be/rYsNWE8fmrA?t=170",
         "answer_t": "",
         "answer_link": "",
-        "why": "Tytuł obiecuje wyjaśnienie czy USA zainspirowały Hitlera do Holocaustu, podczas gdy odcinek analizuje strategię II wojny światowej bez tego tematu."
+        "why": "Tytuł obiecuje, że mormoni 'przejęli USA', podczas gdy odcinek wyjaśnia, że stworzyli autonomiczną społeczność w Utah."
       }
     }
   ]
