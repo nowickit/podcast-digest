@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T18:00:20+00:00",
+  "updated": "2026-12-04T19:03:30+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -155,10 +155,10 @@
     },
     {
       "channel": "Strategy&Future",
-      "episodes": 2,
-      "rated": 2,
+      "episodes": 3,
+      "rated": 3,
       "clickbait": {
-        "nie": 1,
+        "nie": 2,
         "trochę": 1,
         "tak": 0
       },
@@ -167,10 +167,10 @@
       "thumb_tracked": 11,
       "thumb_changed": 0,
       "direct_starts": 0,
-      "last_published": "2026-11-26T20:30:49+00:00",
-      "clickbait_index": 25,
-      "avg_start_s": 146,
-      "avg_duration_s": 2897
+      "last_published": "2026-12-04T14:17:23+00:00",
+      "clickbait_index": 17,
+      "avg_start_s": 152,
+      "avg_duration_s": 2826
     },
     {
       "channel": "TERAZ WP",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T18:00:20+00:00",
+  "updated": "2026-12-04T19:03:30+00:00",
   "items": [
     {
       "id": "aBv37GvtgsY",
@@ -46,6 +46,53 @@
           "t": "27:39",
           "url": "https://youtu.be/aBv37GvtgsY?t=1659",
           "topic": "38 tys. dzieci wywiezionych z Ukrainy do Rosji",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "77ur4_t732A",
+      "channel": "Strategy&Future",
+      "title": "Dynamiczna sytuacja bezpieczeństwa w naszym regionie |Jacek Bartosiak Albert Świdziński Marek Stefan",
+      "duration": 2684,
+      "url": "https://youtu.be/77ur4_t732A",
+      "start": "2:46",
+      "start_s": 166,
+      "start_url": "https://youtu.be/77ur4_t732A?t=166",
+      "summary": "Odcinek analizuje niezgodność deklaracji polskich władz z ich rzeczywistymi zdolnościami obronnych oraz brak konsensusu w NATO przy reakcji na rosyjskie prowokacje. Głównym wnioskiem jest, że Rosja wykorzystuje tę niezdecydowanie do dominacji eskalacyjnej w regionie.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł dokładnie odzwierciedla temat dyskusji o dynamice bezpieczeństwa w regionie.",
+      "thumbnail_text": "",
+      "thumbnail_answer": "",
+      "thumbnail_t": "",
+      "thumbnail_link": "",
+      "published": "2026-12-04T14:17:23+00:00",
+      "highlights": [
+        {
+          "t": "3:46",
+          "url": "https://youtu.be/77ur4_t732A?t=226",
+          "topic": "Ukraińskie ataki na statki rosyjskie i brak reakcji NATO",
+          "replayed": false
+        },
+        {
+          "t": "5:51",
+          "url": "https://youtu.be/77ur4_t732A?t=351",
+          "topic": "Komentarze Rubiego a brak konsensusu w NATO",
+          "replayed": false
+        },
+        {
+          "t": "12:02",
+          "url": "https://youtu.be/77ur4_t732A?t=722",
+          "topic": "Puste deklaracje Polski bez realnych zdolności",
+          "replayed": false
+        },
+        {
+          "t": "21:19",
+          "url": "https://youtu.be/77ur4_t732A?t=1279",
+          "topic": "Rosja dominuje eskalacją dzięki niezdecydowaniu NATO",
           "replayed": false
         }
       ]
