@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-04T19:03:30+00:00",
+  "updated": "2026-12-04T20:38:13+00:00",
   "items": [
+    {
+      "id": "14LnZa6JDMA",
+      "channel": "HISTORIA REALNA",
+      "title": "USA naciągają Polskę? Koszta rosną, bazy nie ma. Blef Trumpa? - Marek Stefan i Piotr Zychowicz",
+      "duration": 4375,
+      "url": "https://youtu.be/14LnZa6JDMA",
+      "start": "3:05",
+      "start_s": 185,
+      "start_url": "https://youtu.be/14LnZa6JDMA?t=185",
+      "summary": "Odcinek analizuje, czy USA prowadzą blef w sprawie bazy Fort Trump w Polsce, podkreślając, że koszty budowy wynoszą 6,6 mld dolarów, a baza nie zostanie zbudowana przed 2035 rokiem, co sugeruje, że jest to narzędzie negocjacyjne w rozmowach z Rosją. Najważniejszy wniosek to, że USA wykorzystują tę kwestię do nacisku na Polskę, jednocześnie negocjując z Moskwą.",
+      "title_answer": "Tak. Koszt bazy wynosi 6,6 mld dolarów, a jej powstanie planowane jest na 2035 rok.",
+      "title_answer_t": "44:41",
+      "title_answer_link": "https://youtu.be/14LnZa6JDMA?t=2681",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie odzwierciedlają treść odcinka, wskazując na brak budowy bazy i wysokie koszty.",
+      "thumbnail_text": "USA ZWODZĄ POLSKĘ? FORT TRUMP NIE POWSTANIE?",
+      "thumbnail_answer": "Tak. Baza nie powstanie w najbliższych latach, ponieważ kosztuje 6,6 mld dolarów i jest planowana na 2035 rok.",
+      "thumbnail_t": "44:41",
+      "thumbnail_link": "https://youtu.be/14LnZa6JDMA?t=2681",
+      "published": "2026-12-04T16:34:11+00:00",
+      "highlights": [
+        {
+          "t": "44:41",
+          "url": "https://youtu.be/14LnZa6JDMA?t=2681",
+          "topic": "Koszt bazy Fort Trump wynosi 6,6 mld dolarów",
+          "replayed": false
+        },
+        {
+          "t": "8:46",
+          "url": "https://youtu.be/14LnZa6JDMA?t=526",
+          "topic": "NATO nie wspiera Polski w kwestii strącania rakiet",
+          "replayed": false
+        },
+        {
+          "t": "21:16",
+          "url": "https://youtu.be/14LnZa6JDMA?t=1276",
+          "topic": "Rosja wykorzystuje paradoks siły w negocjacjach",
+          "replayed": false
+        },
+        {
+          "t": "51:58",
+          "url": "https://youtu.be/14LnZa6JDMA?t=3118",
+          "topic": "Polska płaci za bazy amerykańskie, nie korzystając z nich",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "aBv37GvtgsY",
       "channel": "Good Times Bad Times Polska",

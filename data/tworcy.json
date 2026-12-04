@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T19:03:30+00:00",
+  "updated": "2026-12-04T20:38:13+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -41,10 +41,10 @@
     },
     {
       "channel": "HISTORIA REALNA",
-      "episodes": 9,
-      "rated": 9,
+      "episodes": 10,
+      "rated": 10,
       "clickbait": {
-        "nie": 0,
+        "nie": 1,
         "trochę": 4,
         "tak": 5
       },
@@ -53,10 +53,10 @@
       "thumb_tracked": 13,
       "thumb_changed": 0,
       "direct_starts": 3,
-      "last_published": "2026-12-03T14:48:38+00:00",
-      "clickbait_index": 78,
-      "avg_start_s": 131,
-      "avg_duration_s": 4763
+      "last_published": "2026-12-04T16:34:11+00:00",
+      "clickbait_index": 70,
+      "avg_start_s": 136,
+      "avg_duration_s": 4724
     },
     {
       "channel": "Marcin Iwuć",
