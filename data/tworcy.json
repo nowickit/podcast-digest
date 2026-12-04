@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:14:04+00:00",
+  "updated": "2026-12-04T08:31:34+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -193,22 +193,22 @@
     },
     {
       "channel": "This is IT",
-      "episodes": 2,
-      "rated": 2,
+      "episodes": 3,
+      "rated": 3,
       "clickbait": {
         "nie": 0,
         "trochę": 1,
-        "tak": 1
+        "tak": 2
       },
-      "tracked": 5,
+      "tracked": 6,
       "title_changed": 0,
-      "thumb_tracked": 5,
+      "thumb_tracked": 6,
       "thumb_changed": 0,
       "direct_starts": 2,
-      "last_published": "2026-12-01T07:30:31+00:00",
-      "clickbait_index": 75,
-      "avg_start_s": 0,
-      "avg_duration_s": 2353
+      "last_published": "2026-12-04T07:30:00+00:00",
+      "clickbait_index": 83,
+      "avg_start_s": 43,
+      "avg_duration_s": 2152
     }
   ]
 }

@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-03T21:51:00+00:00",
+  "updated": "2026-12-04T08:31:34+00:00",
   "items": [
+    {
+      "id": "FjJbOManUGI",
+      "channel": "This is IT",
+      "title": "„Nasza inteligencja spada”. Kres biologicznej ewolucji człowieka",
+      "duration": 1749,
+      "url": "https://youtu.be/FjJbOManUGI",
+      "start": "2:08",
+      "start_s": 128,
+      "start_url": "https://youtu.be/FjJbOManUGI?t=128",
+      "summary": "Odcinek omawia, że dobór naturalny przestał działać w ludzkiej ewolucji dzięki medycynie i świadomemu planowaniu rodziny, co prowadzi do zmniejszenia się mózgu. Kluczowy wniosek: ludzkość przechodzi od ewolucji biologicznej do kulturowej, zastępowanej przez sztuczną inteligencję.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "tak",
+      "clickbait_note": "Tytuł obiecuje spadek inteligencji, ale odcinek wyjaśnia, że mniejszy mózg oznacza, że przodkowie byli inteligentniejsi, a nie że my jesteśmy mniej inteligentni.",
+      "thumbnail_text": "LUDZKI MÓZG SIĘ ZMNIEJSZA",
+      "thumbnail_answer": "Odcinek potwierdza zmniejszenie się mózgu człowieka w ciągu ostatnich 10 000 lat, ale wyjaśnia, że nie oznacza to spadku inteligencji, lecz zmniejszenie się potrzeby dużego mózgu dzięki cywilizacji.",
+      "thumbnail_t": "0:31",
+      "thumbnail_link": "https://youtu.be/FjJbOManUGI?t=31",
+      "published": "2026-12-04T07:30:00+00:00",
+      "highlights": [
+        {
+          "t": "0:31",
+          "url": "https://youtu.be/FjJbOManUGI?t=31",
+          "topic": "Zmniejszenie się mózgu w ciągu 10 000 lat, nie spadek inteligencji",
+          "replayed": false
+        },
+        {
+          "t": "4:15",
+          "url": "https://youtu.be/FjJbOManUGI?t=255",
+          "topic": "Medycyna i świadome planowanie rodziny zatrzymują dobór naturalny",
+          "replayed": false
+        },
+        {
+          "t": "13:47",
+          "url": "https://youtu.be/FjJbOManUGI?t=827",
+          "topic": "Ewolucja kulturowa zastępuje biologiczną, z memami jako mechanizmem",
+          "replayed": false
+        },
+        {
+          "t": "20:06",
+          "url": "https://youtu.be/FjJbOManUGI?t=1206",
+          "topic": "Debata na temat teorii Lemiego o drapieżnej małpie",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "DlTV-UhRU0w",
       "channel": "Przemek Górczyk Podcast",
