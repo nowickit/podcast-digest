@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-04T08:31:34+00:00",
+  "updated": "2026-12-04T14:08:26+00:00",
   "items": [
+    {
+      "id": "VEqCbYt2U4c",
+      "channel": "TERAZ WP",
+      "title": "Pseudonauka z państwowym certyfikatem. Jak kapituluje państwo? | Michał Janczura | Tu i Teraz",
+      "duration": 1191,
+      "url": "https://youtu.be/VEqCbYt2U4c",
+      "start": "0:00",
+      "start_s": 0,
+      "start_url": "https://youtu.be/VEqCbYt2U4c?t=0",
+      "summary": "Odcinek krytykuje projekt ustawy o zawodzie psychoterapeuty, podkreślając brak naukowej podstawy w projekcie, nieprzezroczyste procesy tworzenia ustawy oraz brak stanowiska rządu. Najważniejszy wniosek to, że decyzje o uznawaniu psychoterapii będą podejmowane przez grupy z pseudonaukowymi podejściami, nie przez naukowców lub ministerstwo.",
+      "title_answer": "Państwo nie ma stanowiska w sprawie ustawy, jak podkreśliła wiceminister zdrowia Katarzyna Kępka, mówiąc: 'nie ma stanowiska rządu do tego projektu'.",
+      "title_answer_t": "1:03",
+      "title_answer_link": "https://youtu.be/VEqCbYt2U4c?t=63",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura zgodnie opisują treść odcinka, który faktycznie omawia nieprzezroczyste procesy tworzenia ustawy i brak stanowiska rządu.",
+      "thumbnail_text": "SKANDALICZNE KULISY PROJEKTU USTAWY",
+      "thumbnail_answer": "Odcinek potwierdza 'skandaliczne kulisy' poprzez opis nieprzezroczystego procesu tworzenia ustawy przez grupę związków promujących pseudonaukowe metody, takie jak analiza bioenergetyczna i ustawienia Hellingerowskie.",
+      "thumbnail_t": "0:00",
+      "thumbnail_link": "https://youtu.be/VEqCbYt2U4c?t=0",
+      "published": "2026-12-04T13:00:35+00:00",
+      "highlights": [
+        {
+          "t": "2:41",
+          "url": "https://youtu.be/VEqCbYt2U4c?t=161",
+          "topic": "Sejmowa komisja pyta o lobbyści, mimo że połowa sali lobbowała za ustawą.",
+          "replayed": false
+        },
+        {
+          "t": "6:53",
+          "url": "https://youtu.be/VEqCbYt2U4c?t=413",
+          "topic": "Brak precyzji w ustawie: 'aktualna wiedza' bez określenia naukowej podstawy.",
+          "replayed": false
+        },
+        {
+          "t": "9:58",
+          "url": "https://youtu.be/VEqCbYt2U4c?t=598",
+          "topic": "Analiza bioenergetyczna jako pseudonauka bez dowodów naukowych.",
+          "replayed": false
+        },
+        {
+          "t": "15:06",
+          "url": "https://youtu.be/VEqCbYt2U4c?t=906",
+          "topic": "Debata o absurdalnym artykule 113 ustawy, który zagraża pacjentom.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "FjJbOManUGI",
       "channel": "This is IT",
