@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-04T14:08:26+00:00",
+  "updated": "2026-12-04T16:11:25+00:00",
   "items": [
+    {
+      "id": "aBv37GvtgsY",
+      "channel": "Good Times Bad Times Polska",
+      "title": "Rosja straciła 700 000 żołnierzy",
+      "duration": 1928,
+      "url": "https://youtu.be/aBv37GvtgsY",
+      "start": "3:10",
+      "start_s": 190,
+      "start_url": "https://youtu.be/aBv37GvtgsY?t=190",
+      "summary": "Odcinek analizuje wyciek danych Rosstatu potwierdzający szacunki 720 tys. poległych żołnierzy rosyjskich w ciągu 5 lat wojny, co wskazuje na niezwykle wysokie straty, które Rosja nie jest w stanie zrekompensować, a jednocześnie nie osiąga znaczących zysków terytorialnych. Kluczowym wnioskiem jest to, że Rosja traci więcej żołnierzy niż może zastąpić, co prowadzi do stopniowego osłabienia jej sił bojowych.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura poprawnie odzwierciedlają treść odcinka, podając przybliżoną liczbę strat (700 tys.) zgodną z danymi przedstawionymi w transkrypcji.",
+      "thumbnail_text": "700 000 ŻOŁNIERZY W 5 LAT",
+      "thumbnail_answer": "Odcinek potwierdza, że 700 000 to przybliżona liczba poległych w ciągu 5 lat, a dokładna szacunkowa liczba wynosi 720 000. Wyciek danych Rosstatu pokazuje, że Rosja traci więcej żołnierzy niż może zastąpić, a jej zyski terytorialne są minimalne.",
+      "thumbnail_t": "3:10",
+      "thumbnail_link": "https://youtu.be/aBv37GvtgsY?t=190",
+      "published": "2026-12-04T15:51:03+00:00",
+      "highlights": [
+        {
+          "t": "3:10",
+          "url": "https://youtu.be/aBv37GvtgsY?t=190",
+          "topic": "Szacunki 720 tys. poległych w 5 lat wojny",
+          "replayed": false
+        },
+        {
+          "t": "5:44",
+          "url": "https://youtu.be/aBv37GvtgsY?t=344",
+          "topic": "65% mężczyzn 18-24 lat zmarło z powodu wojny",
+          "replayed": false
+        },
+        {
+          "t": "17:08",
+          "url": "https://youtu.be/aBv37GvtgsY?t=1028",
+          "topic": "Ataki na rafinerie spowodowały spadek przetwórstwa o 45%",
+          "replayed": false
+        },
+        {
+          "t": "27:39",
+          "url": "https://youtu.be/aBv37GvtgsY?t=1659",
+          "topic": "38 tys. dzieci wywiezionych z Ukrainy do Rosji",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "VEqCbYt2U4c",
       "channel": "TERAZ WP",
