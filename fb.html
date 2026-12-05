@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Posty FB · Samo Sedno</title>
+<!-- podgląd szkiców na Facebooka (grafika i treść); strona robocza, bez linku w zakładkach -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css?v=202612031500">
+<style>
+.fb-list { display: grid; gap: 2.5rem; padding: 2rem 1rem 3rem; }
+.fb-item { display: grid; grid-template-columns: minmax(0, 27rem) minmax(0, 1fr); gap: 1.25rem; align-items: start; }
+.fb-item img { width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); display: block; }
+.fb-noimg { aspect-ratio: 4 / 5; border: 1px dashed var(--line); border-radius: 8px; display: grid; place-items: center;
+  color: var(--muted); font-family: var(--f-mono); font-size: .8rem; text-align: center; padding: 1rem; }
+.fb-post { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 1rem 1.15rem;
+  white-space: pre-wrap; overflow-wrap: anywhere; font-size: 1rem; line-height: 1.45; }
+.fb-head { font-family: var(--f-mono); font-size: .75rem; color: var(--muted); margin-bottom: .6rem; }
+.fb-post a { color: inherit; }
+@media (max-width: 760px) { .fb-item { grid-template-columns: minmax(0, 1fr); } }
+</style>
+</head>
+<body>
+<nav class="tabs" aria-label="Zakładki"><div class="wide tabs-in"><a class="brand" href="./">Samo Sedno</a><a href="./">O projekcie</a><a href="odcinki.html">Odcinki</a><a href="tydzien.html">Tydzień</a><a href="testy-ab.html">Testy A/B</a><a href="tworcy.html">Twórcy</a></div></nav>
+<div class="wide">
+  <header class="page" style="padding: 0 1rem">
+    <h1>Posty FB</h1>
+    <p class="lede">Podgląd postów na Facebooka: grafika i treść tak, jak trafiają do szkicu, od najnowszego. Szkic można jeszcze poprawić przed publikacją, więc opublikowany post może się różnić.</p>
+  </header>
+  <main id="posts" class="fb-list"><p class="tc-empty">Wczytuję posty…</p></main>
+</div>
+<script>
+(async () => {
+  const box = document.getElementById("posts");
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  // tekst z klikalnymi adresami (bez innerHTML)
+  const linkify = (node, text) => {
+    for (const part of text.split(/(https?:\/\/\S+)/)) {
+      if (/^https?:\/\//.test(part)) { const a = el("a", null, part); a.href = part; a.rel = "noopener"; node.append(a); }
+      else if (part) node.append(part);
+    }
+    return node;
+  };
+  // grafika zmienia się razem z treścią: odcisk treści w adresie omija starą wersję w pamięci przeglądarki
+  const hash = s => { let h = 0; for (const c of s) h = (h * 31 + c.codePointAt(0)) | 0; return (h >>> 0).toString(36); };
+  const day = iso => new Date(iso).toLocaleString("pl-PL", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
+  try {
+    const res = await fetch("data/fb.json", { cache: "no-store" });
+    const data = await res.json();
+    box.replaceChildren();
+    if (!data.items.length) { box.append(el("p", "tc-empty", "Brak postów.")); return; }
+    for (const p of data.items) {
+      const item = el("article", "fb-item");
+      let pic;
+      if (p.card) {
+        pic = el("a"); pic.href = p.card + "?v=" + hash(p.text); pic.rel = "noopener";
+        const img = el("img"); img.src = pic.href; img.alt = "Grafika posta: " + p.title; img.loading = "lazy"; img.width = 1080; img.height = 1350;
+        pic.append(img);
+      } else {
+        pic = el("div", "fb-noimg", "bez grafiki (post z samym linkiem)");
+      }
+      const post = el("div", "fb-post");
+      post.append(el("div", "fb-head", p.channel + " · " + day(p.published) + " · " + p.id));
+      linkify(post, p.text);
+      item.append(pic, post);
+      box.append(item);
+    }
+  } catch (e) {
+    box.replaceChildren(el("p", "tc-empty", "Nie udało się wczytać postów."));
+  }
+})();
+</script>
+</body>
+</html>
