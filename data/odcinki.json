@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-05T07:42:07+00:00",
+  "updated": "2026-12-05T17:01:11+00:00",
   "items": [
+    {
+      "id": "fDzJKbdBEjo",
+      "channel": "Kanał Otwarty",
+      "title": "Rozbiór Polski, który się nie udał. Prof. Grala o traktacie w Radnot",
+      "duration": 3016,
+      "url": "https://youtu.be/fDzJKbdBEjo",
+      "start": "2:19",
+      "start_s": 139,
+      "start_url": "https://youtu.be/fDzJKbdBEjo?t=139",
+      "summary": "Odcinek opisuje traktat w Radnot z 1656 roku, który zakładał podział Rzeczypospolitej między Szwecję, Siedmiogród, Brandenburgię i Bogusława Radziwiłła. Projekt ten zakończył się klęską najeźdźców: armia Jerzego II Rakoczego została rozbita przez Polaków i Tatarów. Najważniejszym wnioskiem jest fakt, że próby rozbiorowe pojawiały się w historii Polski już wcześniej niż w XVIII wieku.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie opisują treść odcinka.",
+      "thumbnail_text": "ZAPOMNIANY ROZBIÓR POLSKI",
+      "thumbnail_answer": "Tak. Traktat w Radnot z 1656 roku zakładał podział ziem Rzeczypospolitej między Karola Gustawa, Jerzego II Rakoczego, elektora brandenburskiego i Bogusława Radziwiłła.",
+      "thumbnail_t": "0:13",
+      "thumbnail_link": "https://youtu.be/fDzJKbdBEjo?t=13",
+      "published": "2026-12-05T16:00:10+00:00",
+      "highlights": [
+        {
+          "t": "16:37",
+          "url": "https://youtu.be/fDzJKbdBEjo?t=997",
+          "topic": "Karol Gustaw i sojusznicy planowali podział ziem Polski i Litwy.",
+          "replayed": false
+        },
+        {
+          "t": "20:25",
+          "url": "https://youtu.be/fDzJKbdBEjo?t=1225",
+          "topic": "Traktat w Radnot nie był pierwszym projektem rozbioru Rzeczypospolitej.",
+          "replayed": false
+        },
+        {
+          "t": "37:59",
+          "url": "https://youtu.be/fDzJKbdBEjo?t=2279",
+          "topic": "Stefan Czarniecki rozbił tabory siedmiogrodzkie pod Magierowem 11 lipca.",
+          "replayed": false
+        },
+        {
+          "t": "42:41",
+          "url": "https://youtu.be/fDzJKbdBEjo?t=2561",
+          "topic": "Orda tatarska zdobyła obóz Rakoczego i wzięła 11000 żołnierzy.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "14LnZa6JDMA",
       "channel": "HISTORIA REALNA",
