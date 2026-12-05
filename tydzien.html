@@ -2,122 +2,13 @@
 <html lang="pl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Tydzień · Samo Sedno</title>
-<meta name="description" content="Co w tym tygodniu powiedziały polskie podcasty: najważniejsze odpowiedzi, clickbait tygodnia i to samo pytanie zadane na kilku kanałach.">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Samo Sedno">
-<meta property="og:locale" content="pl_PL">
-<meta property="og:title" content="Tydzień · Samo Sedno">
-<meta property="og:description" content="Co w tym tygodniu powiedziały polskie podcasty: najważniejsze odpowiedzi, clickbait tygodnia i to samo pytanie zadane na kilku kanałach.">
-<meta property="og:url" content="https://podcast-digest.novvicki.pl/tydzien.html">
-<meta property="og:image" content="https://podcast-digest.novvicki.pl/media/samo-sedno-og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Samo Sedno: oś czasu odcinka z zapowiedzią, reklamą i startem właściwej rozmowy">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="alternate" type="application/rss+xml" title="Samo Sedno: nowe odcinki" href="feed.xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
-<link rel="stylesheet" href="style.css?v=202612031500">
+<title>Trendy · Samo Sedno</title>
+<!-- zakładka Tydzień zastąpiona przez Trendy: stare linki przekierowują -->
+<meta http-equiv="refresh" content="0; url=trendy.html">
+<link rel="canonical" href="https://podcast-digest.novvicki.pl/trendy.html">
+<meta name="robots" content="noindex">
 </head>
 <body>
-<nav class="tabs" aria-label="Zakładki"><div class="wide tabs-in"><a class="brand" href="./">Samo Sedno</a><a href="./">O projekcie</a><a href="odcinki.html">Odcinki</a><a href="tydzien.html" aria-current="page">Tydzień</a><a href="testy-ab.html">Testy A/B</a><a href="tworcy.html">Twórcy</a></div></nav>
-<script>{const t=document.querySelector(".tabs-in"),a=t.querySelector("[aria-current]");if(a&&t.scrollWidth>t.clientWidth)t.scrollLeft=a.offsetLeft-(t.clientWidth-a.offsetWidth)/2;}</script>
-<div class="wrap">
-  <header class="page">
-    <h1>Tydzień</h1>
-    <p class="lede">Co w minionym tygodniu powiedziały podcasty, które śledzę: odpowiedzi, które warto znać, to samo pytanie zadane na kilku kanałach i największy clickbait.</p>
-  </header>
-  <main>
-    <div id="weeks"><p class="tc-empty">Wczytuję podsumowanie…</p></div>
-    <section>
-      <span class="label">Jak to powstaje</span>
-      <p>Po zakończeniu tygodnia (od poniedziałku do niedzieli) model językowy dostaje analizy odcinków z tego tygodnia: pytania z tytułów i miniatur, odpowiedzi i streszczenia. Wybiera z nich najciekawsze odpowiedzi, szuka pytań, na które odpowiadało kilka kanałów, i wskazuje tytuł, który najbardziej rozmija się z treścią. Korzysta tylko z tych analiz, więc może coś uprościć. Przy każdej odpowiedzi jest link do odcinka.</p>
-    </section>
-  </main>
-</div>
-
-<div class="wrap">
-  <footer>Samo Sedno · Podcast Digest · <a href="mailto:podcast-digest@novvicki.pl">podcast-digest@novvicki.pl</a> · <a href="https://www.facebook.com/sedno.podcast.digest" rel="noopener">Facebook</a> · <a href="feed.xml">RSS</a><span id="visits" hidden> · Odwiedziny: <b></b></span></footer>
-</div>
-<script>
-(async () => {
-  const box = document.getElementById("weeks");
-  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
-  const link = (href, text, cls) => { const a = el("a", cls, text); a.href = href; a.rel = "noopener"; return a; };
-  const d = iso => { const [, m, dd] = iso.split("-"); return dd + "." + m; };
-  const ep = e => link(e.url, e.channel + ": " + e.title, "wk-ep");
-  const at = (p, e) => { if (e.answer_t) p.append(" · ", link(e.answer_link, "od " + e.answer_t, "mono-link")); return p; };
-
-  function week(w, first) {
-    const s = el("section", "wk");
-    s.append(el(first ? "h2" : "h3", "wk-h", "Tydzień " + d(w.week_start) + "–" + d(w.week_end) + "." + w.week_end.slice(0, 4)));
-    if (w.best.length) {
-      s.append(el("span", "label", "Sedno tygodnia"));
-      const ol = el("ol", "wk-best");
-      for (const b of w.best) {
-        const li = el("li");
-        li.append(ep(b));
-        if (b.question) li.append(el("p", "wk-q", b.question));
-        li.append(at(el("p", "wk-a", "→ " + b.answer), b), el("p", "hint", b.why));
-        ol.append(li);
-      }
-      s.append(ol);
-    }
-    if (w.topics.length) {
-      s.append(el("span", "label", "To samo pytanie, różne odpowiedzi"));
-      for (const t of w.topics) {
-        const tb = el("div", "wk-topic");
-        tb.append(el("p", "wk-q", t.question));
-        const ul = el("ul", "wk-voices");
-        for (const v of t.voices) {
-          const li = el("li");
-          li.append(el("b", null, v.channel + ": "), v.answer + " ", link(v.url, "odcinek", "mono-link"));
-          ul.append(at(li, v));
-        }
-        tb.append(ul, el("p", "hint", t.takeaway));
-        s.append(tb);
-      }
-    }
-    if (w.clickbait) {
-      s.append(el("span", "label", "Clickbait tygodnia"));
-      const c = el("div", "wk-cb");
-      c.append(ep(w.clickbait), el("p", null, w.clickbait.why));
-      s.append(c);
-    }
-    s.append(el("p", "hint", "Na podstawie " + w.episodes + " odcinków z tego tygodnia."));
-    return s;
-  }
-
-  try {
-    const res = await fetch("data/tydzien.json", { cache: "no-store" });
-    const data = await res.json();
-    box.replaceChildren();
-    if (!data.items.length) { box.append(el("p", "tc-empty", "Pierwsze podsumowanie pojawi się po zakończeniu tygodnia.")); return; }
-    data.items.forEach((w, i) => box.append(week(w, i === 0)));
-  } catch (e) {
-    box.replaceChildren(el("p", "tc-empty", "Pierwsze podsumowanie pojawi się po zakończeniu tygodnia."));
-  }
-})();
-</script>
-<script src="https://novvicki.pl/api/web.js" async></script>
-<script>
-// Licznik wspólny dla stron novvicki.pl: web.js zgłasza wizytę do Splunka,
-// count.php zwraca łączną liczbę sesji tej strony (cache 1 minuta).
-fetch("https://novvicki.pl/api/count.php?host=" + location.hostname)
-  .then(r => r.ok ? r.json() : null)
-  .then(d => {
-    if (!d || !d.sessions) return;
-    const v = document.getElementById("visits");
-    v.querySelector("b").textContent = d.sessions.toLocaleString("pl-PL");
-    v.hidden = false;
-  })
-  .catch(() => {});
-</script>
+<p>Zakładka Tydzień została zastąpiona przez <a href="trendy.html">Trendy</a>.</p>
 </body>
 </html>

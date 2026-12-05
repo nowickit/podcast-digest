@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Trendy · Samo Sedno</title>
+<meta name="description" content="Trendy w polskich podcastach: radar tematów, o których mówią kanały, z liczbą odcinków i kanałów oraz linkami do minuty, w której o tym mowa.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Samo Sedno">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="Trendy · Samo Sedno">
+<meta property="og:description" content="Trendy w polskich podcastach: radar tematów, o których mówią kanały, z liczbą odcinków i kanałów oraz linkami do minuty, w której o tym mowa.">
+<meta property="og:url" content="https://podcast-digest.novvicki.pl/trendy.html">
+<meta property="og:image" content="https://podcast-digest.novvicki.pl/media/samo-sedno-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Samo Sedno: oś czasu odcinka z zapowiedzią, reklamą i startem właściwej rozmowy">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Samo Sedno: nowe odcinki" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css?v=202612031500">
+</head>
+<body>
+<nav class="tabs" aria-label="Zakładki"><div class="wide tabs-in"><a class="brand" href="./">Samo Sedno</a><a href="./">O projekcie</a><a href="odcinki.html">Odcinki</a><a href="trendy.html" aria-current="page">Trendy</a><a href="testy-ab.html">Testy A/B</a><a href="tworcy.html">Twórcy</a></div></nav>
+<script>{const t=document.querySelector(".tabs-in"),a=t.querySelector("[aria-current]");if(a&&t.scrollWidth>t.clientWidth)t.scrollLeft=a.offsetLeft-(t.clientWidth-a.offsetWidth)/2;}</script>
+<style>
+.tr-filters { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 1rem; }
+.tr-filters button { font: 600 .8rem var(--f-body); border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+  border-radius: 999px; padding: .3rem .75rem; cursor: pointer; }
+.tr-filters button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.tr-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 1.5rem; align-items: start; }
+@media (max-width: 820px) { .tr-grid { grid-template-columns: minmax(0, 1fr); } }
+.tr-radar svg { width: 100%; height: auto; display: block; overflow: visible; }
+.tr-radar .ring { fill: none; stroke: var(--line); stroke-width: 1; }
+.tr-radar .band-now { fill: var(--surface); }
+.tr-radar .sector { stroke: var(--line); stroke-width: 1; }
+.tr-radar .ring-l { font: 600 13px var(--f-mono); fill: var(--muted); letter-spacing: .08em; }
+.tr-radar .world-l { font: 600 18px var(--f-body); fill: var(--ink); }
+.tr-radar .dot { fill: var(--content); stroke: var(--paper); stroke-width: 2; }
+.tr-radar .dot.new { fill: var(--ad); }
+.tr-radar .dot.next { fill: var(--surface); stroke: var(--content); stroke-width: 2; }
+.tr-radar .hit { fill: transparent; cursor: pointer; }
+.tr-radar g.t:focus { outline: none; }
+.tr-radar g.t:focus .dot, .tr-radar g.t.sel .dot { stroke: var(--ink); stroke-width: 3; }
+.tr-radar .dim { opacity: .15; }
+.tr-radar .dot-l { font: 600 15px var(--f-body); fill: var(--ink); paint-order: stroke; stroke: var(--paper); stroke-width: 3px; pointer-events: none; }
+.tr-legend { display: flex; flex-wrap: wrap; gap: 1rem; font-size: .85rem; color: var(--muted); margin-top: .5rem; }
+.tr-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: .35rem; vertical-align: -1px; background: var(--content); }
+.tr-legend i.new { background: var(--ad); } .tr-legend i.next { background: var(--surface); border: 2px solid var(--content); width: 6px; height: 6px; }
+.tr-tip { position: fixed; pointer-events: none; background: var(--ink); color: var(--paper); font-size: .8rem; padding: .35rem .55rem; border-radius: 6px; z-index: 5; max-width: 16rem; }
+.tr-card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 1.1rem 1.2rem; }
+.tr-card h2 { margin: .2rem 0 .3rem; font-size: 1.5rem; }
+.tr-card .meta { font: .75rem var(--f-mono); color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+.tr-badge { display: inline-block; font: 600 .7rem var(--f-mono); padding: .1rem .45rem; border-radius: 4px; background: var(--content); color: #fff; margin-left: .35rem; }
+.tr-badge.NEW { background: var(--ad); } .tr-badge.NEXT { background: transparent; color: var(--ink); border: 1px solid var(--content); }
+.tr-metric { display: grid; grid-template-columns: 4.5rem 1fr auto; gap: .6rem; align-items: center; font-size: .9rem; margin: .45rem 0; }
+.tr-metric > span:last-child { white-space: nowrap; }
+.tr-metric .bar { height: 6px; background: var(--code-bg); border-radius: 3px; overflow: hidden; }
+.tr-metric .bar b { display: block; height: 100%; background: var(--content); border-radius: 3px; }
+.tr-card ul { list-style: none; padding: 0; margin: .8rem 0 0; }
+.tr-card li { padding: .6rem 0; border-top: 1px solid var(--line); font-size: .95rem; }
+.tr-card li .src { font-size: .8rem; color: var(--muted); display: block; margin-top: .2rem; }
+.tr-list h3 { font: 600 .8rem var(--f-mono); letter-spacing: .1em; margin: 1.6rem 0 .4rem; }
+.tr-list p.hint { margin: 0 0 .5rem; }
+.tr-list button { display: flex; justify-content: space-between; gap: 1rem; width: 100%; text-align: left; background: none; border: 0;
+  border-top: 1px solid var(--line); padding: .55rem 0; font: inherit; color: var(--ink); cursor: pointer; }
+.tr-list button span:last-child { color: var(--muted); font-size: .85rem; white-space: nowrap; }
+.tr-list button:hover span:first-child { text-decoration: underline; }
+</style>
+<div class="wide" style="padding: 0 1rem">
+  <header class="page">
+    <h1>Trendy</h1>
+    <p class="lede">O czym mówią polskie podcasty, które śledzę: tematy z ostatnich <span id="tr-days">60</span> dni na radarze. Im bliżej środka, tym dłużej temat jest obecny; im większa kropka, tym więcej kanałów o nim mówi.</p>
+  </header>
+  <main>
+    <div class="tr-filters" id="tr-filters" role="group" aria-label="Filtr świata"></div>
+    <div class="tr-grid">
+      <div class="tr-radar">
+        <div id="tr-radar"><p class="tc-empty">Wczytuję trendy…</p></div>
+        <div class="tr-legend" aria-hidden="true"><span><i></i>NOW: obecny od tygodni</span><span><i class="new"></i>NEW: nowy temat</span><span><i class="next"></i>NEXT: pojedynczy sygnał</span></div>
+      </div>
+      <aside class="tr-card" id="tr-card" aria-live="polite"><p class="hint">Kliknij kropkę na radarze albo temat z listy poniżej.</p></aside>
+    </div>
+    <div class="tr-list" id="tr-list"></div>
+    <section>
+      <span class="label">Jak to powstaje</span>
+      <p>Model językowy dostaje analizę każdego odcinka (streszczenie, odpowiedzi, najciekawsze momenty) i wypisuje jego 1–3 główne tematy, a przy każdym jedno zdanie: co odcinek o nim mówi. Widzi też tematy już użyte w innych odcinkach, żeby ten sam temat z różnych kanałów trafiał pod jedną nazwę. Radar liczy z tego tylko liczby:</p>
+      <p><b>Pierścienie.</b> NOW: temat w co najmniej dwóch odcinkach, obecny dłużej niż <span class="tr-new">14</span> dni. NEW: temat w co najmniej dwóch odcinkach, który pojawił się w ostatnich <span class="tr-new">14</span> dniach. NEXT: pojedynczy sygnał, temat z jednego odcinka. Temat, o którym nikt nie mówił od <span id="tr-recent">30</span> dni, znika z radaru.</p>
+      <p><b>Hype</b> to liczba odcinków o temacie (100 = najczęstszy temat), <b>Impact</b> to liczba różnych kanałów, które o nim mówią (100 = wszystkie kanały z tego okresu). Opis trendu pisze model na podstawie zdań z odcinków, więc może coś uprościć. Przy każdym odcinku jest link do minuty, w której o tym mowa.</p>
+    </section>
+  </main>
+</div>
+
+<div class="wrap">
+  <footer>Samo Sedno · Podcast Digest · <a href="mailto:podcast-digest@novvicki.pl">podcast-digest@novvicki.pl</a> · <a href="https://www.facebook.com/sedno.podcast.digest" rel="noopener">Facebook</a> · <a href="feed.xml">RSS</a><span id="visits" hidden> · Odwiedziny: <b></b></span></footer>
+</div>
+<script>
+(async () => {
+  const NS = "http://www.w3.org/2000/svg";
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  const sv = (tag, attrs, text) => { const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); if (text != null) n.textContent = text; return n; };
+  const day = iso => { const d = new Date(iso); return String(d.getDate()).padStart(2, "0") + "." + String(d.getMonth() + 1).padStart(2, "0"); };
+  const odc = n => n === 1 ? "odcinek" : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20)) ? "odcinki" : "odcinków";
+  const kan = n => n === 1 ? "kanał" : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20)) ? "kanały" : "kanałów";
+  const RINGS = ["NOW", "NEW", "NEXT"], R = { NOW: [34, 125], NEW: [125, 205], NEXT: [205, 280] };
+  const RING_DESC = { NOW: "obecny od tygodni", NEW: "nowy temat", NEXT: "pojedynczy sygnał" };
+  const radarBox = document.getElementById("tr-radar"), card = document.getElementById("tr-card"), list = document.getElementById("tr-list");
+  let data, world = "", selected = null;
+  const tip = el("div", "tr-tip"); tip.hidden = true; document.body.append(tip);
+
+  function show(t) {
+    selected = t;
+    document.querySelectorAll("#tr-radar g.t").forEach(g => g.classList.toggle("sel", g.__t === t));
+    card.replaceChildren();
+    card.append(el("div", "meta", t.world), el("h2", null, t.name));
+    const b = el("div", "meta"); b.append("Pierścień", el("span", "tr-badge " + t.ring, t.ring), " " + RING_DESC[t.ring]); card.append(b);
+    const metric = (label, val, text) => {
+      const m = el("div", "tr-metric"); const bar = el("div", "bar"); const fill = el("b"); fill.style.width = val + "%"; bar.append(fill);
+      m.append(el("span", null, label + " " + val), bar, el("span", "hint", text)); return m;
+    };
+    card.append(metric("Hype", t.hype, t.episodes + " " + odc(t.episodes)),
+                metric("Impact", t.impact, t.channels + " z " + data.channels + " " + kan(data.channels)));
+    if (t.description) card.append(el("p", null, t.description));
+    card.append(el("p", "hint", t.episodes > 1 ? "Pierwszy raz " + day(t.first) + ", ostatnio " + day(t.last) + "." : "Odcinek z " + day(t.last) + "."));
+    const ul = el("ul");
+    for (const e of t.items) {
+      const li = el("li"); const b = el("b", null, e.channel + ": ");
+      const a = el("a", "mono-link", e.t ? "od " + e.t : "odcinek"); a.href = e.url; a.rel = "noopener";
+      li.append(b, e.claim + " ", a, el("span", "src", e.title + " · " + day(e.published)));
+      ul.append(li);
+    }
+    card.append(ul);
+    if (matchMedia("(max-width: 820px)").matches) card.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  function radar() {
+    const W = data.worlds, n = W.length, span = 2 * Math.PI / n, a0 = -Math.PI / 2;
+    const svg = sv("svg", { viewBox: "-395 -305 790 610", role: "img", "aria-label": "Radar trendów: " + data.items.length + " tematów w " + n + " światach" });
+    svg.append(sv("circle", { r: R.NOW[1], class: "band-now" }));
+    for (const r of RINGS) svg.append(sv("circle", { r: R[r][1], class: "ring" }));
+    for (let i = 0; i < n; i++) {
+      const a = a0 + i * span;
+      svg.append(sv("line", { x1: Math.cos(a) * R.NOW[0], y1: Math.sin(a) * R.NOW[0], x2: Math.cos(a) * R.NEXT[1], y2: Math.sin(a) * R.NEXT[1], class: "sector" }));
+      const m = a + span / 2, x = Math.cos(m) * 292, y = Math.sin(m) * 292 + 6;
+      svg.append(sv("text", { x, y, class: "world-l", "text-anchor": Math.abs(x) < 30 ? "middle" : x > 0 ? "start" : "end" }, W[i]));
+    }
+    for (const r of RINGS) svg.append(sv("text", { x: 4, y: -R[r][1] + 14, class: "ring-l" }, r));
+    // kropki: w sektorze świata i pierścieniu; częstszy temat bliżej wewnętrznej krawędzi pierścienia
+    const rank = [...data.items].filter(t => t.ring !== "NEXT").sort((a, b) => b.episodes - a.episodes || b.channels - a.channels);
+    const labeled = new Set(rank.slice(0, 10)), pending = [];
+    const labels = sv("g", { "aria-hidden": "true" });  // podpisy na wierzchu, nad wszystkimi kropkami
+    W.forEach((w, wi) => {
+      for (const ring of RINGS) {
+        const ts = data.items.filter(t => t.world === w && t.ring === ring).sort((a, b) => b.hype - a.hype);
+        ts.forEach((t, k) => {
+          const [r0, r1] = R[ring], depth = r1 - r0;
+          const ang = a0 + wi * span + span * (k + 1) / (ts.length + 1);
+          const rad = r0 + depth * (0.22 + 0.5 * (1 - t.hype / 100) + (ts.length > 3 ? (k % 2) * 0.18 : 0));
+          const x = Math.cos(ang) * rad, y = Math.sin(ang) * rad, size = 5 + 7 * t.impact / 100;
+          const g = sv("g", { class: "t", tabindex: 0, role: "button", "aria-label": t.name + ", " + t.ring + ", " + t.episodes + " " + odc(t.episodes) + ", " + t.channels + " " + kan(t.channels) });
+          g.__t = t; g.dataset.world = t.world;
+          g.append(sv("circle", { cx: x, cy: y, r: size, class: "dot " + t.ring.toLowerCase() }), sv("circle", { cx: x, cy: y, r: 15, class: "hit" }));
+          // podpis w pierścieniu NOW na zewnątrz, w dalszych do środka, żeby nie wchodził na nazwy światów
+          const out = (x >= 0) === (ring === "NOW");
+          if (labeled.has(t)) { const l = sv("text", { x: x + (out ? size + 5 : -size - 5), y: y + 5, class: "dot-l", "text-anchor": out ? "start" : "end" }, t.name); l.dataset.world = t.world; pending.push([rank.indexOf(t), l]); }
+          g.addEventListener("click", () => show(t));
+          g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); show(t); } });
+          g.addEventListener("pointerenter", () => { tip.textContent = t.name + " · " + t.episodes + " " + odc(t.episodes) + " · " + t.channels + " " + kan(t.channels); tip.hidden = false; });
+          g.addEventListener("pointermove", e => { tip.style.left = e.clientX + 12 + "px"; tip.style.top = e.clientY + 12 + "px"; });
+          g.addEventListener("pointerleave", () => { tip.hidden = true; });
+          svg.append(g);
+        });
+      }
+    });
+    svg.append(labels);
+    radarBox.replaceChildren(svg);
+    // podpisy od najważniejszego; ten, który zachodzi na już postawiony albo nazwę świata, pomijamy
+    // (nazwa jest w dymku po najechaniu i na liście pod radarem)
+    const boxes = [...svg.querySelectorAll(".world-l")].map(n => n.getBBox());
+    const hit = (a, b) => a.x < b.x + b.width + 4 && b.x < a.x + a.width + 4 && a.y < b.y + b.height + 2 && b.y < a.y + a.height + 2;
+    for (const [, l] of pending.sort((a, b) => a[0] - b[0])) {
+      labels.append(l);
+      const bb = l.getBBox();
+      if (boxes.some(b => hit(bb, b))) l.remove(); else boxes.push(bb);
+    }
+  }
+
+  function lists() {
+    list.replaceChildren();
+    for (const ring of RINGS) {
+      const ts = data.items.filter(t => t.ring === ring && (!world || t.world === world));
+      if (!ts.length) continue;
+      list.append(el("h3", null, ring + " · " + RING_DESC[ring]));
+      for (const t of ts) {
+        const b = el("button"); b.type = "button";
+        b.append(el("span", null, t.name), el("span", null, t.world + " · " + t.episodes + " " + odc(t.episodes) + ", " + t.channels + " " + kan(t.channels)));
+        b.addEventListener("click", () => show(t));
+        list.append(b);
+      }
+    }
+  }
+
+  function filter(w) {
+    world = w;
+    document.querySelectorAll("#tr-filters button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.world === w)));
+    document.querySelectorAll("#tr-radar g.t, #tr-radar .dot-l").forEach(g => g.classList.toggle("dim", !!w && g.dataset.world !== w));
+    lists();
+  }
+
+  try {
+    data = await (await fetch("data/trendy.json", { cache: "no-store" })).json();
+    document.getElementById("tr-days").textContent = data.days;
+    document.getElementById("tr-recent").textContent = data.recent_days;
+    document.querySelectorAll(".tr-new").forEach(s => s.textContent = data.new_days);
+    if (!data.items.length) { radarBox.replaceChildren(el("p", "tc-empty", "Trendy pojawią się, gdy model opisze tematy odcinków.")); return; }
+    const fb = document.getElementById("tr-filters");
+    for (const w of ["", ...data.worlds]) {
+      const b = el("button", null, w || "Wszystkie"); b.type = "button"; b.dataset.world = w;
+      b.addEventListener("click", () => filter(w)); fb.append(b);
+    }
+    radar(); filter("");
+    const first = data.items.find(t => t.ring === "NEW") || data.items[0];
+    if (first) { show(first); }
+  } catch (e) {
+    radarBox.replaceChildren(el("p", "tc-empty", "Nie udało się wczytać trendów."));
+  }
+})();
+</script>
+<script src="https://novvicki.pl/api/web.js" async></script>
+<script>
+// Licznik wspólny dla stron novvicki.pl: web.js zgłasza wizytę do Splunka,
+// count.php zwraca łączną liczbę sesji tej strony (cache 1 minuta).
+fetch("https://novvicki.pl/api/count.php?host=" + location.hostname)
+  .then(r => r.ok ? r.json() : null)
+  .then(d => {
+    if (!d || !d.sessions) return;
+    const v = document.getElementById("visits");
+    v.querySelector("b").textContent = d.sessions.toLocaleString("pl-PL");
+    v.hidden = false;
+  })
+  .catch(() => {});
+</script>
+</body>
+</html>
