@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:51:12+00:00",
+  "updated": "2026-12-05T22:50:02+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -63,8 +63,8 @@
       "episodes": 6,
       "rated": 6,
       "clickbait": {
-        "nie": 6,
-        "trochę": 0,
+        "nie": 5,
+        "trochę": 1,
         "tak": 0
       },
       "tracked": 8,
@@ -73,7 +73,7 @@
       "thumb_changed": 0,
       "direct_starts": 0,
       "last_published": "2026-12-05T16:00:10+00:00",
-      "clickbait_index": 0,
+      "clickbait_index": 8,
       "avg_start_s": 72,
       "avg_duration_s": 2046
     },
@@ -196,9 +196,9 @@
       "episodes": 13,
       "rated": 13,
       "clickbait": {
-        "nie": 5,
-        "trochę": 3,
-        "tak": 5
+        "nie": 4,
+        "trochę": 5,
+        "tak": 4
       },
       "tracked": 13,
       "title_changed": 3,

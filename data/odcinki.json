@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T18:01:35+00:00",
+  "updated": "2026-12-05T22:50:02+00:00",
   "items": [
     {
       "id": "fDzJKbdBEjo",
@@ -10,28 +10,28 @@
       "start": "2:19",
       "start_s": 139,
       "start_url": "https://youtu.be/fDzJKbdBEjo?t=139",
-      "summary": "Odcinek opisuje traktat w Radnot z 1656 roku, który zakładał podział Rzeczypospolitej między Szwecję, Siedmiogród, Brandenburgię i Bogusława Radziwiłła. Projekt ten zakończył się klęską najeźdźców: armia Jerzego II Rakoczego została rozbita przez Polaków i Tatarów. Najważniejszym wnioskiem jest fakt, że próby rozbiorowe pojawiały się w historii Polski już wcześniej niż w XVIII wieku.",
+      "summary": "Odcinek opisuje traktat w Radnot z 1656 roku, który zakładał podział Rzeczypospolitej między Szwecję, Siedmiogród, Brandenburgię i Bogusława Radziwiłła. Projekt zakończył się klęską najeźdźców: armia Jerzego II Rakoczego została rozbita przez Polaków i Tatarów. Głównym wnioskiem jest fakt, że próby rozbiorowe pojawiały się w historii Polski już przed XVIII wiekiem.",
       "title_answer": "",
       "title_answer_t": "",
       "title_answer_link": "",
-      "clickbait": "nie",
-      "clickbait_note": "Tytuł i miniatura uczciwie opisują treść odcinka.",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura stosują krzykliwą formę, ale treść merytorycznie zgadza się z zapowiedzią.",
       "thumbnail_text": "ZAPOMNIANY ROZBIÓR POLSKI",
-      "thumbnail_answer": "Traktat w Radnot z 1656 roku zakładał podział ziem Rzeczypospolitej między Karolem Gustawem, Jerzym II Rakoczym, elektorem brandenburskim i Bogusławem Radziwiłłem.",
+      "thumbnail_answer": "Traktat w Radnot z 1656 roku zakładał podział państwa między Szwecję, Siedmiogród, Brandenburgię i Bogusława Radziwiłła. Plan ten nie został zrealizowany, ponieważ armia Jerzego II Rakoczego została rozbita przez Polaków i Tatarów.",
       "thumbnail_t": "0:13",
       "thumbnail_link": "https://youtu.be/fDzJKbdBEjo?t=13",
       "published": "2026-12-05T16:00:10+00:00",
       "highlights": [
         {
-          "t": "16:37",
-          "url": "https://youtu.be/fDzJKbdBEjo?t=997",
-          "topic": "Karol Gustaw i sojusznicy planowali podział ziem Polski i Litwy.",
+          "t": "16:11",
+          "url": "https://youtu.be/fDzJKbdBEjo?t=971",
+          "topic": "Karol Gustaw, Jerzy Rakoczy, elektor brandenburski i Bogusław Radziwiłł planowali podział ziem.",
           "replayed": false
         },
         {
           "t": "20:25",
           "url": "https://youtu.be/fDzJKbdBEjo?t=1225",
-          "topic": "Traktat w Radnot nie był pierwszym projektem rozbioru Rzeczypospolitej.",
+          "topic": "Traktat w Radnot nie był pierwszym projektem rozbioru w historii.",
           "replayed": false
         },
         {
@@ -41,9 +41,9 @@
           "replayed": false
         },
         {
-          "t": "42:41",
-          "url": "https://youtu.be/fDzJKbdBEjo?t=2561",
-          "topic": "Orda tatarska zdobyła obóz Rakoczego i wzięła 11000 żołnierzy.",
+          "t": "42:10",
+          "url": "https://youtu.be/fDzJKbdBEjo?t=2530",
+          "topic": "Orda tatarska zdobyła obóz Rakoczego i wzięła tysiące żołnierzy w pęta.",
           "replayed": false
         }
       ]
@@ -57,40 +57,40 @@
       "start": "3:05",
       "start_s": 185,
       "start_url": "https://youtu.be/14LnZa6JDMA?t=185",
-      "summary": "Odcinek analizuje brak realnej woli politycznej państw NATO do obrony wschodniej flanki oraz problemy amerykańskiego przemysłu zbrojeniowego. Głównym wnioskiem jest teza, że Polska jest traktowana instrumentalnie, a obietnice stałej bazy USA służą głównie jako narzędzie nacisku.",
-      "title_answer": "Tak. USA wykorzystują obietnicę bazy jako narzędzie nacisku na polskie elity, aby zapobiec samodzielnej eskalacji Warszawy wobec Rosji.",
-      "title_answer_t": "48:21",
-      "title_answer_link": "https://youtu.be/14LnZa6JDMA?t=2901",
+      "summary": "Odcinek analizuje brak realnej woli politycznej państw NATO do obrony wschodniej flanki przed Rosją. Głównym wnioskiem jest teza, że USA traktują obietnicę bazy w Polsce jako narzędzie nacisku politycznego, a nie strategiczną konieczność.",
+      "title_answer": "Tak. USA wykorzystują obietnicę bazy do wywierania nacisku na polskie elity i zwiększają koszty inwestycji, podczas gdy ich własny przemysł zbrojeniowy nie nadąża z produkcją.",
+      "title_answer_t": "47:19",
+      "title_answer_link": "https://youtu.be/14LnZa6JDMA?t=2839",
       "clickbait": "trochę",
-      "clickbait_note": "Tytuł jest sensacyjny, ale treść odnosi się do poruszanych w rozmowie kwestii kosztów i wiarygodności bazy.",
+      "clickbait_note": "Tytuł używa sensacyjnych sformułowań, ale treść potwierdza tezę o instrumentalnym traktowaniu Polski przez USA.",
       "thumbnail_text": "USA ZWODZĄ POLSKĘ? FORT TRUMP NIE POWSTANIE?",
-      "thumbnail_answer": "Tak. Fort Trump, czyli planowana stała baza USA w Polsce, prawdopodobnie nie powstanie w pełnym wymiarze z powodu wysokich kosztów i nieopłacalności dla amerykańskich podatników.",
+      "thumbnail_answer": "Tak. Fort Trump, czyli stała baza USA w Polsce, prawdopodobnie nie powstanie w pełnym zakresie, gdyż EUCOM oszacował koszty na 6,6 mld dolarów, a Amerykanie traktują ten projekt instrumentalnie, by kontrolować decyzje polityczne Warszawy.",
       "thumbnail_t": "44:11",
       "thumbnail_link": "https://youtu.be/14LnZa6JDMA?t=2651",
       "published": "2026-12-04T16:34:11+00:00",
       "highlights": [
         {
-          "t": "8:16",
-          "url": "https://youtu.be/14LnZa6JDMA?t=496",
-          "topic": "Analiza listu generała Kukuły o brakach w obronie powietrznej NATO",
+          "t": "8:46",
+          "url": "https://youtu.be/14LnZa6JDMA?t=526",
+          "topic": "List generała Kukuły ujawnia brak gotowości NATO do obrony terytorium Polski",
           "replayed": false
         },
         {
-          "t": "20:46",
-          "url": "https://youtu.be/14LnZa6JDMA?t=1246",
-          "topic": "Paradoks rosyjskiej siły i jej wpływ na decyzje sojuszników",
+          "t": "21:16",
+          "url": "https://youtu.be/14LnZa6JDMA?t=1276",
+          "topic": "Rosja nie stanowi egzystencjalnego zagrożenia dla wszystkich państw członkowskich Sojuszu",
           "replayed": false
         },
         {
           "t": "44:11",
           "url": "https://youtu.be/14LnZa6JDMA?t=2651",
-          "topic": "Problemy finansowe i strategiczne związane z budową Fort Trump",
+          "topic": "Notatka EUCOM wycenia koszt stałej bazy w Polsce na 6,6 mld dolarów",
           "replayed": false
         },
         {
           "t": "1:02:15",
           "url": "https://youtu.be/14LnZa6JDMA?t=3735",
-          "topic": "Walka frakcji w administracji USA o kierunek polityki zagranicznej",
+          "topic": "W administracji USA ścierają się frakcje zwolenników prymatu i powściągliwości",
           "replayed": false
         }
       ]
@@ -294,40 +294,40 @@
       "start": "0:00",
       "start_s": 0,
       "start_url": "https://youtu.be/VEqCbYt2U4c?t=0",
-      "summary": "Odcinek krytykuje projekt ustawy o zawodzie psychoterapeuty, podkreślając brak naukowej podstawy w projekcie, nieprzezroczyste procesy tworzenia ustawy oraz brak stanowiska rządu. Najważniejszy wniosek to, że decyzje o uznawaniu psychoterapii będą podejmowane przez grupy z pseudonaukowymi podejściami, nie przez naukowców lub ministerstwo.",
-      "title_answer": "Państwo nie zajmuje stanowiska wobec projektu ustawy: wiceminister zdrowia Katarzyna Kępka przyznała, że „nie ma stanowiska rządu do tego projektu”.",
-      "title_answer_t": "1:03",
-      "title_answer_link": "https://youtu.be/VEqCbYt2U4c?t=63",
-      "clickbait": "nie",
-      "clickbait_note": "Tytuł i miniatura zgodnie opisują treść odcinka, który faktycznie omawia nieprzezroczyste procesy tworzenia ustawy i brak stanowiska rządu.",
+      "summary": "Materiał krytykuje projekt ustawy o zawodzie psychoterapeuty za brak transparentności i standardów naukowych. Autor wykazuje, że państwo oddaje regulację zawodu w ręce lobbystów i zwolenników pseudonauk.",
+      "title_answer": "Rząd nie ma oficjalnego stanowiska w sprawie projektu, a regulacja zawodu medycznego została oddana w ręce nieformalnych grup lobbystów.",
+      "title_answer_t": "0:31",
+      "title_answer_link": "https://youtu.be/VEqCbYt2U4c?t=31",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura są sensacyjne, ale treść potwierdza opisane nieprawidłowości.",
       "thumbnail_text": "SKANDALICZNE KULISY PROJEKTU USTAWY",
-      "thumbnail_answer": "Projekt ustawy powstawał w nieprzejrzysty sposób, a pisała go grupa związków promujących pseudonaukowe metody, takie jak analiza bioenergetyczna i ustawienia Hellingera.",
+      "thumbnail_answer": "Projekt ustawy powstawał w nieprzejrzysty sposób przy udziale osób w konflikcie interesów, takich jak Anna Kazuba i poseł Władysław Giżyński. W prace grupy roboczej weszły organizacje promujące niepotwierdzone naukowo metody, na przykład analizę bioenergetyczną.",
       "thumbnail_t": "0:00",
       "thumbnail_link": "https://youtu.be/VEqCbYt2U4c?t=0",
       "published": "2026-12-04T13:00:35+00:00",
       "highlights": [
         {
-          "t": "2:41",
-          "url": "https://youtu.be/VEqCbYt2U4c?t=161",
-          "topic": "Sejmowa komisja pyta o lobbyści, mimo że połowa sali lobbowała za ustawą.",
+          "t": "0:31",
+          "url": "https://youtu.be/VEqCbYt2U4c?t=31",
+          "topic": "Wiceminister Katarzyna Kępka twierdzi, że rząd nie ma stanowiska do projektu.",
           "replayed": false
         },
         {
-          "t": "6:53",
-          "url": "https://youtu.be/VEqCbYt2U4c?t=413",
-          "topic": "Brak precyzji w ustawie: 'aktualna wiedza' bez określenia naukowej podstawy.",
+          "t": "4:47",
+          "url": "https://youtu.be/VEqCbYt2U4c?t=287",
+          "topic": "Anna Kazuba i poseł Władysław Giżyński są powiązani biznesowo.",
           "replayed": false
         },
         {
-          "t": "9:58",
-          "url": "https://youtu.be/VEqCbYt2U4c?t=598",
-          "topic": "Analiza bioenergetyczna jako pseudonauka bez dowodów naukowych.",
+          "t": "9:26",
+          "url": "https://youtu.be/VEqCbYt2U4c?t=566",
+          "topic": "W grupie roboczej działają zwolennicy niepotwierdzonej naukowo analizy bioenergetycznej.",
           "replayed": false
         },
         {
-          "t": "15:06",
-          "url": "https://youtu.be/VEqCbYt2U4c?t=906",
-          "topic": "Debata o absurdalnym artykule 113 ustawy, który zagraża pacjentom.",
+          "t": "13:04",
+          "url": "https://youtu.be/VEqCbYt2U4c?t=784",
+          "topic": "Milena Karlińska Nechrebecka promowała w przeszłości groźne ustawienia Hellingera.",
           "replayed": false
         }
       ]
@@ -435,14 +435,14 @@
       "start": "0:40",
       "start_s": 40,
       "start_url": "https://youtu.be/ogTa-nroHKg?t=40",
-      "summary": "Marek Budzisz analizuje potencjalne scenariusze zakończenia wojny na Ukrainie i ich wpływ na bezpieczeństwo Polski. Najważniejszym wnioskiem jest to, że niekorzystny pokój lub kapitulacja Ukrainy zmusiłyby Polskę do drastycznego zwiększenia wydatków na zbrojenia.",
+      "summary": "Marek Budzisz analizuje scenariusze zakończenia wojny na Ukrainie i ich wpływ na bezpieczeństwo Polski. Najważniejszym wnioskiem jest to, że pokój na warunkach amerykańskich jest dla Polski najkorzystniejszy, podczas gdy kapitulacja Ukrainy może zmusić Polskę do wydatków na zbrojenia rzędu 15% PKB.",
       "title_answer": "",
       "title_answer_t": "",
       "title_answer_link": "",
       "clickbait": "nie",
-      "clickbait_note": "Tytuł i miniatura uczciwie zapowiadają analizę ryzyk związanych z wojną na Ukrainie.",
+      "clickbait_note": "Tytuł i miniatura zapowiadają analizę ryzyk dla Polski, co jest głównym tematem rozmowy.",
       "thumbnail_text": "UKRAINA WCIĄGNIE POLSKĘ DO WOJNY?",
-      "thumbnail_answer": "Tak, istnieje takie ryzyko, dlatego Polska powinna prowadzić politykę z pełną świadomością tego zagrożenia. Z drugiej strony niekorzystny pokój może zmusić Polskę do wydawania nawet 15% PKB na obronność.",
+      "thumbnail_answer": "Tak. Istnieje realne zagrożenie zaangażowania państw trzecich w konflikt, dlatego Polska musi prowadzić politykę z pełną świadomością tego ryzyka.",
       "thumbnail_t": "0:40",
       "thumbnail_link": "https://youtu.be/ogTa-nroHKg?t=40",
       "published": "2026-12-04T07:00:22+00:00",
@@ -450,25 +450,25 @@
         {
           "t": "0:40",
           "url": "https://youtu.be/ogTa-nroHKg?t=40",
-          "topic": "Ryzyko wciągnięcia Polski do wojny i konieczność świadomej polityki",
-          "replayed": false
-        },
-        {
-          "t": "2:12",
-          "url": "https://youtu.be/ogTa-nroHKg?t=132",
-          "topic": "Analiza propozycji amerykańskiej jako najbardziej korzystnego scenariusza dla Polski",
+          "topic": "Ryzyko zaangażowania Polski w konflikt wymaga prowadzenia świadomej polityki państwa.",
           "replayed": false
         },
         {
           "t": "4:18",
           "url": "https://youtu.be/ogTa-nroHKg?t=258",
-          "topic": "Koszty finansowe dla Polski w przypadku niekorzystnego pokoju",
+          "topic": "Przegrana Ukrainy może zmusić Polskę do wydatków na zbrojenia rzędu 15% PKB.",
           "replayed": false
         },
         {
-          "t": "20:08",
-          "url": "https://youtu.be/ogTa-nroHKg?t=1208",
-          "topic": "Ocena determinacji Rosji i analiza strat militarnych Federacji Rosyjskiej",
+          "t": "11:07",
+          "url": "https://youtu.be/ogTa-nroHKg?t=667",
+          "topic": "Propozycja Trumpa zakłada suwerenną Ukrainę i wzmocnienie wschodniej flanki NATO.",
+          "replayed": false
+        },
+        {
+          "t": "21:17",
+          "url": "https://youtu.be/ogTa-nroHKg?t=1277",
+          "topic": "Rosja traktuje wojnę jako egzystencjalną, co zwiększa determinację jej przywództwa.",
           "replayed": false
         }
       ]
@@ -482,40 +482,40 @@
       "start": "1:22",
       "start_s": 82,
       "start_url": "https://youtu.be/Cj79hBwCxUE?t=82",
-      "summary": "Odcinek przedstawia przegląd aktualnych wydarzeń politycznych i gospodarczych w Polsce oraz na świecie. Najważniejszymi tematami są zniesienie dwukadencyjności w samorządach, zamrożenie cen gazu oraz plany ponownego otwierania kopalni węgla.",
+      "summary": "Odcinek omawia aktualne wydarzenia polityczne i gospodarcze w Polsce oraz za granicą. Najważniejszymi wątkami są zmiany w prawie wyborczym, zamrożenie cen gazu oraz kwestie energetyczne.",
       "title_answer": "",
       "title_answer_t": "",
       "title_answer_link": "",
       "clickbait": "nie",
-      "clickbait_note": "Tytuł i miniatura rzetelnie informują o poruszanych w odcinku tematach.",
+      "clickbait_note": "Tytuł i miniatura rzetelnie opisują poruszane w odcinku tematy.",
       "thumbnail_text": "SEJM ZNIÓSŁ DWUKADENCYJNOŚĆ W SAMORZĄDACH",
-      "thumbnail_answer": "Sejm przyjął nowelizację kodeksu wyborczego znoszącą limit dwóch kadencji dla wójtów, burmistrzów i prezydentów miast.",
+      "thumbnail_answer": "Sejm przyjął nowelizację kodeksu wyborczego znoszącą limit dwóch kadencji dla wójtów, burmistrzów i prezydentów miast. Za zmianami zagłosowało 223 posłów, a przeciw 212.",
       "thumbnail_t": "1:11",
       "thumbnail_link": "https://youtu.be/Cj79hBwCxUE?t=71",
       "published": "2026-12-04T05:00:36+00:00",
       "highlights": [
         {
-          "t": "1:11",
-          "url": "https://youtu.be/Cj79hBwCxUE?t=71",
-          "topic": "Zniesienie limitu dwóch kadencji dla włodarzy samorządowych",
+          "t": "3:17",
+          "url": "https://youtu.be/Cj79hBwCxUE?t=197",
+          "topic": "Posłowie poparli zamrożenie cen gazu na 2027 rok.",
           "replayed": false
         },
         {
-          "t": "3:10",
-          "url": "https://youtu.be/Cj79hBwCxUE?t=190",
-          "topic": "Zamrożenie cen gazu dla odbiorców w 2027 roku",
+          "t": "4:24",
+          "url": "https://youtu.be/Cj79hBwCxUE?t=264",
+          "topic": "Generał Wiesław Kukuła krytykuje stan obrony powietrznej NATO.",
           "replayed": false
         },
         {
-          "t": "8:56",
-          "url": "https://youtu.be/Cj79hBwCxUE?t=536",
-          "topic": "Prace Litwy nad podatkiem od zysków firm naftowych",
+          "t": "8:38",
+          "url": "https://youtu.be/Cj79hBwCxUE?t=518",
+          "topic": "Litewski Parlament pracuje nad podatkiem od zysków firm naftowych.",
           "replayed": false
         },
         {
-          "t": "10:28",
-          "url": "https://youtu.be/Cj79hBwCxUE?t=628",
-          "topic": "Poparcie ministra dla ponownego otwierania kopalni węgla",
+          "t": "10:14",
+          "url": "https://youtu.be/Cj79hBwCxUE?t=614",
+          "topic": "Minister Wojciech Balczun popiera otwieranie na nowo kopalni węgla.",
           "replayed": false
         }
       ]
@@ -2067,38 +2067,34 @@
       "start": "2:05",
       "start_s": 125,
       "start_url": "https://youtu.be/TvlsJ0155RE?t=125",
-      "summary": "Odcinek wyjaśnia, że firmy ustalają ceny nie na podstawie kosztów, ale poprzez manipulację percepcją wartości i psychologię konsumenta. Kluczowy wniosek: cena jest jednostką wartości, a nie tylko liczbą.",
-      "title_answer": "Proces ustalania cen opiera się na psychologii konsumenta, nie na kosztach. Firmy tworzą percepcję wartości poprzez promocje, takie jak „20% gratis” zamiast „20% taniej”, by zwiększyć sprzedaż.",
-      "clickbait": "tak",
-      "clickbait_note": "Miniatura obiecuje absurdalny temat 'wielki biznes robi nas w konia', który nie jest poruszony w odcinku.",
+      "summary": "Maciej Kraus wyjaśnia psychologiczne i strategiczne mechanizmy ustalania cen produktów. Najważniejszym wnioskiem jest to, że wartość towaru jest kreowana w głowie klienta, a firmy wykorzystują dane i emocje, aby zmaksymalizować zyski.",
+      "title_answer": "Proces ustalania cen opiera się na trzech filarach: kosztach produkcji, ofertach konkurencji oraz postrzeganiu wartości przez klienta. Cena jest traktowana jako jednostka wartości, a nie tylko suma kosztów.",
+      "title_answer_t": "38:43",
+      "title_answer_link": "https://youtu.be/TvlsJ0155RE?t=2323",
+      "clickbait": "trochę",
+      "clickbait_note": "Miniatura używa sensacyjnego języka, ale odcinek faktycznie wyjaśnia techniki manipulacji cenowej.",
       "thumbnail_text": "JAK WIELKI BIZNES ROBI NAS W KONIA",
-      "thumbnail_answer": "Odcinek nie porusza tematu 'wielki biznes robi nas w konia'. Miniatura jest clickbaitem, obiecując absurdalny temat niezgodny z treścią.",
-      "thumbnail_t": "",
-      "thumbnail_link": "",
+      "thumbnail_answer": "Firmy stosują sztuczne punkty odniesienia, takie jak zawyżone ceny pierwotne, oraz personalizują oferty za pomocą AI i danych o przeglądanych stronach. Wykorzystują też promocje z gratisami, które są dla sprzedawcy tańsze niż bezpośrednie obniżki cen.",
+      "thumbnail_t": "5:43",
+      "thumbnail_link": "https://youtu.be/TvlsJ0155RE?t=343",
       "published": "2026-11-26T18:00:29+00:00",
       "highlights": [
         {
-          "t": "5:56",
-          "url": "https://youtu.be/TvlsJ0155RE?t=356",
-          "topic": "20% gratis vs 20% taniej: która promocja opłaca się firmie?",
+          "t": "21:13",
+          "url": "https://youtu.be/TvlsJ0155RE?t=1273",
+          "topic": "W polskim e-commerce tylko 33% produktów faktycznie potaniało w Black Friday.",
           "replayed": false
         },
         {
-          "t": "21:01",
-          "url": "https://youtu.be/TvlsJ0155RE?t=1261",
-          "topic": "Black Friday: 33% produktów taniej, 22% drożej.",
+          "t": "52:06",
+          "url": "https://youtu.be/TvlsJ0155RE?t=3126",
+          "topic": "Apple zarabia na całym ekosystemie usług, a nie tylko na iPhone'ach.",
           "replayed": false
         },
         {
-          "t": "43:54",
-          "url": "https://youtu.be/TvlsJ0155RE?t=2634",
-          "topic": "Luksusowe marki unikają obniżek, by utrzymać prestiż.",
-          "replayed": false
-        },
-        {
-          "t": "50:19",
-          "url": "https://youtu.be/TvlsJ0155RE?t=3019",
-          "topic": "Apple zwiększa zyski przez ekosystem, nie tylko przez telefony.",
+          "t": "1:06:20",
+          "url": "https://youtu.be/TvlsJ0155RE?t=3980",
+          "topic": "Zasady zakupów obejmują ustalenie potrzeb przed przeglądaniem ofert promocyjnych.",
           "replayed": false
         }
       ]
