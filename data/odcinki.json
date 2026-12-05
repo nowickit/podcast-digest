@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T00:35:05+00:00",
+  "updated": "2026-12-05T07:42:07+00:00",
   "items": [
     {
       "id": "14LnZa6JDMA",
@@ -140,6 +140,53 @@
           "t": "27:39",
           "url": "https://youtu.be/aBv37GvtgsY?t=1659",
           "topic": "38 tys. dzieci wywiezionych z Ukrainy do Rosji",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "VRS2V9Yuu8c",
+      "channel": "Kanał Otwarty",
+      "title": "Tusk kontra TVN,  Mentzen z PSL, a artyści boją się biedy -  Odloty tygodnia",
+      "duration": 1371,
+      "url": "https://youtu.be/VRS2V9Yuu8c",
+      "start": "0:09",
+      "start_s": 9,
+      "start_url": "https://youtu.be/VRS2V9Yuu8c?t=9",
+      "summary": "Kamila Baranowska analizuje najbardziej absurdalne i kontrowersyjne wydarzenia z ostatniego tygodnia w polskiej polityce oraz mediach. Odcinek pokazuje hipokryzję polityków oraz brak świadomości historycznej u części osób wpływowych w internecie.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł rzetelnie opisuje wszystkie główne wątki poruszone w materiale.",
+      "thumbnail_text": "",
+      "thumbnail_answer": "",
+      "thumbnail_t": "",
+      "thumbnail_link": "",
+      "published": "2026-12-04T15:28:44+00:00",
+      "highlights": [
+        {
+          "t": "0:40",
+          "url": "https://youtu.be/VRS2V9Yuu8c?t=40",
+          "topic": "Egzotyczne porozumienie PSL z Konfederacją i Rozwojem Plus w sprawie samorządów",
+          "replayed": false
+        },
+        {
+          "t": "9:01",
+          "url": "https://youtu.be/VRS2V9Yuu8c?t=541",
+          "topic": "Krytyka materiału TVN24 przez Donalda Tuska w sprawie ministra Kierwińskiego",
+          "replayed": false
+        },
+        {
+          "t": "11:37",
+          "url": "https://youtu.be/VRS2V9Yuu8c?t=697",
+          "topic": "Obawy artystów przed biedą na emeryturze i status artysty zawodowego",
+          "replayed": false
+        },
+        {
+          "t": "18:28",
+          "url": "https://youtu.be/VRS2V9Yuu8c?t=1108",
+          "topic": "Kontrowersyjne wypowiedzi influencerki Zoi Skubis o postrzeganiu Rosji jako agresora",
           "replayed": false
         }
       ]
