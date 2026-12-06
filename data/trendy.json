@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-06T14:25:02+00:00",
+  "updated": "2026-12-06T17:52:05+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 13,
+      "episodes": 14,
       "channels": 5,
       "first": "2026-11-14T00:00:00+00:00",
       "last": "2026-12-04T16:00:06+00:00",
@@ -36,6 +36,15 @@
           "claim": "Putin dąży do pełnej kontroli nad Ukrainą a nie tylko do aneksji części terytoriów",
           "t": "1:36",
           "url": "https://youtu.be/dktuNdDMrzw?t=96"
+        },
+        {
+          "id": "0UgCnQdf0Jc",
+          "channel": "Kanał Otwarty",
+          "title": "Kijów bez prądu, wody i ogrzewania. Czy Ukraińcy wytrzymają zimę? Helena Krajewska",
+          "published": "2026-12-04T10:37:03+00:00",
+          "claim": "Kijów przypomina miejscowość przyfrontową przez codzienne ataki i braki mediów",
+          "t": "1:10",
+          "url": "https://youtu.be/0UgCnQdf0Jc?t=70"
         },
         {
           "id": "ogTa-nroHKg",
@@ -130,7 +139,7 @@
       ],
       "hype": 100,
       "impact": 42,
-      "description": "Podcasty analizują straty Rosji na podstawie wycieków danych oraz wzajemne ataki dronów na Kijów i Moskwę. Poruszają kwestie celów Putina, debaty w NATO oraz gotowości Zełenskiego do zawieszenia broni przy jednoczesnych deportacjach dzieci."
+      "description": "Podcasty wskazują na ogromne straty Rosji potwierdzone wyciekami danych oraz na dążenie Putina do pełnej kontroli nad Ukrainą. Omówiono wzajemne ataki dronów na Moskwę i Kijów oraz debatę w NATO o zestrzeliwaniu rakiet."
     },
     {
       "name": "Obronność Polski",
@@ -241,7 +250,7 @@
           "url": "https://youtu.be/UVm_wdJ1YLg?t=1195"
         }
       ],
-      "hype": 85,
+      "hype": 79,
       "impact": 50,
       "description": "Podcasty wskazują na braki w strategii i obronie przeciwlotniczej Polski oraz dyskutują o kwestiach zestrzeliwania dronów i rakiet. Pojawiają się postulaty budowy własnych systemów na wzór Izraela oraz obawy o wysokie wydatki na obronność."
     },
@@ -318,7 +327,7 @@
           "url": "https://youtu.be/UVm_wdJ1YLg?t=854"
         }
       ],
-      "hype": 54,
+      "hype": 50,
       "impact": 33,
       "description": "AI rozwiązuje złożone problemy matematyczne i hipotezę Riemanna, wspiera ochronę satelitów oraz personalizację ofert. Wskazano na ryzyko zależności od USA przy systemach armii, motywacje zwierzęce w inwestycjach oraz błąd językowy w nazwie technologii."
     },
@@ -386,9 +395,68 @@
           "url": "https://youtu.be/xSbjU2KOPWg?t=1092"
         }
       ],
-      "hype": 46,
+      "hype": 43,
       "impact": 25,
       "description": "Podcasty wskazują na wysoką szansę powstania bazy USA w Polsce oraz jej rolę w grze o równowagę sił w Europie. Pojawiają się jednak obawy o koszty, wpływ Palantiru na system wojskowy oraz zasadność polegania na gwarancjach USA."
+    },
+    {
+      "name": "Bezpieczeństwo w Polsce",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NOW",
+      "episodes": 5,
+      "channels": 3,
+      "first": "2026-11-22T15:57:17+00:00",
+      "last": "2026-12-02T18:00:38+00:00",
+      "items": [
+        {
+          "id": "AqHUAwdxISU",
+          "channel": "TERAZ WP",
+          "title": "Rosyjskie rakiety, policja i specjalsi. Polska zdała test odporności? | Płk Lewandowski | TERAZ WP",
+          "published": "2026-12-02T18:00:38+00:00",
+          "claim": "Analiza zamachu w Krakowie wskazuje na brak pełnej odporności państwa na kryzysy",
+          "t": "3:10",
+          "url": "https://youtu.be/AqHUAwdxISU?t=190"
+        },
+        {
+          "id": "u_Ou800KyOg",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Bogatsi niż Japonia? Ekonomia Polandmaxxingu",
+          "published": "2026-11-27T10:22:34+00:00",
+          "claim": "W Polsce odnotowuje się niską liczbę przestępstw w porównaniu z Europą",
+          "t": "43:41",
+          "url": "https://youtu.be/u_Ou800KyOg?t=2621"
+        },
+        {
+          "id": "Fai2OxdPswY",
+          "channel": "TERAZ WP",
+          "title": "\"Łowca Fotoradarów\" vs Jan Śpiewak o odcinkowym pomiarze prędkości i drogowych szaleńcach | TERAZ WP",
+          "published": "2026-11-25T21:05:27+00:00",
+          "claim": "Polska potrzebuje zmiany mentalności kierowców aby poprawić bezpieczeństwo na drogach",
+          "t": "1:02:18",
+          "url": "https://youtu.be/Fai2OxdPswY?t=3738"
+        },
+        {
+          "id": "USQeWw2BTzI",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Jak Rosja prowadzi wojnę (hybrydową) przeciwko Europie.",
+          "published": "2026-11-24T15:00:31+00:00",
+          "claim": "W Polsce doszło do sabotażu torów kolejowych z użyciem ładunku C4",
+          "t": "30:08",
+          "url": "https://youtu.be/USQeWw2BTzI?t=1808"
+        },
+        {
+          "id": "Ci_FxPH7MTc",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#612 Fakty i Mity o Polskiej Elektrowni Jądrowej, Budowa Elektrowni w Polsce - Zbigniew Wiegner",
+          "published": "2026-11-22T15:57:17+00:00",
+          "claim": "Reaktor AP1000 posiada system pasywnego chłodzenia działający przez 72 godziny",
+          "t": "45:37",
+          "url": "https://youtu.be/Ci_FxPH7MTc?t=2737"
+        }
+      ],
+      "hype": 36,
+      "impact": 25,
+      "description": "Podcasty wskazują na niską liczbę przestępstw w Polsce, ale jednocześnie alarmują o sabotażu torów i braku odporności państwa na kryzysy. Poruszane są także kwestie bezpieczeństwa na drogach oraz systemów chłodzenia reaktora AP1000."
     },
     {
       "name": "Tworzenie treści",
@@ -436,7 +504,7 @@
           "url": "https://youtu.be/884tQHr1G9E?t=751"
         }
       ],
-      "hype": 31,
+      "hype": 29,
       "impact": 17,
       "description": "Tworzenie treści wiąże się z monetyzacją kontrowersji i upokarzaniem osób z niepełnosprawnością lub negatywnym wpływem TikToka na poczucie jakości życia. W kwestii sukcesu wskazuje się na wyższość charyzmy nad strategią."
     },
@@ -477,7 +545,7 @@
           "url": "https://youtu.be/c0nGWITuobY?t=373"
         }
       ],
-      "hype": 23,
+      "hype": 21,
       "impact": 17,
       "description": "W Polsce produktywność godzinowa przewyższa japońską, jednak rynek pracy cechuje się karą za rodzicielstwo dla kobiet oraz niskimi zarobkami osób z wysokimi kwalifikacjami."
     },
@@ -518,9 +586,41 @@
           "url": "https://youtu.be/Fu8P_wcaiM0?t=562"
         }
       ],
-      "hype": 23,
+      "hype": 21,
       "impact": 8,
       "description": "Oszczędzanie polega na nawyku płacenia sobie przed zakupami, wyborze produktów o niższym koszcie jednego użycia oraz transferze środków z TFI na tanie konto maklerskie."
+    },
+    {
+      "name": "Ceny energii",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-11-22T15:57:17+00:00",
+      "last": "2026-12-04T05:00:36+00:00",
+      "items": [
+        {
+          "id": "Cj79hBwCxUE",
+          "channel": "Kanał Otwarty",
+          "title": "4.12: Dwukadencyjność zniesiona, zamrożenie cen gazu, kopalnie węgla na nowo, Litwa i podatki",
+          "published": "2026-12-04T05:00:36+00:00",
+          "claim": "Posłowie poparli zamrożenie cen gazu na 2027 rok",
+          "t": "3:17",
+          "url": "https://youtu.be/Cj79hBwCxUE?t=197"
+        },
+        {
+          "id": "Ci_FxPH7MTc",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#612 Fakty i Mity o Polskiej Elektrowni Jądrowej, Budowa Elektrowni w Polsce - Zbigniew Wiegner",
+          "published": "2026-11-22T15:57:17+00:00",
+          "claim": "Budowa elektrowni jądrowej wymaga międzynarodowej współpracy i ścisłych norm jakościowych",
+          "t": "",
+          "url": "https://youtu.be/Ci_FxPH7MTc?t=132"
+        }
+      ],
+      "hype": 14,
+      "impact": 17,
+      "description": "Jedna publikacja informuje o zamrożeniu cen gazu w 2027 roku, a druga wskazuje na potrzebę współpracy międzynarodowej i norm jakościowych przy budowie elektrowni jądrowej."
     },
     {
       "name": "Relacje polsko ukraińskie",
@@ -550,7 +650,7 @@
           "url": "https://youtu.be/lmjLBDDTOR0?t=1935"
         }
       ],
-      "hype": 15,
+      "hype": 14,
       "impact": 17,
       "description": "Relacje polsko ukraińskie są analizowane przez pryzmat obecnego traktowania Polski jako przydatnego sojusznika oraz historycznych napięć z okresu przed II wojną światową."
     },
@@ -582,7 +682,7 @@
           "url": "https://youtu.be/Fu8P_wcaiM0"
         }
       ],
-      "hype": 15,
+      "hype": 14,
       "impact": 8,
       "description": "Skuteczna strategia inwestycyjna obejmuje samoocenę, portfel oraz rutyny. W 2026 roku najlepszym wyborem na konto IKE lub IKZE jest eMakler z powodu stałych niskich kosztów."
     },
@@ -713,68 +813,9 @@
           "url": "https://youtu.be/3YVkFFw1ycc?t=2205"
         }
       ],
-      "hype": 100,
+      "hype": 93,
       "impact": 33,
       "description": "Podcasty wskazują na brak gotowości NATO do obrony Polski, luki w obronie powietrznej oraz zależność od USA i presję hybrydową Rosji. Pojawiają się kwestie braku konsensusu w Sojuszu oraz propozycja Trumpa dotycząca wzmocnienia wschodniej flanki."
-    },
-    {
-      "name": "Bezpieczeństwo w Polsce",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEW",
-      "episodes": 5,
-      "channels": 3,
-      "first": "2026-11-22T15:57:17+00:00",
-      "last": "2026-12-02T18:00:38+00:00",
-      "items": [
-        {
-          "id": "AqHUAwdxISU",
-          "channel": "TERAZ WP",
-          "title": "Rosyjskie rakiety, policja i specjalsi. Polska zdała test odporności? | Płk Lewandowski | TERAZ WP",
-          "published": "2026-12-02T18:00:38+00:00",
-          "claim": "Analiza zamachu w Krakowie wskazuje na brak pełnej odporności państwa na kryzysy",
-          "t": "3:10",
-          "url": "https://youtu.be/AqHUAwdxISU?t=190"
-        },
-        {
-          "id": "u_Ou800KyOg",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Bogatsi niż Japonia? Ekonomia Polandmaxxingu",
-          "published": "2026-11-27T10:22:34+00:00",
-          "claim": "W Polsce odnotowuje się niską liczbę przestępstw w porównaniu z Europą",
-          "t": "43:41",
-          "url": "https://youtu.be/u_Ou800KyOg?t=2621"
-        },
-        {
-          "id": "Fai2OxdPswY",
-          "channel": "TERAZ WP",
-          "title": "\"Łowca Fotoradarów\" vs Jan Śpiewak o odcinkowym pomiarze prędkości i drogowych szaleńcach | TERAZ WP",
-          "published": "2026-11-25T21:05:27+00:00",
-          "claim": "Polska potrzebuje zmiany mentalności kierowców aby poprawić bezpieczeństwo na drogach",
-          "t": "1:02:18",
-          "url": "https://youtu.be/Fai2OxdPswY?t=3738"
-        },
-        {
-          "id": "USQeWw2BTzI",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Jak Rosja prowadzi wojnę (hybrydową) przeciwko Europie.",
-          "published": "2026-11-24T15:00:31+00:00",
-          "claim": "W Polsce doszło do sabotażu torów kolejowych z użyciem ładunku C4",
-          "t": "30:08",
-          "url": "https://youtu.be/USQeWw2BTzI?t=1808"
-        },
-        {
-          "id": "Ci_FxPH7MTc",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#612 Fakty i Mity o Polskiej Elektrowni Jądrowej, Budowa Elektrowni w Polsce - Zbigniew Wiegner",
-          "published": "2026-11-22T15:57:17+00:00",
-          "claim": "Reaktor AP1000 posiada system pasywnego chłodzenia działający przez 72 godziny",
-          "t": "45:37",
-          "url": "https://youtu.be/Ci_FxPH7MTc?t=2737"
-        }
-      ],
-      "hype": 38,
-      "impact": 25,
-      "description": "Podcasty wskazują na niską liczbę przestępstw w Polsce, ale jednocześnie alarmują o sabotażu torów i braku odporności państwa na kryzysy. Poruszane są także kwestie bezpieczeństwa na drogach oraz systemów chłodzenia reaktora AP1000."
     },
     {
       "name": "Postrzeganie Rosji",
@@ -822,7 +863,7 @@
           "url": "https://youtu.be/USQeWw2BTzI?t=910"
         }
       ],
-      "hype": 31,
+      "hype": 29,
       "impact": 25,
       "description": "Rosja jest przedstawiana jako agresor stosujący taktykę salami oraz agentów jednorazowych. Analizy wskazują na możliwość jej konwencjonalnego pokonania mimo przewagi w ataku."
     },
@@ -863,7 +904,7 @@
           "url": "https://youtu.be/qIwuc4ZSCTo?t=255"
         }
       ],
-      "hype": 23,
+      "hype": 21,
       "impact": 25,
       "description": "Mężczyźni mają trudności z wyrażaniem emocji, są zagubieni przez zmiany ról społecznych oraz nie rozpoznają własnych potrzeb. Podcasty wskazują na różne aspekty problemów mężczyzn, od kwestii komunikacyjnych po społeczne i egzystencjalne."
     },
@@ -904,41 +945,9 @@
           "url": "https://youtu.be/GVDXAkTcIQs?t=3647"
         }
       ],
-      "hype": 23,
+      "hype": 21,
       "impact": 25,
       "description": "Podcasty wskazują na śmierć 1,5 miliona Polskich etnicznych, 10 tysięcy osób w katastrofie Wilhelma Gustloff oraz systemowe ludobójstwo jeńców Armii Czerwonej. Każdy odcinek skupia się na innej grupie ofiar i innym zdarzeniu."
-    },
-    {
-      "name": "Ceny energii",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-11-22T15:57:17+00:00",
-      "last": "2026-12-04T05:00:36+00:00",
-      "items": [
-        {
-          "id": "Cj79hBwCxUE",
-          "channel": "Kanał Otwarty",
-          "title": "4.12: Dwukadencyjność zniesiona, zamrożenie cen gazu, kopalnie węgla na nowo, Litwa i podatki",
-          "published": "2026-12-04T05:00:36+00:00",
-          "claim": "Posłowie poparli zamrożenie cen gazu na 2027 rok",
-          "t": "3:17",
-          "url": "https://youtu.be/Cj79hBwCxUE?t=197"
-        },
-        {
-          "id": "Ci_FxPH7MTc",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#612 Fakty i Mity o Polskiej Elektrowni Jądrowej, Budowa Elektrowni w Polsce - Zbigniew Wiegner",
-          "published": "2026-11-22T15:57:17+00:00",
-          "claim": "Budowa elektrowni jądrowej wymaga międzynarodowej współpracy i ścisłych norm jakościowych",
-          "t": "",
-          "url": "https://youtu.be/Ci_FxPH7MTc?t=132"
-        }
-      ],
-      "hype": 15,
-      "impact": 17,
-      "description": "Jedna publikacja informuje o zamrożeniu cen gazu w 2027 roku, a druga wskazuje na potrzebę współpracy międzynarodowej i norm jakościowych przy budowie elektrowni jądrowej."
     },
     {
       "name": "Ekonomia Polski",
@@ -968,7 +977,7 @@
           "url": "https://youtu.be/TvlsJ0155RE?t=1273"
         }
       ],
-      "hype": 15,
+      "hype": 14,
       "impact": 17,
       "description": "Eksport Polski wzrósł dziesięciokrotnie przez inwestycje i UE, natomiast w e-commerce tylko 33% produktów realnie potaniało w Black Friday."
     },
@@ -1000,7 +1009,7 @@
           "url": "https://youtu.be/uWqHHtTzKO8?t=818"
         }
       ],
-      "hype": 15,
+      "hype": 14,
       "impact": 17,
       "description": "Rosja planuje budżety pod przyszłe konflikty zbrojne, choć jednocześnie zmaga się z brakiem benzyny i koniecznością sprzedaży złota."
     },
@@ -1032,7 +1041,7 @@
           "url": "https://youtu.be/jEGoF2gxePM?t=532"
         }
       ],
-      "hype": 15,
+      "hype": 14,
       "impact": 17,
       "description": "Populizm językowy jest określany jako pojęcie nieprecyzyjne. Jednocześnie wskazuje się na zniszczenie pojęć politycznych w Polsce przez polityków."
     },
@@ -1064,7 +1073,7 @@
           "url": "https://youtu.be/DdPoXVdCOj0?t=595"
         }
       ],
-      "hype": 15,
+      "hype": 14,
       "impact": 17,
       "description": "Firmy opierają ceny na psychologii konsumenta i percepcji wartości. Historia cen w serwisie Ceneo pomaga wykryć sztuczne podwyżki przed Black Friday."
     },
@@ -1096,7 +1105,7 @@
           "url": "https://youtu.be/uWqHHtTzKO8?t=1864"
         }
       ],
-      "hype": 15,
+      "hype": 14,
       "impact": 17,
       "description": "Stany Zjednoczone importują z Chin od 80 do 90 procent leków. Nierównowaga handlowa z Chinami wynosi 18:1 na korzyść Chin."
     },
@@ -1128,7 +1137,7 @@
           "url": "https://youtu.be/u9IWJdiJErw?t=2173"
         }
       ],
-      "hype": 15,
+      "hype": 14,
       "impact": 17,
       "description": "Rosja wykorzystuje dezinformację i fałszywe stenogramy rozmów liderów zachodnich do destabilizacji Polski oraz operacji informacyjnych."
     },
@@ -1160,7 +1169,7 @@
           "url": "https://youtu.be/0OHolS2Kcmg?t=1"
         }
       ],
-      "hype": 15,
+      "hype": 14,
       "impact": 17,
       "description": "Rosja odnotowała śmierć 65 procent mężczyzn w wieku 18 do 24 lat oraz 720 000 poległych i zaginionych żołnierzy do września 2026 roku."
     },
@@ -1192,7 +1201,7 @@
           "url": "https://youtu.be/IIX7m6qceB0?t=1503"
         }
       ],
-      "hype": 15,
+      "hype": 14,
       "impact": 17,
       "description": "Wczesne chrześcijaństwo opierało się na przekazie ustnym oraz stosowaniu praktyk magicznych utożsamianych z modlitwą. Podcasty nie wskazują punktów wspólnych ani różnic w tych stwierdzeniach."
     },
@@ -1224,7 +1233,7 @@
           "url": "https://youtu.be/qIwuc4ZSCTo?t=3534"
         }
       ],
-      "hype": 15,
+      "hype": 14,
       "impact": 8,
       "description": "Druga połowa życia wymaga przejścia od budowania tożsamości do skupienia na celu. Ciągłe osiąganie sukcesów może stać się pułapką udowadniania własnej wartości."
     },
@@ -1256,7 +1265,7 @@
           "url": "https://youtu.be/Cj79hBwCxUE?t=82"
         }
       ],
-      "hype": 15,
+      "hype": 14,
       "impact": 8,
       "description": "PSL zawarło porozumienie z Konfederacją i Rozwojem Plus w kwestii samorządów. Sejm przyjął nowelizację kodeksu wyborczego znoszącą limit dwóch kadencji dla wójtów, burmistrzów i prezydentów miast."
     },
@@ -1288,32 +1297,9 @@
           "url": "https://youtu.be/kstqg03zoMw?t=362"
         }
       ],
-      "hype": 15,
+      "hype": 14,
       "impact": 8,
       "description": "Teorie spiskowe wynikają z potrzeby kontroli i wyjaśnienia chaosu. W kontekście projektów ustaw pojawiają się zwolennicy niepotwierdzonej naukowo analizy bioenergetycznej."
-    },
-    {
-      "name": "Cenzura książek",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-03T07:00:26+00:00",
-      "last": "2026-12-03T07:00:26+00:00",
-      "items": [
-        {
-          "id": "nEDQA4ZZf6g",
-          "channel": "Radio Naukowe",
-          "title": "Nie tylko Gutenberg. Historia książek, druku i cenzury | prof. Grażyna Jurkowlaniec",
-          "published": "2026-12-03T07:00:26+00:00",
-          "claim": "Wydawcy stosowali fałszywe adresy oraz zmazywali nazwiska autorów aby uniknąć cenzury",
-          "t": "44:36",
-          "url": "https://youtu.be/nEDQA4ZZf6g?t=2676"
-        }
-      ],
-      "hype": 8,
-      "impact": 8,
-      "description": ""
     },
     {
       "name": "Chińskie samochody",
@@ -1334,7 +1320,7 @@
           "url": "https://youtu.be/jcC4i1EeBIg?t=1986"
         }
       ],
-      "hype": 8,
+      "hype": 7,
       "impact": 8,
       "description": ""
     },
@@ -1357,7 +1343,7 @@
           "url": "https://youtu.be/FjJbOManUGI?t=255"
         }
       ],
-      "hype": 8,
+      "hype": 7,
       "impact": 8,
       "description": ""
     },
@@ -1380,7 +1366,7 @@
           "url": "https://youtu.be/DlTV-UhRU0w?t=2784"
         }
       ],
-      "hype": 8,
+      "hype": 7,
       "impact": 8,
       "description": ""
     },
@@ -1403,7 +1389,7 @@
           "url": "https://youtu.be/FjJbOManUGI?t=827"
         }
       ],
-      "hype": 8,
+      "hype": 7,
       "impact": 8,
       "description": ""
     },
@@ -1426,30 +1412,7 @@
           "url": "https://youtu.be/FjJbOManUGI?t=31"
         }
       ],
-      "hype": 8,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Historia druku",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-03T07:00:26+00:00",
-      "last": "2026-12-03T07:00:26+00:00",
-      "items": [
-        {
-          "id": "nEDQA4ZZf6g",
-          "channel": "Radio Naukowe",
-          "title": "Nie tylko Gutenberg. Historia książek, druku i cenzury | prof. Grażyna Jurkowlaniec",
-          "published": "2026-12-03T07:00:26+00:00",
-          "claim": "Korea posiadała metalowe czcionki ruchome 100 lat przed Gutenbergem",
-          "t": "10:18",
-          "url": "https://youtu.be/nEDQA4ZZf6g?t=618"
-        }
-      ],
-      "hype": 8,
+      "hype": 7,
       "impact": 8,
       "description": ""
     },
@@ -1472,30 +1435,7 @@
           "url": "https://youtu.be/gvvp3d1Sby8?t=1264"
         }
       ],
-      "hype": 8,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Kryzys społeczny Wenezueli",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-01T14:16:59+00:00",
-      "last": "2026-12-01T14:16:59+00:00",
-      "items": [
-        {
-          "id": "bJVmkAICPWQ",
-          "channel": "Good Times Bad Times Polska",
-          "title": "USA wyciska z Wenezueli ostatnie soki.",
-          "published": "2026-12-01T14:16:59+00:00",
-          "claim": "Trzęsienia ziemi pogłębiają trudną sytuację społeczną w kraju",
-          "t": "27:10",
-          "url": "https://youtu.be/bJVmkAICPWQ?t=1630"
-        }
-      ],
-      "hype": 8,
+      "hype": 7,
       "impact": 8,
       "description": ""
     },
@@ -1518,30 +1458,53 @@
           "url": "https://youtu.be/BTGW084mZSs?t=1588"
         }
       ],
-      "hype": 8,
+      "hype": 7,
       "impact": 8,
       "description": ""
     },
     {
-      "name": "Neokolonializm USA",
-      "world": "Geopolityka i wojna",
+      "name": "Nowoczesna chirurgia",
+      "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-01T14:16:59+00:00",
-      "last": "2026-12-01T14:16:59+00:00",
+      "first": "2026-12-06T16:00:23+00:00",
+      "last": "2026-12-06T16:00:23+00:00",
       "items": [
         {
-          "id": "bJVmkAICPWQ",
-          "channel": "Good Times Bad Times Polska",
-          "title": "USA wyciska z Wenezueli ostatnie soki.",
-          "published": "2026-12-01T14:16:59+00:00",
-          "claim": "USA stosują model kontroli nad Wenezuelą poprzez umowy naftowe i podporządkowanie elit",
-          "t": "12:28",
-          "url": "https://youtu.be/bJVmkAICPWQ?t=748"
+          "id": "uGjBKF6oQ7g",
+          "channel": "TERAZ WP",
+          "title": "Jak Sosnowiec stał się największą wsią świata? | prof. Michał Kopczyński I TERAZ Giełzak #9",
+          "published": "2026-12-06T16:00:23+00:00",
+          "claim": "Wprowadzenie znieczulenia przez amerykańskich stomatologów umożliwiło rozwój nowoczesnej chirurgii",
+          "t": "48:53",
+          "url": "https://youtu.be/uGjBKF6oQ7g?t=2933"
         }
       ],
-      "hype": 8,
+      "hype": 7,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Nowoczesna stomatologia",
+      "world": "Nauka i technologia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-06T15:58:27+00:00",
+      "last": "2026-12-06T15:58:27+00:00",
+      "items": [
+        {
+          "id": "PdMROwd3ASw",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#616 Co Wiek Robi z Twoimi Zębami? Czy Dentysta Może Przedłużyć Życie? - dr Katarzyna Łoza Sołtyk",
+          "published": "2026-12-06T15:58:27+00:00",
+          "claim": "Zdalne monitorowanie leczenia odbywa się za pomocą aplikacji i adaptera",
+          "t": "1:06:42",
+          "url": "https://youtu.be/PdMROwd3ASw?t=4002"
+        }
+      ],
+      "hype": 7,
       "impact": 8,
       "description": ""
     },
@@ -1564,7 +1527,76 @@
           "url": "https://youtu.be/gvvp3d1Sby8?t=190"
         }
       ],
-      "hype": 8,
+      "hype": 7,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Pomoc humanitarna",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-04T10:37:03+00:00",
+      "last": "2026-12-04T10:37:03+00:00",
+      "items": [
+        {
+          "id": "0UgCnQdf0Jc",
+          "channel": "Kanał Otwarty",
+          "title": "Kijów bez prądu, wody i ogrzewania. Czy Ukraińcy wytrzymają zimę? Helena Krajewska",
+          "published": "2026-12-04T10:37:03+00:00",
+          "claim": "Finansowanie pomocy humanitarnej dla Ukrainy i innych krajów sukcesywnie spada",
+          "t": "19:23",
+          "url": "https://youtu.be/0UgCnQdf0Jc?t=1163"
+        }
+      ],
+      "hype": 7,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Prawa pracownicze",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-06T16:00:23+00:00",
+      "last": "2026-12-06T16:00:23+00:00",
+      "items": [
+        {
+          "id": "uGjBKF6oQ7g",
+          "channel": "TERAZ WP",
+          "title": "Jak Sosnowiec stał się największą wsią świata? | prof. Michał Kopczyński I TERAZ Giełzak #9",
+          "published": "2026-12-06T16:00:23+00:00",
+          "claim": "Luddyści byli elitą wykwalifikowanych robotników walczącą o prawo do negocjacji",
+          "t": "31:48",
+          "url": "https://youtu.be/uGjBKF6oQ7g?t=1908"
+        }
+      ],
+      "hype": 7,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Rewolucja przemysłowa",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-06T16:00:23+00:00",
+      "last": "2026-12-06T16:00:23+00:00",
+      "items": [
+        {
+          "id": "uGjBKF6oQ7g",
+          "channel": "TERAZ WP",
+          "title": "Jak Sosnowiec stał się największą wsią świata? | prof. Michał Kopczyński I TERAZ Giełzak #9",
+          "published": "2026-12-06T16:00:23+00:00",
+          "claim": "Rozwój gospodarczy zależy bardziej od stabilnych instytucji i prawa własności niż od odkryć",
+          "t": "1:02:37",
+          "url": "https://youtu.be/uGjBKF6oQ7g?t=3757"
+        }
+      ],
+      "hype": 7,
       "impact": 8,
       "description": ""
     },
@@ -1587,7 +1619,7 @@
           "url": "https://youtu.be/aBv37GvtgsY?t=1028"
         }
       ],
-      "hype": 8,
+      "hype": 7,
       "impact": 8,
       "description": ""
     },
@@ -1610,30 +1642,7 @@
           "url": "https://youtu.be/jcC4i1EeBIg?t=1739"
         }
       ],
-      "hype": 8,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Sektor naftowy Wenezueli",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-01T14:16:59+00:00",
-      "last": "2026-12-01T14:16:59+00:00",
-      "items": [
-        {
-          "id": "bJVmkAICPWQ",
-          "channel": "Good Times Bad Times Polska",
-          "title": "USA wyciska z Wenezueli ostatnie soki.",
-          "published": "2026-12-01T14:16:59+00:00",
-          "claim": "Kryzys energetyczny blokuje odbudowę infrastruktury wydobycia ropy",
-          "t": "23:28",
-          "url": "https://youtu.be/bJVmkAICPWQ?t=1408"
-        }
-      ],
-      "hype": 8,
+      "hype": 7,
       "impact": 8,
       "description": ""
     },
@@ -1656,7 +1665,7 @@
           "url": "https://youtu.be/VRS2V9Yuu8c?t=697"
         }
       ],
-      "hype": 8,
+      "hype": 7,
       "impact": 8,
       "description": ""
     },
@@ -1679,30 +1688,30 @@
           "url": "https://youtu.be/fDzJKbdBEjo?t=971"
         }
       ],
-      "hype": 8,
+      "hype": 7,
       "impact": 8,
       "description": ""
     },
     {
-      "name": "Wpływ w mediach",
+      "name": "Zdrowie zębów",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-01T17:23:30+00:00",
-      "last": "2026-12-01T17:23:30+00:00",
+      "first": "2026-12-06T15:58:27+00:00",
+      "last": "2026-12-06T15:58:27+00:00",
       "items": [
         {
-          "id": "iKE6ytdQIds",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "Spektakularny UPADEK Kuby Wojewódzkiego.",
-          "published": "2026-12-01T17:23:30+00:00",
-          "claim": "Popularność w mediach nie jest równoznaczna z posiadaniem realnego wpływu na debatę publiczną",
-          "t": "22:19",
-          "url": "https://youtu.be/iKE6ytdQIds?t=1339"
+          "id": "PdMROwd3ASw",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#616 Co Wiek Robi z Twoimi Zębami? Czy Dentysta Może Przedłużyć Życie? - dr Katarzyna Łoza Sołtyk",
+          "published": "2026-12-06T15:58:27+00:00",
+          "claim": "Szerokość międzykłowa zmniejsza się średnio o 1 mm na 10 lat",
+          "t": "6:58",
+          "url": "https://youtu.be/PdMROwd3ASw?t=418"
         }
       ],
-      "hype": 8,
+      "hype": 7,
       "impact": 8,
       "description": ""
     }

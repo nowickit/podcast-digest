@@ -1,6 +1,100 @@
 {
-  "updated": "2026-12-06T14:25:02+00:00",
+  "updated": "2026-12-06T17:52:05+00:00",
   "items": [
+    {
+      "id": "uGjBKF6oQ7g",
+      "channel": "TERAZ WP",
+      "title": "Jak Sosnowiec stał się największą wsią świata? | prof. Michał Kopczyński I TERAZ Giełzak #9",
+      "duration": 6444,
+      "url": "https://youtu.be/uGjBKF6oQ7g",
+      "start": "2:18",
+      "start_s": 138,
+      "start_url": "https://youtu.be/uGjBKF6oQ7g?t=138",
+      "summary": "Odcinek analizuje przebieg i społeczne koszty rewolucji przemysłowej, od wynalazków technicznych po kwestie niewolnictwa i praw pracowniczych. Głównym wnioskiem jest stwierdzenie, że rozwój gospodarczy zależy bardziej od stabilnych instytucji i prawa własności niż od wyznania czy pojedynczych odkryć.",
+      "title_answer": "Władze rosyjskie po powstaniu styczniowym odebrały wielu miejscowościom prawa miejskie w ramach akcji racjonalizacji sieci miejskiej, przez co Sosnowiec stał się stutysięczną wsią.",
+      "title_answer_t": "1:28:49",
+      "title_answer_link": "https://youtu.be/uGjBKF6oQ7g?t=5329",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura zapowiadają konkretne odpowiedzi, które faktycznie padają w rozmowie, choć forma jest krzykliwa.",
+      "thumbnail_text": "JAK REWOLUCJA PRZEMYSŁOWA OMINĘŁA POLSKĘ?",
+      "thumbnail_answer": "Nie ominęła, lecz dotarła z opóźnieniem, początkowo do Zagłębia Staropolskiego i Łodzi. Brak własnego państwa i utrata kadr technicznych po powstaniu listopadowym spowolniły ten proces.",
+      "thumbnail_t": "1:13:46",
+      "thumbnail_link": "https://youtu.be/uGjBKF6oQ7g?t=4426",
+      "published": "2026-12-06T16:00:23+00:00",
+      "highlights": [
+        {
+          "t": "2:38",
+          "url": "https://youtu.be/uGjBKF6oQ7g?t=158",
+          "topic": "Przedsiębiorca zamienia wynalazek w innowację i maszynkę do robienia pieniędzy",
+          "replayed": false
+        },
+        {
+          "t": "31:48",
+          "url": "https://youtu.be/uGjBKF6oQ7g?t=1908",
+          "topic": "Luddyści byli elitą wykwalifikowanych robotników walczącą o prawo do negocjacji",
+          "replayed": false
+        },
+        {
+          "t": "48:53",
+          "url": "https://youtu.be/uGjBKF6oQ7g?t=2933",
+          "topic": "Amerykańscy stomatolodzy wprowadzili znieczulenie, co umożliwiło rozwój nowoczesnej chirurgii",
+          "replayed": false
+        },
+        {
+          "t": "1:02:37",
+          "url": "https://youtu.be/uGjBKF6oQ7g?t=3757",
+          "topic": "Rozwój Anglii wynikał z wysokich pensji, taniej energii i ochrony własności",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "PdMROwd3ASw",
+      "channel": "Przemek Górczyk Podcast",
+      "title": "#616 Co Wiek Robi z Twoimi Zębami? Czy Dentysta Może Przedłużyć Życie? - dr Katarzyna Łoza Sołtyk",
+      "duration": 6934,
+      "url": "https://youtu.be/PdMROwd3ASw",
+      "start": "2:44",
+      "start_s": 164,
+      "start_url": "https://youtu.be/PdMROwd3ASw?t=164",
+      "summary": "Odcinek omawia nowoczesne podejście do ortodoncji i protetyki w kontekście zdrowego starzenia się. Głównym wnioskiem jest to, że precyzyjna diagnostyka i dbałość o harmonię stawów pozwalają zachować estetykę twarzy oraz funkcjonalność zębów na lata.",
+      "title_answer": "Z wiekiem zęby naturalnie się przesuwają, a szerokość między kłami zmniejsza się średnio o 1 mm na 10 lat.",
+      "title_answer_t": "6:58",
+      "title_answer_link": "https://youtu.be/PdMROwd3ASw?t=418",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł sugeruje przedłużanie życia, podczas gdy w rzeczywistości mowa o estetycznym i funkcjonalnym starzeniu się.",
+      "thumbnail_text": "Po Czym Poznać Złego Dentystę",
+      "thumbnail_answer": "Sygnałem ostrzegawczym jest brak diagnostyki, na przykład zdjęć rentgenowskich, przed zaplanowaniem leczenia ortodontycznego.",
+      "thumbnail_t": "1:43:38",
+      "thumbnail_link": "https://youtu.be/PdMROwd3ASw?t=6218",
+      "published": "2026-12-06T15:58:27+00:00",
+      "highlights": [
+        {
+          "t": "6:58",
+          "url": "https://youtu.be/PdMROwd3ASw?t=418",
+          "topic": "Szerokość międzykłowa zmniejsza się średnio o 1 mm na 10 lat.",
+          "replayed": false
+        },
+        {
+          "t": "11:15",
+          "url": "https://youtu.be/PdMROwd3ASw?t=675",
+          "topic": "Bruksizm często wynika z nieprawidłowego zwarcia i poślizgu żuchwy.",
+          "replayed": false
+        },
+        {
+          "t": "32:06",
+          "url": "https://youtu.be/PdMROwd3ASw?t=1926",
+          "topic": "Bonding to w rzeczywistości plomba z materiału kompozytowego.",
+          "replayed": false
+        },
+        {
+          "t": "1:06:42",
+          "url": "https://youtu.be/PdMROwd3ASw?t=4002",
+          "topic": "Zdalne monitorowanie leczenia odbywa się za pomocą aplikacji i adaptera.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "gvvp3d1Sby8",
       "channel": "Nie wiem, ale się dowiem!",
@@ -471,6 +565,53 @@
           "t": "20:38",
           "url": "https://youtu.be/dktuNdDMrzw?t=1238",
           "topic": "Potencjalne zagrożenia dla państw NATO i hybrydowa presja Kremla",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "0UgCnQdf0Jc",
+      "channel": "Kanał Otwarty",
+      "title": "Kijów bez prądu, wody i ogrzewania. Czy Ukraińcy wytrzymają zimę? Helena Krajewska",
+      "duration": 2277,
+      "url": "https://youtu.be/0UgCnQdf0Jc",
+      "start": "0:49",
+      "start_s": 49,
+      "start_url": "https://youtu.be/0UgCnQdf0Jc?t=49",
+      "summary": "Helena Krajewska z Polskiej Akcji Humanitarnej opisuje trudną codzienność mieszkańców Kijowa i innych miast Ukrainy w obliczu nadchodzącej zimy. Głównym wnioskiem jest to, że mimo ogromnej odporności społeczeństwa, długotrwały stres i brak podstawowych mediów prowadzą do wyczerpania psychicznego.",
+      "title_answer": "Raczej tak: zima będzie bardzo ciężka zwłaszcza dla osób starszych, niepełnosprawnych oraz rodzin wielodzietnych bez środków finansowych.",
+      "title_answer_t": "8:02",
+      "title_answer_link": "https://youtu.be/0UgCnQdf0Jc?t=482",
+      "clickbait": "trochę",
+      "clickbait_note": "Miniatura używa krzykliwej formy, ale treść rozmowy potwierdza zmęczenie Ukraińców wojną.",
+      "thumbnail_text": "UKRAINICY MAJĄ DOSC",
+      "thumbnail_answer": "Ludzie są coraz bardziej zmęczeni wojną i trudnymi warunkami życia, jednak nadal nie chcą oddawać ziemi i pragną pokoju.",
+      "thumbnail_t": "5:22",
+      "thumbnail_link": "https://youtu.be/0UgCnQdf0Jc?t=322",
+      "published": "2026-12-04T10:37:03+00:00",
+      "highlights": [
+        {
+          "t": "1:10",
+          "url": "https://youtu.be/0UgCnQdf0Jc?t=70",
+          "topic": "Kijów przypomina miejscowość przyfrontową przez codzienne ataki i braki mediów",
+          "replayed": false
+        },
+        {
+          "t": "4:49",
+          "url": "https://youtu.be/0UgCnQdf0Jc?t=289",
+          "topic": "Długotrwały stres powoduje u mieszkańców problemy ze snem i koncentracją",
+          "replayed": false
+        },
+        {
+          "t": "19:23",
+          "url": "https://youtu.be/0UgCnQdf0Jc?t=1163",
+          "topic": "Finansowanie pomocy humanitarnej dla Ukrainy i innych krajów sukcesywnie spada",
+          "replayed": false
+        },
+        {
+          "t": "29:24",
+          "url": "https://youtu.be/0UgCnQdf0Jc?t=1764",
+          "topic": "Ludzie nie uciekają z terenów przyfrontowych przez brak pieniędzy lub zwierzęta",
           "replayed": false
         }
       ]
