@@ -55,14 +55,14 @@
 .tr-radar .dim { opacity: .15; }
 .tr-radar .dot-l { font: 600 15px var(--f-body); fill: var(--ink); paint-order: stroke; stroke: var(--paper); stroke-width: 3px; pointer-events: none; }
 .tr-legend { display: flex; flex-wrap: wrap; gap: 1rem; font-size: .85rem; color: var(--muted); margin-top: .5rem; }
-.tr-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: .35rem; vertical-align: -1px; background: var(--content); }
-.tr-legend i.new { background: var(--ad); } .tr-legend i.next { background: var(--surface); border: 2px solid var(--content); width: 6px; height: 6px; }
 .tr-tip { position: fixed; pointer-events: none; background: var(--ink); color: var(--paper); font-size: .8rem; padding: .35rem .55rem; border-radius: 6px; z-index: 5; max-width: 16rem; }
 .tr-card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 1.1rem 1.2rem; }
 .tr-card h2 { margin: .2rem 0 .3rem; font-size: 1.5rem; }
 .tr-card .meta { font: .75rem var(--f-mono); color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
-.tr-badge { display: inline-block; font: 600 .7rem var(--f-mono); padding: .1rem .45rem; border-radius: 4px; background: var(--content); color: #fff; margin-left: .35rem; }
-.tr-badge.NEW { background: var(--ad); } .tr-badge.NEXT { background: transparent; color: var(--ink); border: 1px solid var(--content); }
+.tr-ring { font-size: .85rem; color: var(--muted); }
+.tr-legend i, .tr-ring i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: .35rem; vertical-align: -1px; background: var(--content); }
+.tr-legend i.new, .tr-ring i.new { background: var(--ad); }
+.tr-legend i.next, .tr-ring i.next { background: var(--surface); border: 2px solid var(--content); width: 6px; height: 6px; }
 .tr-metric { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .25rem .6rem; align-items: baseline; font-size: .9rem; margin: .55rem 0; }
 .tr-metric > span:last-child { white-space: nowrap; }
 .tr-metric .bar { grid-column: 1 / -1; grid-row: 2; }
@@ -130,7 +130,8 @@
     document.querySelectorAll("#tr-radar g.t").forEach(g => g.classList.toggle("sel", g.__t === t));
     card.replaceChildren();
     card.append(el("div", "meta", t.world), el("h2", null, t.name));
-    const b = el("div", "meta"); b.append("Pierścień", el("span", "tr-badge " + t.ring, RING_NAME[t.ring]), " " + RING_DESC[t.ring]); card.append(b);
+    // rodzaj tematu jak w legendzie: kropka w kolorze pierścienia i opis (nazwa pierścienia jest na radarze)
+    const b = el("div", "tr-ring"); b.append(el("i", { NEW: "new", NEXT: "next" }[t.ring] || null), RING_DESC[t.ring]); card.append(b);
     const metric = (label, val, text) => {
       const m = el("div", "tr-metric"); const bar = el("div", "bar"); const fill = el("b"); fill.style.width = val + "%"; bar.append(fill);
       m.append(el("span", null, label + " " + val), bar, el("span", "hint", text)); return m;
