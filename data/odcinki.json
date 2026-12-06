@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T19:26:08+00:00",
+  "updated": "2026-12-06T20:42:08+00:00",
   "items": [
     {
       "id": "uGjBKF6oQ7g",
@@ -91,6 +91,53 @@
           "t": "1:06:42",
           "url": "https://youtu.be/PdMROwd3ASw?t=4002",
           "topic": "Zdalne monitorowanie leczenia odbywa się za pomocą aplikacji i adaptera.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "RRvE698NIuw",
+      "channel": "Mateusz Lachowski - Korespondent PL",
+      "title": "Rekordowe rosyjskie straty? Co Putin planuje tej zimy? Marek Budzisz i Mateusz Lachowski.",
+      "duration": 5072,
+      "url": "https://youtu.be/RRvE698NIuw",
+      "start": "2:56",
+      "start_s": 176,
+      "start_url": "https://youtu.be/RRvE698NIuw?t=176",
+      "summary": "Rozmowa dotyczy ogromnych strat Rosji oraz ryzyka eskalacji konfliktu w regionie Bałtyku i obwodu królewieckiego. Głównym wnioskiem jest teza, że Rosja stała się państwem wojującym, które można zmusić do negocjacji jedynie poprzez silną presję militarną.",
+      "title_answer": "Tak, niezależne media podają, że liczba zabitych Rosjan przekroczyła 700 tysięcy. Putin planuje zimową eskalację poprzez ataki na infrastrukturę oraz wywieranie presji w regionie Bałtyku.",
+      "title_answer_t": "0:33",
+      "title_answer_link": "https://youtu.be/RRvE698NIuw?t=33",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura używają sensacyjnych sformułowań, ale treścią odpowiadają na zadane pytania.",
+      "thumbnail_text": "REKORDOWE ROSYJSKIE STRATY. CZY PUTINOWI ZABRAKNIE ŻOŁNIERZY?",
+      "thumbnail_answer": "Raczej nie: straty są ogromne, ale uderzają głównie w biedne regiony i mniejszości, a liczba zabitych stanowi mniej niż 1% populacji Rosji.",
+      "thumbnail_t": "3:10",
+      "thumbnail_link": "https://youtu.be/RRvE698NIuw?t=190",
+      "published": "2026-12-06T13:51:59+00:00",
+      "highlights": [
+        {
+          "t": "3:10",
+          "url": "https://youtu.be/RRvE698NIuw?t=190",
+          "topic": "Niezależne media szacują straty Rosji na ponad 700 tysięcy zabitych żołnierzy.",
+          "replayed": false
+        },
+        {
+          "t": "6:48",
+          "url": "https://youtu.be/RRvE698NIuw?t=408",
+          "topic": "NATO i Europa stosują scenariusz eskalacyjny wobec obwodu królewieckiego.",
+          "replayed": false
+        },
+        {
+          "t": "47:11",
+          "url": "https://youtu.be/RRvE698NIuw?t=2831",
+          "topic": "Rosja przeznaczyła 44% budżetu na sektor zbrojeniowy w najbliższych latach.",
+          "replayed": false
+        },
+        {
+          "t": "52:25",
+          "url": "https://youtu.be/RRvE698NIuw?t=3145",
+          "topic": "Ukraina mierzy się z kryzysem ekonomicznym i ryzykiem destabilizacji walutowej.",
           "replayed": false
         }
       ]
