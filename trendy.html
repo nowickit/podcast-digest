@@ -33,12 +33,15 @@
 .tr-filters button { font: 600 .8rem var(--f-body); border: 1px solid var(--line); background: var(--surface); color: var(--ink);
   border-radius: 999px; padding: .3rem .75rem; cursor: pointer; }
 .tr-filters button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-.tr-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 2.5rem; align-items: start; }
-/* telefon: jedna kolumna w kolejności radar, temat, jego odcinki, lista tematów świata */
+/* radar na całą szerokość, pod nim: temat i lista tematów świata obok odcinków tematu */
+.tr-radar { margin-bottom: 2.5rem; }
+.tr-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 2.5rem; align-items: start; }
+.tr-eps h3 { margin-top: 0; }
+/* telefon: jedna kolumna w kolejności temat, jego odcinki, lista tematów świata */
 @media (max-width: 820px) {
   .tr-grid { display: flex; flex-direction: column; align-items: stretch; }
-  .tr-left, .tr-right { display: contents; }
-  .tr-radar { order: 1; } .tr-card { order: 2; } .tr-eps { order: 3; } .tr-list { order: 4; }
+  .tr-side { display: contents; }
+  .tr-card { order: 1; } .tr-eps { order: 2; } .tr-list { order: 3; }
 }
 .tr-radar svg { width: 100%; height: auto; display: block; overflow: visible; }
 .tr-radar .ring { fill: none; stroke: var(--line); stroke-width: 1; }
@@ -65,7 +68,7 @@
 .tr-legend i.next, .tr-ring i.next { background: var(--surface); border: 2px solid var(--content); width: 6px; height: 6px; }
 .tr-metric { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .25rem .6rem; align-items: baseline; font-size: .9rem; margin: .55rem 0; }
 .tr-metric > span:last-child { white-space: nowrap; }
-.tr-metric .bar { grid-column: 1 / -1; grid-row: 2; }
+.tr-metric .bar { grid-column: 1 / -1; grid-row: 2; max-width: none; min-width: 0; }  /* bez limitów ogólnego .bar ze style.css */
 .tr-metric .bar { height: 6px; background: var(--code-bg); border-radius: 3px; overflow: hidden; }
 .tr-metric .bar b { display: block; height: 100%; background: var(--content); border-radius: 3px; }
 .tr-eps ul { list-style: none; padding: 0; margin: 0; }
@@ -84,19 +87,19 @@
     <p class="lede">O czym mówią polskie podcasty, które śledzę: tematy z ostatnich <span id="tr-days">60</span> dni na radarze. Im bliżej środka, tym dłużej temat jest obecny; im większa kropka, tym więcej kanałów o nim mówi.</p>
   </header>
   <main>
+    <div>  <!-- jeden blok: main ma duże odstępy między blokami (4rem) -->
     <div class="tr-filters" id="tr-filters" role="group" aria-label="Filtr świata"></div>
+    <div class="tr-radar">
+      <div id="tr-radar"><p class="tc-empty">Wczytuję trendy…</p></div>
+      <div class="tr-legend" aria-hidden="true"><span><i></i>obecny od tygodni</span><span><i class="new"></i>nowy temat</span><span><i class="next"></i>pojedynczy sygnał</span></div>
+    </div>
     <div class="tr-grid">
-      <div class="tr-left">
-        <div class="tr-radar">
-          <div id="tr-radar"><p class="tc-empty">Wczytuję trendy…</p></div>
-          <div class="tr-legend" aria-hidden="true"><span><i></i>obecny od tygodni</span><span><i class="new"></i>nowy temat</span><span><i class="next"></i>pojedynczy sygnał</span></div>
-        </div>
-        <div class="tr-eps" id="tr-eps" aria-live="polite"></div>
-      </div>
-      <div class="tr-right">
+      <div class="tr-side">
         <aside class="tr-card" id="tr-card" aria-live="polite"><p class="hint">Kliknij kropkę na radarze albo wybierz świat i temat z listy.</p></aside>
         <div class="tr-list" id="tr-list"></div>
       </div>
+      <div class="tr-eps" id="tr-eps" aria-live="polite"></div>
+    </div>
     </div>
     <section>
       <span class="label">Jak to powstaje</span>
@@ -125,7 +128,7 @@
   let data, world = "", selected = null;
   const tip = el("div", "tr-tip"); tip.hidden = true; document.body.append(tip);
 
-  function show(t) {
+  function show(t, scroll = true) {
     selected = t;
     document.querySelectorAll("#tr-radar g.t").forEach(g => g.classList.toggle("sel", g.__t === t));
     card.replaceChildren();
@@ -148,7 +151,8 @@
       ul.append(li);
     }
     eps.replaceChildren(el("h3", null, "Odcinki: " + t.name), ul);  // pod radarem, panel zostaje krótki
-    if (matchMedia("(max-width: 820px)").matches) card.scrollIntoView({ behavior: "smooth", block: "start" });
+    // panel jest pod radarem: po kliknięciu kropki przewijamy do niego, jeśli go nie widać
+    if (scroll) card.scrollIntoView({ behavior: "smooth", block: "nearest" });
   }
 
   function radar() {
@@ -268,7 +272,7 @@
     }
     radar(); filter("");
     const first = data.items.find(t => t.ring === "NEW") || data.items[0];
-    if (first) { show(first); }
+    if (first) { show(first, false); }
   } catch (e) {
     radarBox.replaceChildren(el("p", "tc-empty", "Nie udało się wczytać trendów."));
   }
