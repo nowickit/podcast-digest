@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:52:05+00:00",
+  "updated": "2026-12-06T18:33:30+00:00",
   "items": [
     {
       "id": "uGjBKF6oQ7g",
@@ -138,6 +138,53 @@
           "t": "48:02",
           "url": "https://youtu.be/gvvp3d1Sby8?t=2882",
           "topic": "Niektórzy polscy politycy posiadają od kilku do kilkunastu mieszkań.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "Kdbn-79RC4o",
+      "channel": "HISTORIA REALNA",
+      "title": "Jak walczyli Polacy? Niemieccy żołnierze i generałowie o kampanii 1939 roku — Piotr Zychowicz",
+      "duration": 3288,
+      "url": "https://youtu.be/Kdbn-79RC4o",
+      "start": "2:32",
+      "start_s": 152,
+      "start_url": "https://youtu.be/Kdbn-79RC4o?t=152",
+      "summary": "Odcinek analizuje kampanię 1939 roku przez pryzmat relacji niemieckich żołnierzy i generałów, którzy podziwiali polską odwagę. Najważniejszym wnioskiem jest stwierdzenie, że klęska wynikała z zapóźnienia technologicznego i braku nowoczesnego uzbrojenia, a nie z braku ducha walki.",
+      "title_answer": "Polacy walczyli mężnie i zacięcie, wywołując panikę w niemieckich szeregach. Dowódcy tacy jak Guderian i Kesselring podkreślali ich patriotyzm oraz niezłomną wolę walki.",
+      "title_answer_t": "5:41",
+      "title_answer_link": "https://youtu.be/Kdbn-79RC4o?t=341",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura obiecują opinie Niemców o walce Polaków, co jest głównym tematem filmu, choć forma jest krzykliwa.",
+      "thumbnail_text": "OPINIE O POLAKACH! WRZESIEŃ 1939 OCZAMI NIEMCÓW!",
+      "thumbnail_answer": "Niemieccy żołnierze i generałowie, w tym Guderian i Manstein, uznawali Polaków za mężnych i uporczywych przeciwników. Podziwiali ich narodową dumę, co zaprzeczało propagandzie Goebbelsa o spacerku przez Polskę.",
+      "thumbnail_t": "4:40",
+      "thumbnail_link": "https://youtu.be/Kdbn-79RC4o?t=280",
+      "published": "2026-12-06T11:21:43+00:00",
+      "highlights": [
+        {
+          "t": "10:49",
+          "url": "https://youtu.be/Kdbn-79RC4o?t=649",
+          "topic": "Niemcy ponieśli większe straty niż Polacy podczas walk na Westerplatte.",
+          "replayed": false
+        },
+        {
+          "t": "13:25",
+          "url": "https://youtu.be/Kdbn-79RC4o?t=805",
+          "topic": "Obrońcy bunkrów pod Wizną walczyli z zaciętą wściekłością do końca.",
+          "replayed": false
+        },
+        {
+          "t": "33:35",
+          "url": "https://youtu.be/Kdbn-79RC4o?t=2015",
+          "topic": "Guderian nazwał Polaków mężnym i uporczywym przeciwnikiem w rozmowie z Hitlerem.",
+          "replayed": false
+        },
+        {
+          "t": "41:56",
+          "url": "https://youtu.be/Kdbn-79RC4o?t=2516",
+          "topic": "Polska przegrała kampanię przez brak nowoczesnej broni i zapóźnienie cywilizacyjne.",
           "replayed": false
         }
       ]
@@ -532,13 +579,13 @@
       "start_s": 71,
       "start_url": "https://youtu.be/dktuNdDMrzw?t=71",
       "summary": "Grzegorz Kuczyński analizuje sytuację na froncie oraz cele Władimira Putina, który dąży do pełnej kontroli nad Ukrainą. Ekspert wskazuje na przygotowania gospodarcze i budżetowe Rosji do prowadzenia długotrwałej wojny oraz potencjalnych przyszłych konfliktów. Rosja przekształciła się w państwo wojenne z mentalnością nastawioną na konfrontację.",
-      "title_answer": "Tak. Jego celem jest pełna kontrola nad tym państwem, a nie tylko aneksja części terytoriów.",
-      "title_answer_t": "4:13",
-      "title_answer_link": "https://youtu.be/dktuNdDMrzw?t=253",
+      "title_answer": "Raczej tak: celem Putina nie jest aneksja części terytoriów, lecz pełna kontrola nad całą Ukrainą. Budżet na lata 2027-2029 sugeruje przygotowania do kolejnych konfliktów zbrojnych.",
+      "title_answer_t": "13:39",
+      "title_answer_link": "https://youtu.be/dktuNdDMrzw?t=819",
       "clickbait": "nie",
-      "clickbait_note": "Tytuł i miniatura uczciwie odzwierciedlają tezy postawione przez gościa w rozmowie.",
+      "clickbait_note": "Tytuł i miniatura rzetelnie zapowiadają tezy o przygotowaniach Rosji do przyszłych konfliktów.",
       "thumbnail_text": "UKRAINA TO POCZĄTEK",
-      "thumbnail_answer": "Tak. Rosja przygotowała gospodarkę i budżet na lata 2027-2029 pod przyszłe konflikty zbrojne, a Putin wprowadził państwo na jednokierunkową drogę wojenną.",
+      "thumbnail_answer": "Rosja przekształca się w państwo wojenne i przygotowuje się do przyszłych konfliktów. Budżet na lata od 2027 do 2029 zakłada ogromne wydatki na obronność, co wskazuje na plany wykraczające poza wojnę z Ukrainą.",
       "thumbnail_t": "11:04",
       "thumbnail_link": "https://youtu.be/dktuNdDMrzw?t=664",
       "published": "2026-12-04T12:00:08+00:00",

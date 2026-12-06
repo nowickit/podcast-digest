@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:52:05+00:00",
+  "updated": "2026-12-06T18:33:30+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1417,6 +1417,29 @@
       "description": ""
     },
     {
+      "name": "Kampania wrześniowa 1939",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-06T11:21:43+00:00",
+      "last": "2026-12-06T11:21:43+00:00",
+      "items": [
+        {
+          "id": "Kdbn-79RC4o",
+          "channel": "HISTORIA REALNA",
+          "title": "Jak walczyli Polacy? Niemieccy żołnierze i generałowie o kampanii 1939 roku — Piotr Zychowicz",
+          "published": "2026-12-06T11:21:43+00:00",
+          "claim": "Klęska Polski wynikała z zapóźnienia technologicznego i braku nowoczesnego uzbrojenia",
+          "t": "41:56",
+          "url": "https://youtu.be/Kdbn-79RC4o?t=2516"
+        }
+      ],
+      "hype": 7,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Kryzys mieszkaniowy w Polsce",
       "world": "Gospodarka i pieniądze",
       "ring": "NEXT",
@@ -1433,29 +1456,6 @@
           "claim": "Blisko dwie trzecie transakcji mieszkaniowych odbywa się z celów inwestycyjnych",
           "t": "21:04",
           "url": "https://youtu.be/gvvp3d1Sby8?t=1264"
-        }
-      ],
-      "hype": 7,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Moral disengagement",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-03T14:15:50+00:00",
-      "last": "2026-12-03T14:15:50+00:00",
-      "items": [
-        {
-          "id": "BTGW084mZSs",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "Tak WYKORZYSTUJE SIĘ LUDZI i tworzy z nich dojne krowy.",
-          "published": "2026-12-03T14:15:50+00:00",
-          "claim": "Psycholodzy wyjaśniają mechanizm moral disengagement w kontekście śmiechu z cudzego nieszczęścia",
-          "t": "26:28",
-          "url": "https://youtu.be/BTGW084mZSs?t=1588"
         }
       ],
       "hype": 7,
@@ -1555,6 +1555,29 @@
       "description": ""
     },
     {
+      "name": "Postrzeganie Polaków",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-06T11:21:43+00:00",
+      "last": "2026-12-06T11:21:43+00:00",
+      "items": [
+        {
+          "id": "Kdbn-79RC4o",
+          "channel": "HISTORIA REALNA",
+          "title": "Jak walczyli Polacy? Niemieccy żołnierze i generałowie o kampanii 1939 roku — Piotr Zychowicz",
+          "published": "2026-12-06T11:21:43+00:00",
+          "claim": "Niemieccy generałowie tacy jak Guderian uznawali Polaków za mężnych i uporczywych przeciwników",
+          "t": "33:35",
+          "url": "https://youtu.be/Kdbn-79RC4o?t=2015"
+        }
+      ],
+      "hype": 7,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Prawa pracownicze",
       "world": "Historia",
       "ring": "NEXT",
@@ -1617,29 +1640,6 @@
           "claim": "Ataki na rafinerie doprowadziły do spadku przetwórstwa o 45 procent",
           "t": "17:08",
           "url": "https://youtu.be/aBv37GvtgsY?t=1028"
-        }
-      ],
-      "hype": 7,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Samochody elektryczne",
-      "world": "Nauka i technologia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-03T14:59:21+00:00",
-      "last": "2026-12-03T14:59:21+00:00",
-      "items": [
-        {
-          "id": "jcC4i1EeBIg",
-          "channel": "TERAZ WP",
-          "title": "Czego Adam Kornacki nauczył się po latach w \"Zakupie Kontrolowanym\"? | TERAZ Korościel #10",
-          "published": "2026-12-03T14:59:21+00:00",
-          "claim": "Występuje niechęć do korzystania z aut elektrycznych na trasach",
-          "t": "28:59",
-          "url": "https://youtu.be/jcC4i1EeBIg?t=1739"
         }
       ],
       "hype": 7,
