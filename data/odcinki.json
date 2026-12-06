@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T10:13:45+00:00",
+  "updated": "2026-12-06T11:43:35+00:00",
   "items": [
     {
       "id": "fDzJKbdBEjo",
@@ -104,40 +104,40 @@
       "start": "1:06",
       "start_s": 66,
       "start_url": "https://youtu.be/lqziT4vNIBE?t=66",
-      "summary": "Odcinek analizuje rosyjską operację informacyjną opartą na fałszywym stenogramie rozmowy liderów Francji i Wielkiej Brytanii. Gość wyjaśnia, że Kreml wykorzystuje temat blokady Królewca do budowania poparcia dla wojny oraz próbuje wyeliminować Europę z przyszłych negocjacji pokojowych.",
+      "summary": "Odcinek analizuje rosyjską operację informacyjną opartą na fałszywym stenogramie rozmowy liderów Francji i Wielkiej Brytanii. Denis Salnikow wyjaśnia, że Kreml wykorzystuje temat blokady Królewca do straszenia społeczeństwa i eliminowania Europy z negocjacji pokojowych. Najważniejszym wnioskiem jest to, że Rosja dąży do rozbicia jedności Zachodu, choć pełnoskalowy atak na NATO jest mało prawdopodobny.",
       "title_answer": "",
       "title_answer_t": "",
       "title_answer_link": "",
       "clickbait": "nie",
-      "clickbait_note": "Tytuł i miniatura uczciwie zapowiadają analizę rosyjskiej propagandy i kwestii Królewca.",
+      "clickbait_note": "Tytuł i miniatura uczciwie zapowiadają analizę rosyjskiej propagandy oraz kwestii Królewca.",
       "thumbnail_text": "CZY ROSJANIE BĘDĄ UMIRAĆ ZA KRÓLEWIEC?",
-      "thumbnail_answer": "Tak. Rosja wykorzystuje temat Królewca, czyli Kaliningradu, by mentalnie przygotować obywateli na ewentualny konflikt z NATO. Propaganda przedstawia blokadę tego regionu jako czerwoną linię, co ma budować poparcie dla kontynuacji wojny.",
-      "thumbnail_t": "0:38",
-      "thumbnail_link": "https://youtu.be/lqziT4vNIBE?t=38",
+      "thumbnail_answer": "Raczej nie: pełnoskalowy konflikt z NATO jest mało prawdopodobny ze względu na ogromne straty Rosji, ale Kreml wykorzystuje ten temat do psychicznego przygotowania ludzi do wojny.",
+      "thumbnail_t": "15:44",
+      "thumbnail_link": "https://youtu.be/lqziT4vNIBE?t=944",
       "published": "2026-12-04T16:00:06+00:00",
       "highlights": [
         {
-          "t": "1:06",
-          "url": "https://youtu.be/lqziT4vNIBE?t=66",
-          "topic": "Analiza fałszywego stenogramu rozmowy liderów Francji i Wielkiej Brytanii",
+          "t": "1:09",
+          "url": "https://youtu.be/lqziT4vNIBE?t=69",
+          "topic": "Fałszywy stenogram rozmowy liderów Francji i Wielkiej Brytanii służy rosyjskiej propagandzie.",
           "replayed": false
         },
         {
           "t": "9:48",
           "url": "https://youtu.be/lqziT4vNIBE?t=588",
-          "topic": "Cele rosyjskiej operacji informacyjnej i próba wyeliminowania Europy z rozmów",
-          "replayed": false
-        },
-        {
-          "t": "12:53",
-          "url": "https://youtu.be/lqziT4vNIBE?t=773",
-          "topic": "Znaczenie Królewca jako rosyjskiej czerwonej linii w relacjach z NATO",
+          "topic": "Rosja chce wypchnąć Europę z rozmów pokojowych i rozbić jedność Zachodu.",
           "replayed": false
         },
         {
           "t": "24:24",
           "url": "https://youtu.be/lqziT4vNIBE?t=1464",
-          "topic": "Skala strat Rosji w wojnie na podstawie wycieku z bazy ZAGS",
+          "topic": "Wyciek z bazy Zaks sugeruje straty Rosji od 490 do 720 tysięcy ludzi.",
+          "replayed": false
+        },
+        {
+          "t": "31:20",
+          "url": "https://youtu.be/lqziT4vNIBE?t=1880",
+          "topic": "Budżet obronny Rosji w 2027 roku wyniesie prawie 35 procent budżetu państwa.",
           "replayed": false
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T11:29:28+00:00",
+  "updated": "2026-12-06T11:43:35+00:00",
   "items": [
     {
       "id": "OjB91JM2DpM",
@@ -297,31 +297,6 @@
       "changed": "2026-11-30T18:21:49+00:00"
     },
     {
-      "id": "xCeWiYxyxZw",
-      "url": "https://youtu.be/xCeWiYxyxZw",
-      "channel": "Marcin Iwuć",
-      "published": "2026-11-26T16:50:18+00:00",
-      "titles": [
-        {
-          "title": "Cała moja strategia inwestycyjna mieści się na serwetce",
-          "first_seen": "2026-11-26T17:57:16+00:00",
-          "last_seen": "2026-11-26T17:57:16+00:00"
-        },
-        {
-          "title": "Myślisz, że wytrzymasz krach? Odwaga znika po pierwszych 10% spadku",
-          "first_seen": "2026-11-30T11:01:04+00:00",
-          "last_seen": "2026-12-06T11:29:12+00:00"
-        }
-      ],
-      "thumbs": [],
-      "clickbait": {
-        "title": "Myślisz, że wytrzymasz krach? Odwaga znika po pierwszych 10% spadku",
-        "rating": "trochę",
-        "note": "Miniatura obiecuje 30% spadek, ale odcinek pokazuje, że portfel z 60/30/10 spadnie o 20%."
-      },
-      "changed": "2026-11-30T11:01:04+00:00"
-    },
-    {
       "id": "GCydhE-A15g",
       "url": "https://youtu.be/GCydhE-A15g",
       "channel": "Nie wiem, ale się dowiem!",
@@ -343,6 +318,31 @@
         "title": "POLKI NIE CHCĄ MIEĆ DZIECI BO SĄ ZBYT WYGODNE? Sprawdziłem to.",
         "rating": "tak",
         "note": "Tytuł sugeruje, że kobiety są egoistkami, podczas gdy odcinek dowodzi przeciwnego, pokazując strukturalne przeszkody."
+      },
+      "changed": "2026-11-30T11:01:04+00:00"
+    },
+    {
+      "id": "xCeWiYxyxZw",
+      "url": "https://youtu.be/xCeWiYxyxZw",
+      "channel": "Marcin Iwuć",
+      "published": "2026-11-26T16:50:18+00:00",
+      "titles": [
+        {
+          "title": "Cała moja strategia inwestycyjna mieści się na serwetce",
+          "first_seen": "2026-11-26T17:57:16+00:00",
+          "last_seen": "2026-11-26T17:57:16+00:00"
+        },
+        {
+          "title": "Myślisz, że wytrzymasz krach? Odwaga znika po pierwszych 10% spadku",
+          "first_seen": "2026-11-30T11:01:04+00:00",
+          "last_seen": "2026-12-06T11:29:12+00:00"
+        }
+      ],
+      "thumbs": [],
+      "clickbait": {
+        "title": "Myślisz, że wytrzymasz krach? Odwaga znika po pierwszych 10% spadku",
+        "rating": "trochę",
+        "note": "Miniatura obiecuje 30% spadek, ale odcinek pokazuje, że portfel z 60/30/10 spadnie o 20%."
       },
       "changed": "2026-11-30T11:01:04+00:00"
     },
