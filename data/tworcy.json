@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T09:37:02+00:00",
+  "updated": "2026-12-06T10:13:45+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -36,7 +36,7 @@
       "direct_starts": 3,
       "last_published": "2026-12-04T15:51:03+00:00",
       "clickbait_index": 33,
-      "avg_start_s": 97,
+      "avg_start_s": 96,
       "avg_duration_s": 2712
     },
     {
@@ -55,7 +55,7 @@
       "direct_starts": 3,
       "last_published": "2026-12-04T16:34:11+00:00",
       "clickbait_index": 75,
-      "avg_start_s": 136,
+      "avg_start_s": 139,
       "avg_duration_s": 4724
     },
     {
@@ -68,13 +68,13 @@
         "tak": 0
       },
       "tracked": 8,
-      "title_changed": 0,
+      "title_changed": 1,
       "thumb_tracked": 8,
-      "thumb_changed": 0,
+      "thumb_changed": 1,
       "direct_starts": 0,
       "last_published": "2026-12-05T16:00:10+00:00",
       "clickbait_index": 7,
-      "avg_start_s": 75,
+      "avg_start_s": 68,
       "avg_duration_s": 2317
     },
     {
@@ -128,10 +128,10 @@
       "title_changed": 2,
       "thumb_tracked": 8,
       "thumb_changed": 0,
-      "direct_starts": 1,
+      "direct_starts": 0,
       "last_published": "2026-12-03T14:15:50+00:00",
       "clickbait_index": 62,
-      "avg_start_s": 148,
+      "avg_start_s": 150,
       "avg_duration_s": 2233
     },
     {
@@ -169,7 +169,7 @@
       "direct_starts": 0,
       "last_published": "2026-12-03T07:00:26+00:00",
       "clickbait_index": 50,
-      "avg_start_s": 97,
+      "avg_start_s": 92,
       "avg_duration_s": 4682
     },
     {
@@ -188,7 +188,7 @@
       "direct_starts": 0,
       "last_published": "2026-12-04T14:17:23+00:00",
       "clickbait_index": 17,
-      "avg_start_s": 152,
+      "avg_start_s": 144,
       "avg_duration_s": 2826
     },
     {
@@ -226,7 +226,7 @@
       "direct_starts": 2,
       "last_published": "2026-12-04T07:30:00+00:00",
       "clickbait_index": 83,
-      "avg_start_s": 43,
+      "avg_start_s": 34,
       "avg_duration_s": 2152
     }
   ]
