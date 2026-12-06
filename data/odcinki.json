@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-06T14:02:30+00:00",
+  "updated": "2026-12-06T14:25:02+00:00",
   "items": [
+    {
+      "id": "gvvp3d1Sby8",
+      "channel": "Nie wiem, ale się dowiem!",
+      "title": "''Normalne mieszkanie'' to dla nich SZCZYT MARZEŃ. Młodzi ludzie BĘDĄ MIESZKAĆ W KURNIKACH",
+      "duration": 3650,
+      "url": "https://youtu.be/gvvp3d1Sby8",
+      "start": "3:10",
+      "start_s": 190,
+      "start_url": "https://youtu.be/gvvp3d1Sby8?t=190",
+      "summary": "Odcinek analizuje kryzys mieszkaniowy w Polsce, wskazując na patologie deweloperskie oraz wpływ inwestorów na wzrost cen. Głównym wnioskiem jest teza, że bez systemowych zmian, takich jak rozwój budownictwa społecznego i opodatkowanie wielu nieruchomości, dostęp do mieszkań dla młodych pozostanie luksusem.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł używa sensacyjnych sformułowań, ale odcinek faktycznie analizuje problem niedostępności normalnych mieszkań i wzrostu liczby mikroapartamentów.",
+      "thumbnail_text": "ZADŁUŻAJĄ SIĘ NA ŻYCIE.",
+      "thumbnail_answer": "Młode pary często zaciągają kredyty hipoteczne na 35 lat z wysokimi ratami, co w połączeniu z brakiem wsparcia rodziny utrudnia start w dorosłość.",
+      "thumbnail_t": "7:38",
+      "thumbnail_link": "https://youtu.be/gvvp3d1Sby8?t=458",
+      "published": "2026-12-06T13:47:44+00:00",
+      "highlights": [
+        {
+          "t": "3:10",
+          "url": "https://youtu.be/gvvp3d1Sby8?t=190",
+          "topic": "Przykłady mikro kawalerek o powierzchni 10 do 16 metrów kwadratowych.",
+          "replayed": false
+        },
+        {
+          "t": "21:04",
+          "url": "https://youtu.be/gvvp3d1Sby8?t=1264",
+          "topic": "Blisko dwie trzecie transakcji mieszkaniowych odbywa się z celów inwestycyjnych.",
+          "replayed": false
+        },
+        {
+          "t": "29:21",
+          "url": "https://youtu.be/gvvp3d1Sby8?t=1761",
+          "topic": "Marże brutto polskiej branży nieruchomości sięgają nawet 40 procent.",
+          "replayed": false
+        },
+        {
+          "t": "48:02",
+          "url": "https://youtu.be/gvvp3d1Sby8?t=2882",
+          "topic": "Niektórzy polscy politycy posiadają od kilku do kilkunastu mieszkań.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "fDzJKbdBEjo",
       "channel": "Kanał Otwarty",

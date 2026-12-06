@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T14:02:30+00:00",
+  "updated": "2026-12-06T14:25:02+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1431,29 +1431,6 @@
       "description": ""
     },
     {
-      "name": "Gotówka w domu",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-01T10:57:27+00:00",
-      "last": "2026-12-01T10:57:27+00:00",
-      "items": [
-        {
-          "id": "pYOBF3FKqHk",
-          "channel": "TERAZ WP",
-          "title": "\"Gotówka wraca z martwych\". Ile pieniędzy trzymać w domu? I Ignacy Morawski I TERAZ Wyżga #10",
-          "published": "2026-12-01T10:57:27+00:00",
-          "claim": "Zaleca się trzymanie w domu gotówki na kilka dni kryzysu",
-          "t": "1:14:59",
-          "url": "https://youtu.be/pYOBF3FKqHk?t=4499"
-        }
-      ],
-      "hype": 8,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Historia druku",
       "world": "Historia",
       "ring": "NEXT",
@@ -1477,22 +1454,22 @@
       "description": ""
     },
     {
-      "name": "Impulsywne zakupy",
+      "name": "Kryzys mieszkaniowy w Polsce",
       "world": "Gospodarka i pieniądze",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-11-30T16:51:23+00:00",
-      "last": "2026-11-30T16:51:23+00:00",
+      "first": "2026-12-06T13:47:44+00:00",
+      "last": "2026-12-06T13:47:44+00:00",
       "items": [
         {
-          "id": "g2MG0I02oSM",
-          "channel": "Marcin Iwuć",
-          "title": "Dlaczego kupujesz rzeczy, których NIE potrzebujesz?",
-          "published": "2026-11-30T16:51:23+00:00",
-          "claim": "Zakupy pod wpływem impulsu wynikają z mechanizmów dopaminy i strategii marketingowych",
-          "t": "7:13",
-          "url": "https://youtu.be/g2MG0I02oSM?t=433"
+          "id": "gvvp3d1Sby8",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "''Normalne mieszkanie'' to dla nich SZCZYT MARZEŃ. Młodzi ludzie BĘDĄ MIESZKAĆ W KURNIKACH",
+          "published": "2026-12-06T13:47:44+00:00",
+          "claim": "Blisko dwie trzecie transakcji mieszkaniowych odbywa się z celów inwestycyjnych",
+          "t": "21:04",
+          "url": "https://youtu.be/gvvp3d1Sby8?t=1264"
         }
       ],
       "hype": 8,
@@ -1562,6 +1539,29 @@
           "claim": "USA stosują model kontroli nad Wenezuelą poprzez umowy naftowe i podporządkowanie elit",
           "t": "12:28",
           "url": "https://youtu.be/bJVmkAICPWQ?t=748"
+        }
+      ],
+      "hype": 8,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Patologie deweloperskie",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-06T13:47:44+00:00",
+      "last": "2026-12-06T13:47:44+00:00",
+      "items": [
+        {
+          "id": "gvvp3d1Sby8",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "''Normalne mieszkanie'' to dla nich SZCZYT MARZEŃ. Młodzi ludzie BĘDĄ MIESZKAĆ W KURNIKACH",
+          "published": "2026-12-06T13:47:44+00:00",
+          "claim": "Powstają mikro kawalerki o powierzchni od 10 do 16 metrów kwadratowych",
+          "t": "3:10",
+          "url": "https://youtu.be/gvvp3d1Sby8?t=190"
         }
       ],
       "hype": 8,
