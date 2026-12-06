@@ -33,17 +33,13 @@
 .tr-filters button { font: 600 .8rem var(--f-body); border: 1px solid var(--line); background: var(--surface); color: var(--ink);
   border-radius: 999px; padding: .3rem .75rem; cursor: pointer; }
 .tr-filters button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-/* radar na całą szerokość, pod nim: temat i lista tematów świata obok odcinków tematu */
+/* pod radarem jedna kolumna: temat, jego odcinki, lista tematów świata */
 .tr-radar { margin-bottom: 2.5rem; }
-.tr-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 2.5rem; align-items: start; }
-.tr-eps h3 { margin-top: 0; }
-/* telefon: jedna kolumna w kolejności temat, jego odcinki, lista tematów świata */
-@media (max-width: 820px) {
-  .tr-grid { display: flex; flex-direction: column; align-items: stretch; }
-  .tr-side { display: contents; }
-  .tr-card { order: 1; } .tr-eps { order: 2; } .tr-list { order: 3; }
-}
-.tr-radar svg { width: 100%; height: auto; display: block; overflow: visible; }
+.tr-grid { display: flex; flex-direction: column; gap: 2.5rem; }
+.tr-side { display: contents; }
+.tr-card { order: 1; } .tr-eps { order: 2; } .tr-list { order: 3; }
+.tr-eps h3, .tr-list h3:first-child { margin-top: 0; }
+.tr-radar svg { width: 90%; height: auto; display: block; margin: 0 auto; overflow: visible; }
 .tr-radar .ring { fill: none; stroke: var(--line); stroke-width: 1; }
 .tr-radar .band-now { fill: var(--surface); }
 .tr-radar .sector { stroke: var(--line); stroke-width: 1; }
@@ -72,7 +68,7 @@
 .tr-metric .bar { height: 6px; background: var(--code-bg); border-radius: 3px; overflow: hidden; }
 .tr-metric .bar b { display: block; height: 100%; background: var(--content); border-radius: 3px; }
 .tr-eps ul { list-style: none; padding: 0; margin: 0; }
-.tr-eps li { padding: .6rem 0; border-top: 1px solid var(--line); font-size: .95rem; }
+.tr-eps li { padding: .6rem 0; border-top: 1px solid var(--line); font-size: .95rem; max-width: none; }  /* szerokość jak panel tematu */
 .tr-eps li .src { font-size: .8rem; color: var(--muted); display: block; margin-top: .2rem; }
 .tr-eps h3, .tr-list h3 { font: 600 .8rem var(--f-mono); letter-spacing: .1em; margin: 1.6rem 0 .4rem; }
 .tr-list p.hint { margin: 0 0 .5rem; }
