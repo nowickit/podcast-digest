@@ -58,8 +58,9 @@
 .tr-card .meta { font: .75rem var(--f-mono); color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
 .tr-badge { display: inline-block; font: 600 .7rem var(--f-mono); padding: .1rem .45rem; border-radius: 4px; background: var(--content); color: #fff; margin-left: .35rem; }
 .tr-badge.NEW { background: var(--ad); } .tr-badge.NEXT { background: transparent; color: var(--ink); border: 1px solid var(--content); }
-.tr-metric { display: grid; grid-template-columns: 6.5rem 1fr auto; gap: .6rem; align-items: center; font-size: .9rem; margin: .45rem 0; }
+.tr-metric { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .25rem .6rem; align-items: baseline; font-size: .9rem; margin: .55rem 0; }
 .tr-metric > span:last-child { white-space: nowrap; }
+.tr-metric .bar { grid-column: 1 / -1; grid-row: 2; }
 .tr-metric .bar { height: 6px; background: var(--code-bg); border-radius: 3px; overflow: hidden; }
 .tr-metric .bar b { display: block; height: 100%; background: var(--content); border-radius: 3px; }
 .tr-card ul { list-style: none; padding: 0; margin: .8rem 0 0; }
@@ -84,13 +85,13 @@
         <div id="tr-radar"><p class="tc-empty">Wczytuję trendy…</p></div>
         <div class="tr-legend" aria-hidden="true"><span><i></i>obecny od tygodni</span><span><i class="new"></i>nowy temat</span><span><i class="next"></i>pojedynczy sygnał</span></div>
       </div>
-      <aside class="tr-card" id="tr-card" aria-live="polite"><p class="hint">Kliknij kropkę na radarze albo temat z listy poniżej.</p></aside>
+      <aside class="tr-card" id="tr-card" aria-live="polite"><p class="hint">Kliknij kropkę na radarze albo wybierz świat i temat z listy pod radarem.</p></aside>
     </div>
     <div class="tr-list" id="tr-list"></div>
     <section>
       <span class="label">Jak to powstaje</span>
       <p>Model językowy dostaje analizę każdego odcinka (streszczenie, odpowiedzi, najciekawsze momenty) i wypisuje jego 1–3 główne tematy, a przy każdym jedno zdanie: co odcinek o nim mówi. Widzi też tematy już użyte w innych odcinkach, żeby ten sam temat z różnych kanałów trafiał pod jedną nazwę. Radar liczy z tego tylko liczby:</p>
-      <p><b>Pierścienie.</b> TERAZ: temat w co najmniej dwóch odcinkach, obecny dłużej niż <span class="tr-new">14</span> dni. NOWE: temat w co najmniej dwóch odcinkach, który pojawił się w ostatnich <span class="tr-new">14</span> dniach. NA HORYZONCIE: pojedynczy sygnał, temat z jednego odcinka. Temat, o którym nikt nie mówił od <span id="tr-recent">30</span> dni, znika z radaru.</p>
+      <p><b>Pierścienie.</b> Wewnętrzny: temat w co najmniej dwóch odcinkach, obecny dłużej niż <span class="tr-new">14</span> dni. Środkowy: temat w co najmniej dwóch odcinkach, który pojawił się w ostatnich <span class="tr-new">14</span> dniach. Zewnętrzny: pojedynczy sygnał, temat z jednego odcinka. Temat, o którym nikt nie mówił od <span id="tr-recent">30</span> dni, znika z radaru.</p>
       <p><b>Podbicie</b> to liczba odcinków o temacie (100 = najczęstszy temat), <b>Wpływ</b> to liczba różnych kanałów, które o nim mówią (100 = wszystkie kanały z tego okresu). Opis trendu pisze model na podstawie zdań z odcinków, więc może coś uprościć. Przy każdym odcinku jest link do minuty, w której o tym mowa.</p>
     </section>
   </main>
@@ -193,13 +194,14 @@
 
   function lists() {
     list.replaceChildren();
+    if (!world) return;  // pełnej listy nie pokazujemy: tylko tematy wybranego świata
     for (const ring of RINGS) {
-      const ts = data.items.filter(t => t.ring === ring && (!world || t.world === world));
+      const ts = data.items.filter(t => t.ring === ring && t.world === world);
       if (!ts.length) continue;
-      list.append(el("h3", null, RING_NAME[ring] + " · " + RING_DESC[ring]));
+      list.append(el("h3", null, RING_DESC[ring]));
       for (const t of ts) {
         const b = el("button"); b.type = "button";
-        b.append(el("span", null, t.name), el("span", null, t.world + " · " + t.episodes + " " + odc(t.episodes) + ", " + t.channels + " " + kan(t.channels)));
+        b.append(el("span", null, t.name), el("span", null, t.episodes + " " + odc(t.episodes) + ", " + t.channels + " " + kan(t.channels)));
         b.addEventListener("click", () => show(t));
         list.append(b);
       }
