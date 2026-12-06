@@ -165,7 +165,7 @@
     for (const r of RINGS) svg.append(sv("text", { x: 4, y: -R[r][1] + 14, class: "ring-l" }, RING_NAME[r]));
     // kropki: w sektorze świata i pierścieniu; częstszy temat bliżej wewnętrznej krawędzi pierścienia
     const rank = [...data.items].filter(t => t.ring !== "NEXT").sort((a, b) => b.episodes - a.episodes || b.channels - a.channels);
-    const labeled = new Set(rank.slice(0, 10)), pending = [];
+    const labeled = new Set(rank.slice(0, 10)), pending = [], dots = [];
     const labels = sv("g", { "aria-hidden": "true" });  // podpisy na wierzchu, nad wszystkimi kropkami
     W.forEach((w, wi) => {
       for (const ring of RINGS) {
@@ -173,14 +173,21 @@
         ts.forEach((t, k) => {
           const [r0, r1] = R[ring], depth = r1 - r0;
           const ang = a0 + wi * span + span * (k + 1) / (ts.length + 1);
-          const rad = r0 + depth * (0.22 + 0.5 * (1 - t.hype / 100) + (ts.length > 3 ? (k % 2) * 0.18 : 0));
+          let rad = r0 + depth * (0.22 + 0.5 * (1 - t.hype / 100));
+          // blisko środka sektor jest wąski: odsuwamy kropkę tak, żeby sąsiednie się nie nakładały
+          rad = Math.max(rad, Math.min(34 / (span / (ts.length + 1)), r1 - 32));
+          // przy 3 i więcej kropkach co druga przesunięta (w środkowym pierścieniu do środka, gdzie jest miejsce),
+          // żeby obok kropki zmieścił się podpis
+          if (ts.length >= 3 && k % 2) rad += depth * (ring === "NOW" ? -0.3 : 0.18);
+          rad = Math.min(Math.max(rad, r0 + 10), r1 - 10);
           const x = Math.cos(ang) * rad, y = Math.sin(ang) * rad, size = 5 + 7 * t.impact / 100;
+          dots.push({ x, y, r: size, t });
           const g = sv("g", { class: "t", tabindex: 0, role: "button", "aria-label": t.name + ", " + RING_NAME[t.ring] + ", " + t.episodes + " " + odc(t.episodes) + ", " + t.channels + " " + kan(t.channels) });
           g.__t = t; g.dataset.world = t.world;
           g.append(sv("circle", { cx: x, cy: y, r: size, class: "dot " + t.ring.toLowerCase() }), sv("circle", { cx: x, cy: y, r: 15, class: "hit" }));
           // podpis w pierścieniu TERAZ na zewnątrz, w dalszych do środka, żeby nie wchodził na nazwy światów
           const out = (x >= 0) === (ring === "NOW");
-          if (labeled.has(t)) { const l = sv("text", { x: x + (out ? size + 5 : -size - 5), y: y + 5, class: "dot-l", "text-anchor": out ? "start" : "end" }, t.name); l.dataset.world = t.world; pending.push([rank.indexOf(t), l]); }
+          if (labeled.has(t)) pending.push({ rank: rank.indexOf(t), t, x, y, size, out });
           g.addEventListener("click", () => show(t));
           g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); show(t); } });
           g.addEventListener("pointerenter", () => { tip.textContent = t.name + " · " + t.episodes + " " + odc(t.episodes) + " · " + t.channels + " " + kan(t.channels); tip.hidden = false; });
@@ -192,14 +199,25 @@
     });
     svg.append(labels);
     radarBox.replaceChildren(svg);
-    // podpisy od najważniejszego; ten, który zachodzi na już postawiony albo nazwę świata, pomijamy
-    // (nazwa jest w dymku po najechaniu i na liście pod radarem)
-    const boxes = [...svg.querySelectorAll(".world-l")].map(n => n.getBBox());
-    const hit = (a, b) => a.x < b.x + b.width + 4 && b.x < a.x + a.width + 4 && a.y < b.y + b.height + 2 && b.y < a.y + a.height + 2;
-    for (const [, l] of pending.sort((a, b) => a[0] - b[0])) {
-      labels.append(l);
-      const bb = l.getBBox();
-      if (boxes.some(b => hit(bb, b))) l.remove(); else boxes.push(bb);
+    // podpisy od najważniejszego, w pierwszym wolnym miejscu; podpis, który wszędzie zachodzi na inny
+    // podpis, nazwę świata, nazwę pierścienia albo cudzą kropkę, pomijamy
+    // (nazwa jest w dymku po najechaniu i na liście tematów)
+    const boxes = [...svg.querySelectorAll(".world-l, .ring-l")].map(n => n.getBBox());
+    const hit = (a, b) => a.x < b.x + b.width + 4 && b.x < a.x + a.width + 4 && a.y < b.y + b.height + 3 && b.y < a.y + a.height + 3;
+    const onDot = (bb, t) => dots.some(d => d.t !== t && d.x + d.r + 2 > bb.x && d.x - d.r - 2 < bb.x + bb.width && d.y + d.r + 2 > bb.y && d.y - d.r - 2 < bb.y + bb.height);
+    for (const p of pending.sort((a, b) => a.rank - b.rank)) {
+      // miejsca na podpis: z boku z reguły, z drugiego boku, nad kropką, pod kropką, potem ukośnie
+      const side = (out, dy) => ({ x: p.x + (out ? p.size + 5 : -p.size - 5), y: p.y + 5 + dy, a: out ? "start" : "end" });
+      const spots = [side(p.out, 0), side(!p.out, 0), { x: p.x, y: p.y - p.size - 6, a: "middle" },
+        { x: p.x, y: p.y + p.size + 16, a: "middle" }, side(p.out, -14), side(p.out, 14), side(!p.out, -14), side(!p.out, 14)];
+      for (const sp of spots) {
+        const l = sv("text", { x: sp.x, y: sp.y, class: "dot-l", "text-anchor": sp.a }, p.t.name);
+        l.dataset.world = p.t.world;
+        labels.append(l);
+        const bb = l.getBBox();
+        if (!boxes.some(b => hit(bb, b)) && !onDot(bb, p.t)) { boxes.push(bb); break; }
+        l.remove();
+      }
     }
   }
 
