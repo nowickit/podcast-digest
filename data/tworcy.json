@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T07:35:35+00:00",
+  "updated": "2026-12-06T09:37:02+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -60,10 +60,10 @@
     },
     {
       "channel": "Kanał Otwarty",
-      "episodes": 6,
-      "rated": 6,
+      "episodes": 7,
+      "rated": 7,
       "clickbait": {
-        "nie": 5,
+        "nie": 6,
         "trochę": 1,
         "tak": 0
       },
@@ -73,9 +73,9 @@
       "thumb_changed": 0,
       "direct_starts": 0,
       "last_published": "2026-12-05T16:00:10+00:00",
-      "clickbait_index": 8,
-      "avg_start_s": 72,
-      "avg_duration_s": 2046
+      "clickbait_index": 7,
+      "avg_start_s": 75,
+      "avg_duration_s": 2317
     },
     {
       "channel": "Marcin Iwuć",
@@ -181,9 +181,9 @@
         "trochę": 1,
         "tak": 0
       },
-      "tracked": 15,
+      "tracked": 16,
       "title_changed": 1,
-      "thumb_tracked": 14,
+      "thumb_tracked": 15,
       "thumb_changed": 0,
       "direct_starts": 0,
       "last_published": "2026-12-04T14:17:23+00:00",
@@ -203,7 +203,7 @@
       "tracked": 13,
       "title_changed": 2,
       "thumb_tracked": 12,
-      "thumb_changed": 1,
+      "thumb_changed": 0,
       "direct_starts": 7,
       "last_published": "2026-12-04T13:00:35+00:00",
       "clickbait_index": 50,

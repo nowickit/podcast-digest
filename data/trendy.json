@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T22:50:02+00:00",
+  "updated": "2026-12-06T09:37:02+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -326,8 +326,8 @@
       "name": "Relacje USA i Polski",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 5,
-      "channels": 2,
+      "episodes": 6,
+      "channels": 3,
       "first": "2026-11-20T18:00:10+00:00",
       "last": "2026-12-04T16:34:11+00:00",
       "items": [
@@ -339,6 +339,15 @@
           "claim": "USA wykorzystują obietnicę bazy do wywierania nacisku na polskie elity",
           "t": "44:11",
           "url": "https://youtu.be/14LnZa6JDMA?t=2651"
+        },
+        {
+          "id": "OjB91JM2DpM",
+          "channel": "Kanał Otwarty",
+          "title": "Daję 70–80% szans. Andrew Michta o stałej bazie USA w Polsce",
+          "published": "2026-12-04T14:53:54+00:00",
+          "claim": "Szanse na powstanie stałej amerykańskiej bazy w Polsce wynoszą 70 do 80 procent",
+          "t": "0:40",
+          "url": "https://youtu.be/OjB91JM2DpM?t=40"
         },
         {
           "id": "vPXSfbdfUP4",
@@ -377,9 +386,9 @@
           "url": "https://youtu.be/xSbjU2KOPWg?t=1092"
         }
       ],
-      "hype": 38,
-      "impact": 17,
-      "description": "Podcasty wskazują na strategiczne znaczenie obecności USA w Polsce i budowę bazy, podkreślając jednocześnie ryzyka związane z naciskiem na elity oraz kontrolą systemów wojskowych. Pojawia się postulat zaprzestania polegania na gwarancjach USA ze względu na zmiany geopolityczne."
+      "hype": 46,
+      "impact": 25,
+      "description": "Podcasty wskazują na wysoką szansę powstania bazy USA w Polsce oraz jej rolę w grze o równowagę sił w Europie. Pojawiają się jednak obawy o koszty, wpływ Palantiru na system wojskowy oraz zasadność polegania na gwarancjach USA."
     },
     {
       "name": "Tworzenie treści",
@@ -581,7 +590,7 @@
       "name": "Obronność NATO",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
-      "episodes": 12,
+      "episodes": 13,
       "channels": 4,
       "first": "2026-11-26T20:30:49+00:00",
       "last": "2026-12-04T16:34:11+00:00",
@@ -603,6 +612,15 @@
           "claim": "Rosja wykorzystuje temat blokady Królewca do mentalnego przygotowania obywateli na konflikt z NATO",
           "t": "12:53",
           "url": "https://youtu.be/lqziT4vNIBE?t=773"
+        },
+        {
+          "id": "OjB91JM2DpM",
+          "channel": "Kanał Otwarty",
+          "title": "Daję 70–80% szans. Andrew Michta o stałej bazie USA w Polsce",
+          "published": "2026-12-04T14:53:54+00:00",
+          "claim": "Europa posiada duże luki w obronie powietrznej i pozostaje krytycznie zależna od wsparcia USA",
+          "t": "25:09",
+          "url": "https://youtu.be/OjB91JM2DpM?t=1509"
         },
         {
           "id": "77ur4_t732A",
@@ -695,9 +713,9 @@
           "url": "https://youtu.be/3YVkFFw1ycc?t=2205"
         }
       ],
-      "hype": 92,
+      "hype": 100,
       "impact": 33,
-      "description": "Podcasty wskazują na brak gotowości NATO do obrony Polski, krytykę obrony powietrznej oraz podatność na presję hybrydową i dominację Rosji. Pojawia się kwestia braku zgody USA i NATO na zestrzeliwanie rakiet nad Ukrainą oraz propozycja Trumpa dotycząca wzmocnienia wschodniej flanki."
+      "description": "Podcasty wskazują na brak gotowości NATO do obrony Polski, luki w obronie powietrznej oraz zależność od USA i presję hybrydową Rosji. Pojawiają się kwestie braku konsensusu w Sojuszu oraz propozycja Trumpa dotycząca wzmocnienia wschodniej flanki."
     },
     {
       "name": "Bezpieczeństwo w Polsce",
@@ -1049,6 +1067,38 @@
       "hype": 15,
       "impact": 17,
       "description": "Firmy opierają ceny na psychologii konsumenta i percepcji wartości. Historia cen w serwisie Ceneo pomaga wykryć sztuczne podwyżki przed Black Friday."
+    },
+    {
+      "name": "Relacje z Chinami",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-11-27T07:00:07+00:00",
+      "last": "2026-12-04T14:53:54+00:00",
+      "items": [
+        {
+          "id": "OjB91JM2DpM",
+          "channel": "Kanał Otwarty",
+          "title": "Daję 70–80% szans. Andrew Michta o stałej bazie USA w Polsce",
+          "published": "2026-12-04T14:53:54+00:00",
+          "claim": "Stany Zjednoczone importują z Chin od 80 do 90 procent swoich leków",
+          "t": "46:13",
+          "url": "https://youtu.be/OjB91JM2DpM?t=2773"
+        },
+        {
+          "id": "uWqHHtTzKO8",
+          "channel": "TERAZ WP",
+          "title": "Czy Polska jest w stanie zbudować własną strefę wpływów? I Radosław Sikorski I TERAZ Wyżga #10",
+          "published": "2026-11-27T07:00:07+00:00",
+          "claim": "Nierównowaga handlowa z Chinami wynosi 18:1 na korzyść Chin",
+          "t": "31:04",
+          "url": "https://youtu.be/uWqHHtTzKO8?t=1864"
+        }
+      ],
+      "hype": 15,
+      "impact": 17,
+      "description": "Stany Zjednoczone importują z Chin od 80 do 90 procent leków. Nierównowaga handlowa z Chinami wynosi 18:1 na korzyść Chin."
     },
     {
       "name": "Rosyjska propaganda",
