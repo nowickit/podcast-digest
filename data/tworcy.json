@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T12:08:13+00:00",
+  "updated": "2026-12-06T14:02:30+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -14,10 +14,10 @@
       "title_changed": 0,
       "thumb_tracked": 5,
       "thumb_changed": 0,
-      "direct_starts": 3,
+      "direct_starts": 1,
       "last_published": "2026-11-30T17:00:15+00:00",
       "clickbait_index": 17,
-      "avg_start_s": 0,
+      "avg_start_s": 27,
       "avg_duration_s": 2406
     },
     {
@@ -33,10 +33,10 @@
       "title_changed": 2,
       "thumb_tracked": 16,
       "thumb_changed": 1,
-      "direct_starts": 3,
+      "direct_starts": 2,
       "last_published": "2026-12-04T15:51:03+00:00",
       "clickbait_index": 33,
-      "avg_start_s": 96,
+      "avg_start_s": 98,
       "avg_duration_s": 2712
     },
     {
@@ -52,10 +52,10 @@
       "title_changed": 0,
       "thumb_tracked": 14,
       "thumb_changed": 0,
-      "direct_starts": 3,
+      "direct_starts": 1,
       "last_published": "2026-12-04T16:34:11+00:00",
       "clickbait_index": 75,
-      "avg_start_s": 139,
+      "avg_start_s": 124,
       "avg_duration_s": 4724
     },
     {
@@ -90,10 +90,10 @@
       "title_changed": 4,
       "thumb_tracked": 8,
       "thumb_changed": 2,
-      "direct_starts": 4,
+      "direct_starts": 3,
       "last_published": "2026-11-30T16:51:23+00:00",
       "clickbait_index": 62,
-      "avg_start_s": 0,
+      "avg_start_s": 12,
       "avg_duration_s": 2062
     },
     {
@@ -109,10 +109,10 @@
       "title_changed": 0,
       "thumb_tracked": 7,
       "thumb_changed": 0,
-      "direct_starts": 1,
+      "direct_starts": 0,
       "last_published": "2026-11-29T18:02:08+00:00",
       "clickbait_index": 75,
-      "avg_start_s": 80,
+      "avg_start_s": 94,
       "avg_duration_s": 5153
     },
     {
@@ -131,7 +131,7 @@
       "direct_starts": 0,
       "last_published": "2026-12-03T14:15:50+00:00",
       "clickbait_index": 62,
-      "avg_start_s": 150,
+      "avg_start_s": 141,
       "avg_duration_s": 2233
     },
     {
@@ -150,7 +150,7 @@
       "direct_starts": 0,
       "last_published": "2026-12-03T15:58:11+00:00",
       "clickbait_index": 62,
-      "avg_start_s": 170,
+      "avg_start_s": 163,
       "avg_duration_s": 5874
     },
     {
@@ -169,7 +169,7 @@
       "direct_starts": 0,
       "last_published": "2026-12-03T07:00:26+00:00",
       "clickbait_index": 50,
-      "avg_start_s": 92,
+      "avg_start_s": 99,
       "avg_duration_s": 4682
     },
     {
@@ -188,7 +188,7 @@
       "direct_starts": 0,
       "last_published": "2026-12-04T14:17:23+00:00",
       "clickbait_index": 17,
-      "avg_start_s": 144,
+      "avg_start_s": 133,
       "avg_duration_s": 2826
     },
     {
@@ -204,7 +204,7 @@
       "title_changed": 2,
       "thumb_tracked": 12,
       "thumb_changed": 0,
-      "direct_starts": 7,
+      "direct_starts": 5,
       "last_published": "2026-12-04T13:00:35+00:00",
       "clickbait_index": 50,
       "avg_start_s": 65,
