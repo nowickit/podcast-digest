@@ -34,6 +34,8 @@
   border-radius: 999px; padding: .3rem .75rem; cursor: pointer; }
 .tr-filters button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 .tr-radar { margin-bottom: 1rem; }
+/* opis pod nagłówkiem i „Jak to powstaje” na szerokość radaru (ogólny styl zwęża akapity do ~65 znaków) */
+.page .lede, main section > p { max-width: none; }
 .tr-hint { font-size: .85rem; color: var(--muted); margin: .4rem 0 0; }
 .tr-radar svg { width: 90%; height: auto; display: block; margin: 0 auto; overflow: visible; }
 .tr-radar .ring { fill: none; stroke: var(--line); stroke-width: 1; }
