@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T21:20:24+00:00",
+  "updated": "2026-12-07T21:55:47+00:00",
   "items": [
     {
       "id": "FCz1lCXJC3U",
@@ -138,6 +138,53 @@
           "t": "31:57",
           "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1917&s=site&k=moment",
           "topic": "Wzrost wpływów AfD sprzyja chęci całkowitego zamknięcia tematu zbrodni nazizmu",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "KSLVAWs-EHE",
+      "channel": "TERAZ WP",
+      "title": "Światowa gospodarka zmierza w niebezpiecznym kierunku I Kuczyński, Zalewski I Teraz WP debata #10",
+      "duration": 5414,
+      "url": "https://podcast-digest.novvicki.pl/o/KSLVAWs-EHE?s=site&k=start",
+      "start": "0:44",
+      "start_s": 44,
+      "start_url": "https://podcast-digest.novvicki.pl/o/KSLVAWs-EHE?t=44&s=site&k=start",
+      "summary": "Eksperci analizują obecny stan rynków finansowych oraz prognozują trendy na rok 2027. Ostrzegają przed bańką sztucznej inteligencji i globalnym kryzysem zadłużenia, wskazując dywersyfikację aktywów jako klucz do ochrony kapitału.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł używa sensacyjnego określenia o niebezpiecznym kierunku, lecz treść potwierdza obawy ekspertów.",
+      "thumbnail_text": "JAK BOLESNY BĘDZIE KONIEC HOSSY?",
+      "thumbnail_answer": "Bessa zazwyczaj jest gwałtowna i bolesna, co może oznaczać spadki indeksów o 70% lub globalny kryzys zadłużenia.",
+      "thumbnail_t": "7:22",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/KSLVAWs-EHE?t=442&s=site&k=thumb",
+      "published": "2026-12-07T12:44:23+00:00",
+      "highlights": [
+        {
+          "t": "1:07",
+          "url": "https://podcast-digest.novvicki.pl/o/KSLVAWs-EHE?t=67&s=site&k=moment",
+          "topic": "Piotr Kuczyński uważa bitcoin za handel wiatrem o wartości zero",
+          "replayed": false
+        },
+        {
+          "t": "23:27",
+          "url": "https://podcast-digest.novvicki.pl/o/KSLVAWs-EHE?t=1407&s=site&k=moment",
+          "topic": "Eksperci ostrzegają przed przeinwestowaniem w AI i załamaniem giełdy",
+          "replayed": false
+        },
+        {
+          "t": "36:27",
+          "url": "https://podcast-digest.novvicki.pl/o/KSLVAWs-EHE?t=2187&s=site&k=moment",
+          "topic": "Piotr Kuczyński obawia się globalnego kryzysu zadłużenia państw",
+          "replayed": false
+        },
+        {
+          "t": "52:33",
+          "url": "https://podcast-digest.novvicki.pl/o/KSLVAWs-EHE?t=3153&s=site&k=moment",
+          "topic": "Dywersyfikacja portfela powinna obejmować akcje, obligacje oraz fizyczne złoto",
           "replayed": false
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T21:20:24+00:00",
+  "updated": "2026-12-07T21:55:47+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -294,11 +294,20 @@
       "name": "Sztuczna inteligencja",
       "world": "Nauka i technologia",
       "ring": "NOW",
-      "episodes": 7,
+      "episodes": 8,
       "channels": 4,
       "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-01T10:57:27+00:00",
+      "last": "2026-12-07T12:44:23+00:00",
       "items": [
+        {
+          "id": "KSLVAWs-EHE",
+          "channel": "TERAZ WP",
+          "title": "Światowa gospodarka zmierza w niebezpiecznym kierunku I Kuczyński, Zalewski I Teraz WP debata #10",
+          "published": "2026-12-07T12:44:23+00:00",
+          "claim": "Eksperci ostrzegają przed przeinwestowaniem w AI i możliwym załamaniem giełdy",
+          "t": "23:27",
+          "url": "https://podcast-digest.novvicki.pl/o/KSLVAWs-EHE?t=1407&s=site&k=moment"
+        },
         {
           "id": "pYOBF3FKqHk",
           "channel": "TERAZ WP",
@@ -363,9 +372,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 41,
+      "hype": 47,
       "impact": 33,
-      "description": "AI rozwiązuje złożone problemy matematyczne i hipotezę Riemanna, wspiera ochronę satelitów oraz personalizację ofert. Wskazano na ryzyko zależności od USA przy systemach armii, motywacje zwierzęce w inwestycjach oraz błąd językowy w nazwie technologii."
+      "description": "AI rozwiązuje złożone problemy matematyczne i wspiera ochronę satelitów oraz personalizację ofert, lecz budzi obawy o przeinwestowanie i zależność armii od USA. Podcasty różnią się w ocenie wpływu AI na giełdę oraz w podejściu do poprawności terminologicznej tego pojęcia w języku polskim."
     },
     {
       "name": "Relacje USA i Polski",
@@ -493,6 +502,56 @@
       "hype": 29,
       "impact": 25,
       "description": "Podcasty wskazują na niską liczbę przestępstw w Polsce, ale jednocześnie alarmują o sabotażu torów i braku odporności państwa na kryzysy. Poruszane są także kwestie bezpieczeństwa na drogach oraz systemów chłodzenia reaktora AP1000."
+    },
+    {
+      "name": "Strategia inwestycyjna",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 4,
+      "channels": 3,
+      "first": "2026-11-16T17:01:39+00:00",
+      "last": "2026-12-07T12:44:23+00:00",
+      "items": [
+        {
+          "id": "KSLVAWs-EHE",
+          "channel": "TERAZ WP",
+          "title": "Światowa gospodarka zmierza w niebezpiecznym kierunku I Kuczyński, Zalewski I Teraz WP debata #10",
+          "published": "2026-12-07T12:44:23+00:00",
+          "claim": "Dywersyfikacja portfela powinna obejmować akcje, obligacje oraz fizyczne złoto",
+          "t": "52:33",
+          "url": "https://podcast-digest.novvicki.pl/o/KSLVAWs-EHE?t=3153&s=site&k=moment"
+        },
+        {
+          "id": "G9PCoSPX4wU",
+          "channel": "Kanał Otwarty",
+          "title": "Europa w kryzysie, potęga Chin, powrót Wielkiej Brytanii do UE i fenomen Buffetta",
+          "published": "2026-12-07T07:00:09+00:00",
+          "claim": "Warren Buffett inwestował długoterminowo w niedoszacowane spółki japońskie",
+          "t": "36:11",
+          "url": "https://podcast-digest.novvicki.pl/o/G9PCoSPX4wU?t=2171&s=site&k=moment"
+        },
+        {
+          "id": "xCeWiYxyxZw",
+          "channel": "Marcin Iwuć",
+          "title": "Myślisz, że wytrzymasz krach? Odwaga znika po pierwszych 10% spadku",
+          "published": "2026-11-26T16:50:18+00:00",
+          "claim": "Zróżnicowany portfel z akcjami, obligacjami i złotem ogranicza spadki w kryzysie do około 20 procent",
+          "t": "8:00",
+          "url": "https://podcast-digest.novvicki.pl/o/xCeWiYxyxZw?t=480&s=site&k=moment"
+        },
+        {
+          "id": "Fu8P_wcaiM0",
+          "channel": "Marcin Iwuć",
+          "title": "Gdzie założyć IKE lub IKZE w 2026? ❌ TYCH kont unikaj jak ognia [Ranking IKE IKZE 2026]",
+          "published": "2026-11-16T17:01:39+00:00",
+          "claim": "eMakler jest najlepszym wyborem na konto IKE lub IKZE w 2026 roku ze względu na stałe niskie koszty",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?s=site&k=start"
+        }
+      ],
+      "hype": 24,
+      "impact": 25,
+      "description": "Strategia inwestycyjna opiera się na dywersyfikacji portfela poprzez akcje, obligacje i złoto, co ogranicza spadki w kryzysie do około 20 procent. Wskazano także na długoterminowe inwestycje Buffetta w spółki japońskie oraz wybór eMaklera na konto IKE lub IKZE w 2026 roku."
     },
     {
       "name": "Tworzenie treści",
@@ -625,47 +684,6 @@
       "hype": 18,
       "impact": 17,
       "description": "W Polsce produktywność godzinowa przewyższa japońską, jednak rynek pracy cechuje się karą za rodzicielstwo dla kobiet oraz niskimi zarobkami osób z wysokimi kwalifikacjami."
-    },
-    {
-      "name": "Strategia inwestycyjna",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NOW",
-      "episodes": 3,
-      "channels": 2,
-      "first": "2026-11-16T17:01:39+00:00",
-      "last": "2026-12-07T07:00:09+00:00",
-      "items": [
-        {
-          "id": "G9PCoSPX4wU",
-          "channel": "Kanał Otwarty",
-          "title": "Europa w kryzysie, potęga Chin, powrót Wielkiej Brytanii do UE i fenomen Buffetta",
-          "published": "2026-12-07T07:00:09+00:00",
-          "claim": "Warren Buffett inwestował długoterminowo w niedoszacowane spółki japońskie",
-          "t": "36:11",
-          "url": "https://podcast-digest.novvicki.pl/o/G9PCoSPX4wU?t=2171&s=site&k=moment"
-        },
-        {
-          "id": "xCeWiYxyxZw",
-          "channel": "Marcin Iwuć",
-          "title": "Myślisz, że wytrzymasz krach? Odwaga znika po pierwszych 10% spadku",
-          "published": "2026-11-26T16:50:18+00:00",
-          "claim": "Zróżnicowany portfel z akcjami, obligacjami i złotem ogranicza spadki w kryzysie do około 20 procent",
-          "t": "8:00",
-          "url": "https://podcast-digest.novvicki.pl/o/xCeWiYxyxZw?t=480&s=site&k=moment"
-        },
-        {
-          "id": "Fu8P_wcaiM0",
-          "channel": "Marcin Iwuć",
-          "title": "Gdzie założyć IKE lub IKZE w 2026? ❌ TYCH kont unikaj jak ognia [Ranking IKE IKZE 2026]",
-          "published": "2026-11-16T17:01:39+00:00",
-          "claim": "eMakler jest najlepszym wyborem na konto IKE lub IKZE w 2026 roku ze względu na stałe niskie koszty",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?s=site&k=start"
-        }
-      ],
-      "hype": 18,
-      "impact": 17,
-      "description": "Strategie obejmują długoterminowe inwestowanie w niedoszacowane spółki japońskie oraz budowanie zdywersyfikowanego portfela z akcjami, obligacjami i złotem. Wskazano eMaklera jako najlepszy wybór na konto IKE lub IKZE w 2026 roku."
     },
     {
       "name": "Oszczędzanie pieniędzy",
@@ -1530,6 +1548,29 @@
       "description": ""
     },
     {
+      "name": "Kryzys zadłużenia",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-07T12:44:23+00:00",
+      "last": "2026-12-07T12:44:23+00:00",
+      "items": [
+        {
+          "id": "KSLVAWs-EHE",
+          "channel": "TERAZ WP",
+          "title": "Światowa gospodarka zmierza w niebezpiecznym kierunku I Kuczyński, Zalewski I Teraz WP debata #10",
+          "published": "2026-12-07T12:44:23+00:00",
+          "claim": "Istnieje obawa przed globalnym kryzysem zadłużenia państw",
+          "t": "36:27",
+          "url": "https://podcast-digest.novvicki.pl/o/KSLVAWs-EHE?t=2187&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Męskość",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
@@ -1776,29 +1817,6 @@
           "claim": "Rozwój gospodarczy zależy bardziej od stabilnych instytucji i prawa własności niż od odkryć",
           "t": "1:02:37",
           "url": "https://podcast-digest.novvicki.pl/o/uGjBKF6oQ7g?t=3757&s=site&k=moment"
-        }
-      ],
-      "hype": 6,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Rosyjski sektor paliwowy",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-04T15:51:03+00:00",
-      "last": "2026-12-04T15:51:03+00:00",
-      "items": [
-        {
-          "id": "aBv37GvtgsY",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Rosja straciła 700 000 żołnierzy",
-          "published": "2026-12-04T15:51:03+00:00",
-          "claim": "Ataki na rafinerie doprowadziły do spadku przetwórstwa o 45 procent",
-          "t": "17:08",
-          "url": "https://podcast-digest.novvicki.pl/o/aBv37GvtgsY?t=1028&s=site&k=moment"
         }
       ],
       "hype": 6,
