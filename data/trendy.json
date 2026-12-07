@@ -1,15 +1,24 @@
 {
-  "updated": "2026-12-07T12:27:57+00:00",
+  "updated": "2026-12-07T14:21:14+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 16,
+      "episodes": 17,
       "channels": 5,
       "first": "2026-11-14T00:00:00+00:00",
-      "last": "2026-12-07T05:00:02+00:00",
+      "last": "2026-12-07T09:48:52+00:00",
       "items": [
+        {
+          "id": "1pqwbBRYAm4",
+          "channel": "HISTORIA REALNA",
+          "title": "Kolosalne straty! Co 4 minuty ginie Rosjanin! Tajemniczy lot z USA do Moskwy - Piotr Zychowicz",
+          "published": "2026-12-07T09:48:52+00:00",
+          "claim": "John Ratcliffe podał dane o 1,5 miliona strat Rosji w wojnie",
+          "t": "0:34",
+          "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=34&s=site&k=moment"
+        },
         {
           "id": "C4VDqZKj8lM",
           "channel": "Kanał Otwarty",
@@ -157,7 +166,7 @@
       ],
       "hype": 100,
       "impact": 42,
-      "description": "Podcasty wskazują na ogromne straty Rosji przekraczające 700 tysięcy zabitych oraz egzystencjalny charakter wojny i dążenie Putina do pełnej kontroli nad Ukrainą. Wspominają o atakach na Kijów oraz rozważaniach sojuszników nad złagodzeniem sankcji."
+      "description": "Podcasty skupiają się na szacowaniu strat Rosji, które wahają się od 700 tysięcy do 1,5 miliona żołnierzy. Poruszają też kwestie celów Putina, sytuacji w Kijowie oraz rozważań nad złagodzeniem sankcji."
     },
     {
       "name": "Obronność Polski",
@@ -268,7 +277,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 69,
+      "hype": 65,
       "impact": 50,
       "description": "Podcasty wskazują na braki w strategii i obronie przeciwlotniczej Polski oraz dyskutują o kwestiach zestrzeliwania dronów i rakiet. Pojawiają się postulaty budowy własnych systemów na wzór Izraela oraz obawy o wysokie wydatki na obronność."
     },
@@ -345,7 +354,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 44,
+      "hype": 41,
       "impact": 33,
       "description": "AI rozwiązuje złożone problemy matematyczne i hipotezę Riemanna, wspiera ochronę satelitów oraz personalizację ofert. Wskazano na ryzyko zależności od USA przy systemach armii, motywacje zwierzęce w inwestycjach oraz błąd językowy w nazwie technologii."
     },
@@ -413,7 +422,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
         }
       ],
-      "hype": 38,
+      "hype": 35,
       "impact": 25,
       "description": "Podcasty wskazują na wysoką szansę powstania bazy USA w Polsce oraz jej rolę w grze o równowagę sił w Europie. Pojawiają się jednak obawy o koszty, wpływ Palantiru na system wojskowy oraz zasadność polegania na gwarancjach USA."
     },
@@ -472,7 +481,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=2737&s=site&k=moment"
         }
       ],
-      "hype": 31,
+      "hype": 29,
       "impact": 25,
       "description": "Podcasty wskazują na niską liczbę przestępstw w Polsce, ale jednocześnie alarmują o sabotażu torów i braku odporności państwa na kryzysy. Poruszane są także kwestie bezpieczeństwa na drogach oraz systemów chłodzenia reaktora AP1000."
     },
@@ -522,7 +531,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/884tQHr1G9E?t=751&s=site&k=moment"
         }
       ],
-      "hype": 25,
+      "hype": 24,
       "impact": 17,
       "description": "Tworzenie treści wiąże się z monetyzacją kontrowersji i upokarzaniem osób z niepełnosprawnością lub negatywnym wpływem TikToka na poczucie jakości życia. W kwestii sukcesu wskazuje się na wyższość charyzmy nad strategią."
     },
@@ -563,7 +572,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/c0nGWITuobY?t=373&s=site&k=moment"
         }
       ],
-      "hype": 19,
+      "hype": 18,
       "impact": 17,
       "description": "W Polsce produktywność godzinowa przewyższa japońską, jednak rynek pracy cechuje się karą za rodzicielstwo dla kobiet oraz niskimi zarobkami osób z wysokimi kwalifikacjami."
     },
@@ -604,7 +613,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?s=site&k=start"
         }
       ],
-      "hype": 19,
+      "hype": 18,
       "impact": 17,
       "description": "Strategie obejmują długoterminowe inwestowanie w niedoszacowane spółki japońskie oraz budowanie zdywersyfikowanego portfela z akcjami, obligacjami i złotem. Wskazano eMaklera jako najlepszy wybór na konto IKE lub IKZE w 2026 roku."
     },
@@ -645,7 +654,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?t=562&s=site&k=moment"
         }
       ],
-      "hype": 19,
+      "hype": 18,
       "impact": 8,
       "description": "Oszczędzanie polega na nawyku płacenia sobie przed zakupami, wyborze produktów o niższym koszcie jednego użycia oraz transferze środków z TFI na tanie konto maklerskie."
     },
@@ -840,7 +849,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 81,
+      "hype": 76,
       "impact": 33,
       "description": "Podcasty wskazują na brak gotowości NATO do obrony Polski, luki w obronie powietrznej oraz zależność od USA i presję hybrydową Rosji. Pojawiają się kwestie braku konsensusu w Sojuszu oraz propozycja Trumpa dotycząca wzmocnienia wschodniej flanki."
     },
@@ -890,7 +899,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=910&s=site&k=moment"
         }
       ],
-      "hype": 25,
+      "hype": 24,
       "impact": 25,
       "description": "Rosja jest przedstawiana jako agresor stosujący taktykę salami oraz agentów jednorazowych. Analizy wskazują na możliwość jej konwencjonalnego pokonania mimo przewagi w ataku."
     },
@@ -931,7 +940,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/qIwuc4ZSCTo?t=255&s=site&k=moment"
         }
       ],
-      "hype": 19,
+      "hype": 18,
       "impact": 25,
       "description": "Mężczyźni mają trudności z wyrażaniem emocji, są zagubieni przez zmiany ról społecznych oraz nie rozpoznają własnych potrzeb. Podcasty wskazują na różne aspekty problemów mężczyzn, od kwestii komunikacyjnych po społeczne i egzystencjalne."
     },
@@ -972,7 +981,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=818&s=site&k=moment"
         }
       ],
-      "hype": 19,
+      "hype": 18,
       "impact": 25,
       "description": "Rosja przeznacza ogromne środki budżetowe na zbrojenia i przyszłe konflikty, choć wojna powoduje jednocześnie braki paliwa oraz konieczność sprzedaży złota."
     },
@@ -1013,7 +1022,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/GVDXAkTcIQs?t=3647&s=site&k=moment"
         }
       ],
-      "hype": 19,
+      "hype": 18,
       "impact": 25,
       "description": "Podcasty wskazują na śmierć 1,5 miliona Polskich etnicznych, 10 tysięcy osób w katastrofie Wilhelma Gustloff oraz systemowe ludobójstwo jeńców Armii Czerwonej. Każdy odcinek skupia się na innej grupie ofiar i innym zdarzeniu."
     },
@@ -1054,7 +1063,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=1864&s=site&k=moment"
         }
       ],
-      "hype": 19,
+      "hype": 18,
       "impact": 17,
       "description": "Chiny dominują gospodarczo w handlu i są centrum uwagi świata, co przejawia się w imporcie 80 do 90 procent leków do USA oraz nierównowadze handlowej 18:1 na korzyść Chin."
     },
@@ -1402,29 +1411,6 @@
       "description": ""
     },
     {
-      "name": "Egzorcyzmy",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-03T15:58:11+00:00",
-      "last": "2026-12-03T15:58:11+00:00",
-      "items": [
-        {
-          "id": "DlTV-UhRU0w",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#615 Czego Nie Wiesz o Egzorcyzmach? Co Demon Robił z Opętanym? - prof. Robert Wiśniewski",
-          "published": "2026-12-03T15:58:11+00:00",
-          "claim": "Wczesne egzorcyzmy polegały na przesłuchiwaniu opętanych przy grobach męczenników",
-          "t": "46:24",
-          "url": "https://podcast-digest.novvicki.pl/o/DlTV-UhRU0w?t=2784&s=site&k=moment"
-        }
-      ],
-      "hype": 6,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Ekonomia Ukrainy",
       "world": "Gospodarka i pieniądze",
       "ring": "NEXT",
@@ -1441,29 +1427,6 @@
           "claim": "Ukraina mierzy się z kryzysem ekonomicznym i ryzykiem destabilizacji walutowej",
           "t": "52:25",
           "url": "https://podcast-digest.novvicki.pl/o/RRvE698NIuw?t=3145&s=site&k=moment"
-        }
-      ],
-      "hype": 6,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Ewolucja kulturowa",
-      "world": "Nauka i technologia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-04T07:30:00+00:00",
-      "last": "2026-12-04T07:30:00+00:00",
-      "items": [
-        {
-          "id": "FjJbOManUGI",
-          "channel": "This is IT",
-          "title": "„Nasza inteligencja spada”. Kres biologicznej ewolucji człowieka",
-          "published": "2026-12-04T07:30:00+00:00",
-          "claim": "Ewolucja kulturowa zastępuje biologiczną poprzez mechanizm memów",
-          "t": "13:47",
-          "url": "https://podcast-digest.novvicki.pl/o/FjJbOManUGI?t=827&s=site&k=moment"
         }
       ],
       "hype": 6,
@@ -1671,6 +1634,52 @@
           "claim": "Luddyści byli elitą wykwalifikowanych robotników walczącą o prawo do negocjacji",
           "t": "31:48",
           "url": "https://podcast-digest.novvicki.pl/o/uGjBKF6oQ7g?t=1908&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Przemoc w USA",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-07T09:48:52+00:00",
+      "last": "2026-12-07T09:48:52+00:00",
+      "items": [
+        {
+          "id": "1pqwbBRYAm4",
+          "channel": "HISTORIA REALNA",
+          "title": "Kolosalne straty! Co 4 minuty ginie Rosjanin! Tajemniczy lot z USA do Moskwy - Piotr Zychowicz",
+          "published": "2026-12-07T09:48:52+00:00",
+          "claim": "Grupa nastolatków brutalnie zamordowała chińskiego kucharza w nowojorskim metrze",
+          "t": "38:09",
+          "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=2289&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Relacje USA i Rosji",
+      "world": "Geopolityka i wojna",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-07T09:48:52+00:00",
+      "last": "2026-12-07T09:48:52+00:00",
+      "items": [
+        {
+          "id": "1pqwbBRYAm4",
+          "channel": "HISTORIA REALNA",
+          "title": "Kolosalne straty! Co 4 minuty ginie Rosjanin! Tajemniczy lot z USA do Moskwy - Piotr Zychowicz",
+          "published": "2026-12-07T09:48:52+00:00",
+          "claim": "Amerykański rządowy samolot Boeing 757 wylądował w Moskwie na godzinę",
+          "t": "15:47",
+          "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=947&s=site&k=moment"
         }
       ],
       "hype": 6,

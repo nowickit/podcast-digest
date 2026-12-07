@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T11:03:38+00:00",
+  "updated": "2026-12-07T14:21:14+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -41,11 +41,11 @@
     },
     {
       "channel": "HISTORIA REALNA",
-      "episodes": 11,
-      "rated": 11,
+      "episodes": 12,
+      "rated": 12,
       "clickbait": {
         "nie": 0,
-        "trochę": 6,
+        "trochę": 7,
         "tak": 5
       },
       "tracked": 15,
@@ -53,10 +53,10 @@
       "thumb_tracked": 15,
       "thumb_changed": 0,
       "direct_starts": 1,
-      "last_published": "2026-12-06T11:21:43+00:00",
-      "clickbait_index": 73,
-      "avg_start_s": 126,
-      "avg_duration_s": 4594
+      "last_published": "2026-12-07T09:48:52+00:00",
+      "clickbait_index": 71,
+      "avg_start_s": 117,
+      "avg_duration_s": 4746
     },
     {
       "channel": "Kanał Otwarty",
@@ -200,9 +200,9 @@
         "trochę": 6,
         "tak": 4
       },
-      "tracked": 14,
-      "title_changed": 2,
-      "thumb_tracked": 13,
+      "tracked": 15,
+      "title_changed": 3,
+      "thumb_tracked": 14,
       "thumb_changed": 0,
       "direct_starts": 5,
       "last_published": "2026-12-06T16:00:23+00:00",

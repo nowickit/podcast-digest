@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-07T12:27:57+00:00",
+  "updated": "2026-12-07T14:21:14+00:00",
   "items": [
+    {
+      "id": "1pqwbBRYAm4",
+      "channel": "HISTORIA REALNA",
+      "title": "Kolosalne straty! Co 4 minuty ginie Rosjanin! Tajemniczy lot z USA do Moskwy - Piotr Zychowicz",
+      "duration": 6415,
+      "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?s=site&k=start",
+      "start": "0:08",
+      "start_s": 8,
+      "start_url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=8&s=site&k=start",
+      "summary": "Piotr Zychowicz analizuje dane szefa CIA o ogromnych stratach Rosji oraz tajemniczy lot amerykańskiego samolotu do Moskwy. Omawia również brutalne morderstwo w Nowym Jorku, wizytę Donalda Tuska w Chinach i incydenty na Bałtyku. Najważniejszym wnioskiem jest prognoza, że Rosja może przystąpić do negocjacji wiosną, jeśli zimowe ofensywy zawiodą.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura są sensacyjne, ale treść odnosi się do przytoczonych w nich faktów.",
+      "thumbnail_text": "SZEF CIA UJAWNIA! ROSJA STRACIŁA 1,5 MILIONA ŻOŁNIERZY?",
+      "thumbnail_answer": "Tak. John Ratcliffe podał, że 700 000 z tych osób to zabici.",
+      "thumbnail_t": "0:34",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=34&s=site&k=thumb",
+      "published": "2026-12-07T09:48:52+00:00",
+      "highlights": [
+        {
+          "t": "0:34",
+          "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=34&s=site&k=moment",
+          "topic": "John Ratcliffe podał dane o 1,5 miliona strat Rosji w wojnie",
+          "replayed": false
+        },
+        {
+          "t": "15:47",
+          "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=947&s=site&k=moment",
+          "topic": "Amerykański rządowy samolot Boeing 757 wylądował w Moskwie na godzinę",
+          "replayed": false
+        },
+        {
+          "t": "30:50",
+          "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=1850&s=site&k=moment",
+          "topic": "Amerykanie przez pomyłkę zestrzelili własny myśliwiec F-16 u wybrzeży Omanu",
+          "replayed": false
+        },
+        {
+          "t": "38:09",
+          "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=2289&s=site&k=moment",
+          "topic": "Grupa nastolatków brutalnie zamordurowała chińskiego kucharza w nowojorskim metrze",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "G9PCoSPX4wU",
       "channel": "Kanał Otwarty",
@@ -98,7 +145,7 @@
     {
       "id": "uGjBKF6oQ7g",
       "channel": "TERAZ WP",
-      "title": "Jak Sosnowiec stał się największą wsią świata? | prof. Michał Kopczyński I TERAZ Giełzak #9",
+      "title": "Rewolucja, która zmieniła życie każdego człowieka | Michał Kopczyński | TERAZ Giełzak #9",
       "duration": 6444,
       "url": "https://podcast-digest.novvicki.pl/o/uGjBKF6oQ7g?s=site&k=start",
       "start": "2:18",
@@ -115,6 +162,8 @@
       "thumbnail_t": "1:13:46",
       "thumbnail_link": "https://podcast-digest.novvicki.pl/o/uGjBKF6oQ7g?t=4426&s=site&k=thumb",
       "published": "2026-12-06T16:00:23+00:00",
+      "original_title": "Jak Sosnowiec stał się największą wsią świata? | prof. Michał Kopczyński I TERAZ Giełzak #9",
+      "title_changed": "2026-12-07T13:56:58+00:00",
       "highlights": [
         {
           "t": "2:38",
