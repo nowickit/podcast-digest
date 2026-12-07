@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T14:21:14+00:00",
+  "updated": "2026-12-07T17:16:14+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -691,6 +691,38 @@
       "description": "Jedna publikacja informuje o zamrożeniu cen gazu w 2027 roku, a druga wskazuje na potrzebę współpracy międzynarodowej i norm jakościowych przy budowie elektrowni jądrowej."
     },
     {
+      "name": "Psychologia ustalania cen",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-11-23T16:48:51+00:00",
+      "last": "2026-11-26T18:00:29+00:00",
+      "items": [
+        {
+          "id": "TvlsJ0155RE",
+          "channel": "TERAZ WP",
+          "title": "Jak wygląda proces ustalania cen w firmach? | Maciej Kraus | TERAZ Korościel #9",
+          "published": "2026-11-26T18:00:29+00:00",
+          "claim": "Wartość towaru jest kreowana w głowie klienta poprzez emocje i sztuczne punkty odniesienia",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=91&s=site&k=start"
+        },
+        {
+          "id": "DdPoXVdCOj0",
+          "channel": "Marcin Iwuć",
+          "title": "Jak nie dać się nabrać na promocje? 5 sposobów",
+          "published": "2026-11-23T16:48:51+00:00",
+          "claim": "Historia cen w serwisie Ceneo pozwala uniknąć sztucznych podwyżek przed Black Friday",
+          "t": "9:55",
+          "url": "https://podcast-digest.novvicki.pl/o/DdPoXVdCOj0?t=595&s=site&k=moment"
+        }
+      ],
+      "hype": 12,
+      "impact": 17,
+      "description": "Firmy opierają ceny na psychologii konsumenta i percepcji wartości. Historia cen w serwisie Ceneo pomaga wykryć sztuczne podwyżki przed Black Friday."
+    },
+    {
       "name": "Relacje polsko ukraińskie",
       "world": "Historia",
       "ring": "NOW",
@@ -1132,36 +1164,36 @@
       "description": "Populizm językowy jest określany jako pojęcie nieprecyzyjne. Jednocześnie wskazuje się na zniszczenie pojęć politycznych w Polsce przez polityków."
     },
     {
-      "name": "Psychologia ustalania cen",
-      "world": "Gospodarka i pieniądze",
+      "name": "Postrzeganie Polaków",
+      "world": "Historia",
       "ring": "NEW",
       "episodes": 2,
       "channels": 2,
-      "first": "2026-11-23T16:48:51+00:00",
-      "last": "2026-11-26T18:00:29+00:00",
+      "first": "2026-12-06T11:21:43+00:00",
+      "last": "2026-12-07T14:53:01+00:00",
       "items": [
         {
-          "id": "TvlsJ0155RE",
-          "channel": "TERAZ WP",
-          "title": "Jak wygląda proces ustalania cen w firmach? | Maciej Kraus | TERAZ Korościel #9",
-          "published": "2026-11-26T18:00:29+00:00",
-          "claim": "Wartość towaru jest kreowana w głowie klienta poprzez emocje i sztuczne punkty odniesienia",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=91&s=site&k=start"
+          "id": "op4vKjzX2mI",
+          "channel": "Kanał Otwarty",
+          "title": "Alice Weidel i historia jej rodziny. Jak Niemcy opowiadają o II wojnie światowej? Dr Krzysztof Rak",
+          "published": "2026-12-07T14:53:01+00:00",
+          "claim": "Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu",
+          "t": "22:03",
+          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1323&s=site&k=moment"
         },
         {
-          "id": "DdPoXVdCOj0",
-          "channel": "Marcin Iwuć",
-          "title": "Jak nie dać się nabrać na promocje? 5 sposobów",
-          "published": "2026-11-23T16:48:51+00:00",
-          "claim": "Historia cen w serwisie Ceneo pozwala uniknąć sztucznych podwyżek przed Black Friday",
-          "t": "9:55",
-          "url": "https://podcast-digest.novvicki.pl/o/DdPoXVdCOj0?t=595&s=site&k=moment"
+          "id": "Kdbn-79RC4o",
+          "channel": "HISTORIA REALNA",
+          "title": "Jak walczyli Polacy? Niemieccy żołnierze i generałowie o kampanii 1939 roku — Piotr Zychowicz",
+          "published": "2026-12-06T11:21:43+00:00",
+          "claim": "Niemieccy generałowie tacy jak Guderian uznawali Polaków za mężnych i uporczywych przeciwników",
+          "t": "33:35",
+          "url": "https://podcast-digest.novvicki.pl/o/Kdbn-79RC4o?t=2015&s=site&k=moment"
         }
       ],
       "hype": 12,
       "impact": 17,
-      "description": "Firmy opierają ceny na psychologii konsumenta i percepcji wartości. Historia cen w serwisie Ceneo pomaga wykryć sztuczne podwyżki przed Black Friday."
+      "description": "Podcasty wskazują na sprzeczne postrzeganie Polaków w Niemczech. Z jednej strony są oni wymazani z pamięci jako ofiary nazizmu, z drugiej niemieccy generałowie uznawali ich za mężnych przeciwników."
     },
     {
       "name": "Rosyjska propaganda",
@@ -1388,29 +1420,6 @@
       "description": "Teorie spiskowe wynikają z potrzeby kontroli i wyjaśnienia chaosu. W kontekście projektów ustaw pojawiają się zwolennicy niepotwierdzonej naukowo analizy bioenergetycznej."
     },
     {
-      "name": "Dobór naturalny",
-      "world": "Nauka i technologia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-04T07:30:00+00:00",
-      "last": "2026-12-04T07:30:00+00:00",
-      "items": [
-        {
-          "id": "FjJbOManUGI",
-          "channel": "This is IT",
-          "title": "„Nasza inteligencja spada”. Kres biologicznej ewolucji człowieka",
-          "published": "2026-12-04T07:30:00+00:00",
-          "claim": "Medycyna i planowanie rodziny zatrzymały działanie doboru naturalnego",
-          "t": "4:15",
-          "url": "https://podcast-digest.novvicki.pl/o/FjJbOManUGI?t=255&s=site&k=moment"
-        }
-      ],
-      "hype": 6,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Ekonomia Ukrainy",
       "world": "Gospodarka i pieniądze",
       "ring": "NEXT",
@@ -1503,6 +1512,29 @@
       "description": ""
     },
     {
+      "name": "Niemiecka pamięć historyczna",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-07T14:53:01+00:00",
+      "last": "2026-12-07T14:53:01+00:00",
+      "items": [
+        {
+          "id": "op4vKjzX2mI",
+          "channel": "Kanał Otwarty",
+          "title": "Alice Weidel i historia jej rodziny. Jak Niemcy opowiadają o II wojnie światowej? Dr Krzysztof Rak",
+          "published": "2026-12-07T14:53:01+00:00",
+          "claim": "69% Niemców uważa że ich przodkowie nie byli sprawcami zbrodni",
+          "t": "6:57",
+          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=417&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Nowoczesna chirurgia",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
@@ -1588,29 +1620,6 @@
           "claim": "Finansowanie pomocy humanitarnej dla Ukrainy i innych krajów sukcesywnie spada",
           "t": "19:23",
           "url": "https://podcast-digest.novvicki.pl/o/0UgCnQdf0Jc?t=1163&s=site&k=moment"
-        }
-      ],
-      "hype": 6,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Postrzeganie Polaków",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-06T11:21:43+00:00",
-      "last": "2026-12-06T11:21:43+00:00",
-      "items": [
-        {
-          "id": "Kdbn-79RC4o",
-          "channel": "HISTORIA REALNA",
-          "title": "Jak walczyli Polacy? Niemieccy żołnierze i generałowie o kampanii 1939 roku — Piotr Zychowicz",
-          "published": "2026-12-06T11:21:43+00:00",
-          "claim": "Niemieccy generałowie tacy jak Guderian uznawali Polaków za mężnych i uporczywych przeciwników",
-          "t": "33:35",
-          "url": "https://podcast-digest.novvicki.pl/o/Kdbn-79RC4o?t=2015&s=site&k=moment"
         }
       ],
       "hype": 6,
@@ -1772,6 +1781,29 @@
           "claim": "Traktat z 1656 roku zakładał podział Rzeczypospolitej między Szwecję, Siedmiogród, Brandenburgię i Bogusława Radziwiłła",
           "t": "16:11",
           "url": "https://podcast-digest.novvicki.pl/o/fDzJKbdBEjo?t=971&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Wpływy AfD",
+      "world": "Polityka w Polsce",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-07T14:53:01+00:00",
+      "last": "2026-12-07T14:53:01+00:00",
+      "items": [
+        {
+          "id": "op4vKjzX2mI",
+          "channel": "Kanał Otwarty",
+          "title": "Alice Weidel i historia jej rodziny. Jak Niemcy opowiadają o II wojnie światowej? Dr Krzysztof Rak",
+          "published": "2026-12-07T14:53:01+00:00",
+          "claim": "Wzrost wpływów AfD sprzyja chęci całkowitego zamknięcia tematu zbrodni nazizmu",
+          "t": "31:57",
+          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1917&s=site&k=moment"
         }
       ],
       "hype": 6,

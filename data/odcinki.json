@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-07T16:05:44+00:00",
+  "updated": "2026-12-07T17:16:14+00:00",
   "items": [
+    {
+      "id": "op4vKjzX2mI",
+      "channel": "Kanał Otwarty",
+      "title": "Alice Weidel i historia jej rodziny. Jak Niemcy opowiadają o II wojnie światowej? Dr Krzysztof Rak",
+      "duration": 2202,
+      "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?s=site&k=start",
+      "start": "1:21",
+      "start_s": 81,
+      "start_url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=81&s=site&k=start",
+      "summary": "Odcinek analizuje zniekształcenia w niemieckiej pamięci historycznej na przykładzie fałszywej biografii Alice Weidel. Najważniejszym wnioskiem jest fakt, że wielu Niemców postrzega siebie jako ofiary wojny, a nie sprawców, co jest wspierane przez system edukacji i elity.",
+      "title_answer": "Niemcy często kreują się na ofiary, kładąc nacisk na bombardowania miast oraz wypędzenia ze wschodu. Badania z 2018 roku wskazują, że 69% respondentów uważa, iż ich przodkowie nie byli sprawcami zbrodni.",
+      "title_answer_t": "6:57",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=417&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie zapowiadają tematykę rozmowy.",
+      "thumbnail_text": "NAZISTOWSKA PRZESZŁOŚĆ",
+      "thumbnail_answer": "Dziadek Alice Weidel, Hans Weidel, był sędzią w okupacyjnej Warszawie i częścią zbrodniczego systemu sądownictwa.",
+      "thumbnail_t": "5:24",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=324&s=site&k=thumb",
+      "published": "2026-12-07T14:53:01+00:00",
+      "highlights": [
+        {
+          "t": "1:43",
+          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=103&s=site&k=moment",
+          "topic": "Alice Weidel zmyśliła historię rodziny, by przedstawić ją jako ofiary wojny",
+          "replayed": false
+        },
+        {
+          "t": "6:57",
+          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=417&s=site&k=moment",
+          "topic": "Badania z 2018 roku pokazują, że 69% Niemców nie widzi sprawców w rodzinie",
+          "replayed": false
+        },
+        {
+          "t": "22:03",
+          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1323&s=site&k=moment",
+          "topic": "Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu",
+          "replayed": false
+        },
+        {
+          "t": "31:57",
+          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1917&s=site&k=moment",
+          "topic": "Wzrost wpływów AfD sprzyja chęci całkowitego zamknięcia tematu zbrodni nazizmu",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "1pqwbBRYAm4",
       "channel": "HISTORIA REALNA",
