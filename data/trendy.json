@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T05:51:23+00:00",
+  "updated": "2026-12-07T08:02:15+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -568,6 +568,47 @@
       "description": "W Polsce produktywność godzinowa przewyższa japońską, jednak rynek pracy cechuje się karą za rodzicielstwo dla kobiet oraz niskimi zarobkami osób z wysokimi kwalifikacjami."
     },
     {
+      "name": "Strategia inwestycyjna",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 3,
+      "channels": 2,
+      "first": "2026-11-16T17:01:39+00:00",
+      "last": "2026-12-07T07:00:09+00:00",
+      "items": [
+        {
+          "id": "G9PCoSPX4wU",
+          "channel": "Kanał Otwarty",
+          "title": "Europa w kryzysie, potęga Chin, powrót Wielkiej Brytanii do UE i fenomen Buffetta",
+          "published": "2026-12-07T07:00:09+00:00",
+          "claim": "Warren Buffett inwestował długoterminowo w niedoszacowane spółki japońskie",
+          "t": "36:11",
+          "url": "https://youtu.be/G9PCoSPX4wU?t=2171"
+        },
+        {
+          "id": "xCeWiYxyxZw",
+          "channel": "Marcin Iwuć",
+          "title": "Myślisz, że wytrzymasz krach? Odwaga znika po pierwszych 10% spadku",
+          "published": "2026-11-26T16:50:18+00:00",
+          "claim": "Zróżnicowany portfel z akcjami, obligacjami i złotem ogranicza spadki w kryzysie do około 20 procent",
+          "t": "8:00",
+          "url": "https://youtu.be/xCeWiYxyxZw?t=480"
+        },
+        {
+          "id": "Fu8P_wcaiM0",
+          "channel": "Marcin Iwuć",
+          "title": "Gdzie założyć IKE lub IKZE w 2026? ❌ TYCH kont unikaj jak ognia [Ranking IKE IKZE 2026]",
+          "published": "2026-11-16T17:01:39+00:00",
+          "claim": "eMakler jest najlepszym wyborem na konto IKE lub IKZE w 2026 roku ze względu na stałe niskie koszty",
+          "t": "",
+          "url": "https://youtu.be/Fu8P_wcaiM0"
+        }
+      ],
+      "hype": 19,
+      "impact": 17,
+      "description": "Strategie obejmują długoterminowe inwestowanie w niedoszacowane spółki japońskie oraz budowanie zdywersyfikowanego portfela z akcjami, obligacjami i złotem. Wskazano eMaklera jako najlepszy wybór na konto IKE lub IKZE w 2026 roku."
+    },
+    {
       "name": "Oszczędzanie pieniędzy",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
@@ -671,38 +712,6 @@
       "hype": 12,
       "impact": 17,
       "description": "Relacje polsko ukraińskie są analizowane przez pryzmat obecnego traktowania Polski jako przydatnego sojusznika oraz historycznych napięć z okresu przed II wojną światową."
-    },
-    {
-      "name": "Strategia inwestycyjna",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NOW",
-      "episodes": 2,
-      "channels": 1,
-      "first": "2026-11-16T17:01:39+00:00",
-      "last": "2026-11-26T16:50:18+00:00",
-      "items": [
-        {
-          "id": "xCeWiYxyxZw",
-          "channel": "Marcin Iwuć",
-          "title": "Myślisz, że wytrzymasz krach? Odwaga znika po pierwszych 10% spadku",
-          "published": "2026-11-26T16:50:18+00:00",
-          "claim": "Zróżnicowany portfel z akcjami, obligacjami i złotem ogranicza spadki w kryzysie do około 20 procent",
-          "t": "8:00",
-          "url": "https://youtu.be/xCeWiYxyxZw?t=480"
-        },
-        {
-          "id": "Fu8P_wcaiM0",
-          "channel": "Marcin Iwuć",
-          "title": "Gdzie założyć IKE lub IKZE w 2026? ❌ TYCH kont unikaj jak ognia [Ranking IKE IKZE 2026]",
-          "published": "2026-11-16T17:01:39+00:00",
-          "claim": "eMakler jest najlepszym wyborem na konto IKE lub IKZE w 2026 roku ze względu na stałe niskie koszty",
-          "t": "",
-          "url": "https://youtu.be/Fu8P_wcaiM0"
-        }
-      ],
-      "hype": 12,
-      "impact": 8,
-      "description": "Skuteczna strategia inwestycyjna obejmuje samoocenę, portfel oraz rutyny. W 2026 roku najlepszym wyborem na konto IKE lub IKZE jest eMakler z powodu stałych niskich kosztów."
     },
     {
       "name": "Obronność NATO",
@@ -1009,6 +1018,47 @@
       "description": "Podcasty wskazują na śmierć 1,5 miliona Polskich etnicznych, 10 tysięcy osób w katastrofie Wilhelma Gustloff oraz systemowe ludobójstwo jeńców Armii Czerwonej. Każdy odcinek skupia się na innej grupie ofiar i innym zdarzeniu."
     },
     {
+      "name": "Relacje z Chinami",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEW",
+      "episodes": 3,
+      "channels": 2,
+      "first": "2026-11-27T07:00:07+00:00",
+      "last": "2026-12-07T07:00:09+00:00",
+      "items": [
+        {
+          "id": "G9PCoSPX4wU",
+          "channel": "Kanał Otwarty",
+          "title": "Europa w kryzysie, potęga Chin, powrót Wielkiej Brytanii do UE i fenomen Buffetta",
+          "published": "2026-12-07T07:00:09+00:00",
+          "claim": "Chiny dominują gospodarczo w handlu i stają się centrum uwagi świata",
+          "t": "14:54",
+          "url": "https://youtu.be/G9PCoSPX4wU?t=894"
+        },
+        {
+          "id": "OjB91JM2DpM",
+          "channel": "Kanał Otwarty",
+          "title": "Daję 70–80% szans. Andrew Michta o stałej bazie USA w Polsce",
+          "published": "2026-12-04T14:53:54+00:00",
+          "claim": "Stany Zjednoczone importują z Chin od 80 do 90 procent swoich leków",
+          "t": "46:13",
+          "url": "https://youtu.be/OjB91JM2DpM?t=2773"
+        },
+        {
+          "id": "uWqHHtTzKO8",
+          "channel": "TERAZ WP",
+          "title": "Czy Polska jest w stanie zbudować własną strefę wpływów? I Radosław Sikorski I TERAZ Wyżga #10",
+          "published": "2026-11-27T07:00:07+00:00",
+          "claim": "Nierównowaga handlowa z Chinami wynosi 18:1 na korzyść Chin",
+          "t": "31:04",
+          "url": "https://youtu.be/uWqHHtTzKO8?t=1864"
+        }
+      ],
+      "hype": 19,
+      "impact": 17,
+      "description": "Chiny dominują gospodarczo w handlu i są centrum uwagi świata, co przejawia się w imporcie 80 do 90 procent leków do USA oraz nierównowadze handlowej 18:1 na korzyść Chin."
+    },
+    {
       "name": "Ekonomia Polski",
       "world": "Gospodarka i pieniądze",
       "ring": "NEW",
@@ -1103,38 +1153,6 @@
       "hype": 12,
       "impact": 17,
       "description": "Firmy opierają ceny na psychologii konsumenta i percepcji wartości. Historia cen w serwisie Ceneo pomaga wykryć sztuczne podwyżki przed Black Friday."
-    },
-    {
-      "name": "Relacje z Chinami",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-11-27T07:00:07+00:00",
-      "last": "2026-12-04T14:53:54+00:00",
-      "items": [
-        {
-          "id": "OjB91JM2DpM",
-          "channel": "Kanał Otwarty",
-          "title": "Daję 70–80% szans. Andrew Michta o stałej bazie USA w Polsce",
-          "published": "2026-12-04T14:53:54+00:00",
-          "claim": "Stany Zjednoczone importują z Chin od 80 do 90 procent swoich leków",
-          "t": "46:13",
-          "url": "https://youtu.be/OjB91JM2DpM?t=2773"
-        },
-        {
-          "id": "uWqHHtTzKO8",
-          "channel": "TERAZ WP",
-          "title": "Czy Polska jest w stanie zbudować własną strefę wpływów? I Radosław Sikorski I TERAZ Wyżga #10",
-          "published": "2026-11-27T07:00:07+00:00",
-          "claim": "Nierównowaga handlowa z Chinami wynosi 18:1 na korzyść Chin",
-          "t": "31:04",
-          "url": "https://youtu.be/uWqHHtTzKO8?t=1864"
-        }
-      ],
-      "hype": 12,
-      "impact": 17,
-      "description": "Stany Zjednoczone importują z Chin od 80 do 90 procent leków. Nierównowaga handlowa z Chinami wynosi 18:1 na korzyść Chin."
     },
     {
       "name": "Rosyjska propaganda",
@@ -1297,6 +1315,38 @@
       "description": "PSL zawarło porozumienie z Konfederacją i Rozwojem Plus w kwestii samorządów. Sejm przyjął nowelizację kodeksu wyborczego znoszącą limit dwóch kadencji dla wójtów, burmistrzów i prezydentów miast."
     },
     {
+      "name": "Reforma Unii Europejskiej",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-07T05:00:02+00:00",
+      "last": "2026-12-07T07:00:09+00:00",
+      "items": [
+        {
+          "id": "G9PCoSPX4wU",
+          "channel": "Kanał Otwarty",
+          "title": "Europa w kryzysie, potęga Chin, powrót Wielkiej Brytanii do UE i fenomen Buffetta",
+          "published": "2026-12-07T07:00:09+00:00",
+          "claim": "Lider partii pracy w Wielkiej Brytanii rozważa odwrócenie Brexitu",
+          "t": "26:50",
+          "url": "https://youtu.be/G9PCoSPX4wU?t=1610"
+        },
+        {
+          "id": "C4VDqZKj8lM",
+          "channel": "Kanał Otwarty",
+          "title": "7.12: Le Pen chce reformować UE, plany pokojowe i sankcje na Rosję,były prezydent Duda z Morawieckim",
+          "published": "2026-12-07T05:00:02+00:00",
+          "claim": "Marine Le Pen planuje reformę UE we współpracy z Włochami i Hiszpanią",
+          "t": "3:23",
+          "url": "https://youtu.be/C4VDqZKj8lM?t=203"
+        }
+      ],
+      "hype": 12,
+      "impact": 8,
+      "description": "Marine Le Pen planuje reformę UE z Włochami i Hiszpanią, podczas gdy lider partii pracy w Wielkiej Brytanii rozważa odwrócenie Brexitu."
+    },
+    {
       "name": "Teorie spiskowe",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEW",
@@ -1345,6 +1395,29 @@
           "claim": "Medycyna i planowanie rodziny zatrzymały działanie doboru naturalnego",
           "t": "4:15",
           "url": "https://youtu.be/FjJbOManUGI?t=255"
+        }
+      ],
+      "hype": 6,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Egzorcyzmy",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-03T15:58:11+00:00",
+      "last": "2026-12-03T15:58:11+00:00",
+      "items": [
+        {
+          "id": "DlTV-UhRU0w",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#615 Czego Nie Wiesz o Egzorcyzmach? Co Demon Robił z Opętanym? - prof. Robert Wiśniewski",
+          "published": "2026-12-03T15:58:11+00:00",
+          "claim": "Wczesne egzorcyzmy polegały na przesłuchiwaniu opętanych przy grobach męczenników",
+          "t": "46:24",
+          "url": "https://youtu.be/DlTV-UhRU0w?t=2784"
         }
       ],
       "hype": 6,
@@ -1598,29 +1671,6 @@
           "claim": "Luddyści byli elitą wykwalifikowanych robotników walczącą o prawo do negocjacji",
           "t": "31:48",
           "url": "https://youtu.be/uGjBKF6oQ7g?t=1908"
-        }
-      ],
-      "hype": 6,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Reforma Unii Europejskiej",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-07T05:00:02+00:00",
-      "last": "2026-12-07T05:00:02+00:00",
-      "items": [
-        {
-          "id": "C4VDqZKj8lM",
-          "channel": "Kanał Otwarty",
-          "title": "7.12: Le Pen chce reformować UE, plany pokojowe i sankcje na Rosję,były prezydent Duda z Morawieckim",
-          "published": "2026-12-07T05:00:02+00:00",
-          "claim": "Marine Le Pen planuje reformę UE we współpracy z Włochami i Hiszpanią",
-          "t": "3:23",
-          "url": "https://youtu.be/C4VDqZKj8lM?t=203"
         }
       ],
       "hype": 6,

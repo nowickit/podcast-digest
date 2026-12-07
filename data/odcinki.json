@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-07T05:51:23+00:00",
+  "updated": "2026-12-07T08:02:15+00:00",
   "items": [
+    {
+      "id": "G9PCoSPX4wU",
+      "channel": "Kanał Otwarty",
+      "title": "Europa w kryzysie, potęga Chin, powrót Wielkiej Brytanii do UE i fenomen Buffetta",
+      "duration": 2356,
+      "url": "https://youtu.be/G9PCoSPX4wU",
+      "start": "1:11",
+      "start_s": 71,
+      "start_url": "https://youtu.be/G9PCoSPX4wU?t=71",
+      "summary": "Odcinek analizuje utratę konkurencyjności Europy na rzecz rosnącej potęgi gospodarczej Azji, zwłaszcza Chin. Głównym wnioskiem jest teza, że Europa staje się luksusowym skansenem, podczas gdy centrum światowego handlu przesuwa się na wschód.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Napis na miniaturze jest sformułowany bardzo mocno, ale treść odcinka potwierdza przesunięcie kapitału do Azji.",
+      "thumbnail_text": "PIENIĄDZE PŁYNĄ DO AZJI",
+      "thumbnail_answer": "Chiny stają się dominującym mocarstwem gospodarczym, z którym każdy chce prowadzić interesy. Potwierdza to przykład Warrena Buffetta, który zainwestował w pięć największych spółek japońskich.",
+      "thumbnail_t": "14:48",
+      "thumbnail_link": "https://youtu.be/G9PCoSPX4wU?t=888",
+      "published": "2026-12-07T07:00:09+00:00",
+      "highlights": [
+        {
+          "t": "10:41",
+          "url": "https://youtu.be/G9PCoSPX4wU?t=641",
+          "topic": "Europejska gospodarka traci konkurencyjność przez starzejące się społeczeństwo i problemy energetyczne.",
+          "replayed": false
+        },
+        {
+          "t": "14:54",
+          "url": "https://youtu.be/G9PCoSPX4wU?t=894",
+          "topic": "Chiny stają się centrum uwagi świata i dominują gospodarczo w handlu.",
+          "replayed": false
+        },
+        {
+          "t": "26:50",
+          "url": "https://youtu.be/G9PCoSPX4wU?t=1610",
+          "topic": "Lider partii pracy w Wielkiej Brytanii chce rozważyć odwrócenie Brexitu.",
+          "replayed": false
+        },
+        {
+          "t": "36:11",
+          "url": "https://youtu.be/G9PCoSPX4wU?t=2171",
+          "topic": "Warren Buffett inwestował długoterminowo w niedoszacowane spółki, w tym japońskie.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "C4VDqZKj8lM",
       "channel": "Kanał Otwarty",
