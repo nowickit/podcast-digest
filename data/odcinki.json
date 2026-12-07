@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T18:47:26+00:00",
+  "updated": "2026-12-07T21:20:24+00:00",
   "items": [
     {
       "id": "FCz1lCXJC3U",
@@ -44,6 +44,53 @@
           "t": "33:40",
           "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=2020&s=site&k=moment",
           "topic": "Młodzi mężczyźni często wracają do tradycyjnych wartości przez brak wzorców.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "_kiGwypygoM",
+      "channel": "HISTORIA REALNA",
+      "title": "Rosja szykuje atak? Komandosi i samoloty. Napięcie na Bałtyku wzrasta! - Marek Budzisz i Zychowicz",
+      "duration": 4628,
+      "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?s=site&k=start",
+      "start": "3:09",
+      "start_s": 189,
+      "start_url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=189&s=site&k=start",
+      "summary": "Marek Budzisz analizuje ryzyko eskalacji napięcia w basenie Morza Bałtyckiego i wokół obwodu królewieckiego. Wskazuje na niebezpieczne zderzenie strategii presji NATO i Rosji oraz brak realnych polskich zdolności odstraszania.",
+      "title_answer": "Raczej tak: zderzenie strategii presji obu stron oraz margines błędu mogą doprowadzić do wtargnięć lądowych, powietrznych i działań sabotażowych.",
+      "title_answer_t": "33:53",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=2033&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura sugerują pewność nadchodzącego konfliktu, podczas gdy gość analizuje jedynie prawdopodobieństwo i ryzyko eskalacji.",
+      "thumbnail_text": "NADCHODZI ESKALACJA! POLSKA vs. ROSJA: KONFLIKT NA BAŁTYKU?",
+      "thumbnail_answer": "Raczej tak: rywalizacja strategiczna w okolicach obwodu królewieckiego może doprowadzić do poważnego wzrostu napięcia i niekontrolowanych incydentów.",
+      "thumbnail_t": "5:46",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=346&s=site&k=thumb",
+      "published": "2026-12-07T15:55:59+00:00",
+      "highlights": [
+        {
+          "t": "8:22",
+          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=502&s=site&k=moment",
+          "topic": "Grynkiewicz przedstawił teorię zwycięstwa zakładającą rażenie punktów dowodzenia w obwodzie królewieckim.",
+          "replayed": false
+        },
+        {
+          "t": "15:10",
+          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=910&s=site&k=moment",
+          "topic": "Rosjanie interpretują ćwiczenia forsowania Niemna jako przygotowania do ataku na obwód królewiecki.",
+          "replayed": false
+        },
+        {
+          "t": "34:55",
+          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=2095&s=site&k=moment",
+          "topic": "Możliwe są analogiczne do Morza Czarnego ataki na statki i dywersje.",
+          "replayed": false
+        },
+        {
+          "t": "53:11",
+          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=3191&s=site&k=moment",
+          "topic": "Polska nie posiada zdolności do przechwytywania rakiet H-101 i odpowiedzi odwetowej.",
           "replayed": false
         }
       ]

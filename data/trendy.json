@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T18:47:26+00:00",
+  "updated": "2026-12-07T21:20:24+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -172,11 +172,20 @@
       "name": "Obronność Polski",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 11,
+      "episodes": 12,
       "channels": 6,
       "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-04T14:17:23+00:00",
+      "last": "2026-12-07T15:55:59+00:00",
       "items": [
+        {
+          "id": "_kiGwypygoM",
+          "channel": "HISTORIA REALNA",
+          "title": "Rosja szykuje atak? Komandosi i samoloty. Napięcie na Bałtyku wzrasta! - Marek Budzisz i Zychowicz",
+          "published": "2026-12-07T15:55:59+00:00",
+          "claim": "Polska nie posiada zdolności do przechwytywania rakiet H-101 i odpowiedzi odwetowej",
+          "t": "53:11",
+          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=3191&s=site&k=moment"
+        },
         {
           "id": "77ur4_t732A",
           "channel": "Strategy&Future",
@@ -277,9 +286,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 65,
+      "hype": 71,
       "impact": 50,
-      "description": "Podcasty wskazują na braki w strategii i obronie przeciwlotniczej Polski oraz dyskutują o kwestiach zestrzeliwania dronów i rakiet. Pojawiają się postulaty budowy własnych systemów na wzór Izraela oraz obawy o wysokie wydatki na obronność."
+      "description": "Podcasty wskazują na braki w strategii i zdolnościach obronnych Polski, szczególnie w zakresie przechwytywania rakiet i obrony przeciwlotniczej. Pojawiają się rozbieżności w ocenie możliwości zestrzeliwania rakiet w polskiej przestrzeni powietrznej."
     },
     {
       "name": "Sztuczna inteligencja",
@@ -1324,6 +1333,38 @@
       "description": "Wczesne chrześcijaństwo opierało się na przekazie ustnym oraz stosowaniu praktyk magicznych utożsamianych z modlitwą. Podcasty nie wskazują punktów wspólnych ani różnic w tych stwierdzeniach."
     },
     {
+      "name": "Wojna hybrydowa Rosji",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-11-24T15:00:31+00:00",
+      "last": "2026-12-07T15:55:59+00:00",
+      "items": [
+        {
+          "id": "_kiGwypygoM",
+          "channel": "HISTORIA REALNA",
+          "title": "Rosja szykuje atak? Komandosi i samoloty. Napięcie na Bałtyku wzrasta! - Marek Budzisz i Zychowicz",
+          "published": "2026-12-07T15:55:59+00:00",
+          "claim": "Możliwe są ataki na statki oraz dywersje analogiczne do działań na Morzu Czarnym",
+          "t": "34:55",
+          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=2095&s=site&k=moment"
+        },
+        {
+          "id": "USQeWw2BTzI",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Jak Rosja prowadzi wojnę (hybrydową) przeciwko Europie.",
+          "published": "2026-11-24T15:00:31+00:00",
+          "claim": "Rosja prowadzi wojnę w cieniu wykorzystując sabotaż, cyberataki i dywersje przeciwko Europie",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
+        }
+      ],
+      "hype": 12,
+      "impact": 17,
+      "description": "Rosja prowadzi wojnę hybrydową poprzez dywersje, sabotaż i cyberataki przeciwko Europie. Podcasty zgadzają się co do stosowania dywersji, przy czym jeden z nich wskazuje konkretnie na możliwe ataki na statki."
+    },
+    {
       "name": "Polityka samorządowa",
       "world": "Polityka w Polsce",
       "ring": "NEW",
@@ -1581,6 +1622,29 @@
       "description": ""
     },
     {
+      "name": "Obwód królewiecki",
+      "world": "Geopolityka i wojna",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-07T15:55:59+00:00",
+      "last": "2026-12-07T15:55:59+00:00",
+      "items": [
+        {
+          "id": "_kiGwypygoM",
+          "channel": "HISTORIA REALNA",
+          "title": "Rosja szykuje atak? Komandosi i samoloty. Napięcie na Bałtyku wzrasta! - Marek Budzisz i Zychowicz",
+          "published": "2026-12-07T15:55:59+00:00",
+          "claim": "Rosjanie interpretują ćwiczenia forsowania Niemna jako przygotowania do ataku na obwód królewiecki",
+          "t": "15:10",
+          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=910&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Patologie deweloperskie",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
@@ -1735,29 +1799,6 @@
           "claim": "Ataki na rafinerie doprowadziły do spadku przetwórstwa o 45 procent",
           "t": "17:08",
           "url": "https://podcast-digest.novvicki.pl/o/aBv37GvtgsY?t=1028&s=site&k=moment"
-        }
-      ],
-      "hype": 6,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Status artysty zawodowego",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-04T15:28:44+00:00",
-      "last": "2026-12-04T15:28:44+00:00",
-      "items": [
-        {
-          "id": "VRS2V9Yuu8c",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk kontra TVN,  Mentzen z PSL, a artyści boją się biedy -  Odloty tygodnia",
-          "published": "2026-12-04T15:28:44+00:00",
-          "claim": "Artyści obawiają się biedy na emeryturze",
-          "t": "11:37",
-          "url": "https://podcast-digest.novvicki.pl/o/VRS2V9Yuu8c?t=697&s=site&k=moment"
         }
       ],
       "hype": 6,
