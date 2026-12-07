@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-07T17:16:14+00:00",
+  "updated": "2026-12-07T18:47:26+00:00",
   "items": [
+    {
+      "id": "FCz1lCXJC3U",
+      "channel": "Czasem czuły, czasem barbarzyńca",
+      "title": "Czy kobiety naprawdę chcą wrażliwych mężczyzn? Socjolożka o relacjach damsko-męskich",
+      "duration": 3223,
+      "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?s=site&k=start",
+      "start": "0:48",
+      "start_s": 48,
+      "start_url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=48&s=site&k=start",
+      "summary": "Jacek Masłowski i Katarzyna Krzywicka-Zdunek analizują kryzys relacji oraz zmieniające się oczekiwania wobec kobiet i mężczyzn. Najważniejszym wnioskiem jest teza, że wrażliwość mężczyzn jest pożądana w czasach spokoju, lecz w sytuacjach kryzysowych wciąż dominuje potrzeba tradycyjnej sprawczości.",
+      "title_answer": "Raczej nie: wrażliwość jest akceptowalna w czasach pokoju, ale w sytuacjach kryzysowych kobiety oczekują od mężczyzn tradycyjnej sprawczości i roli żywiciela.",
+      "title_answer_t": "5:15",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=315&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie zapowiadają tematykę rozmowy o oczekiwaniach wobec mężczyzn.",
+      "thumbnail_text": "JAKI POWINIEN BYĆ MĘŻCZYZNA?",
+      "thumbnail_answer": "Mężczyzna powinien być czułym barbarzyńcą, łączącym empatię z tradycyjną siłą, sprawczością i zdolnością do utrzymania rodziny.",
+      "thumbnail_t": "4:11",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=251&s=site&k=thumb",
+      "published": "2026-12-07T17:00:20+00:00",
+      "highlights": [
+        {
+          "t": "2:03",
+          "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=123&s=site&k=moment",
+          "topic": "Współczesne relacje są w stanie anomii przez brak jasnych zasad.",
+          "replayed": false
+        },
+        {
+          "t": "8:23",
+          "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=503&s=site&k=moment",
+          "topic": "Męskość jest statusem społecznym opartym na sile i zarabianiu pieniędzy.",
+          "replayed": false
+        },
+        {
+          "t": "13:01",
+          "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=781&s=site&k=moment",
+          "topic": "Kobiety millenialki są przeciążone obowiązkami, podczas gdy mężczyźni odczuwają spokój.",
+          "replayed": false
+        },
+        {
+          "t": "33:40",
+          "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=2020&s=site&k=moment",
+          "topic": "Młodzi mężczyźni często wracają do tradycyjnych wartości przez brak wzorców.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "op4vKjzX2mI",
       "channel": "Kanał Otwarty",
