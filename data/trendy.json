@@ -1,15 +1,24 @@
 {
-  "updated": "2026-12-06T20:42:08+00:00",
+  "updated": "2026-12-07T05:51:23+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 15,
+      "episodes": 16,
       "channels": 5,
       "first": "2026-11-14T00:00:00+00:00",
-      "last": "2026-12-06T13:51:59+00:00",
+      "last": "2026-12-07T05:00:02+00:00",
       "items": [
+        {
+          "id": "C4VDqZKj8lM",
+          "channel": "Kanał Otwarty",
+          "title": "7.12: Le Pen chce reformować UE, plany pokojowe i sankcje na Rosję,były prezydent Duda z Morawieckim",
+          "published": "2026-12-07T05:00:02+00:00",
+          "claim": "Sojusznicy Ukrainy rozważają złagodzenie sankcji na Rosję w celu osiągnięcia pokoju",
+          "t": "1:24",
+          "url": "https://youtu.be/C4VDqZKj8lM?t=84"
+        },
         {
           "id": "RRvE698NIuw",
           "channel": "Mateusz Lachowski - Korespondent PL",
@@ -148,7 +157,7 @@
       ],
       "hype": 100,
       "impact": 42,
-      "description": "Podcasty wskazują na straty Rosji szacowane na ponad 700 tysięcy zabitych żołnierzy oraz dążenie Putina do pełnej kontroli nad Ukrainą. Omówiono także wzajemne ataki dronami na Moskwę i Kijów."
+      "description": "Podcasty wskazują na ogromne straty Rosji przekraczające 700 tysięcy zabitych oraz egzystencjalny charakter wojny i dążenie Putina do pełnej kontroli nad Ukrainą. Wspominają o atakach na Kijów oraz rozważaniach sojuszników nad złagodzeniem sankcji."
     },
     {
       "name": "Obronność Polski",
@@ -259,7 +268,7 @@
           "url": "https://youtu.be/UVm_wdJ1YLg?t=1195"
         }
       ],
-      "hype": 73,
+      "hype": 69,
       "impact": 50,
       "description": "Podcasty wskazują na braki w strategii i obronie przeciwlotniczej Polski oraz dyskutują o kwestiach zestrzeliwania dronów i rakiet. Pojawiają się postulaty budowy własnych systemów na wzór Izraela oraz obawy o wysokie wydatki na obronność."
     },
@@ -336,7 +345,7 @@
           "url": "https://youtu.be/UVm_wdJ1YLg?t=854"
         }
       ],
-      "hype": 47,
+      "hype": 44,
       "impact": 33,
       "description": "AI rozwiązuje złożone problemy matematyczne i hipotezę Riemanna, wspiera ochronę satelitów oraz personalizację ofert. Wskazano na ryzyko zależności od USA przy systemach armii, motywacje zwierzęce w inwestycjach oraz błąd językowy w nazwie technologii."
     },
@@ -404,7 +413,7 @@
           "url": "https://youtu.be/xSbjU2KOPWg?t=1092"
         }
       ],
-      "hype": 40,
+      "hype": 38,
       "impact": 25,
       "description": "Podcasty wskazują na wysoką szansę powstania bazy USA w Polsce oraz jej rolę w grze o równowagę sił w Europie. Pojawiają się jednak obawy o koszty, wpływ Palantiru na system wojskowy oraz zasadność polegania na gwarancjach USA."
     },
@@ -463,7 +472,7 @@
           "url": "https://youtu.be/Ci_FxPH7MTc?t=2737"
         }
       ],
-      "hype": 33,
+      "hype": 31,
       "impact": 25,
       "description": "Podcasty wskazują na niską liczbę przestępstw w Polsce, ale jednocześnie alarmują o sabotażu torów i braku odporności państwa na kryzysy. Poruszane są także kwestie bezpieczeństwa na drogach oraz systemów chłodzenia reaktora AP1000."
     },
@@ -513,7 +522,7 @@
           "url": "https://youtu.be/884tQHr1G9E?t=751"
         }
       ],
-      "hype": 27,
+      "hype": 25,
       "impact": 17,
       "description": "Tworzenie treści wiąże się z monetyzacją kontrowersji i upokarzaniem osób z niepełnosprawnością lub negatywnym wpływem TikToka na poczucie jakości życia. W kwestii sukcesu wskazuje się na wyższość charyzmy nad strategią."
     },
@@ -554,7 +563,7 @@
           "url": "https://youtu.be/c0nGWITuobY?t=373"
         }
       ],
-      "hype": 20,
+      "hype": 19,
       "impact": 17,
       "description": "W Polsce produktywność godzinowa przewyższa japońską, jednak rynek pracy cechuje się karą za rodzicielstwo dla kobiet oraz niskimi zarobkami osób z wysokimi kwalifikacjami."
     },
@@ -595,7 +604,7 @@
           "url": "https://youtu.be/Fu8P_wcaiM0?t=562"
         }
       ],
-      "hype": 20,
+      "hype": 19,
       "impact": 8,
       "description": "Oszczędzanie polega na nawyku płacenia sobie przed zakupami, wyborze produktów o niższym koszcie jednego użycia oraz transferze środków z TFI na tanie konto maklerskie."
     },
@@ -627,7 +636,7 @@
           "url": "https://youtu.be/Ci_FxPH7MTc?t=132"
         }
       ],
-      "hype": 13,
+      "hype": 12,
       "impact": 17,
       "description": "Jedna publikacja informuje o zamrożeniu cen gazu w 2027 roku, a druga wskazuje na potrzebę współpracy międzynarodowej i norm jakościowych przy budowie elektrowni jądrowej."
     },
@@ -659,7 +668,7 @@
           "url": "https://youtu.be/lmjLBDDTOR0?t=1935"
         }
       ],
-      "hype": 13,
+      "hype": 12,
       "impact": 17,
       "description": "Relacje polsko ukraińskie są analizowane przez pryzmat obecnego traktowania Polski jako przydatnego sojusznika oraz historycznych napięć z okresu przed II wojną światową."
     },
@@ -691,7 +700,7 @@
           "url": "https://youtu.be/Fu8P_wcaiM0"
         }
       ],
-      "hype": 13,
+      "hype": 12,
       "impact": 8,
       "description": "Skuteczna strategia inwestycyjna obejmuje samoocenę, portfel oraz rutyny. W 2026 roku najlepszym wyborem na konto IKE lub IKZE jest eMakler z powodu stałych niskich kosztów."
     },
@@ -822,7 +831,7 @@
           "url": "https://youtu.be/3YVkFFw1ycc?t=2205"
         }
       ],
-      "hype": 87,
+      "hype": 81,
       "impact": 33,
       "description": "Podcasty wskazują na brak gotowości NATO do obrony Polski, luki w obronie powietrznej oraz zależność od USA i presję hybrydową Rosji. Pojawiają się kwestie braku konsensusu w Sojuszu oraz propozycja Trumpa dotycząca wzmocnienia wschodniej flanki."
     },
@@ -872,7 +881,7 @@
           "url": "https://youtu.be/USQeWw2BTzI?t=910"
         }
       ],
-      "hype": 27,
+      "hype": 25,
       "impact": 25,
       "description": "Rosja jest przedstawiana jako agresor stosujący taktykę salami oraz agentów jednorazowych. Analizy wskazują na możliwość jej konwencjonalnego pokonania mimo przewagi w ataku."
     },
@@ -913,7 +922,7 @@
           "url": "https://youtu.be/qIwuc4ZSCTo?t=255"
         }
       ],
-      "hype": 20,
+      "hype": 19,
       "impact": 25,
       "description": "Mężczyźni mają trudności z wyrażaniem emocji, są zagubieni przez zmiany ról społecznych oraz nie rozpoznają własnych potrzeb. Podcasty wskazują na różne aspekty problemów mężczyzn, od kwestii komunikacyjnych po społeczne i egzystencjalne."
     },
@@ -954,7 +963,7 @@
           "url": "https://youtu.be/uWqHHtTzKO8?t=818"
         }
       ],
-      "hype": 20,
+      "hype": 19,
       "impact": 25,
       "description": "Rosja przeznacza ogromne środki budżetowe na zbrojenia i przyszłe konflikty, choć wojna powoduje jednocześnie braki paliwa oraz konieczność sprzedaży złota."
     },
@@ -995,7 +1004,7 @@
           "url": "https://youtu.be/GVDXAkTcIQs?t=3647"
         }
       ],
-      "hype": 20,
+      "hype": 19,
       "impact": 25,
       "description": "Podcasty wskazują na śmierć 1,5 miliona Polskich etnicznych, 10 tysięcy osób w katastrofie Wilhelma Gustloff oraz systemowe ludobójstwo jeńców Armii Czerwonej. Każdy odcinek skupia się na innej grupie ofiar i innym zdarzeniu."
     },
@@ -1027,7 +1036,7 @@
           "url": "https://youtu.be/TvlsJ0155RE?t=1273"
         }
       ],
-      "hype": 13,
+      "hype": 12,
       "impact": 17,
       "description": "Eksport Polski wzrósł dziesięciokrotnie przez inwestycje i UE, natomiast w e-commerce tylko 33% produktów realnie potaniało w Black Friday."
     },
@@ -1059,7 +1068,7 @@
           "url": "https://youtu.be/jEGoF2gxePM?t=532"
         }
       ],
-      "hype": 13,
+      "hype": 12,
       "impact": 17,
       "description": "Populizm językowy jest określany jako pojęcie nieprecyzyjne. Jednocześnie wskazuje się na zniszczenie pojęć politycznych w Polsce przez polityków."
     },
@@ -1091,7 +1100,7 @@
           "url": "https://youtu.be/DdPoXVdCOj0?t=595"
         }
       ],
-      "hype": 13,
+      "hype": 12,
       "impact": 17,
       "description": "Firmy opierają ceny na psychologii konsumenta i percepcji wartości. Historia cen w serwisie Ceneo pomaga wykryć sztuczne podwyżki przed Black Friday."
     },
@@ -1123,7 +1132,7 @@
           "url": "https://youtu.be/uWqHHtTzKO8?t=1864"
         }
       ],
-      "hype": 13,
+      "hype": 12,
       "impact": 17,
       "description": "Stany Zjednoczone importują z Chin od 80 do 90 procent leków. Nierównowaga handlowa z Chinami wynosi 18:1 na korzyść Chin."
     },
@@ -1155,7 +1164,7 @@
           "url": "https://youtu.be/u9IWJdiJErw?t=2173"
         }
       ],
-      "hype": 13,
+      "hype": 12,
       "impact": 17,
       "description": "Rosja wykorzystuje dezinformację i fałszywe stenogramy rozmów liderów zachodnich do destabilizacji Polski oraz operacji informacyjnych."
     },
@@ -1187,7 +1196,7 @@
           "url": "https://youtu.be/0OHolS2Kcmg?t=1"
         }
       ],
-      "hype": 13,
+      "hype": 12,
       "impact": 17,
       "description": "Rosja odnotowała śmierć 65 procent mężczyzn w wieku 18 do 24 lat oraz 720 000 poległych i zaginionych żołnierzy do września 2026 roku."
     },
@@ -1219,7 +1228,7 @@
           "url": "https://youtu.be/IIX7m6qceB0?t=1503"
         }
       ],
-      "hype": 13,
+      "hype": 12,
       "impact": 17,
       "description": "Wczesne chrześcijaństwo opierało się na przekazie ustnym oraz stosowaniu praktyk magicznych utożsamianych z modlitwą. Podcasty nie wskazują punktów wspólnych ani różnic w tych stwierdzeniach."
     },
@@ -1251,7 +1260,7 @@
           "url": "https://youtu.be/qIwuc4ZSCTo?t=3534"
         }
       ],
-      "hype": 13,
+      "hype": 12,
       "impact": 8,
       "description": "Druga połowa życia wymaga przejścia od budowania tożsamości do skupienia na celu. Ciągłe osiąganie sukcesów może stać się pułapką udowadniania własnej wartości."
     },
@@ -1283,7 +1292,7 @@
           "url": "https://youtu.be/Cj79hBwCxUE?t=82"
         }
       ],
-      "hype": 13,
+      "hype": 12,
       "impact": 8,
       "description": "PSL zawarło porozumienie z Konfederacją i Rozwojem Plus w kwestii samorządów. Sejm przyjął nowelizację kodeksu wyborczego znoszącą limit dwóch kadencji dla wójtów, burmistrzów i prezydentów miast."
     },
@@ -1315,7 +1324,7 @@
           "url": "https://youtu.be/kstqg03zoMw?t=362"
         }
       ],
-      "hype": 13,
+      "hype": 12,
       "impact": 8,
       "description": "Teorie spiskowe wynikają z potrzeby kontroli i wyjaśnienia chaosu. W kontekście projektów ustaw pojawiają się zwolennicy niepotwierdzonej naukowo analizy bioenergetycznej."
     },
@@ -1338,30 +1347,7 @@
           "url": "https://youtu.be/FjJbOManUGI?t=255"
         }
       ],
-      "hype": 7,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Egzorcyzmy",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-03T15:58:11+00:00",
-      "last": "2026-12-03T15:58:11+00:00",
-      "items": [
-        {
-          "id": "DlTV-UhRU0w",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#615 Czego Nie Wiesz o Egzorcyzmach? Co Demon Robił z Opętanym? - prof. Robert Wiśniewski",
-          "published": "2026-12-03T15:58:11+00:00",
-          "claim": "Wczesne egzorcyzmy polegały na przesłuchiwaniu opętanych przy grobach męczenników",
-          "t": "46:24",
-          "url": "https://youtu.be/DlTV-UhRU0w?t=2784"
-        }
-      ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": ""
     },
@@ -1384,7 +1370,7 @@
           "url": "https://youtu.be/RRvE698NIuw?t=3145"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": ""
     },
@@ -1407,7 +1393,7 @@
           "url": "https://youtu.be/FjJbOManUGI?t=827"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": ""
     },
@@ -1430,7 +1416,7 @@
           "url": "https://youtu.be/FjJbOManUGI?t=31"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": ""
     },
@@ -1453,7 +1439,7 @@
           "url": "https://youtu.be/Kdbn-79RC4o?t=2516"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": ""
     },
@@ -1476,7 +1462,7 @@
           "url": "https://youtu.be/gvvp3d1Sby8?t=1264"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": ""
     },
@@ -1499,7 +1485,7 @@
           "url": "https://youtu.be/uGjBKF6oQ7g?t=2933"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": ""
     },
@@ -1522,7 +1508,7 @@
           "url": "https://youtu.be/PdMROwd3ASw?t=4002"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": ""
     },
@@ -1545,7 +1531,7 @@
           "url": "https://youtu.be/gvvp3d1Sby8?t=190"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": ""
     },
@@ -1568,7 +1554,7 @@
           "url": "https://youtu.be/0UgCnQdf0Jc?t=1163"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": ""
     },
@@ -1591,7 +1577,7 @@
           "url": "https://youtu.be/Kdbn-79RC4o?t=2015"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": ""
     },
@@ -1614,7 +1600,30 @@
           "url": "https://youtu.be/uGjBKF6oQ7g?t=1908"
         }
       ],
-      "hype": 7,
+      "hype": 6,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Reforma Unii Europejskiej",
+      "world": "Geopolityka i wojna",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-07T05:00:02+00:00",
+      "last": "2026-12-07T05:00:02+00:00",
+      "items": [
+        {
+          "id": "C4VDqZKj8lM",
+          "channel": "Kanał Otwarty",
+          "title": "7.12: Le Pen chce reformować UE, plany pokojowe i sankcje na Rosję,były prezydent Duda z Morawieckim",
+          "published": "2026-12-07T05:00:02+00:00",
+          "claim": "Marine Le Pen planuje reformę UE we współpracy z Włochami i Hiszpanią",
+          "t": "3:23",
+          "url": "https://youtu.be/C4VDqZKj8lM?t=203"
+        }
+      ],
+      "hype": 6,
       "impact": 8,
       "description": ""
     },
@@ -1637,7 +1646,7 @@
           "url": "https://youtu.be/uGjBKF6oQ7g?t=3757"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": ""
     },
@@ -1660,7 +1669,7 @@
           "url": "https://youtu.be/aBv37GvtgsY?t=1028"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": ""
     },
@@ -1683,7 +1692,7 @@
           "url": "https://youtu.be/VRS2V9Yuu8c?t=697"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": ""
     },
@@ -1706,7 +1715,7 @@
           "url": "https://youtu.be/fDzJKbdBEjo?t=971"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": ""
     },
@@ -1729,7 +1738,7 @@
           "url": "https://youtu.be/PdMROwd3ASw?t=418"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": ""
     }

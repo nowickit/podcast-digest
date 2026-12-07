@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-06T22:43:45+00:00",
+  "updated": "2026-12-07T05:51:23+00:00",
   "items": [
+    {
+      "id": "C4VDqZKj8lM",
+      "channel": "Kanał Otwarty",
+      "title": "7.12: Le Pen chce reformować UE, plany pokojowe i sankcje na Rosję,były prezydent Duda z Morawieckim",
+      "duration": 779,
+      "url": "https://youtu.be/C4VDqZKj8lM",
+      "start": "1:24",
+      "start_s": 84,
+      "start_url": "https://youtu.be/C4VDqZKj8lM?t=84",
+      "summary": "Odcinek przedstawia przegląd aktualnych wydarzeń politycznych i gospodarczych z Polski, Europy oraz USA. Najważniejszym wnioskiem jest dążenie do zmian w strukturach UE oraz próby wypracowania pokojowego rozwiązania konfliktu rosyjsko-ukraińskiego poprzez złagodzenie sankcji.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura rzetelnie opisują poruszane w odcinku tematy.",
+      "thumbnail_text": "DUDA WESPRZE MORAWIECKIEGO",
+      "thumbnail_answer": "Andrzej Duda dołączył do rady programowej stowarzyszenia Rozwój Plus prowadzonego przez Mateusza Morawieckiego.",
+      "thumbnail_t": "4:45",
+      "thumbnail_link": "https://youtu.be/C4VDqZKj8lM?t=285",
+      "published": "2026-12-07T05:00:02+00:00",
+      "highlights": [
+        {
+          "t": "1:24",
+          "url": "https://youtu.be/C4VDqZKj8lM?t=84",
+          "topic": "Europejscy sojusznicy Ukrainy planują złagodzenie sankcji wobec Rosji w zamian za pokój.",
+          "replayed": false
+        },
+        {
+          "t": "3:23",
+          "url": "https://youtu.be/C4VDqZKj8lM?t=203",
+          "topic": "Marine Le Pen zapowiada reformę Unii Europejskiej wspólnie z Hiszpanią i Włochami.",
+          "replayed": false
+        },
+        {
+          "t": "6:10",
+          "url": "https://youtu.be/C4VDqZKj8lM?t=370",
+          "topic": "Mercedes zainwestuje 7 miliardów euro w niemieckie fabryki, aby ich nie zamykać.",
+          "replayed": false
+        },
+        {
+          "t": "10:31",
+          "url": "https://youtu.be/C4VDqZKj8lM?t=631",
+          "topic": "Departament Sprawiedliwości USA nie znalazł dowodów na przestępstwa szefa Nvidii.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "uGjBKF6oQ7g",
       "channel": "TERAZ WP",
