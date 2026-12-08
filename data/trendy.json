@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T21:55:47+00:00",
+  "updated": "2026-12-08T06:04:40+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -858,11 +858,20 @@
       "name": "Obronność NATO",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
-      "episodes": 13,
+      "episodes": 14,
       "channels": 4,
       "first": "2026-11-26T20:30:49+00:00",
-      "last": "2026-12-04T16:34:11+00:00",
+      "last": "2026-12-08T05:00:37+00:00",
       "items": [
+        {
+          "id": "zyS4bmzQdaI",
+          "channel": "Kanał Otwarty",
+          "title": "8.12: Trump ostrzega przed shutdownem, KAS z dostępem do kont bankowych Polaków, delegalizacja AfD",
+          "published": "2026-12-08T05:00:37+00:00",
+          "claim": "Sojusz nie zgadza się obecnie na strącanie rosyjskich pocisków nad Ukrainą",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/zyS4bmzQdaI?t=87&s=site&k=start"
+        },
         {
           "id": "14LnZa6JDMA",
           "channel": "HISTORIA REALNA",
@@ -981,9 +990,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 76,
+      "hype": 82,
       "impact": 33,
-      "description": "Podcasty wskazują na brak gotowości NATO do obrony Polski, luki w obronie powietrznej oraz zależność od USA i presję hybrydową Rosji. Pojawiają się kwestie braku konsensusu w Sojuszu oraz propozycja Trumpa dotycząca wzmocnienia wschodniej flanki."
+      "description": "Podcasty wskazują na luki w obronie powietrznej NATO, brak konsensusu w działaniach wobec Rosji oraz zależność Europy od USA. Pojawiają się krytyczne oceny gotowości do obrony Polski oraz wzmianka o propozycji Trumpa dotyczącej wzmocnienia wschodniej flanki."
     },
     {
       "name": "Postrzeganie Rosji",
@@ -1479,6 +1488,29 @@
       "description": "Teorie spiskowe wynikają z potrzeby kontroli i wyjaśnienia chaosu. W kontekście projektów ustaw pojawiają się zwolennicy niepotwierdzonej naukowo analizy bioenergetycznej."
     },
     {
+      "name": "Budżet USA",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-08T05:00:37+00:00",
+      "last": "2026-12-08T05:00:37+00:00",
+      "items": [
+        {
+          "id": "zyS4bmzQdaI",
+          "channel": "Kanał Otwarty",
+          "title": "8.12: Trump ostrzega przed shutdownem, KAS z dostępem do kont bankowych Polaków, delegalizacja AfD",
+          "published": "2026-12-08T05:00:37+00:00",
+          "claim": "Donald Trump ostrzega że paraliż budżetowy może wymusić wycofanie wojsk z innych państw",
+          "t": "1:27",
+          "url": "https://podcast-digest.novvicki.pl/o/zyS4bmzQdaI?t=87&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Ekonomia Ukrainy",
       "world": "Gospodarka i pieniądze",
       "ring": "NEXT",
@@ -1495,29 +1527,6 @@
           "claim": "Ukraina mierzy się z kryzysem ekonomicznym i ryzykiem destabilizacji walutowej",
           "t": "52:25",
           "url": "https://podcast-digest.novvicki.pl/o/RRvE698NIuw?t=3145&s=site&k=moment"
-        }
-      ],
-      "hype": 6,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Kampania wrześniowa 1939",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-06T11:21:43+00:00",
-      "last": "2026-12-06T11:21:43+00:00",
-      "items": [
-        {
-          "id": "Kdbn-79RC4o",
-          "channel": "HISTORIA REALNA",
-          "title": "Jak walczyli Polacy? Niemieccy żołnierze i generałowie o kampanii 1939 roku — Piotr Zychowicz",
-          "published": "2026-12-06T11:21:43+00:00",
-          "claim": "Klęska Polski wynikała z zapóźnienia technologicznego i braku nowoczesnego uzbrojenia",
-          "t": "41:56",
-          "url": "https://podcast-digest.novvicki.pl/o/Kdbn-79RC4o?t=2516&s=site&k=moment"
         }
       ],
       "hype": 6,
@@ -1824,22 +1833,22 @@
       "description": ""
     },
     {
-      "name": "Traktat w Radnot",
-      "world": "Historia",
+      "name": "Uprawnienia KAS",
+      "world": "Polityka w Polsce",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-05T16:00:10+00:00",
-      "last": "2026-12-05T16:00:10+00:00",
+      "first": "2026-12-08T05:00:37+00:00",
+      "last": "2026-12-08T05:00:37+00:00",
       "items": [
         {
-          "id": "fDzJKbdBEjo",
+          "id": "zyS4bmzQdaI",
           "channel": "Kanał Otwarty",
-          "title": "Rozbiór Polski, który się nie udał. Prof. Grala o traktacie w Radnot",
-          "published": "2026-12-05T16:00:10+00:00",
-          "claim": "Traktat z 1656 roku zakładał podział Rzeczypospolitej między Szwecję, Siedmiogród, Brandenburgię i Bogusława Radziwiłła",
-          "t": "16:11",
-          "url": "https://podcast-digest.novvicki.pl/o/fDzJKbdBEjo?t=971&s=site&k=moment"
+          "title": "8.12: Trump ostrzega przed shutdownem, KAS z dostępem do kont bankowych Polaków, delegalizacja AfD",
+          "published": "2026-12-08T05:00:37+00:00",
+          "claim": "KAS będzie mogła uzyskać dane o kontach bankowych głównie za zgodą sądu",
+          "t": "4:59",
+          "url": "https://podcast-digest.novvicki.pl/o/zyS4bmzQdaI?t=299&s=site&k=moment"
         }
       ],
       "hype": 6,
