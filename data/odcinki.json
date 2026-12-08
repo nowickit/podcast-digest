@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-08T08:14:38+00:00",
+  "updated": "2026-12-08T15:24:47+00:00",
   "items": [
+    {
+      "id": "NClffqBTD5A",
+      "channel": "Nie wiem, ale się dowiem!",
+      "title": "EPIDEMIA HAZARDU 2.0 POGRĄŻA MŁODYCH MĘŻCZYZN",
+      "duration": 1356,
+      "url": "https://podcast-digest.novvicki.pl/o/NClffqBTD5A?s=site&k=start",
+      "start": "1:48",
+      "start_s": 108,
+      "start_url": "https://podcast-digest.novvicki.pl/o/NClffqBTD5A?t=108&s=site&k=start",
+      "summary": "Odcinek omawia przenikanie mechanizmów hazardowych do gier komputerowych i zakładów sportowych, co szczególnie zagraża młodym ludziom. Najważniejszym wnioskiem jest to, że współczesny hazard jest niebezpieczny, ponieważ skutecznie maskuje swoją naturę pod postacią niewinnej rozrywki.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł używa sensacyjnych sformułowań i wielkich liter, ale treść potwierdza problem hazardu wśród młodych.",
+      "thumbnail_text": "UKRYTA PLAGA",
+      "thumbnail_answer": "Ukryta plaga to przenikanie mechanizmów hazardowych do codziennej rozrywki, zwłaszcza do gier komputerowych poprzez lootboksy i systemy gacha. W ten sposób hazard staje się dostępny i niemal niezauważalny dla dzieci oraz młodzieży.",
+      "thumbnail_t": "0:01",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/NClffqBTD5A?t=1&s=site&k=thumb",
+      "published": "2026-12-08T15:02:19+00:00",
+      "highlights": [
+        {
+          "t": "3:48",
+          "url": "https://podcast-digest.novvicki.pl/o/NClffqBTD5A?t=228&s=site&k=moment",
+          "topic": "Badanie ESPAD 2024 wykazuje, że co piąty polski chłopiec uprawia hazard online.",
+          "replayed": false
+        },
+        {
+          "t": "5:52",
+          "url": "https://podcast-digest.novvicki.pl/o/NClffqBTD5A?t=352&s=site&k=moment",
+          "topic": "Błąd hazardzisty to błędne przekonanie, że kolejna próba musi przynieść wygraną.",
+          "replayed": false
+        },
+        {
+          "t": "12:40",
+          "url": "https://podcast-digest.novvicki.pl/o/NClffqBTD5A?t=760&s=site&k=moment",
+          "topic": "Kora przedczołowa odpowiedzialna za kontrolę impulsów rozwija się do trzeciej dekady życia.",
+          "replayed": false
+        },
+        {
+          "t": "15:48",
+          "url": "https://podcast-digest.novvicki.pl/o/NClffqBTD5A?t=948&s=site&k=moment",
+          "topic": "Bukmacherzy ustalają kursy na podstawie prawdopodobieństwa, co utrudnia zarabianie pieniędzy.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "zyS4bmzQdaI",
       "channel": "Kanał Otwarty",
@@ -570,7 +617,7 @@
     {
       "id": "gvvp3d1Sby8",
       "channel": "Nie wiem, ale się dowiem!",
-      "title": "''Normalne mieszkanie'' to dla nich SZCZYT MARZEŃ. Młodzi ludzie BĘDĄ MIESZKAĆ W KURNIKACH",
+      "title": "''Normalne mieszkanie'' to dla zwykłego Polaka SZCZYT MARZEŃ.  Będziemy MIESZKAĆ W KURNIKACH",
       "duration": 3650,
       "url": "https://podcast-digest.novvicki.pl/o/gvvp3d1Sby8?s=site&k=start",
       "start": "3:10",
@@ -587,6 +634,8 @@
       "thumbnail_t": "7:38",
       "thumbnail_link": "https://podcast-digest.novvicki.pl/o/gvvp3d1Sby8?t=458&s=site&k=thumb",
       "published": "2026-12-06T13:47:44+00:00",
+      "original_title": "''Normalne mieszkanie'' to dla nich SZCZYT MARZEŃ. Młodzi ludzie BĘDĄ MIESZKAĆ W KURNIKACH",
+      "title_changed": "2026-12-08T15:16:43+00:00",
       "highlights": [
         {
           "t": "3:10",

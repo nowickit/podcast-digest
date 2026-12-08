@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T08:14:38+00:00",
+  "updated": "2026-12-08T15:24:47+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -504,6 +504,56 @@
       "description": "Podcasty wskazują na niską liczbę przestępstw w Polsce, ale jednocześnie alarmują o sabotażu torów i braku odporności państwa na kryzysy. Poruszane są także kwestie bezpieczeństwa na drogach oraz systemów chłodzenia reaktora AP1000."
     },
     {
+      "name": "Postrzeganie Rosji",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 4,
+      "channels": 3,
+      "first": "2026-11-24T15:00:31+00:00",
+      "last": "2026-12-04T15:28:44+00:00",
+      "items": [
+        {
+          "id": "VRS2V9Yuu8c",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk kontra TVN,  Mentzen z PSL, a artyści boją się biedy -  Odloty tygodnia",
+          "published": "2026-12-04T15:28:44+00:00",
+          "claim": "Zoi Skubis kontrowersyjnie wypowiada się o Rosji jako agresorze",
+          "t": "18:28",
+          "url": "https://podcast-digest.novvicki.pl/o/VRS2V9Yuu8c?t=1108&s=site&k=moment"
+        },
+        {
+          "id": "EPcqlEtQKFM",
+          "channel": "HISTORIA REALNA",
+          "title": "Zatrzymać i zniszczyć! Generał Kukuła ujawnia plan wojny z Rosją! — gen. Bogusław Samol i Zychowicz",
+          "published": "2026-12-02T14:30:53+00:00",
+          "claim": "Rosja może zostać pokonana konwencjonalnie mimo stosowania przewagi od 2 do 5 razy w ataku",
+          "t": "10:36",
+          "url": "https://podcast-digest.novvicki.pl/o/EPcqlEtQKFM?t=636&s=site&k=moment"
+        },
+        {
+          "id": "vFna-LhU1zU",
+          "channel": "HISTORIA REALNA",
+          "title": "Palantir w Polsce! Rewolucja AI w armii czy zagrożenie? — Albert Świdziński i Zychowicz",
+          "published": "2026-11-30T19:00:09+00:00",
+          "claim": "Rosja stosuje taktykę salami w eskalacji konfliktu",
+          "t": "20:20",
+          "url": "https://podcast-digest.novvicki.pl/o/vFna-LhU1zU?t=1220&s=site&k=moment"
+        },
+        {
+          "id": "USQeWw2BTzI",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Jak Rosja prowadzi wojnę (hybrydową) przeciwko Europie.",
+          "published": "2026-11-24T15:00:31+00:00",
+          "claim": "Rosja wykorzystuje agentów jednorazowych do dostarczania ładunków wybuchowych",
+          "t": "15:10",
+          "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=910&s=site&k=moment"
+        }
+      ],
+      "hype": 24,
+      "impact": 25,
+      "description": "Rosja jest przedstawiana jako agresor stosujący taktykę salami oraz agentów jednorazowych. Analizy wskazują na możliwość jej konwencjonalnego pokonania mimo przewagi w ataku."
+    },
+    {
       "name": "Strategia inwestycyjna",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
@@ -823,6 +873,38 @@
       "description": "Relacje polsko ukraińskie są analizowane przez pryzmat obecnego traktowania Polski jako przydatnego sojusznika oraz historycznych napięć z okresu przed II wojną światową."
     },
     {
+      "name": "Wojna hybrydowa Rosji",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-11-24T15:00:31+00:00",
+      "last": "2026-12-07T15:55:59+00:00",
+      "items": [
+        {
+          "id": "_kiGwypygoM",
+          "channel": "HISTORIA REALNA",
+          "title": "Rosja szykuje atak? Komandosi i samoloty. Napięcie na Bałtyku wzrasta! - Marek Budzisz i Zychowicz",
+          "published": "2026-12-07T15:55:59+00:00",
+          "claim": "Możliwe są ataki na statki oraz dywersje analogiczne do działań na Morzu Czarnym",
+          "t": "34:55",
+          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=2095&s=site&k=moment"
+        },
+        {
+          "id": "USQeWw2BTzI",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Jak Rosja prowadzi wojnę (hybrydową) przeciwko Europie.",
+          "published": "2026-11-24T15:00:31+00:00",
+          "claim": "Rosja prowadzi wojnę w cieniu wykorzystując sabotaż, cyberataki i dywersje przeciwko Europie",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
+        }
+      ],
+      "hype": 12,
+      "impact": 17,
+      "description": "Rosja prowadzi wojnę hybrydową poprzez dywersje, sabotaż i cyberataki przeciwko Europie. Podcasty zgadzają się co do stosowania dywersji, przy czym jeden z nich wskazuje konkretnie na możliwe ataki na statki."
+    },
+    {
       "name": "Kryzys połowy życia",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
@@ -993,56 +1075,6 @@
       "hype": 82,
       "impact": 33,
       "description": "Podcasty wskazują na luki w obronie powietrznej NATO, brak konsensusu w działaniach wobec Rosji oraz zależność Europy od USA. Pojawiają się krytyczne oceny gotowości do obrony Polski oraz wzmianka o propozycji Trumpa dotyczącej wzmocnienia wschodniej flanki."
-    },
-    {
-      "name": "Postrzeganie Rosji",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 4,
-      "channels": 3,
-      "first": "2026-11-24T15:00:31+00:00",
-      "last": "2026-12-04T15:28:44+00:00",
-      "items": [
-        {
-          "id": "VRS2V9Yuu8c",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk kontra TVN,  Mentzen z PSL, a artyści boją się biedy -  Odloty tygodnia",
-          "published": "2026-12-04T15:28:44+00:00",
-          "claim": "Zoi Skubis kontrowersyjnie wypowiada się o Rosji jako agresorze",
-          "t": "18:28",
-          "url": "https://podcast-digest.novvicki.pl/o/VRS2V9Yuu8c?t=1108&s=site&k=moment"
-        },
-        {
-          "id": "EPcqlEtQKFM",
-          "channel": "HISTORIA REALNA",
-          "title": "Zatrzymać i zniszczyć! Generał Kukuła ujawnia plan wojny z Rosją! — gen. Bogusław Samol i Zychowicz",
-          "published": "2026-12-02T14:30:53+00:00",
-          "claim": "Rosja może zostać pokonana konwencjonalnie mimo stosowania przewagi od 2 do 5 razy w ataku",
-          "t": "10:36",
-          "url": "https://podcast-digest.novvicki.pl/o/EPcqlEtQKFM?t=636&s=site&k=moment"
-        },
-        {
-          "id": "vFna-LhU1zU",
-          "channel": "HISTORIA REALNA",
-          "title": "Palantir w Polsce! Rewolucja AI w armii czy zagrożenie? — Albert Świdziński i Zychowicz",
-          "published": "2026-11-30T19:00:09+00:00",
-          "claim": "Rosja stosuje taktykę salami w eskalacji konfliktu",
-          "t": "20:20",
-          "url": "https://podcast-digest.novvicki.pl/o/vFna-LhU1zU?t=1220&s=site&k=moment"
-        },
-        {
-          "id": "USQeWw2BTzI",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Jak Rosja prowadzi wojnę (hybrydową) przeciwko Europie.",
-          "published": "2026-11-24T15:00:31+00:00",
-          "claim": "Rosja wykorzystuje agentów jednorazowych do dostarczania ładunków wybuchowych",
-          "t": "15:10",
-          "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=910&s=site&k=moment"
-        }
-      ],
-      "hype": 24,
-      "impact": 25,
-      "description": "Rosja jest przedstawiana jako agresor stosujący taktykę salami oraz agentów jednorazowych. Analizy wskazują na możliwość jej konwencjonalnego pokonania mimo przewagi w ataku."
     },
     {
       "name": "Gospodarka wojenna Rosji",
@@ -1360,38 +1392,6 @@
       "description": "Wczesne chrześcijaństwo opierało się na przekazie ustnym oraz stosowaniu praktyk magicznych utożsamianych z modlitwą. Podcasty nie wskazują punktów wspólnych ani różnic w tych stwierdzeniach."
     },
     {
-      "name": "Wojna hybrydowa Rosji",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-11-24T15:00:31+00:00",
-      "last": "2026-12-07T15:55:59+00:00",
-      "items": [
-        {
-          "id": "_kiGwypygoM",
-          "channel": "HISTORIA REALNA",
-          "title": "Rosja szykuje atak? Komandosi i samoloty. Napięcie na Bałtyku wzrasta! - Marek Budzisz i Zychowicz",
-          "published": "2026-12-07T15:55:59+00:00",
-          "claim": "Możliwe są ataki na statki oraz dywersje analogiczne do działań na Morzu Czarnym",
-          "t": "34:55",
-          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=2095&s=site&k=moment"
-        },
-        {
-          "id": "USQeWw2BTzI",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Jak Rosja prowadzi wojnę (hybrydową) przeciwko Europie.",
-          "published": "2026-11-24T15:00:31+00:00",
-          "claim": "Rosja prowadzi wojnę w cieniu wykorzystując sabotaż, cyberataki i dywersje przeciwko Europie",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
-        }
-      ],
-      "hype": 12,
-      "impact": 17,
-      "description": "Rosja prowadzi wojnę hybrydową poprzez dywersje, sabotaż i cyberataki przeciwko Europie. Podcasty zgadzają się co do stosowania dywersji, przy czym jeden z nich wskazuje konkretnie na możliwe ataki na statki."
-    },
-    {
       "name": "Polityka samorządowa",
       "world": "Polityka w Polsce",
       "ring": "NEW",
@@ -1511,6 +1511,29 @@
       "description": ""
     },
     {
+      "name": "Hazard wśród młodzieży",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-08T15:02:19+00:00",
+      "last": "2026-12-08T15:02:19+00:00",
+      "items": [
+        {
+          "id": "NClffqBTD5A",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "EPIDEMIA HAZARDU 2.0 POGRĄŻA MŁODYCH MĘŻCZYZN",
+          "published": "2026-12-08T15:02:19+00:00",
+          "claim": "Badanie ESPAD 2024 wskazuje że co piąty polski chłopiec uprawia hazard online",
+          "t": "3:48",
+          "url": "https://podcast-digest.novvicki.pl/o/NClffqBTD5A?t=228&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Koalicja PiS z Braunem",
       "world": "Polityka w Polsce",
       "ring": "NEXT",
@@ -1580,6 +1603,29 @@
       "description": ""
     },
     {
+      "name": "Mechanizmy hazardowe w grach",
+      "world": "Nauka i technologia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-08T15:02:19+00:00",
+      "last": "2026-12-08T15:02:19+00:00",
+      "items": [
+        {
+          "id": "NClffqBTD5A",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "EPIDEMIA HAZARDU 2.0 POGRĄŻA MŁODYCH MĘŻCZYZN",
+          "published": "2026-12-08T15:02:19+00:00",
+          "claim": "Lootboksy i systemy gacha maskują naturę hazardu pod postacią niewinnej rozrywki",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/NClffqBTD5A?t=108&s=site&k=start"
+        }
+      ],
+      "hype": 6,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Męskość",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
@@ -1619,52 +1665,6 @@
           "claim": "69% Niemców uważa że ich przodkowie nie byli sprawcami zbrodni",
           "t": "6:57",
           "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=417&s=site&k=moment"
-        }
-      ],
-      "hype": 6,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Nowoczesna chirurgia",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-06T16:00:23+00:00",
-      "last": "2026-12-06T16:00:23+00:00",
-      "items": [
-        {
-          "id": "uGjBKF6oQ7g",
-          "channel": "TERAZ WP",
-          "title": "Jak Sosnowiec stał się największą wsią świata? | prof. Michał Kopczyński I TERAZ Giełzak #9",
-          "published": "2026-12-06T16:00:23+00:00",
-          "claim": "Wprowadzenie znieczulenia przez amerykańskich stomatologów umożliwiło rozwój nowoczesnej chirurgii",
-          "t": "48:53",
-          "url": "https://podcast-digest.novvicki.pl/o/uGjBKF6oQ7g?t=2933&s=site&k=moment"
-        }
-      ],
-      "hype": 6,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Nowoczesna stomatologia",
-      "world": "Nauka i technologia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-06T15:58:27+00:00",
-      "last": "2026-12-06T15:58:27+00:00",
-      "items": [
-        {
-          "id": "PdMROwd3ASw",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#616 Co Wiek Robi z Twoimi Zębami? Czy Dentysta Może Przedłużyć Życie? - dr Katarzyna Łoza Sołtyk",
-          "published": "2026-12-06T15:58:27+00:00",
-          "claim": "Zdalne monitorowanie leczenia odbywa się za pomocą aplikacji i adaptera",
-          "t": "1:06:42",
-          "url": "https://podcast-digest.novvicki.pl/o/PdMROwd3ASw?t=4002&s=site&k=moment"
         }
       ],
       "hype": 6,
@@ -1757,6 +1757,29 @@
           "claim": "Grupa nastolatków brutalnie zamordowała chińskiego kucharza w nowojorskim metrze",
           "t": "38:09",
           "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=2289&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Psychologia hazardu",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-08T15:02:19+00:00",
+      "last": "2026-12-08T15:02:19+00:00",
+      "items": [
+        {
+          "id": "NClffqBTD5A",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "EPIDEMIA HAZARDU 2.0 POGRĄŻA MŁODYCH MĘŻCZYZN",
+          "published": "2026-12-08T15:02:19+00:00",
+          "claim": "Błąd hazardzisty to przekonanie że kolejna próba musi przynieść wygraną",
+          "t": "5:52",
+          "url": "https://podcast-digest.novvicki.pl/o/NClffqBTD5A?t=352&s=site&k=moment"
         }
       ],
       "hype": 6,
@@ -1872,29 +1895,6 @@
           "claim": "Wzrost wpływów AfD sprzyja chęci całkowitego zamknięcia tematu zbrodni nazizmu",
           "t": "31:57",
           "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1917&s=site&k=moment"
-        }
-      ],
-      "hype": 6,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Zdrowie zębów",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-06T15:58:27+00:00",
-      "last": "2026-12-06T15:58:27+00:00",
-      "items": [
-        {
-          "id": "PdMROwd3ASw",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#616 Co Wiek Robi z Twoimi Zębami? Czy Dentysta Może Przedłużyć Życie? - dr Katarzyna Łoza Sołtyk",
-          "published": "2026-12-06T15:58:27+00:00",
-          "claim": "Szerokość międzykłowa zmniejsza się średnio o 1 mm na 10 lat",
-          "t": "6:58",
-          "url": "https://podcast-digest.novvicki.pl/o/PdMROwd3ASw?t=418&s=site&k=moment"
         }
       ],
       "hype": 6,

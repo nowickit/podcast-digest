@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T08:14:38+00:00",
+  "updated": "2026-12-08T15:24:47+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -67,9 +67,9 @@
         "trochę": 3,
         "tak": 0
       },
-      "tracked": 13,
+      "tracked": 14,
       "title_changed": 1,
-      "thumb_tracked": 13,
+      "thumb_tracked": 14,
       "thumb_changed": 2,
       "direct_starts": 0,
       "last_published": "2026-12-08T05:00:37+00:00",
@@ -117,22 +117,22 @@
     },
     {
       "channel": "Nie wiem, ale się dowiem!",
-      "episodes": 9,
-      "rated": 9,
+      "episodes": 10,
+      "rated": 10,
       "clickbait": {
         "nie": 1,
-        "trochę": 5,
+        "trochę": 6,
         "tak": 3
       },
-      "tracked": 10,
-      "title_changed": 2,
-      "thumb_tracked": 9,
+      "tracked": 11,
+      "title_changed": 3,
+      "thumb_tracked": 10,
       "thumb_changed": 0,
       "direct_starts": 0,
-      "last_published": "2026-12-06T13:47:44+00:00",
-      "clickbait_index": 61,
-      "avg_start_s": 147,
-      "avg_duration_s": 2390
+      "last_published": "2026-12-08T15:02:19+00:00",
+      "clickbait_index": 60,
+      "avg_start_s": 143,
+      "avg_duration_s": 2287
     },
     {
       "channel": "Przemek Górczyk Podcast",
@@ -200,9 +200,9 @@
         "trochę": 7,
         "tak": 4
       },
-      "tracked": 15,
+      "tracked": 16,
       "title_changed": 4,
-      "thumb_tracked": 14,
+      "thumb_tracked": 15,
       "thumb_changed": 1,
       "direct_starts": 5,
       "last_published": "2026-12-07T12:44:23+00:00",
