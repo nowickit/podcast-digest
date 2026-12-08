@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T15:24:47+00:00",
+  "updated": "2026-12-08T16:36:21+00:00",
   "items": [
     {
       "id": "NClffqBTD5A",
@@ -44,6 +44,53 @@
           "t": "15:48",
           "url": "https://podcast-digest.novvicki.pl/o/NClffqBTD5A?t=948&s=site&k=moment",
           "topic": "Bukmacherzy ustalają kursy na podstawie prawdopodobieństwa, co utrudnia zarabianie pieniędzy.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "I-6eTeN3b6Y",
+      "channel": "TERAZ WP",
+      "title": "Armia Putina odtwarza siły, gdzie uderzy po przerwie? Analiza mapy frontu | TERAZ Lewandowski",
+      "duration": 3298,
+      "url": "https://podcast-digest.novvicki.pl/o/I-6eTeN3b6Y?s=site&k=start",
+      "start": "3:00",
+      "start_s": 180,
+      "start_url": "https://podcast-digest.novvicki.pl/o/I-6eTeN3b6Y?t=180&s=site&k=start",
+      "summary": "Piotr Lewandowski analizuje sytuację na froncie, wskazując na spadek intensywności rosyjskich ataków i przejście do etapu odtwarzania zdolności bojowych. Najważniejszym wnioskiem jest to, że inicjatywa strategiczna nadal należy do Rosji, a głównym celem zimowej kampanii pozostanie opanowanie Donbasu.",
+      "title_answer": "Głównym celem zimowej kampanii będzie opanowanie Donbasu, w szczególności kierunków Dobropillii, Słowiańska, Kramatorska i Łymana. Cele drugoplanowe to Zaporoże, Borowa, Kupiańsk oraz rozszerzenie strefy buforowej w obwodzie charkowskim.",
+      "title_answer_t": "37:41",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/I-6eTeN3b6Y?t=2261&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie zapowiadają analizę mapy oraz prognozy dotyczące dalszych działań Rosji.",
+      "thumbnail_text": "ROSJA SŁABNIE? ANALIZA MAPY",
+      "thumbnail_answer": "Rosja przechodzi do etapu odtwarzania zdolności bojowej z powodu wyczerpania sił, jednak inicjatywa strategiczna nadal pozostaje po jej stronie.",
+      "thumbnail_t": "0:30",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/I-6eTeN3b6Y?t=30&s=site&k=thumb",
+      "published": "2026-12-08T15:00:29+00:00",
+      "highlights": [
+        {
+          "t": "0:30",
+          "url": "https://podcast-digest.novvicki.pl/o/I-6eTeN3b6Y?t=30&s=site&k=moment",
+          "topic": "Rosyjskie ataki spadły z 220-250 do 180 na dobę",
+          "replayed": false
+        },
+        {
+          "t": "26:08",
+          "url": "https://podcast-digest.novvicki.pl/o/I-6eTeN3b6Y?t=1568&s=site&k=moment",
+          "topic": "Ukraina przeprowadziła operację zasadzka na niedźwiedzia w obwodzie charkowskim",
+          "replayed": false
+        },
+        {
+          "t": "44:28",
+          "url": "https://podcast-digest.novvicki.pl/o/I-6eTeN3b6Y?t=2668&s=site&k=moment",
+          "topic": "Ukraińskie drony morskie zniszczyły korwetę Merkury w libijskim porcie Bengazi",
+          "replayed": false
+        },
+        {
+          "t": "45:33",
+          "url": "https://podcast-digest.novvicki.pl/o/I-6eTeN3b6Y?t=2733&s=site&k=moment",
+          "topic": "Drony powietrzne zaatakowały statek Sparta 2 na wodach międzynarodowych Bałtyku",
           "replayed": false
         }
       ]
