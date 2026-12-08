@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:53:34+00:00",
+  "updated": "2026-12-08T23:04:43+00:00",
   "items": [
     {
       "id": "NClffqBTD5A",
@@ -91,6 +91,53 @@
           "t": "45:33",
           "url": "https://podcast-digest.novvicki.pl/o/I-6eTeN3b6Y?t=2733&s=site&k=moment",
           "topic": "Drony powietrzne zaatakowały statek Sparta 2 na wodach międzynarodowych Bałtyku",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "TmO72EAV1KE",
+      "channel": "TERAZ WP",
+      "title": "Grzegorz Braun autorytetem na nowe czasy? I prof. Marcin Matczak I TERAZ Wyżga #11",
+      "duration": 6628,
+      "url": "https://podcast-digest.novvicki.pl/o/TmO72EAV1KE?s=site&k=start",
+      "start": "0:04",
+      "start_s": 4,
+      "start_url": "https://podcast-digest.novvicki.pl/o/TmO72EAV1KE?t=4&s=site&k=start",
+      "summary": "Rozmowa z prof. Marcinem Matczakiem o kryzysie autorytetów i współczesnym ojcostwie. Najważniejszym wnioskiem jest teza, że autorytet powinien opierać się na relacji i wspólnym doświadczeniu, a nie na formalnym nadaniu czy więzach krwi.",
+      "title_answer": "Raczej tak: postacie takie jak Grzegorz Braun przyciągają ludzi stanowczością i surowością, co wypełnia lukę w świecie pełnym chaosu.",
+      "title_answer_t": "27:00",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/TmO72EAV1KE?t=1620&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie zapowiadają tematykę rozmowy.",
+      "thumbnail_text": "PUŁAPKI ŚWIATA, W KTÓRYM WSZYSTKO WOLNO",
+      "thumbnail_answer": "Nadmiar wolności i brak drogowskazów sprawiają, że ludzie stają się bardziej podatni na manipulacje przypadkowych influencerów.",
+      "thumbnail_t": "1:39",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/TmO72EAV1KE?t=99&s=site&k=thumb",
+      "published": "2026-12-08T14:33:21+00:00",
+      "highlights": [
+        {
+          "t": "1:39",
+          "url": "https://podcast-digest.novvicki.pl/o/TmO72EAV1KE?t=99&s=site&k=moment",
+          "topic": "Nadmiar wolności może przytłaczać i czynić ludzi podatnymi na manipulację.",
+          "replayed": false
+        },
+        {
+          "t": "20:52",
+          "url": "https://podcast-digest.novvicki.pl/o/TmO72EAV1KE?t=1252&s=site&k=moment",
+          "topic": "Nowoczesny autorytet buduje się na relacji i osobistym świadectwie.",
+          "replayed": false
+        },
+        {
+          "t": "26:30",
+          "url": "https://podcast-digest.novvicki.pl/o/TmO72EAV1KE?t=1590&s=site&k=moment",
+          "topic": "Tęsknota za siłą i surowością prowadzi do podziwu dla agresywnych liderów.",
+          "replayed": false
+        },
+        {
+          "t": "38:50",
+          "url": "https://podcast-digest.novvicki.pl/o/TmO72EAV1KE?t=2330&s=site&k=moment",
+          "topic": "Andrew Tate buduje popularność na toksycznej męskości i lęku przed byciem ofiarą.",
           "replayed": false
         }
       ]

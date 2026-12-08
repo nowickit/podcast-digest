@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T20:43:20+00:00",
+  "updated": "2026-12-08T23:04:43+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1387,6 +1387,38 @@
       "description": "Eksport Polski wzrósł dziesięciokrotnie przez inwestycje i UE, natomiast w e-commerce tylko 33% produktów realnie potaniało w Black Friday."
     },
     {
+      "name": "Męskość",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-07T17:00:20+00:00",
+      "last": "2026-12-08T14:33:21+00:00",
+      "items": [
+        {
+          "id": "TmO72EAV1KE",
+          "channel": "TERAZ WP",
+          "title": "Grzegorz Braun autorytetem na nowe czasy? I prof. Marcin Matczak I TERAZ Wyżga #11",
+          "published": "2026-12-08T14:33:21+00:00",
+          "claim": "Andrew Tate buduje popularność na toksycznej męskości oraz lęku przed byciem ofiarą",
+          "t": "38:50",
+          "url": "https://podcast-digest.novvicki.pl/o/TmO72EAV1KE?t=2330&s=site&k=moment"
+        },
+        {
+          "id": "FCz1lCXJC3U",
+          "channel": "Czasem czuły, czasem barbarzyńca",
+          "title": "Czy kobiety naprawdę chcą wrażliwych mężczyzn? Socjolożka o relacjach damsko-męskich",
+          "published": "2026-12-07T17:00:20+00:00",
+          "claim": "Męskość jest statusem społecznym opartym na sile oraz zarabianiu pieniędzy",
+          "t": "8:23",
+          "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=503&s=site&k=moment"
+        }
+      ],
+      "hype": 11,
+      "impact": 17,
+      "description": "Męskość jest przedstawiana jako status oparty na sile i pieniądzach lub jako toksyczny model budowany na lęku. Oba ujęcia łączą cechy dominacji i siły."
+    },
+    {
       "name": "Postrzeganie Polaków",
       "world": "Historia",
       "ring": "NEW",
@@ -1671,6 +1703,29 @@
       "description": ""
     },
     {
+      "name": "Kryzys autorytetów",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-08T14:33:21+00:00",
+      "last": "2026-12-08T14:33:21+00:00",
+      "items": [
+        {
+          "id": "TmO72EAV1KE",
+          "channel": "TERAZ WP",
+          "title": "Grzegorz Braun autorytetem na nowe czasy? I prof. Marcin Matczak I TERAZ Wyżga #11",
+          "published": "2026-12-08T14:33:21+00:00",
+          "claim": "Nowoczesny autorytet powinien opierać się na relacji i osobistym świadectwie zamiast na formalnym nadaniu",
+          "t": "20:52",
+          "url": "https://podcast-digest.novvicki.pl/o/TmO72EAV1KE?t=1252&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Kryzys zadłużenia",
       "world": "Gospodarka i pieniądze",
       "ring": "NEXT",
@@ -1710,29 +1765,6 @@
           "claim": "Lootboksy i systemy gacha maskują naturę hazardu pod postacią niewinnej rozrywki",
           "t": "",
           "url": "https://podcast-digest.novvicki.pl/o/NClffqBTD5A?t=108&s=site&k=start"
-        }
-      ],
-      "hype": 6,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Męskość",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-07T17:00:20+00:00",
-      "last": "2026-12-07T17:00:20+00:00",
-      "items": [
-        {
-          "id": "FCz1lCXJC3U",
-          "channel": "Czasem czuły, czasem barbarzyńca",
-          "title": "Czy kobiety naprawdę chcą wrażliwych mężczyzn? Socjolożka o relacjach damsko-męskich",
-          "published": "2026-12-07T17:00:20+00:00",
-          "claim": "Męskość jest statusem społecznym opartym na sile oraz zarabianiu pieniędzy",
-          "t": "8:23",
-          "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=503&s=site&k=moment"
         }
       ],
       "hype": 6,
