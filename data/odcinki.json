@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T16:36:21+00:00",
+  "updated": "2026-12-08T17:53:34+00:00",
   "items": [
     {
       "id": "NClffqBTD5A",
@@ -91,6 +91,53 @@
           "t": "45:33",
           "url": "https://podcast-digest.novvicki.pl/o/I-6eTeN3b6Y?t=2733&s=site&k=moment",
           "topic": "Drony powietrzne zaatakowały statek Sparta 2 na wodach międzynarodowych Bałtyku",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "K9h8TvhkSYI",
+      "channel": "Kanał Otwarty",
+      "title": "Tusk i Kaczyński coraz częściej się zgadzają. Czy ich wojna to teatr? Prof. Wojciuk, Trudnowski",
+      "duration": 3876,
+      "url": "https://podcast-digest.novvicki.pl/o/K9h8TvhkSYI?s=site&k=start",
+      "start": "1:24",
+      "start_s": 84,
+      "start_url": "https://podcast-digest.novvicki.pl/o/K9h8TvhkSYI?t=84&s=site&k=start",
+      "summary": "Rozmowa dotyczy kryzysu Trybunału Konstytucyjnego oraz możliwości zawarcia kompromisu między Donaldem Tuskiem a Jarosławem Kaczyńskim. Najważniejszym wnioskiem jest teza, że reset jest racjonalny dla państwa, lecz blokowany przez partyjne kalkulacje.",
+      "title_answer": "Raczej tak: realna polaryzacja słabnie w obszarach takich jak polityka zagraniczna czy granica, podczas gdy konflikt publiczny pozostaje ostry i teatralny.",
+      "title_answer_t": "1:00:40",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/K9h8TvhkSYI?t=3640&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł sugeruje częste porozumienia liderów, podczas gdy goście mówią o potencjale do nich i zbieżności poglądów w wybranych kwestiach.",
+      "thumbnail_text": "KONIEC WOJNY O TRYBUNAŁ?",
+      "thumbnail_answer": "Nie, wojna trwa, ale rozwiązaniem mógłby być wybór sędziów przez samorządowców.",
+      "thumbnail_t": "1:05",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/K9h8TvhkSYI?t=65&s=site&k=thumb",
+      "published": "2026-12-08T14:09:07+00:00",
+      "highlights": [
+        {
+          "t": "2:08",
+          "url": "https://podcast-digest.novvicki.pl/o/K9h8TvhkSYI?t=128&s=site&k=moment",
+          "topic": "Moment konstytucyjny w Polsce trwa od 2015 roku przez demontaż Trybunału.",
+          "replayed": false
+        },
+        {
+          "t": "10:54",
+          "url": "https://podcast-digest.novvicki.pl/o/K9h8TvhkSYI?t=654&s=site&k=moment",
+          "topic": "Niezależne instytucje arbitrażowe są w długofalowym interesie wszystkich sił politycznych.",
+          "replayed": false
+        },
+        {
+          "t": "31:02",
+          "url": "https://podcast-digest.novvicki.pl/o/K9h8TvhkSYI?t=1862&s=site&k=moment",
+          "topic": "Tusk i Kaczyński zawarli polityczny deal podczas wyborów prezydenckich w 2020 roku.",
+          "replayed": false
+        },
+        {
+          "t": "49:09",
+          "url": "https://podcast-digest.novvicki.pl/o/K9h8TvhkSYI?t=2949&s=site&k=moment",
+          "topic": "Sędziów Trybunału Konstytucyjnego powinni wybierać włodarze gmin w głosowaniu ważonym.",
           "replayed": false
         }
       ]
