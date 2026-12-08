@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T06:04:40+00:00",
+  "updated": "2026-12-08T08:14:38+00:00",
   "items": [
     {
       "id": "zyS4bmzQdaI",
@@ -138,6 +138,53 @@
           "t": "53:11",
           "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=3191&s=site&k=moment",
           "topic": "Polska nie posiada zdolności do przechwytywania rakiet H-101 i odpowiedzi odwetowej.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "m5MQw5Oghps",
+      "channel": "Kanał Otwarty",
+      "title": "PiS z Braunem? Mentzen kontra Bosak? Co się dzieje na polskiej prawicy? Baranowska, Ślubowski",
+      "duration": 1154,
+      "url": "https://podcast-digest.novvicki.pl/o/m5MQw5Oghps?s=site&k=start",
+      "start": "0:50",
+      "start_s": 50,
+      "start_url": "https://podcast-digest.novvicki.pl/o/m5MQw5Oghps?t=50&s=site&k=start",
+      "summary": "Odcinek analizuje sytuację na polskiej prawicy po wywiadzie Jarosława Kaczyńskiego dla Rzeczpospolitej. Najważniejszym wnioskiem jest stwierdzenie, że środowisko prawicowe jest obecnie rozbite i zdominowane przez konflikty personalne.",
+      "title_answer": "Jarosław Kaczyński nie wyklucza koalicji z Grzegorzem Braunem w celu zmiany władzy, a między Sławomirem Mentzenem a Krzysztofem Bosakiem trwają napięcia o przywództwo. Polska prawica jest obecnie rozdrobniona i targana konfliktami personalnymi.",
+      "title_answer_t": "2:39",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/m5MQw5Oghps?t=159&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie opisują tematykę rozmowy.",
+      "thumbnail_text": "KACZYŃSKI Z BRAUNEM?",
+      "thumbnail_answer": "Raczej tak: Jarosław Kaczyński nie wyklucza koalicji z Grzegorzem Braunem, o ile pomogłoby to w zmianie władzy, choć nie powierzyłby mu polityki zagranicznej.",
+      "thumbnail_t": "2:39",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/m5MQw5Oghps?t=159&s=site&k=thumb",
+      "published": "2026-12-07T14:55:31+00:00",
+      "highlights": [
+        {
+          "t": "2:39",
+          "url": "https://podcast-digest.novvicki.pl/o/m5MQw5Oghps?t=159&s=site&k=moment",
+          "topic": "Jarosław Kaczyński nie wyklucza koalicji z Grzegorzem Braunem dla zmiany władzy",
+          "replayed": false
+        },
+        {
+          "t": "11:24",
+          "url": "https://podcast-digest.novvicki.pl/o/m5MQw5Oghps?t=684&s=site&k=moment",
+          "topic": "Sławomir Mentzen i Krzysztof Bosak rywalizują o pozycję lidera Konfederacji",
+          "replayed": false
+        },
+        {
+          "t": "13:58",
+          "url": "https://podcast-digest.novvicki.pl/o/m5MQw5Oghps?t=838&s=site&k=moment",
+          "topic": "Jarosław Kaczyński uznaje Karola Nawrockiego za lidera całej prawicy",
+          "replayed": false
+        },
+        {
+          "t": "16:33",
+          "url": "https://podcast-digest.novvicki.pl/o/m5MQw5Oghps?t=993&s=site&k=moment",
+          "topic": "Sytuacja przed wyborami jest niepewna i wynosi około 50 na 50",
           "replayed": false
         }
       ]

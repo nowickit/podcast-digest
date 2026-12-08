@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T06:04:40+00:00",
+  "updated": "2026-12-08T08:14:38+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1511,22 +1511,22 @@
       "description": ""
     },
     {
-      "name": "Ekonomia Ukrainy",
-      "world": "Gospodarka i pieniądze",
+      "name": "Koalicja PiS z Braunem",
+      "world": "Polityka w Polsce",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-06T13:51:59+00:00",
-      "last": "2026-12-06T13:51:59+00:00",
+      "first": "2026-12-07T14:55:31+00:00",
+      "last": "2026-12-07T14:55:31+00:00",
       "items": [
         {
-          "id": "RRvE698NIuw",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "Rekordowe rosyjskie straty? Co Putin planuje tej zimy? Marek Budzisz i Mateusz Lachowski.",
-          "published": "2026-12-06T13:51:59+00:00",
-          "claim": "Ukraina mierzy się z kryzysem ekonomicznym i ryzykiem destabilizacji walutowej",
-          "t": "52:25",
-          "url": "https://podcast-digest.novvicki.pl/o/RRvE698NIuw?t=3145&s=site&k=moment"
+          "id": "m5MQw5Oghps",
+          "channel": "Kanał Otwarty",
+          "title": "PiS z Braunem? Mentzen kontra Bosak? Co się dzieje na polskiej prawicy? Baranowska, Ślubowski",
+          "published": "2026-12-07T14:55:31+00:00",
+          "claim": "Jarosław Kaczyński nie wyklucza koalicji z Grzegorzem Braunem w celu zmiany władzy",
+          "t": "2:39",
+          "url": "https://podcast-digest.novvicki.pl/o/m5MQw5Oghps?t=159&s=site&k=moment"
         }
       ],
       "hype": 6,
@@ -1534,22 +1534,22 @@
       "description": ""
     },
     {
-      "name": "Kryzys mieszkaniowy w Polsce",
-      "world": "Gospodarka i pieniądze",
+      "name": "Konflikty w Konfederacji",
+      "world": "Polityka w Polsce",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-06T13:47:44+00:00",
-      "last": "2026-12-06T13:47:44+00:00",
+      "first": "2026-12-07T14:55:31+00:00",
+      "last": "2026-12-07T14:55:31+00:00",
       "items": [
         {
-          "id": "gvvp3d1Sby8",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "''Normalne mieszkanie'' to dla nich SZCZYT MARZEŃ. Młodzi ludzie BĘDĄ MIESZKAĆ W KURNIKACH",
-          "published": "2026-12-06T13:47:44+00:00",
-          "claim": "Blisko dwie trzecie transakcji mieszkaniowych odbywa się z celów inwestycyjnych",
-          "t": "21:04",
-          "url": "https://podcast-digest.novvicki.pl/o/gvvp3d1Sby8?t=1264&s=site&k=moment"
+          "id": "m5MQw5Oghps",
+          "channel": "Kanał Otwarty",
+          "title": "PiS z Braunem? Mentzen kontra Bosak? Co się dzieje na polskiej prawicy? Baranowska, Ślubowski",
+          "published": "2026-12-07T14:55:31+00:00",
+          "claim": "Sławomir Mentzen i Krzysztof Bosak rywalizują o pozycję lidera partii",
+          "t": "11:24",
+          "url": "https://podcast-digest.novvicki.pl/o/m5MQw5Oghps?t=684&s=site&k=moment"
         }
       ],
       "hype": 6,
@@ -1695,22 +1695,22 @@
       "description": ""
     },
     {
-      "name": "Patologie deweloperskie",
-      "world": "Społeczeństwo i zdrowie",
+      "name": "Polska prawica",
+      "world": "Polityka w Polsce",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-06T13:47:44+00:00",
-      "last": "2026-12-06T13:47:44+00:00",
+      "first": "2026-12-07T14:55:31+00:00",
+      "last": "2026-12-07T14:55:31+00:00",
       "items": [
         {
-          "id": "gvvp3d1Sby8",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "''Normalne mieszkanie'' to dla nich SZCZYT MARZEŃ. Młodzi ludzie BĘDĄ MIESZKAĆ W KURNIKACH",
-          "published": "2026-12-06T13:47:44+00:00",
-          "claim": "Powstają mikro kawalerki o powierzchni od 10 do 16 metrów kwadratowych",
-          "t": "3:10",
-          "url": "https://podcast-digest.novvicki.pl/o/gvvp3d1Sby8?t=190&s=site&k=moment"
+          "id": "m5MQw5Oghps",
+          "channel": "Kanał Otwarty",
+          "title": "PiS z Braunem? Mentzen kontra Bosak? Co się dzieje na polskiej prawicy? Baranowska, Ślubowski",
+          "published": "2026-12-07T14:55:31+00:00",
+          "claim": "Środowisko prawicowe jest obecnie rozbite i zdominowane przez konflikty personalne",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/m5MQw5Oghps?t=50&s=site&k=start"
         }
       ],
       "hype": 6,
