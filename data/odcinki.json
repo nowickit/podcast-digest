@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-09T14:24:52+00:00",
+  "updated": "2026-12-09T17:40:06+00:00",
   "items": [
+    {
+      "id": "2fwvlP3oyxo",
+      "channel": "Kanał Otwarty",
+      "title": "Wielkie deklaracje, mało konkretów? Radosław Pyffel o wizycie Tuska w Pekinie",
+      "duration": 1938,
+      "url": "https://podcast-digest.novvicki.pl/o/2fwvlP3oyxo?s=site&k=start",
+      "start": "1:26",
+      "start_s": 86,
+      "start_url": "https://podcast-digest.novvicki.pl/o/2fwvlP3oyxo?t=86&s=site&k=start",
+      "summary": "Odcinek analizuje wizytę Donalda Tuska w Chinach, która miała charakter głównie dyplomatyczny i nie przyniosła przełomowych efektów gospodarczych. Najważniejszym wnioskiem jest konieczność zmiany podejścia do handlu z Chinami, ponieważ doraźne wizyty nie zmniejszają deficytu handlowego.",
+      "title_answer": "Raczej tak: jedynym konkretem jest połączenie lotnicze między Warszawą a Szanghajem od sierpnia 2027 roku, a pozostałe ustalenia to jedynie listy intencyjne i memoranda.",
+      "title_answer_t": "2:46",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/2fwvlP3oyxo?t=166&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura sugerują całkowity brak efektów, podczas gdy odcinek wymienia kilka drobnych konkretów i listów intencyjnych.",
+      "thumbnail_text": "TUSK WRACA Z NICZYM?",
+      "thumbnail_answer": "Raczej tak: wizyta miała charakter kurtuazyjny i nie wpłynęła na stanowisko Chin wobec Rosji oraz Ukrainy, a efekty handlowe są znikome.",
+      "thumbnail_t": "1:14",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/2fwvlP3oyxo?t=74&s=site&k=thumb",
+      "published": "2026-12-09T10:29:58+00:00",
+      "highlights": [
+        {
+          "t": "3:18",
+          "url": "https://podcast-digest.novvicki.pl/o/2fwvlP3oyxo?t=198&s=site&k=moment",
+          "topic": "Połączenie lotnicze Warszawa i Szanghaj zostanie uruchomione od sierpnia 2027 roku.",
+          "replayed": false
+        },
+        {
+          "t": "6:59",
+          "url": "https://podcast-digest.novvicki.pl/o/2fwvlP3oyxo?t=419&s=site&k=moment",
+          "topic": "Deficyt handlowy Polski z Chinami wynosi około 1 do 20.",
+          "replayed": false
+        },
+        {
+          "t": "12:46",
+          "url": "https://podcast-digest.novvicki.pl/o/2fwvlP3oyxo?t=766&s=site&k=moment",
+          "topic": "Węgry stały się hubem chińskim w Europie Środkowej za zgodą administracji Trumpa.",
+          "replayed": false
+        },
+        {
+          "t": "26:34",
+          "url": "https://podcast-digest.novvicki.pl/o/2fwvlP3oyxo?t=1594&s=site&k=moment",
+          "topic": "Chińczycy postrzegają Polaków jako ludzi pracowitych o wysokiej kulturze pracy.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "2-3lz25_PWs",
       "channel": "HISTORIA REALNA",

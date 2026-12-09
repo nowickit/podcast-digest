@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T13:23:04+00:00",
+  "updated": "2026-12-09T17:40:06+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1221,11 +1221,20 @@
       "name": "Relacje z Chinami",
       "world": "Gospodarka i pieniądze",
       "ring": "NEW",
-      "episodes": 5,
+      "episodes": 6,
       "channels": 3,
       "first": "2026-11-27T07:00:07+00:00",
-      "last": "2026-12-09T09:50:36+00:00",
+      "last": "2026-12-09T10:29:58+00:00",
       "items": [
+        {
+          "id": "2fwvlP3oyxo",
+          "channel": "Kanał Otwarty",
+          "title": "Wielkie deklaracje, mało konkretów? Radosław Pyffel o wizycie Tuska w Pekinie",
+          "published": "2026-12-09T10:29:58+00:00",
+          "claim": "Wizyta Donalda Tuska w Chinach miała charakter kurtuazyjny i nie przyniosła przełomowych efektów gospodarczych",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/2fwvlP3oyxo?t=86&s=site&k=start"
+        },
         {
           "id": "2-3lz25_PWs",
           "channel": "HISTORIA REALNA",
@@ -1272,9 +1281,50 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=1864&s=site&k=moment"
         }
       ],
-      "hype": 25,
+      "hype": 30,
       "impact": 25,
-      "description": "Podcasty wskazują na gospodarczą dominację Chin oraz znaczną nierównowagę handlową, w tym deficyt Polski w 2025 roku i zależność USA od chińskich leków. Pojawia się zapowiedź rozwoju współpracy gospodarczej przez Donalda Tuska."
+      "description": "Podcasty wskazują na gospodarczą dominację Chin oraz ogromny deficyt handlowy Polski i USA. Zauważają zapowiedzi rozwoju współpracy, choć wizyta Donalda Tuska w Pekinie została określona jako kurtuazyjna i pozbawiona przełomowych efektów."
+    },
+    {
+      "name": "Ekonomia Polski",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEW",
+      "episodes": 3,
+      "channels": 3,
+      "first": "2026-11-26T18:00:29+00:00",
+      "last": "2026-12-09T10:29:58+00:00",
+      "items": [
+        {
+          "id": "2fwvlP3oyxo",
+          "channel": "Kanał Otwarty",
+          "title": "Wielkie deklaracje, mało konkretów? Radosław Pyffel o wizycie Tuska w Pekinie",
+          "published": "2026-12-09T10:29:58+00:00",
+          "claim": "Deficyt handlowy Polski z Chinami wynosi około 1 do 20",
+          "t": "6:59",
+          "url": "https://podcast-digest.novvicki.pl/o/2fwvlP3oyxo?t=419&s=site&k=moment"
+        },
+        {
+          "id": "u_Ou800KyOg",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Bogatsi niż Japonia? Ekonomia Polandmaxxingu",
+          "published": "2026-11-27T10:22:34+00:00",
+          "claim": "Eksport Polski wzrósł dziesięciokrotnie dzięki integracji z UE i inwestycjom",
+          "t": "21:48",
+          "url": "https://podcast-digest.novvicki.pl/o/u_Ou800KyOg?t=1308&s=site&k=moment"
+        },
+        {
+          "id": "TvlsJ0155RE",
+          "channel": "TERAZ WP",
+          "title": "Jak wygląda proces ustalania cen w firmach? | Maciej Kraus | TERAZ Korościel #9",
+          "published": "2026-11-26T18:00:29+00:00",
+          "claim": "W polskim e-commerce tylko 33% produktów faktycznie potaniało w Black Friday",
+          "t": "21:13",
+          "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
+        }
+      ],
+      "hype": 15,
+      "impact": 25,
+      "description": "Podcasty wskazują na wzrost eksportu dzięki UE, deficyt handlowy z Chinami oraz fakt, że w Black Friday potaniało 33% produktów e-commerce. Materiały skupiają się na różnych aspektach ekonomii, nie wykazując wspólnych punktów zgody ani różnic."
     },
     {
       "name": "Gospodarka wojenna Rosji",
@@ -1359,6 +1409,47 @@
       "description": "Podcasty wskazują na śmierć 1,5 miliona Polskich etnicznych, 10 tysięcy osób w katastrofie Wilhelma Gustloff oraz systemowe ludobójstwo jeńców Armii Czerwonej. Każdy odcinek skupia się na innej grupie ofiar i innym zdarzeniu."
     },
     {
+      "name": "Postrzeganie Polaków",
+      "world": "Historia",
+      "ring": "NEW",
+      "episodes": 3,
+      "channels": 2,
+      "first": "2026-12-06T11:21:43+00:00",
+      "last": "2026-12-09T10:29:58+00:00",
+      "items": [
+        {
+          "id": "2fwvlP3oyxo",
+          "channel": "Kanał Otwarty",
+          "title": "Wielkie deklaracje, mało konkretów? Radosław Pyffel o wizycie Tuska w Pekinie",
+          "published": "2026-12-09T10:29:58+00:00",
+          "claim": "Chińczycy postrzegają Polaków jako ludzi pracowitych o wysokiej kulturze pracy",
+          "t": "26:34",
+          "url": "https://podcast-digest.novvicki.pl/o/2fwvlP3oyxo?t=1594&s=site&k=moment"
+        },
+        {
+          "id": "op4vKjzX2mI",
+          "channel": "Kanał Otwarty",
+          "title": "Alice Weidel i historia jej rodziny. Jak Niemcy opowiadają o II wojnie światowej? Dr Krzysztof Rak",
+          "published": "2026-12-07T14:53:01+00:00",
+          "claim": "Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu",
+          "t": "22:03",
+          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1323&s=site&k=moment"
+        },
+        {
+          "id": "Kdbn-79RC4o",
+          "channel": "HISTORIA REALNA",
+          "title": "Jak walczyli Polacy? Niemieccy żołnierze i generałowie o kampanii 1939 roku — Piotr Zychowicz",
+          "published": "2026-12-06T11:21:43+00:00",
+          "claim": "Niemieccy generałowie tacy jak Guderian uznawali Polaków za mężnych i uporczywych przeciwników",
+          "t": "33:35",
+          "url": "https://podcast-digest.novvicki.pl/o/Kdbn-79RC4o?t=2015&s=site&k=moment"
+        }
+      ],
+      "hype": 15,
+      "impact": 17,
+      "description": "Chińczycy widzą w Polakach pracowitych ludzi, a niemieccy generałowie uznawali ich za mężnych przeciwników. Jednocześnie Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu."
+    },
+    {
       "name": "Rosyjska propaganda",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -1441,38 +1532,6 @@
       "description": "Omówiono zniesienie limitu kadencji dla włodarzy, porozumienie PSL z Konfederacją i Rozwojem Plus oraz propozycję wyboru sędziów TK przez włodarzy gmin."
     },
     {
-      "name": "Ekonomia Polski",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-11-26T18:00:29+00:00",
-      "last": "2026-11-27T10:22:34+00:00",
-      "items": [
-        {
-          "id": "u_Ou800KyOg",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Bogatsi niż Japonia? Ekonomia Polandmaxxingu",
-          "published": "2026-11-27T10:22:34+00:00",
-          "claim": "Eksport Polski wzrósł dziesięciokrotnie dzięki integracji z UE i inwestycjom",
-          "t": "21:48",
-          "url": "https://podcast-digest.novvicki.pl/o/u_Ou800KyOg?t=1308&s=site&k=moment"
-        },
-        {
-          "id": "TvlsJ0155RE",
-          "channel": "TERAZ WP",
-          "title": "Jak wygląda proces ustalania cen w firmach? | Maciej Kraus | TERAZ Korościel #9",
-          "published": "2026-11-26T18:00:29+00:00",
-          "claim": "W polskim e-commerce tylko 33% produktów faktycznie potaniało w Black Friday",
-          "t": "21:13",
-          "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
-        }
-      ],
-      "hype": 10,
-      "impact": 17,
-      "description": "Eksport Polski wzrósł dziesięciokrotnie przez inwestycje i UE, natomiast w e-commerce tylko 33% produktów realnie potaniało w Black Friday."
-    },
-    {
       "name": "Męskość",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEW",
@@ -1503,38 +1562,6 @@
       "hype": 10,
       "impact": 17,
       "description": "Męskość jest przedstawiana jako status oparty na sile i pieniądzach lub jako toksyczny model budowany na lęku. Oba ujęcia łączą cechy dominacji i siły."
-    },
-    {
-      "name": "Postrzeganie Polaków",
-      "world": "Historia",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-12-06T11:21:43+00:00",
-      "last": "2026-12-07T14:53:01+00:00",
-      "items": [
-        {
-          "id": "op4vKjzX2mI",
-          "channel": "Kanał Otwarty",
-          "title": "Alice Weidel i historia jej rodziny. Jak Niemcy opowiadają o II wojnie światowej? Dr Krzysztof Rak",
-          "published": "2026-12-07T14:53:01+00:00",
-          "claim": "Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu",
-          "t": "22:03",
-          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1323&s=site&k=moment"
-        },
-        {
-          "id": "Kdbn-79RC4o",
-          "channel": "HISTORIA REALNA",
-          "title": "Jak walczyli Polacy? Niemieccy żołnierze i generałowie o kampanii 1939 roku — Piotr Zychowicz",
-          "published": "2026-12-06T11:21:43+00:00",
-          "claim": "Niemieccy generałowie tacy jak Guderian uznawali Polaków za mężnych i uporczywych przeciwników",
-          "t": "33:35",
-          "url": "https://podcast-digest.novvicki.pl/o/Kdbn-79RC4o?t=2015&s=site&k=moment"
-        }
-      ],
-      "hype": 10,
-      "impact": 17,
-      "description": "Podcasty wskazują na sprzeczne postrzeganie Polaków w Niemczech. Z jednej strony są oni wymazani z pamięci jako ofiary nazizmu, z drugiej niemieccy generałowie uznawali ich za mężnych przeciwników."
     },
     {
       "name": "Straty demograficzne Rosji",
