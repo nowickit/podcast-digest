@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-08T23:04:43+00:00",
+  "updated": "2026-12-09T05:15:35+00:00",
   "items": [
+    {
+      "id": "f9uhonz7hKs",
+      "channel": "Kanał Otwarty",
+      "title": "9.12: Tusk w Pekinie, AfD z premierem landu, prezydent Nawrocki i ambasadorowie, Ukraina i G-20",
+      "duration": 776,
+      "url": "https://podcast-digest.novvicki.pl/o/f9uhonz7hKs?s=site&k=start",
+      "start": "1:17",
+      "start_s": 77,
+      "start_url": "https://podcast-digest.novvicki.pl/o/f9uhonz7hKs?t=77&s=site&k=start",
+      "summary": "Odcinek przedstawia aktualne wydarzenia polityczne, w tym wizytę Donalda Tuska w Chinach i przełom w wyborach landowych w Niemczech. Najważniejszym wnioskiem jest wzrost znaczenia AfD w strukturach władzy lokalnej oraz dążenie Polski do nowych relacji gospodarczych z Pekinem.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura zgodnie z treścią opisują poruszane tematy.",
+      "thumbnail_text": "AFD PO RAZ PIERWSZY W HISTORII BĘDZIE MIAŁA PREMIERA LANDU",
+      "thumbnail_answer": "Ulrich Sigmund z Alternatywy dla Niemiec został szefem rządu landu Saksonia-Anhalt. Po raz pierwszy polityk tej partii objął takie stanowisko.",
+      "thumbnail_t": "2:41",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/f9uhonz7hKs?t=161&s=site&k=thumb",
+      "published": "2026-12-09T05:00:24+00:00",
+      "highlights": [
+        {
+          "t": "1:17",
+          "url": "https://podcast-digest.novvicki.pl/o/f9uhonz7hKs?t=77&s=site&k=moment",
+          "topic": "Donald Tusk zapowiedział rozwój współpracy gospodarczej z Chinami w Pekinie.",
+          "replayed": false
+        },
+        {
+          "t": "3:06",
+          "url": "https://podcast-digest.novvicki.pl/o/f9uhonz7hKs?t=186&s=site&k=moment",
+          "topic": "Ulrich Sigmund z AfD został pierwszym w historii premierem landu.",
+          "replayed": false
+        },
+        {
+          "t": "5:19",
+          "url": "https://podcast-digest.novvicki.pl/o/f9uhonz7hKs?t=319&s=site&k=moment",
+          "topic": "Prezydent Karol Nawrocki zgodził się na odwołanie dwóch polskich ambasadorów.",
+          "replayed": false
+        },
+        {
+          "t": "7:00",
+          "url": "https://podcast-digest.novvicki.pl/o/f9uhonz7hKs?t=420&s=site&k=moment",
+          "topic": "Europejscy sojusznicy przekażą Ukrainie 100 milionów euro na przetrwanie zimy.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "NClffqBTD5A",
       "channel": "Nie wiem, ale się dowiem!",

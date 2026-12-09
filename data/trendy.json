@@ -1,15 +1,24 @@
 {
-  "updated": "2026-12-08T23:04:43+00:00",
+  "updated": "2026-12-09T05:15:35+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 18,
+      "episodes": 19,
       "channels": 5,
       "first": "2026-11-14T00:00:00+00:00",
-      "last": "2026-12-08T15:00:29+00:00",
+      "last": "2026-12-09T05:00:24+00:00",
       "items": [
+        {
+          "id": "f9uhonz7hKs",
+          "channel": "Kanał Otwarty",
+          "title": "9.12: Tusk w Pekinie, AfD z premierem landu, prezydent Nawrocki i ambasadorowie, Ukraina i G-20",
+          "published": "2026-12-09T05:00:24+00:00",
+          "claim": "Sojusznicy z Europy przekażą Ukrainie 100 milionów euro na przetrwanie zimy.",
+          "t": "7:00",
+          "url": "https://podcast-digest.novvicki.pl/o/f9uhonz7hKs?t=420&s=site&k=moment"
+        },
         {
           "id": "I-6eTeN3b6Y",
           "channel": "TERAZ WP",
@@ -175,7 +184,7 @@
       ],
       "hype": 100,
       "impact": 42,
-      "description": "Podcasty skupiają się na wysokich stratach Rosji, szacowanych od 700 tysięcy do 1,5 miliona żołnierzy. Pojawiają się analizy celów Putina, planów opanowania Donbasu oraz rozważań nad złagodzeniem sankcji."
+      "description": "Podcasty skupiają się na wysokich stratach Rosji, szacowanych od 700 tysięcy do 1,5 miliona osób, oraz na dążeniu Putina do pełnej kontroli nad Ukrainą. Pojawiają się informacje o wsparciu finansowym dla Ukrainy na zimę oraz rozważaniach nad złagodzeniem sankcji."
     },
     {
       "name": "Obronność Polski",
@@ -295,7 +304,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 67,
+      "hype": 63,
       "impact": 50,
       "description": "Podcasty wskazują na braki w strategii i zdolnościach obronnych Polski, szczególnie w zakresie przechwytywania rakiet i obrony przeciwlotniczej. Pojawiają się rozbieżności w ocenie możliwości zestrzeliwania rakiet w polskiej przestrzeni powietrznej."
     },
@@ -381,7 +390,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 44,
+      "hype": 42,
       "impact": 33,
       "description": "AI rozwiązuje złożone problemy matematyczne i wspiera ochronę satelitów oraz personalizację ofert, lecz budzi obawy o przeinwestowanie i zależność armii od USA. Podcasty różnią się w ocenie wpływu AI na giełdę oraz w podejściu do poprawności terminologicznej tego pojęcia w języku polskim."
     },
@@ -449,7 +458,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
         }
       ],
-      "hype": 33,
+      "hype": 32,
       "impact": 25,
       "description": "Podcasty wskazują na wysoką szansę powstania bazy USA w Polsce oraz jej rolę w grze o równowagę sił w Europie. Pojawiają się jednak obawy o koszty, wpływ Palantiru na system wojskowy oraz zasadność polegania na gwarancjach USA."
     },
@@ -508,7 +517,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=2737&s=site&k=moment"
         }
       ],
-      "hype": 28,
+      "hype": 26,
       "impact": 25,
       "description": "Podcasty wskazują na niską liczbę przestępstw w Polsce, ale jednocześnie alarmują o sabotażu torów i braku odporności państwa na kryzysy. Poruszane są także kwestie bezpieczeństwa na drogach oraz systemów chłodzenia reaktora AP1000."
     },
@@ -558,7 +567,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=910&s=site&k=moment"
         }
       ],
-      "hype": 22,
+      "hype": 21,
       "impact": 25,
       "description": "Rosja jest przedstawiana jako agresor stosujący taktykę salami oraz agentów jednorazowych. Analizy wskazują na możliwość jej konwencjonalnego pokonania mimo przewagi w ataku."
     },
@@ -608,7 +617,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?s=site&k=start"
         }
       ],
-      "hype": 22,
+      "hype": 21,
       "impact": 25,
       "description": "Strategia inwestycyjna opiera się na dywersyfikacji portfela poprzez akcje, obligacje i złoto, co ogranicza spadki w kryzysie do około 20 procent. Wskazano także na długoterminowe inwestycje Buffetta w spółki japońskie oraz wybór eMaklera na konto IKE lub IKZE w 2026 roku."
     },
@@ -658,7 +667,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/884tQHr1G9E?t=751&s=site&k=moment"
         }
       ],
-      "hype": 22,
+      "hype": 21,
       "impact": 17,
       "description": "Tworzenie treści wiąże się z monetyzacją kontrowersji i upokarzaniem osób z niepełnosprawnością lub negatywnym wpływem TikToka na poczucie jakości życia. W kwestii sukcesu wskazuje się na wyższość charyzmy nad strategią."
     },
@@ -699,7 +708,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/qIwuc4ZSCTo?t=255&s=site&k=moment"
         }
       ],
-      "hype": 17,
+      "hype": 16,
       "impact": 25,
       "description": "Mężczyźni mają trudności z wyrażaniem emocji, są zagubieni przez zmiany ról społecznych oraz nie rozpoznają własnych potrzeb. Podcasty wskazują na różne aspekty problemów mężczyzn, od kwestii komunikacyjnych po społeczne i egzystencjalne."
     },
@@ -740,7 +749,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
         }
       ],
-      "hype": 17,
+      "hype": 16,
       "impact": 25,
       "description": "Rosja prowadzi wojnę hybrydową poprzez sabotaż, cyberataki i dywersje przeciwko Europie. Podcasty wskazują na ataki dronów w Libii i na Bałtyku oraz możliwość powtórzenia działań z Morza Czarnego."
     },
@@ -781,7 +790,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/c0nGWITuobY?t=373&s=site&k=moment"
         }
       ],
-      "hype": 17,
+      "hype": 16,
       "impact": 17,
       "description": "W Polsce produktywność godzinowa przewyższa japońską, jednak rynek pracy cechuje się karą za rodzicielstwo dla kobiet oraz niskimi zarobkami osób z wysokimi kwalifikacjami."
     },
@@ -822,7 +831,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?t=562&s=site&k=moment"
         }
       ],
-      "hype": 17,
+      "hype": 16,
       "impact": 8,
       "description": "Oszczędzanie polega na nawyku płacenia sobie przed zakupami, wyborze produktów o niższym koszcie jednego użycia oraz transferze środków z TFI na tanie konto maklerskie."
     },
@@ -1186,9 +1195,59 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 78,
+      "hype": 74,
       "impact": 33,
       "description": "Podcasty wskazują na luki w obronie powietrznej NATO, brak konsensusu w działaniach wobec Rosji oraz zależność Europy od USA. Pojawiają się krytyczne oceny gotowości do obrony Polski oraz wzmianka o propozycji Trumpa dotyczącej wzmocnienia wschodniej flanki."
+    },
+    {
+      "name": "Relacje z Chinami",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEW",
+      "episodes": 4,
+      "channels": 2,
+      "first": "2026-11-27T07:00:07+00:00",
+      "last": "2026-12-09T05:00:24+00:00",
+      "items": [
+        {
+          "id": "f9uhonz7hKs",
+          "channel": "Kanał Otwarty",
+          "title": "9.12: Tusk w Pekinie, AfD z premierem landu, prezydent Nawrocki i ambasadorowie, Ukraina i G-20",
+          "published": "2026-12-09T05:00:24+00:00",
+          "claim": "Donald Tusk zapowiedział rozwój współpracy gospodarczej z Chinami podczas wizyty w Pekinie.",
+          "t": "1:17",
+          "url": "https://podcast-digest.novvicki.pl/o/f9uhonz7hKs?t=77&s=site&k=moment"
+        },
+        {
+          "id": "G9PCoSPX4wU",
+          "channel": "Kanał Otwarty",
+          "title": "Europa w kryzysie, potęga Chin, powrót Wielkiej Brytanii do UE i fenomen Buffetta",
+          "published": "2026-12-07T07:00:09+00:00",
+          "claim": "Chiny dominują gospodarczo w handlu i stają się centrum uwagi świata",
+          "t": "14:54",
+          "url": "https://podcast-digest.novvicki.pl/o/G9PCoSPX4wU?t=894&s=site&k=moment"
+        },
+        {
+          "id": "OjB91JM2DpM",
+          "channel": "Kanał Otwarty",
+          "title": "Daję 70–80% szans. Andrew Michta o stałej bazie USA w Polsce",
+          "published": "2026-12-04T14:53:54+00:00",
+          "claim": "Stany Zjednoczone importują z Chin od 80 do 90 procent swoich leków",
+          "t": "46:13",
+          "url": "https://podcast-digest.novvicki.pl/o/OjB91JM2DpM?t=2773&s=site&k=moment"
+        },
+        {
+          "id": "uWqHHtTzKO8",
+          "channel": "TERAZ WP",
+          "title": "Czy Polska jest w stanie zbudować własną strefę wpływów? I Radosław Sikorski I TERAZ Wyżga #10",
+          "published": "2026-11-27T07:00:07+00:00",
+          "claim": "Nierównowaga handlowa z Chinami wynosi 18:1 na korzyść Chin",
+          "t": "31:04",
+          "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=1864&s=site&k=moment"
+        }
+      ],
+      "hype": 21,
+      "impact": 17,
+      "description": "Podcasty wskazują na gospodarczą dominację Chin w handlu oraz znaczną nierównowagę handlową. Zwracają uwagę na import leków do USA i zapowiedź rozwoju współpracy gospodarczej przez Donalda Tuska."
     },
     {
       "name": "Gospodarka wojenna Rosji",
@@ -1227,7 +1286,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=818&s=site&k=moment"
         }
       ],
-      "hype": 17,
+      "hype": 16,
       "impact": 25,
       "description": "Rosja przeznacza ogromne środki budżetowe na zbrojenia i przyszłe konflikty, choć wojna powoduje jednocześnie braki paliwa oraz konieczność sprzedaży złota."
     },
@@ -1268,50 +1327,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/GVDXAkTcIQs?t=3647&s=site&k=moment"
         }
       ],
-      "hype": 17,
+      "hype": 16,
       "impact": 25,
       "description": "Podcasty wskazują na śmierć 1,5 miliona Polskich etnicznych, 10 tysięcy osób w katastrofie Wilhelma Gustloff oraz systemowe ludobójstwo jeńców Armii Czerwonej. Każdy odcinek skupia się na innej grupie ofiar i innym zdarzeniu."
-    },
-    {
-      "name": "Relacje z Chinami",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEW",
-      "episodes": 3,
-      "channels": 2,
-      "first": "2026-11-27T07:00:07+00:00",
-      "last": "2026-12-07T07:00:09+00:00",
-      "items": [
-        {
-          "id": "G9PCoSPX4wU",
-          "channel": "Kanał Otwarty",
-          "title": "Europa w kryzysie, potęga Chin, powrót Wielkiej Brytanii do UE i fenomen Buffetta",
-          "published": "2026-12-07T07:00:09+00:00",
-          "claim": "Chiny dominują gospodarczo w handlu i stają się centrum uwagi świata",
-          "t": "14:54",
-          "url": "https://podcast-digest.novvicki.pl/o/G9PCoSPX4wU?t=894&s=site&k=moment"
-        },
-        {
-          "id": "OjB91JM2DpM",
-          "channel": "Kanał Otwarty",
-          "title": "Daję 70–80% szans. Andrew Michta o stałej bazie USA w Polsce",
-          "published": "2026-12-04T14:53:54+00:00",
-          "claim": "Stany Zjednoczone importują z Chin od 80 do 90 procent swoich leków",
-          "t": "46:13",
-          "url": "https://podcast-digest.novvicki.pl/o/OjB91JM2DpM?t=2773&s=site&k=moment"
-        },
-        {
-          "id": "uWqHHtTzKO8",
-          "channel": "TERAZ WP",
-          "title": "Czy Polska jest w stanie zbudować własną strefę wpływów? I Radosław Sikorski I TERAZ Wyżga #10",
-          "published": "2026-11-27T07:00:07+00:00",
-          "claim": "Nierównowaga handlowa z Chinami wynosi 18:1 na korzyść Chin",
-          "t": "31:04",
-          "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=1864&s=site&k=moment"
-        }
-      ],
-      "hype": 17,
-      "impact": 17,
-      "description": "Chiny dominują gospodarczo w handlu i są centrum uwagi świata, co przejawia się w imporcie 80 do 90 procent leków do USA oraz nierównowadze handlowej 18:1 na korzyść Chin."
     },
     {
       "name": "Polityka samorządowa",
@@ -1350,7 +1368,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Cj79hBwCxUE?t=82&s=site&k=start"
         }
       ],
-      "hype": 17,
+      "hype": 16,
       "impact": 8,
       "description": "Omówiono zniesienie limitu kadencji dla włodarzy, porozumienie PSL z Konfederacją i Rozwojem Plus oraz propozycję wyboru sędziów TK przez włodarzy gmin."
     },
@@ -1611,6 +1629,38 @@
       "description": "Teorie spiskowe wynikają z potrzeby kontroli i wyjaśnienia chaosu. W kontekście projektów ustaw pojawiają się zwolennicy niepotwierdzonej naukowo analizy bioenergetycznej."
     },
     {
+      "name": "Wpływy AfD",
+      "world": "Polityka w Polsce",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-07T14:53:01+00:00",
+      "last": "2026-12-09T05:00:24+00:00",
+      "items": [
+        {
+          "id": "f9uhonz7hKs",
+          "channel": "Kanał Otwarty",
+          "title": "9.12: Tusk w Pekinie, AfD z premierem landu, prezydent Nawrocki i ambasadorowie, Ukraina i G-20",
+          "published": "2026-12-09T05:00:24+00:00",
+          "claim": "Ulrich Sigmund z AfD został pierwszym w historii premierem landu Saksonia Anhalt.",
+          "t": "3:06",
+          "url": "https://podcast-digest.novvicki.pl/o/f9uhonz7hKs?t=186&s=site&k=moment"
+        },
+        {
+          "id": "op4vKjzX2mI",
+          "channel": "Kanał Otwarty",
+          "title": "Alice Weidel i historia jej rodziny. Jak Niemcy opowiadają o II wojnie światowej? Dr Krzysztof Rak",
+          "published": "2026-12-07T14:53:01+00:00",
+          "claim": "Wzrost wpływów AfD sprzyja chęci całkowitego zamknięcia tematu zbrodni nazizmu",
+          "t": "31:57",
+          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1917&s=site&k=moment"
+        }
+      ],
+      "hype": 11,
+      "impact": 8,
+      "description": "AfD zyskało wpływy poprzez objęcie funkcji premiera landu Saksonia Anhalt przez Ulricha Sigmunda. Wzrost znaczenia partii sprzyja dążeniu do całkowitego zamknięcia tematu zbrodni nazizmu."
+    },
+    {
       "name": "Budżet USA",
       "world": "Gospodarka i pieniądze",
       "ring": "NEXT",
@@ -1629,7 +1679,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/zyS4bmzQdaI?t=87&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 8,
       "description": ""
     },
@@ -1652,7 +1702,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/NClffqBTD5A?t=228&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 8,
       "description": ""
     },
@@ -1675,7 +1725,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/m5MQw5Oghps?t=159&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 8,
       "description": ""
     },
@@ -1698,7 +1748,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/m5MQw5Oghps?t=684&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 8,
       "description": ""
     },
@@ -1721,7 +1771,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/TmO72EAV1KE?t=1252&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 8,
       "description": ""
     },
@@ -1744,7 +1794,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/KSLVAWs-EHE?t=2187&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 8,
       "description": ""
     },
@@ -1767,7 +1817,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/NClffqBTD5A?t=108&s=site&k=start"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 8,
       "description": ""
     },
@@ -1790,7 +1840,30 @@
           "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=417&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Nowoczesna chirurgia",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-06T16:00:23+00:00",
+      "last": "2026-12-06T16:00:23+00:00",
+      "items": [
+        {
+          "id": "uGjBKF6oQ7g",
+          "channel": "TERAZ WP",
+          "title": "Jak Sosnowiec stał się największą wsią świata? | prof. Michał Kopczyński I TERAZ Giełzak #9",
+          "published": "2026-12-06T16:00:23+00:00",
+          "claim": "Wprowadzenie znieczulenia przez amerykańskich stomatologów umożliwiło rozwój nowoczesnej chirurgii",
+          "t": "48:53",
+          "url": "https://podcast-digest.novvicki.pl/o/uGjBKF6oQ7g?t=2933&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
       "impact": 8,
       "description": ""
     },
@@ -1813,7 +1886,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=910&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 8,
       "description": ""
     },
@@ -1836,7 +1909,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/m5MQw5Oghps?t=50&s=site&k=start"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 8,
       "description": ""
     },
@@ -1859,7 +1932,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/uGjBKF6oQ7g?t=1908&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 8,
       "description": ""
     },
@@ -1882,7 +1955,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=2289&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 8,
       "description": ""
     },
@@ -1905,7 +1978,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/NClffqBTD5A?t=352&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 8,
       "description": ""
     },
@@ -1928,7 +2001,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=947&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 8,
       "description": ""
     },
@@ -1951,7 +2024,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=123&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 8,
       "description": ""
     },
@@ -1974,7 +2047,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/uGjBKF6oQ7g?t=3757&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 8,
       "description": ""
     },
@@ -1997,30 +2070,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/zyS4bmzQdaI?t=299&s=site&k=moment"
         }
       ],
-      "hype": 6,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Wpływy AfD",
-      "world": "Polityka w Polsce",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-07T14:53:01+00:00",
-      "last": "2026-12-07T14:53:01+00:00",
-      "items": [
-        {
-          "id": "op4vKjzX2mI",
-          "channel": "Kanał Otwarty",
-          "title": "Alice Weidel i historia jej rodziny. Jak Niemcy opowiadają o II wojnie światowej? Dr Krzysztof Rak",
-          "published": "2026-12-07T14:53:01+00:00",
-          "claim": "Wzrost wpływów AfD sprzyja chęci całkowitego zamknięcia tematu zbrodni nazizmu",
-          "t": "31:57",
-          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1917&s=site&k=moment"
-        }
-      ],
-      "hype": 6,
+      "hype": 5,
       "impact": 8,
       "description": ""
     }
