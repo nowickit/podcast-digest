@@ -1,15 +1,24 @@
 {
-  "updated": "2026-12-09T05:15:35+00:00",
+  "updated": "2026-12-09T09:03:15+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 19,
+      "episodes": 20,
       "channels": 5,
       "first": "2026-11-14T00:00:00+00:00",
-      "last": "2026-12-09T05:00:24+00:00",
+      "last": "2026-12-09T07:00:08+00:00",
       "items": [
+        {
+          "id": "zYtuaeDMPi0",
+          "channel": "Kanał Otwarty",
+          "title": "Rosjanie chcą wracać do domu? Putin ma coraz większy problem - Sadłowski, Pieczyński",
+          "published": "2026-12-09T07:00:08+00:00",
+          "claim": "Wśród rosyjskich żołnierzy z batalionów Sztorm Z pojawia się zwątpienie w sens działań i chęć poddania się do niewoli",
+          "t": "2:46",
+          "url": "https://podcast-digest.novvicki.pl/o/zYtuaeDMPi0?t=166&s=site&k=moment"
+        },
         {
           "id": "f9uhonz7hKs",
           "channel": "Kanał Otwarty",
@@ -184,7 +193,7 @@
       ],
       "hype": 100,
       "impact": 42,
-      "description": "Podcasty skupiają się na wysokich stratach Rosji, szacowanych od 700 tysięcy do 1,5 miliona osób, oraz na dążeniu Putina do pełnej kontroli nad Ukrainą. Pojawiają się informacje o wsparciu finansowym dla Ukrainy na zimę oraz rozważaniach nad złagodzeniem sankcji."
+      "description": "Podcasty wskazują na wysokie straty Rosji, szacowane od 700 tysięcy do 1,5 miliona żołnierzy, oraz zwątpienie w szeregach batalionów Sztorm Z. Pojawiają się informacje o wsparciu finansowym dla Ukrainy, planach opanowania Donbasu i rozważaniach nad złagodzeniem sankcji."
     },
     {
       "name": "Obronność Polski",
@@ -304,7 +313,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 63,
+      "hype": 60,
       "impact": 50,
       "description": "Podcasty wskazują na braki w strategii i zdolnościach obronnych Polski, szczególnie w zakresie przechwytywania rakiet i obrony przeciwlotniczej. Pojawiają się rozbieżności w ocenie możliwości zestrzeliwania rakiet w polskiej przestrzeni powietrznej."
     },
@@ -390,7 +399,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 42,
+      "hype": 40,
       "impact": 33,
       "description": "AI rozwiązuje złożone problemy matematyczne i wspiera ochronę satelitów oraz personalizację ofert, lecz budzi obawy o przeinwestowanie i zależność armii od USA. Podcasty różnią się w ocenie wpływu AI na giełdę oraz w podejściu do poprawności terminologicznej tego pojęcia w języku polskim."
     },
@@ -458,7 +467,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
         }
       ],
-      "hype": 32,
+      "hype": 30,
       "impact": 25,
       "description": "Podcasty wskazują na wysoką szansę powstania bazy USA w Polsce oraz jej rolę w grze o równowagę sił w Europie. Pojawiają się jednak obawy o koszty, wpływ Palantiru na system wojskowy oraz zasadność polegania na gwarancjach USA."
     },
@@ -517,7 +526,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=2737&s=site&k=moment"
         }
       ],
-      "hype": 26,
+      "hype": 25,
       "impact": 25,
       "description": "Podcasty wskazują na niską liczbę przestępstw w Polsce, ale jednocześnie alarmują o sabotażu torów i braku odporności państwa na kryzysy. Poruszane są także kwestie bezpieczeństwa na drogach oraz systemów chłodzenia reaktora AP1000."
     },
@@ -567,7 +576,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=910&s=site&k=moment"
         }
       ],
-      "hype": 21,
+      "hype": 20,
       "impact": 25,
       "description": "Rosja jest przedstawiana jako agresor stosujący taktykę salami oraz agentów jednorazowych. Analizy wskazują na możliwość jej konwencjonalnego pokonania mimo przewagi w ataku."
     },
@@ -617,7 +626,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?s=site&k=start"
         }
       ],
-      "hype": 21,
+      "hype": 20,
       "impact": 25,
       "description": "Strategia inwestycyjna opiera się na dywersyfikacji portfela poprzez akcje, obligacje i złoto, co ogranicza spadki w kryzysie do około 20 procent. Wskazano także na długoterminowe inwestycje Buffetta w spółki japońskie oraz wybór eMaklera na konto IKE lub IKZE w 2026 roku."
     },
@@ -667,7 +676,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/884tQHr1G9E?t=751&s=site&k=moment"
         }
       ],
-      "hype": 21,
+      "hype": 20,
       "impact": 17,
       "description": "Tworzenie treści wiąże się z monetyzacją kontrowersji i upokarzaniem osób z niepełnosprawnością lub negatywnym wpływem TikToka na poczucie jakości życia. W kwestii sukcesu wskazuje się na wyższość charyzmy nad strategią."
     },
@@ -708,7 +717,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/qIwuc4ZSCTo?t=255&s=site&k=moment"
         }
       ],
-      "hype": 16,
+      "hype": 15,
       "impact": 25,
       "description": "Mężczyźni mają trudności z wyrażaniem emocji, są zagubieni przez zmiany ról społecznych oraz nie rozpoznają własnych potrzeb. Podcasty wskazują na różne aspekty problemów mężczyzn, od kwestii komunikacyjnych po społeczne i egzystencjalne."
     },
@@ -749,7 +758,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
         }
       ],
-      "hype": 16,
+      "hype": 15,
       "impact": 25,
       "description": "Rosja prowadzi wojnę hybrydową poprzez sabotaż, cyberataki i dywersje przeciwko Europie. Podcasty wskazują na ataki dronów w Libii i na Bałtyku oraz możliwość powtórzenia działań z Morza Czarnego."
     },
@@ -790,7 +799,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/c0nGWITuobY?t=373&s=site&k=moment"
         }
       ],
-      "hype": 16,
+      "hype": 15,
       "impact": 17,
       "description": "W Polsce produktywność godzinowa przewyższa japońską, jednak rynek pracy cechuje się karą za rodzicielstwo dla kobiet oraz niskimi zarobkami osób z wysokimi kwalifikacjami."
     },
@@ -831,7 +840,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?t=562&s=site&k=moment"
         }
       ],
-      "hype": 16,
+      "hype": 15,
       "impact": 8,
       "description": "Oszczędzanie polega na nawyku płacenia sobie przed zakupami, wyborze produktów o niższym koszcie jednego użycia oraz transferze środków z TFI na tanie konto maklerskie."
     },
@@ -863,7 +872,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=132&s=site&k=start"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 17,
       "description": "Jedna publikacja informuje o zamrożeniu cen gazu w 2027 roku, a druga wskazuje na potrzebę współpracy międzynarodowej i norm jakościowych przy budowie elektrowni jądrowej."
     },
@@ -895,7 +904,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/jEGoF2gxePM?t=532&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 17,
       "description": "Populizm językowy jest określany jako pojęcie nieprecyzyjne. Jednocześnie wskazuje się na zniszczenie pojęć politycznych w Polsce przez polityków."
     },
@@ -927,7 +936,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/DdPoXVdCOj0?t=595&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 17,
       "description": "Firmy opierają ceny na psychologii konsumenta i percepcji wartości. Historia cen w serwisie Ceneo pomaga wykryć sztuczne podwyżki przed Black Friday."
     },
@@ -959,7 +968,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/lmjLBDDTOR0?t=1935&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 17,
       "description": "Relacje polsko ukraińskie są analizowane przez pryzmat obecnego traktowania Polski jako przydatnego sojusznika oraz historycznych napięć z okresu przed II wojną światową."
     },
@@ -991,7 +1000,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/jEGoF2gxePM?t=184&s=site&k=start"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 17,
       "description": "Podcasty wskazują na dążenie Donalda Tuska do utrzymania władzy, orientację europejską oraz zawarcie politycznego dealu z Kaczyńskim w 2020 roku. Materiały nie wykazują wspólnych punktów zgody ani różnic w przedstawionych informacjach."
     },
@@ -1023,7 +1032,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/jEGoF2gxePM?t=3162&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 17,
       "description": "Podcasty wskazują na kryzys Trybunału Konstytucyjnego. Kanał Otwarty mówi o jego trwaniu od 2015 roku przez demontaż, natomiast TERAZ WP omawia rozwiązanie tego kryzysu."
     },
@@ -1055,7 +1064,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/qIwuc4ZSCTo?t=3534&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 8,
       "description": "Druga połowa życia wymaga przejścia od budowania tożsamości do skupienia na celu. Ciągłe osiąganie sukcesów może stać się pułapką udowadniania własnej wartości."
     },
@@ -1195,7 +1204,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 74,
+      "hype": 70,
       "impact": 33,
       "description": "Podcasty wskazują na luki w obronie powietrznej NATO, brak konsensusu w działaniach wobec Rosji oraz zależność Europy od USA. Pojawiają się krytyczne oceny gotowości do obrony Polski oraz wzmianka o propozycji Trumpa dotyczącej wzmocnienia wschodniej flanki."
     },
@@ -1245,7 +1254,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=1864&s=site&k=moment"
         }
       ],
-      "hype": 21,
+      "hype": 20,
       "impact": 17,
       "description": "Podcasty wskazują na gospodarczą dominację Chin w handlu oraz znaczną nierównowagę handlową. Zwracają uwagę na import leków do USA i zapowiedź rozwoju współpracy gospodarczej przez Donalda Tuska."
     },
@@ -1286,7 +1295,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=818&s=site&k=moment"
         }
       ],
-      "hype": 16,
+      "hype": 15,
       "impact": 25,
       "description": "Rosja przeznacza ogromne środki budżetowe na zbrojenia i przyszłe konflikty, choć wojna powoduje jednocześnie braki paliwa oraz konieczność sprzedaży złota."
     },
@@ -1327,9 +1336,50 @@
           "url": "https://podcast-digest.novvicki.pl/o/GVDXAkTcIQs?t=3647&s=site&k=moment"
         }
       ],
-      "hype": 16,
+      "hype": 15,
       "impact": 25,
       "description": "Podcasty wskazują na śmierć 1,5 miliona Polskich etnicznych, 10 tysięcy osób w katastrofie Wilhelma Gustloff oraz systemowe ludobójstwo jeńców Armii Czerwonej. Każdy odcinek skupia się na innej grupie ofiar i innym zdarzeniu."
+    },
+    {
+      "name": "Rosyjska propaganda",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 3,
+      "channels": 2,
+      "first": "2026-11-29T18:02:08+00:00",
+      "last": "2026-12-09T07:00:08+00:00",
+      "items": [
+        {
+          "id": "zYtuaeDMPi0",
+          "channel": "Kanał Otwarty",
+          "title": "Rosjanie chcą wracać do domu? Putin ma coraz większy problem - Sadłowski, Pieczyński",
+          "published": "2026-12-09T07:00:08+00:00",
+          "claim": "Władze Rosji mogą tolerować kontrolowaną krytykę armii jako formę szczepionki",
+          "t": "10:38",
+          "url": "https://podcast-digest.novvicki.pl/o/zYtuaeDMPi0?t=638&s=site&k=moment"
+        },
+        {
+          "id": "lqziT4vNIBE",
+          "channel": "Kanał Otwarty",
+          "title": "Kreml straszy wojną z NATO. Denis Salnikow ujawnia mechanizm rosyjskiej propagandy",
+          "published": "2026-12-04T16:00:06+00:00",
+          "claim": "Kreml stosuje fałszywe stenogramy rozmów liderów zachodnich w operacjach informacyjnych",
+          "t": "1:06",
+          "url": "https://podcast-digest.novvicki.pl/o/lqziT4vNIBE?t=66&s=site&k=start"
+        },
+        {
+          "id": "u9IWJdiJErw",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Rosja szykuje się na NATO? Czy powinniśmy niszczyć wrogie rakiety? mjr Michał Fiszer i M. Lachowski",
+          "published": "2026-11-29T18:02:08+00:00",
+          "claim": "Rosja stosuje dezinformację w celu destabilizacji Polski",
+          "t": "36:13",
+          "url": "https://podcast-digest.novvicki.pl/o/u9IWJdiJErw?t=2173&s=site&k=moment"
+        }
+      ],
+      "hype": 15,
+      "impact": 17,
+      "description": "Rosja wykorzystuje dezinformację do destabilizacji Polski oraz fałszywe stenogramy w operacjach informacyjnych. Władze mogą jednocześnie tolerować kontrolowaną krytykę armii jako formę szczepionki."
     },
     {
       "name": "Polityka samorządowa",
@@ -1368,7 +1418,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Cj79hBwCxUE?t=82&s=site&k=start"
         }
       ],
-      "hype": 16,
+      "hype": 15,
       "impact": 8,
       "description": "Omówiono zniesienie limitu kadencji dla włodarzy, porozumienie PSL z Konfederacją i Rozwojem Plus oraz propozycję wyboru sędziów TK przez włodarzy gmin."
     },
@@ -1400,7 +1450,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 17,
       "description": "Eksport Polski wzrósł dziesięciokrotnie przez inwestycje i UE, natomiast w e-commerce tylko 33% produktów realnie potaniało w Black Friday."
     },
@@ -1432,7 +1482,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=503&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 17,
       "description": "Męskość jest przedstawiana jako status oparty na sile i pieniądzach lub jako toksyczny model budowany na lęku. Oba ujęcia łączą cechy dominacji i siły."
     },
@@ -1464,41 +1514,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/Kdbn-79RC4o?t=2015&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 17,
       "description": "Podcasty wskazują na sprzeczne postrzeganie Polaków w Niemczech. Z jednej strony są oni wymazani z pamięci jako ofiary nazizmu, z drugiej niemieccy generałowie uznawali ich za mężnych przeciwników."
-    },
-    {
-      "name": "Rosyjska propaganda",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-11-29T18:02:08+00:00",
-      "last": "2026-12-04T16:00:06+00:00",
-      "items": [
-        {
-          "id": "lqziT4vNIBE",
-          "channel": "Kanał Otwarty",
-          "title": "Kreml straszy wojną z NATO. Denis Salnikow ujawnia mechanizm rosyjskiej propagandy",
-          "published": "2026-12-04T16:00:06+00:00",
-          "claim": "Kreml stosuje fałszywe stenogramy rozmów liderów zachodnich w operacjach informacyjnych",
-          "t": "1:06",
-          "url": "https://podcast-digest.novvicki.pl/o/lqziT4vNIBE?t=66&s=site&k=start"
-        },
-        {
-          "id": "u9IWJdiJErw",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "Rosja szykuje się na NATO? Czy powinniśmy niszczyć wrogie rakiety? mjr Michał Fiszer i M. Lachowski",
-          "published": "2026-11-29T18:02:08+00:00",
-          "claim": "Rosja stosuje dezinformację w celu destabilizacji Polski",
-          "t": "36:13",
-          "url": "https://podcast-digest.novvicki.pl/o/u9IWJdiJErw?t=2173&s=site&k=moment"
-        }
-      ],
-      "hype": 11,
-      "impact": 17,
-      "description": "Rosja wykorzystuje dezinformację i fałszywe stenogramy rozmów liderów zachodnich do destabilizacji Polski oraz operacji informacyjnych."
     },
     {
       "name": "Straty demograficzne Rosji",
@@ -1528,7 +1546,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/0OHolS2Kcmg?t=1&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 17,
       "description": "Rosja odnotowała śmierć 65 procent mężczyzn w wieku 18 do 24 lat oraz 720 000 poległych i zaginionych żołnierzy do września 2026 roku."
     },
@@ -1560,7 +1578,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/IIX7m6qceB0?t=1503&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 17,
       "description": "Wczesne chrześcijaństwo opierało się na przekazie ustnym oraz stosowaniu praktyk magicznych utożsamianych z modlitwą. Podcasty nie wskazują punktów wspólnych ani różnic w tych stwierdzeniach."
     },
@@ -1592,7 +1610,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/C4VDqZKj8lM?t=203&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 8,
       "description": "Marine Le Pen planuje reformę UE z Włochami i Hiszpanią, podczas gdy lider partii pracy w Wielkiej Brytanii rozważa odwrócenie Brexitu."
     },
@@ -1624,7 +1642,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/kstqg03zoMw?t=362&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 8,
       "description": "Teorie spiskowe wynikają z potrzeby kontroli i wyjaśnienia chaosu. W kontekście projektów ustaw pojawiają się zwolennicy niepotwierdzonej naukowo analizy bioenergetycznej."
     },
@@ -1656,7 +1674,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1917&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 8,
       "description": "AfD zyskało wpływy poprzez objęcie funkcji premiera landu Saksonia Anhalt przez Ulricha Sigmunda. Wzrost znaczenia partii sprzyja dążeniu do całkowitego zamknięcia tematu zbrodni nazizmu."
     },
