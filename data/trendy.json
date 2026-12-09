@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T09:03:15+00:00",
+  "updated": "2026-12-09T13:23:04+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -407,11 +407,20 @@
       "name": "Relacje USA i Polski",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 6,
+      "episodes": 7,
       "channels": 3,
       "first": "2026-11-20T18:00:10+00:00",
-      "last": "2026-12-04T16:34:11+00:00",
+      "last": "2026-12-09T09:50:36+00:00",
       "items": [
+        {
+          "id": "2-3lz25_PWs",
+          "channel": "HISTORIA REALNA",
+          "title": "Fort Trump skasowany! USA usunęła z budżetu programy współpracy z Polską! — Piotr Zychowicz",
+          "published": "2026-12-09T09:50:36+00:00",
+          "claim": "Projekt ustawy NDAA nie zawiera zapisów o stałej bazie Fort Trump oraz programach współpracy z Polską",
+          "t": "7:15",
+          "url": "https://podcast-digest.novvicki.pl/o/2-3lz25_PWs?t=435&s=site&k=moment"
+        },
         {
           "id": "14LnZa6JDMA",
           "channel": "HISTORIA REALNA",
@@ -467,9 +476,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
         }
       ],
-      "hype": 30,
+      "hype": 35,
       "impact": 25,
-      "description": "Podcasty wskazują na wysoką szansę powstania bazy USA w Polsce oraz jej rolę w grze o równowagę sił w Europie. Pojawiają się jednak obawy o koszty, wpływ Palantiru na system wojskowy oraz zasadność polegania na gwarancjach USA."
+      "description": "Podcasty analizują kwestię stałej bazy USA w Polsce, wskazując na wysokie szanse jej powstania oraz wysokie koszty i czas budowy. Pojawiają się jednak rozbieżności dotyczące zapisów w ustawie NDAA oraz ostrzeżenia przed nadmiernym poleganiem na gwarancjach USA i wpływami firmy Palantir."
     },
     {
       "name": "Bezpieczeństwo w Polsce",
@@ -1212,11 +1221,20 @@
       "name": "Relacje z Chinami",
       "world": "Gospodarka i pieniądze",
       "ring": "NEW",
-      "episodes": 4,
-      "channels": 2,
+      "episodes": 5,
+      "channels": 3,
       "first": "2026-11-27T07:00:07+00:00",
-      "last": "2026-12-09T05:00:24+00:00",
+      "last": "2026-12-09T09:50:36+00:00",
       "items": [
+        {
+          "id": "2-3lz25_PWs",
+          "channel": "HISTORIA REALNA",
+          "title": "Fort Trump skasowany! USA usunęła z budżetu programy współpracy z Polską! — Piotr Zychowicz",
+          "published": "2026-12-09T09:50:36+00:00",
+          "claim": "Deficyt handlowy Polski z Chinami w 2025 roku wyniósł 233 miliardy złotych",
+          "t": "37:27",
+          "url": "https://podcast-digest.novvicki.pl/o/2-3lz25_PWs?t=2247&s=site&k=moment"
+        },
         {
           "id": "f9uhonz7hKs",
           "channel": "Kanał Otwarty",
@@ -1254,9 +1272,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=1864&s=site&k=moment"
         }
       ],
-      "hype": 20,
-      "impact": 17,
-      "description": "Podcasty wskazują na gospodarczą dominację Chin w handlu oraz znaczną nierównowagę handlową. Zwracają uwagę na import leków do USA i zapowiedź rozwoju współpracy gospodarczej przez Donalda Tuska."
+      "hype": 25,
+      "impact": 25,
+      "description": "Podcasty wskazują na gospodarczą dominację Chin oraz znaczną nierównowagę handlową, w tym deficyt Polski w 2025 roku i zależność USA od chińskich leków. Pojawia się zapowiedź rozwoju współpracy gospodarczej przez Donalda Tuska."
     },
     {
       "name": "Gospodarka wojenna Rosji",
