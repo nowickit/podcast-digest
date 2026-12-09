@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T17:40:06+00:00",
+  "updated": "2026-12-09T19:52:17+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -321,11 +321,20 @@
       "name": "Sztuczna inteligencja",
       "world": "Nauka i technologia",
       "ring": "NOW",
-      "episodes": 8,
-      "channels": 4,
+      "episodes": 9,
+      "channels": 5,
       "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-07T12:44:23+00:00",
+      "last": "2026-12-09T18:00:07+00:00",
       "items": [
+        {
+          "id": "hBnEdXWkIGI",
+          "channel": "Kanał Otwarty",
+          "title": "ChatGPT manipuluje Twoimi zakupami? Raport PromptEye o zakupach z AI",
+          "published": "2026-12-09T18:00:07+00:00",
+          "claim": "Rekomendacje zakupowe AI są niespójne i mogą opierać się na nieoznaczonych treściach sponsorowanych",
+          "t": "14:59",
+          "url": "https://podcast-digest.novvicki.pl/o/hBnEdXWkIGI?t=899&s=site&k=moment"
+        },
         {
           "id": "KSLVAWs-EHE",
           "channel": "TERAZ WP",
@@ -399,9 +408,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 40,
-      "impact": 33,
-      "description": "AI rozwiązuje złożone problemy matematyczne i wspiera ochronę satelitów oraz personalizację ofert, lecz budzi obawy o przeinwestowanie i zależność armii od USA. Podcasty różnią się w ocenie wpływu AI na giełdę oraz w podejściu do poprawności terminologicznej tego pojęcia w języku polskim."
+      "hype": 45,
+      "impact": 42,
+      "description": "AI rozwiązuje złożone problemy matematyczne i personalizuje oferty, lecz budzi obawy o niespójne rekomendacje oraz ryzyko giełdowe. Wskazano na zagrożenia związane z zależnością od USA oraz błąd językowy w nazwie technologii."
     },
     {
       "name": "Relacje USA i Polski",
@@ -1530,6 +1539,38 @@
       "hype": 15,
       "impact": 8,
       "description": "Omówiono zniesienie limitu kadencji dla włodarzy, porozumienie PSL z Konfederacją i Rozwojem Plus oraz propozycję wyboru sędziów TK przez włodarzy gmin."
+    },
+    {
+      "name": "Algorytmy internetowe",
+      "world": "Nauka i technologia",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-11-28T16:00:18+00:00",
+      "last": "2026-12-09T18:00:07+00:00",
+      "items": [
+        {
+          "id": "hBnEdXWkIGI",
+          "channel": "Kanał Otwarty",
+          "title": "ChatGPT manipuluje Twoimi zakupami? Raport PromptEye o zakupach z AI",
+          "published": "2026-12-09T18:00:07+00:00",
+          "claim": "Modele językowe generują różne odpowiedzi na to samo pytanie przez rachunek prawdopodobieństwa",
+          "t": "7:31",
+          "url": "https://podcast-digest.novvicki.pl/o/hBnEdXWkIGI?t=451&s=site&k=moment"
+        },
+        {
+          "id": "kstqg03zoMw",
+          "channel": "TERAZ WP",
+          "title": "Teorie spiskowe od kuchni. Dlaczego wierzymy w spiski? | TERAZ Modzelewski #3",
+          "published": "2026-11-28T16:00:18+00:00",
+          "claim": "Algorytmy w internecie promują rozprzestrzenianie się teorii spiskowych",
+          "t": "22:55",
+          "url": "https://podcast-digest.novvicki.pl/o/kstqg03zoMw?t=1375&s=site&k=moment"
+        }
+      ],
+      "hype": 10,
+      "impact": 17,
+      "description": "Modele językowe generują odpowiedzi w oparciu o rachunek prawdopodobieństwa, natomiast algorytmy internetowe promują teorie spiskowe."
     },
     {
       "name": "Męskość",

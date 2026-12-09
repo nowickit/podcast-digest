@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-09T17:40:06+00:00",
+  "updated": "2026-12-09T19:52:17+00:00",
   "items": [
+    {
+      "id": "hBnEdXWkIGI",
+      "channel": "Kanał Otwarty",
+      "title": "ChatGPT manipuluje Twoimi zakupami? Raport PromptEye o zakupach z AI",
+      "duration": 3895,
+      "url": "https://podcast-digest.novvicki.pl/o/hBnEdXWkIGI?s=site&k=start",
+      "start": "2:18",
+      "start_s": 138,
+      "start_url": "https://podcast-digest.novvicki.pl/o/hBnEdXWkIGI?t=138&s=site&k=start",
+      "summary": "Odcinek analizuje raport PromptEye o rekomendacjach zakupowych AI w Polsce. Najważniejszym wnioskiem jest niespójność odpowiedzi modeli oraz ryzyko korzystania z nieoznaczonych treści sponsorowanych.",
+      "title_answer": "Częściowo: AI nie manipuluje celowo, ale rekomendacje są niespójne i mogą opierać się na nieoznaczonych treściach sponsorowanych.",
+      "title_answer_t": "14:59",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/hBnEdXWkIGI?t=899&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Miniatura używa mocnego słowa pułapka, ale treść faktycznie ostrzega przed oszustwami i brakiem transparentności.",
+      "thumbnail_text": "ZAKUPY Z AI TO PUŁAPKA",
+      "thumbnail_answer": "Użytkownicy mogą trafić na klonowane sklepy wyłudzające pieniądze lub nieoznaczone reklamy.",
+      "thumbnail_t": "13:24",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/hBnEdXWkIGI?t=804&s=site&k=thumb",
+      "published": "2026-12-09T18:00:07+00:00",
+      "highlights": [
+        {
+          "t": "7:31",
+          "url": "https://podcast-digest.novvicki.pl/o/hBnEdXWkIGI?t=451&s=site&k=moment",
+          "topic": "Modele językowe generują różne odpowiedzi na to samo pytanie przez rachunek prawdopodobieństwa.",
+          "replayed": false
+        },
+        {
+          "t": "10:14",
+          "url": "https://podcast-digest.novvicki.pl/o/hBnEdXWkIGI?t=614&s=site&k=moment",
+          "topic": "ChatGPT i Gemini rekomendują różne sklepy w tej samej kategorii produktów.",
+          "replayed": false
+        },
+        {
+          "t": "13:24",
+          "url": "https://podcast-digest.novvicki.pl/o/hBnEdXWkIGI?t=804&s=site&k=moment",
+          "topic": "Istnieje ryzyko trafienia na klonowane domeny sklepów służące do wyłudzeń.",
+          "replayed": false
+        },
+        {
+          "t": "14:59",
+          "url": "https://podcast-digest.novvicki.pl/o/hBnEdXWkIGI?t=899&s=site&k=moment",
+          "topic": "AI wyświetla treści sponsorowane bez oznaczenia ich jako reklamy.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "2fwvlP3oyxo",
       "channel": "Kanał Otwarty",
