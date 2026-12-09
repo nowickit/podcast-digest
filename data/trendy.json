@@ -1,15 +1,24 @@
 {
-  "updated": "2026-12-09T19:52:17+00:00",
+  "updated": "2026-12-09T21:38:38+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 20,
-      "channels": 5,
+      "episodes": 21,
+      "channels": 6,
       "first": "2026-11-14T00:00:00+00:00",
-      "last": "2026-12-09T07:00:08+00:00",
+      "last": "2026-12-09T19:00:15+00:00",
       "items": [
+        {
+          "id": "bPzDd6s_OtY",
+          "channel": "Strategy&Future",
+          "title": "Jacek Bartosiak | Spotkanie z Subskrybentami Strategy&Future 7.12.2026 (Kino Atlantic, Warszawa)",
+          "published": "2026-12-09T19:00:15+00:00",
+          "claim": "Prywatne firmy zbrojeniowe z Ukrainy są bardzo konkurencyjne na rynkach światowych",
+          "t": "1:01:09",
+          "url": "https://podcast-digest.novvicki.pl/o/bPzDd6s_OtY?t=3669&s=site&k=moment"
+        },
         {
           "id": "zYtuaeDMPi0",
           "channel": "Kanał Otwarty",
@@ -192,18 +201,27 @@
         }
       ],
       "hype": 100,
-      "impact": 42,
-      "description": "Podcasty wskazują na wysokie straty Rosji, szacowane od 700 tysięcy do 1,5 miliona żołnierzy, oraz zwątpienie w szeregach batalionów Sztorm Z. Pojawiają się informacje o wsparciu finansowym dla Ukrainy, planach opanowania Donbasu i rozważaniach nad złagodzeniem sankcji."
+      "impact": 50,
+      "description": "Podcasty wskazują na wysokie straty Rosji, konkurencyjność ukraińskich firm zbrojeniowych oraz wsparcie finansowe z Europy. Różnią się w szacunkach strat rosyjskich, podając liczby od 700 tysięcy do 1,5 miliona."
     },
     {
       "name": "Obronność Polski",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 12,
+      "episodes": 13,
       "channels": 6,
       "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-07T15:55:59+00:00",
+      "last": "2026-12-09T17:45:03+00:00",
       "items": [
+        {
+          "id": "HP412D2wqCQ",
+          "channel": "HISTORIA REALNA",
+          "title": "Rakiety Putina! NATO boi się eskalacji: Polsko radź sobie sama - Zbigniew Parafianowicz i Zychowicz",
+          "published": "2026-12-09T17:45:03+00:00",
+          "claim": "Polska buduje system obrony przeciwlotniczej, ale decyzje o zakupach zapadły zbyt późno",
+          "t": "47:45",
+          "url": "https://podcast-digest.novvicki.pl/o/HP412D2wqCQ?t=2865&s=site&k=moment"
+        },
         {
           "id": "_kiGwypygoM",
           "channel": "HISTORIA REALNA",
@@ -313,19 +331,28 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 60,
+      "hype": 62,
       "impact": 50,
-      "description": "Podcasty wskazują na braki w strategii i zdolnościach obronnych Polski, szczególnie w zakresie przechwytywania rakiet i obrony przeciwlotniczej. Pojawiają się rozbieżności w ocenie możliwości zestrzeliwania rakiet w polskiej przestrzeni powietrznej."
+      "description": "Podcasty wskazują na braki w polskiej obronie przeciwlotniczej i strategii bezpieczeństwa, podkreślając konieczność zbrojeń. Pojawiają się rozbieżności w ocenie zdolności do zestrzeliwania rakiet oraz sugestie dotyczące wzorowania się na Izraelu."
     },
     {
       "name": "Sztuczna inteligencja",
       "world": "Nauka i technologia",
       "ring": "NOW",
-      "episodes": 9,
+      "episodes": 10,
       "channels": 5,
       "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-09T18:00:07+00:00",
+      "last": "2026-12-09T19:00:09+00:00",
       "items": [
+        {
+          "id": "UaTy_gaCRJE",
+          "channel": "TERAZ WP",
+          "title": "Tusk negocjuje z Pekinem. Co możemy zaoferować Chinom? | prof. B.Góralczyk | TERAZ Parafianowicz #5",
+          "published": "2026-12-09T19:00:09+00:00",
+          "claim": "Polska oferuje Chinom specjalistów w dziedzinie IT i sztucznej inteligencji",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/UaTy_gaCRJE?t=79&s=site&k=start"
+        },
         {
           "id": "hBnEdXWkIGI",
           "channel": "Kanał Otwarty",
@@ -408,9 +435,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 45,
+      "hype": 48,
       "impact": 42,
-      "description": "AI rozwiązuje złożone problemy matematyczne i personalizuje oferty, lecz budzi obawy o niespójne rekomendacje oraz ryzyko giełdowe. Wskazano na zagrożenia związane z zależnością od USA oraz błąd językowy w nazwie technologii."
+      "description": "AI rozwiązuje złożone problemy matematyczne, lecz budzi obawy o niespójne rekomendacje, ryzyko giełdowe oraz zależność armii od USA. Wątki obejmują eksport specjalistów do Chin oraz dyskusję nad poprawnością językową terminu sztuczna inteligencja."
     },
     {
       "name": "Relacje USA i Polski",
@@ -485,7 +512,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
         }
       ],
-      "hype": 35,
+      "hype": 33,
       "impact": 25,
       "description": "Podcasty analizują kwestię stałej bazy USA w Polsce, wskazując na wysokie szanse jej powstania oraz wysokie koszty i czas budowy. Pojawiają się jednak rozbieżności dotyczące zapisów w ustawie NDAA oraz ostrzeżenia przed nadmiernym poleganiem na gwarancjach USA i wpływami firmy Palantir."
     },
@@ -544,7 +571,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=2737&s=site&k=moment"
         }
       ],
-      "hype": 25,
+      "hype": 24,
       "impact": 25,
       "description": "Podcasty wskazują na niską liczbę przestępstw w Polsce, ale jednocześnie alarmują o sabotażu torów i braku odporności państwa na kryzysy. Poruszane są także kwestie bezpieczeństwa na drogach oraz systemów chłodzenia reaktora AP1000."
     },
@@ -594,7 +621,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=910&s=site&k=moment"
         }
       ],
-      "hype": 20,
+      "hype": 19,
       "impact": 25,
       "description": "Rosja jest przedstawiana jako agresor stosujący taktykę salami oraz agentów jednorazowych. Analizy wskazują na możliwość jej konwencjonalnego pokonania mimo przewagi w ataku."
     },
@@ -644,9 +671,59 @@
           "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?s=site&k=start"
         }
       ],
-      "hype": 20,
+      "hype": 19,
       "impact": 25,
       "description": "Strategia inwestycyjna opiera się na dywersyfikacji portfela poprzez akcje, obligacje i złoto, co ogranicza spadki w kryzysie do około 20 procent. Wskazano także na długoterminowe inwestycje Buffetta w spółki japońskie oraz wybór eMaklera na konto IKE lub IKZE w 2026 roku."
+    },
+    {
+      "name": "Wojna hybrydowa Rosji",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 4,
+      "channels": 3,
+      "first": "2026-11-24T15:00:31+00:00",
+      "last": "2026-12-09T17:45:03+00:00",
+      "items": [
+        {
+          "id": "HP412D2wqCQ",
+          "channel": "HISTORIA REALNA",
+          "title": "Rakiety Putina! NATO boi się eskalacji: Polsko radź sobie sama - Zbigniew Parafianowicz i Zychowicz",
+          "published": "2026-12-09T17:45:03+00:00",
+          "claim": "Rosjanie stosują koncepcję grillowania szaszłyków, aby przeciwnik nie zauważył momentu przegranej",
+          "t": "12:17",
+          "url": "https://podcast-digest.novvicki.pl/o/HP412D2wqCQ?t=737&s=site&k=moment"
+        },
+        {
+          "id": "I-6eTeN3b6Y",
+          "channel": "TERAZ WP",
+          "title": "Armia Putina odtwarza siły, gdzie uderzy po przerwie? Analiza mapy frontu | TERAZ Lewandowski",
+          "published": "2026-12-08T15:00:29+00:00",
+          "claim": "Ukraińskie drony morskie i powietrzne atakowały rosyjskie jednostki w Libii oraz na Bałtyku",
+          "t": "44:28",
+          "url": "https://podcast-digest.novvicki.pl/o/I-6eTeN3b6Y?t=2668&s=site&k=moment"
+        },
+        {
+          "id": "_kiGwypygoM",
+          "channel": "HISTORIA REALNA",
+          "title": "Rosja szykuje atak? Komandosi i samoloty. Napięcie na Bałtyku wzrasta! - Marek Budzisz i Zychowicz",
+          "published": "2026-12-07T15:55:59+00:00",
+          "claim": "Możliwe są ataki na statki oraz dywersje analogiczne do działań na Morzu Czarnym",
+          "t": "34:55",
+          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=2095&s=site&k=moment"
+        },
+        {
+          "id": "USQeWw2BTzI",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Jak Rosja prowadzi wojnę (hybrydową) przeciwko Europie.",
+          "published": "2026-11-24T15:00:31+00:00",
+          "claim": "Rosja prowadzi wojnę w cieniu wykorzystując sabotaż, cyberataki i dywersje przeciwko Europie",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
+        }
+      ],
+      "hype": 19,
+      "impact": 25,
+      "description": "Rosja prowadzi wojnę hybrydową poprzez sabotaż, cyberataki, dywersje oraz koncepcję grillowania szaszłyków. Działania obejmują ataki dronów na jednostki w Libii i na Bałtyku oraz możliwe dywersje na statkach."
     },
     {
       "name": "Tworzenie treści",
@@ -694,7 +771,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/884tQHr1G9E?t=751&s=site&k=moment"
         }
       ],
-      "hype": 20,
+      "hype": 19,
       "impact": 17,
       "description": "Tworzenie treści wiąże się z monetyzacją kontrowersji i upokarzaniem osób z niepełnosprawnością lub negatywnym wpływem TikToka na poczucie jakości życia. W kwestii sukcesu wskazuje się na wyższość charyzmy nad strategią."
     },
@@ -735,50 +812,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/qIwuc4ZSCTo?t=255&s=site&k=moment"
         }
       ],
-      "hype": 15,
+      "hype": 14,
       "impact": 25,
       "description": "Mężczyźni mają trudności z wyrażaniem emocji, są zagubieni przez zmiany ról społecznych oraz nie rozpoznają własnych potrzeb. Podcasty wskazują na różne aspekty problemów mężczyzn, od kwestii komunikacyjnych po społeczne i egzystencjalne."
-    },
-    {
-      "name": "Wojna hybrydowa Rosji",
-      "world": "Geopolityka i wojna",
-      "ring": "NOW",
-      "episodes": 3,
-      "channels": 3,
-      "first": "2026-11-24T15:00:31+00:00",
-      "last": "2026-12-08T15:00:29+00:00",
-      "items": [
-        {
-          "id": "I-6eTeN3b6Y",
-          "channel": "TERAZ WP",
-          "title": "Armia Putina odtwarza siły, gdzie uderzy po przerwie? Analiza mapy frontu | TERAZ Lewandowski",
-          "published": "2026-12-08T15:00:29+00:00",
-          "claim": "Ukraińskie drony morskie i powietrzne atakowały rosyjskie jednostki w Libii oraz na Bałtyku",
-          "t": "44:28",
-          "url": "https://podcast-digest.novvicki.pl/o/I-6eTeN3b6Y?t=2668&s=site&k=moment"
-        },
-        {
-          "id": "_kiGwypygoM",
-          "channel": "HISTORIA REALNA",
-          "title": "Rosja szykuje atak? Komandosi i samoloty. Napięcie na Bałtyku wzrasta! - Marek Budzisz i Zychowicz",
-          "published": "2026-12-07T15:55:59+00:00",
-          "claim": "Możliwe są ataki na statki oraz dywersje analogiczne do działań na Morzu Czarnym",
-          "t": "34:55",
-          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=2095&s=site&k=moment"
-        },
-        {
-          "id": "USQeWw2BTzI",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Jak Rosja prowadzi wojnę (hybrydową) przeciwko Europie.",
-          "published": "2026-11-24T15:00:31+00:00",
-          "claim": "Rosja prowadzi wojnę w cieniu wykorzystując sabotaż, cyberataki i dywersje przeciwko Europie",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
-        }
-      ],
-      "hype": 15,
-      "impact": 25,
-      "description": "Rosja prowadzi wojnę hybrydową poprzez sabotaż, cyberataki i dywersje przeciwko Europie. Podcasty wskazują na ataki dronów w Libii i na Bałtyku oraz możliwość powtórzenia działań z Morza Czarnego."
     },
     {
       "name": "Rynek pracy w Polsce",
@@ -817,7 +853,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/c0nGWITuobY?t=373&s=site&k=moment"
         }
       ],
-      "hype": 15,
+      "hype": 14,
       "impact": 17,
       "description": "W Polsce produktywność godzinowa przewyższa japońską, jednak rynek pracy cechuje się karą za rodzicielstwo dla kobiet oraz niskimi zarobkami osób z wysokimi kwalifikacjami."
     },
@@ -858,7 +894,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?t=562&s=site&k=moment"
         }
       ],
-      "hype": 15,
+      "hype": 14,
       "impact": 8,
       "description": "Oszczędzanie polega na nawyku płacenia sobie przed zakupami, wyborze produktów o niższym koszcie jednego użycia oraz transferze środków z TFI na tanie konto maklerskie."
     },
@@ -1090,11 +1126,20 @@
       "name": "Obronność NATO",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
-      "episodes": 14,
+      "episodes": 15,
       "channels": 4,
       "first": "2026-11-26T20:30:49+00:00",
-      "last": "2026-12-08T05:00:37+00:00",
+      "last": "2026-12-09T17:45:03+00:00",
       "items": [
+        {
+          "id": "HP412D2wqCQ",
+          "channel": "HISTORIA REALNA",
+          "title": "Rakiety Putina! NATO boi się eskalacji: Polsko radź sobie sama - Zbigniew Parafianowicz i Zychowicz",
+          "published": "2026-12-09T17:45:03+00:00",
+          "claim": "Sojusznicy unikają eskalacji i odmawiają pomocy przy neutralizowaniu zagrożeń poniżej progu wojny",
+          "t": "9:10",
+          "url": "https://podcast-digest.novvicki.pl/o/HP412D2wqCQ?t=550&s=site&k=moment"
+        },
         {
           "id": "zyS4bmzQdaI",
           "channel": "Kanał Otwarty",
@@ -1222,19 +1267,28 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 70,
+      "hype": 71,
       "impact": 33,
-      "description": "Podcasty wskazują na luki w obronie powietrznej NATO, brak konsensusu w działaniach wobec Rosji oraz zależność Europy od USA. Pojawiają się krytyczne oceny gotowości do obrony Polski oraz wzmianka o propozycji Trumpa dotyczącej wzmocnienia wschodniej flanki."
+      "description": "Podcasty wskazują na brak konsensusu w NATO, luki w obronie powietrznej Europy oraz niechęć sojuszników do eskalacji i neutralizowania zagrożeń. Wspólnym mianownikiem jest analiza podatności na presję Rosji, a różnicą propozycja Trumpa dotycząca wzmocnienia wschodniej flanki."
     },
     {
       "name": "Relacje z Chinami",
       "world": "Gospodarka i pieniądze",
       "ring": "NEW",
-      "episodes": 6,
+      "episodes": 7,
       "channels": 3,
       "first": "2026-11-27T07:00:07+00:00",
-      "last": "2026-12-09T10:29:58+00:00",
+      "last": "2026-12-09T19:00:09+00:00",
       "items": [
+        {
+          "id": "UaTy_gaCRJE",
+          "channel": "TERAZ WP",
+          "title": "Tusk negocjuje z Pekinem. Co możemy zaoferować Chinom? | prof. B.Góralczyk | TERAZ Parafianowicz #5",
+          "published": "2026-12-09T19:00:09+00:00",
+          "claim": "Bilans handlowy Polski z Chinami jest dramatycznie ujemny w stosunku 1 do 19",
+          "t": "8:53",
+          "url": "https://podcast-digest.novvicki.pl/o/UaTy_gaCRJE?t=533&s=site&k=moment"
+        },
         {
           "id": "2fwvlP3oyxo",
           "channel": "Kanał Otwarty",
@@ -1290,9 +1344,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=1864&s=site&k=moment"
         }
       ],
-      "hype": 30,
+      "hype": 33,
       "impact": 25,
-      "description": "Podcasty wskazują na gospodarczą dominację Chin oraz ogromny deficyt handlowy Polski i USA. Zauważają zapowiedzi rozwoju współpracy, choć wizyta Donalda Tuska w Pekinie została określona jako kurtuazyjna i pozbawiona przełomowych efektów."
+      "description": "Podcasty wskazują na ogromną nierównowagę i deficyt handlowy Polski z Chinami oraz gospodarczą dominację Chin. Zauważają zapowiedzi rozwoju współpracy gospodarczej Donalda Tuska, choć oceniają jego wizytę jako kurtuazyjną i bez przełomowych efektów."
     },
     {
       "name": "Ekonomia Polski",
@@ -1331,7 +1385,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
         }
       ],
-      "hype": 15,
+      "hype": 14,
       "impact": 25,
       "description": "Podcasty wskazują na wzrost eksportu dzięki UE, deficyt handlowy z Chinami oraz fakt, że w Black Friday potaniało 33% produktów e-commerce. Materiały skupiają się na różnych aspektach ekonomii, nie wykazując wspólnych punktów zgody ani różnic."
     },
@@ -1372,7 +1426,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=818&s=site&k=moment"
         }
       ],
-      "hype": 15,
+      "hype": 14,
       "impact": 25,
       "description": "Rosja przeznacza ogromne środki budżetowe na zbrojenia i przyszłe konflikty, choć wojna powoduje jednocześnie braki paliwa oraz konieczność sprzedaży złota."
     },
@@ -1413,7 +1467,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/GVDXAkTcIQs?t=3647&s=site&k=moment"
         }
       ],
-      "hype": 15,
+      "hype": 14,
       "impact": 25,
       "description": "Podcasty wskazują na śmierć 1,5 miliona Polskich etnicznych, 10 tysięcy osób w katastrofie Wilhelma Gustloff oraz systemowe ludobójstwo jeńców Armii Czerwonej. Każdy odcinek skupia się na innej grupie ofiar i innym zdarzeniu."
     },
@@ -1454,7 +1508,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Kdbn-79RC4o?t=2015&s=site&k=moment"
         }
       ],
-      "hype": 15,
+      "hype": 14,
       "impact": 17,
       "description": "Chińczycy widzą w Polakach pracowitych ludzi, a niemieccy generałowie uznawali ich za mężnych przeciwników. Jednocześnie Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu."
     },
@@ -1495,7 +1549,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/u9IWJdiJErw?t=2173&s=site&k=moment"
         }
       ],
-      "hype": 15,
+      "hype": 14,
       "impact": 17,
       "description": "Rosja wykorzystuje dezinformację do destabilizacji Polski oraz fałszywe stenogramy w operacjach informacyjnych. Władze mogą jednocześnie tolerować kontrolowaną krytykę armii jako formę szczepionki."
     },
@@ -1536,7 +1590,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Cj79hBwCxUE?t=82&s=site&k=start"
         }
       ],
-      "hype": 15,
+      "hype": 14,
       "impact": 8,
       "description": "Omówiono zniesienie limitu kadencji dla włodarzy, porozumienie PSL z Konfederacją i Rozwojem Plus oraz propozycję wyboru sędziów TK przez włodarzy gmin."
     },
