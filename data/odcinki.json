@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-10T14:26:43+00:00",
+  "updated": "2026-12-10T16:47:51+00:00",
   "items": [
+    {
+      "id": "hfBIi2dnPG8",
+      "channel": "Przemek Górczyk Podcast",
+      "title": "#617 Kiedy Udawanie Staje Się Prawdą? Co Daje Ci Trzeźwość, Czego Nie Dało Ci Picie? - Borys Szyc",
+      "duration": 4210,
+      "url": "https://podcast-digest.novvicki.pl/o/hfBIi2dnPG8?s=site&k=start",
+      "start": "2:26",
+      "start_s": 146,
+      "start_url": "https://podcast-digest.novvicki.pl/o/hfBIi2dnPG8?t=146&s=site&k=start",
+      "summary": "Borys Szyc opowiada o przygotowaniach do roli w serialu Bunt, w tym o drastycznej redukcji wagi i dyscyplinie treningowej. Aktor wyjaśnia znaczenie szczerości w grze oraz wpływ trzeźwości na jego świadomość zawodową. Najważniejszym wnioskiem jest to, że autentyczność i dyscyplina są kluczowe dla osiągnięcia sukcesu w aktorstwie.",
+      "title_answer": "Udawanie staje się prawdą, gdy aktor jest całkowicie szczery i nie gra w sposób techniczny. Trzeźwość daje mu możliwość świadomego wykonywania zawodu i wyciągania wniosków, podczas gdy picie było instynktownym transem.",
+      "title_answer_t": "58:00",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/hfBIi2dnPG8?t=3480&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie zapowiadają tematykę rozmowy o aktorstwie i kulisach produkcji.",
+      "thumbnail_text": "Jak Tworzy Się Największe Produkcje Netflixa",
+      "thumbnail_answer": "Produkcje te wymagają precyzyjnego planowania z użyciem makiet 3D, profesjonalnej choreografii kaskaderskiej oraz ogromnych budżetów umożliwiających budowę światowej klasy scenografii.",
+      "thumbnail_t": "4:43",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/hfBIi2dnPG8?t=283&s=site&k=thumb",
+      "published": "2026-12-10T15:58:10+00:00",
+      "highlights": [
+        {
+          "t": "8:02",
+          "url": "https://podcast-digest.novvicki.pl/o/hfBIi2dnPG8?t=482&s=site&k=moment",
+          "topic": "Borys Szyc schudł 16 do 17 kilogramów w cztery i pół miesiąca.",
+          "replayed": false
+        },
+        {
+          "t": "13:27",
+          "url": "https://podcast-digest.novvicki.pl/o/hfBIi2dnPG8?t=807&s=site&k=moment",
+          "topic": "Aktor stosował terapię zastępczą testosteronem pod ścisłą kontrolą lekarską.",
+          "replayed": false
+        },
+        {
+          "t": "19:18",
+          "url": "https://podcast-digest.novvicki.pl/o/hfBIi2dnPG8?t=1158&s=site&k=moment",
+          "topic": "Rekwizyty w scenach walki w łaźni wykonano ze specjalnego cukru.",
+          "replayed": false
+        },
+        {
+          "t": "48:16",
+          "url": "https://podcast-digest.novvicki.pl/o/hfBIi2dnPG8?t=2896&s=site&k=moment",
+          "topic": "Serial Bunt opiera się na faktach o buncie w więzieniu w Czarnem.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "ZJuXt7WG-Dw",
       "channel": "Kanał Otwarty",

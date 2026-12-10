@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T14:26:43+00:00",
+  "updated": "2026-12-10T16:47:51+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -862,6 +862,47 @@
       "description": "Mężczyźni mają trudności z wyrażaniem emocji, są zagubieni przez zmiany ról społecznych oraz nie rozpoznają własnych potrzeb. Podcasty wskazują na różne aspekty problemów mężczyzn, od kwestii komunikacyjnych po społeczne i egzystencjalne."
     },
     {
+      "name": "Ofiary II wojny światowej",
+      "world": "Historia",
+      "ring": "NOW",
+      "episodes": 3,
+      "channels": 3,
+      "first": "2026-11-26T15:58:16+00:00",
+      "last": "2026-11-29T17:00:10+00:00",
+      "items": [
+        {
+          "id": "RWjrBaByTWA",
+          "channel": "HISTORIA REALNA",
+          "title": "Niewygodne fakty? Prawdziwa skala zbrodni Hitlera, Stalina i UPA? – Norbert Bączyk i Piotr Zychowicz",
+          "published": "2026-11-29T17:00:10+00:00",
+          "claim": "Liczba ofiar polskich etnicznych zginących w wojnie wynosi około 1,5 miliona",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/RWjrBaByTWA?t=157&s=site&k=start"
+        },
+        {
+          "id": "Ht67Vf2xUj4",
+          "channel": "TERAZ WP",
+          "title": "36 km od Łeby wydarzyła się największa tragedia morska w historii | TERAZ Czejarek #2",
+          "published": "2026-11-27T18:00:20+00:00",
+          "claim": "Katastrofa statku Wilhelma Gustloff w 1945 roku spowodowała śmierć około 10 tysięcy osób",
+          "t": "4:00",
+          "url": "https://podcast-digest.novvicki.pl/o/Ht67Vf2xUj4?t=240&s=site&k=moment"
+        },
+        {
+          "id": "GVDXAkTcIQs",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#613 Czy USA Zainspirowały Hitlera Do Holocaustu? Jak Zmuszano Ludzi Do Zabijania? - Norbert Bączyk",
+          "published": "2026-11-26T15:58:16+00:00",
+          "claim": "Niemcy dopuścili się systemowego ludobójstwa jeńców Armii Czerwonej",
+          "t": "1:00:47",
+          "url": "https://podcast-digest.novvicki.pl/o/GVDXAkTcIQs?t=3647&s=site&k=moment"
+        }
+      ],
+      "hype": 14,
+      "impact": 25,
+      "description": "Podcasty wskazują na śmierć 1,5 miliona Polskich etnicznych, 10 tysięcy osób w katastrofie Wilhelma Gustloff oraz systemowe ludobójstwo jeńców Armii Czerwonej. Każdy odcinek skupia się na innej grupie ofiar i innym zdarzeniu."
+    },
+    {
       "name": "Rynek pracy w Polsce",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
@@ -1102,6 +1143,38 @@
       "hype": 9,
       "impact": 17,
       "description": "Podcasty wskazują na dążenie Donalda Tuska do utrzymania władzy, orientację europejską oraz zawarcie politycznego dealu z Kaczyńskim w 2020 roku. Materiały nie wykazują wspólnych punktów zgody ani różnic w przedstawionych informacjach."
+    },
+    {
+      "name": "Trendy wellness",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-11-17T16:51:28+00:00",
+      "last": "2026-12-10T15:58:10+00:00",
+      "items": [
+        {
+          "id": "hfBIi2dnPG8",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#617 Kiedy Udawanie Staje Się Prawdą? Co Daje Ci Trzeźwość, Czego Nie Dało Ci Picie? - Borys Szyc",
+          "published": "2026-12-10T15:58:10+00:00",
+          "claim": "Borys Szyc schudł 16 do 17 kilogramów w cztery i pół miesiąca dzięki dyscyplinie treningowej",
+          "t": "8:02",
+          "url": "https://podcast-digest.novvicki.pl/o/hfBIi2dnPG8?t=482&s=site&k=moment"
+        },
+        {
+          "id": "884tQHr1G9E",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "Nie piją, nie palą… nie cieszą się z życia? Pokolenie Z BĘDZIE IDEALNE",
+          "published": "2026-11-17T16:51:28+00:00",
+          "claim": "Trendy wellness na TikToku przekształcają zdrowe nawyki w produkt i symbol statusu",
+          "t": "23:25",
+          "url": "https://podcast-digest.novvicki.pl/o/884tQHr1G9E?t=1405&s=site&k=moment"
+        }
+      ],
+      "hype": 9,
+      "impact": 17,
+      "description": "Wellness przejawia się w dyscyplinie treningowej prowadzącej do utraty wagi oraz w trendach z TikToka, które czynią zdrowe nawyki produktem i symbolem statusu."
     },
     {
       "name": "Trybunał Konstytucyjny",
@@ -1501,47 +1574,6 @@
       "hype": 14,
       "impact": 25,
       "description": "Rosja przeznacza ogromne środki budżetowe na zbrojenia i przyszłe konflikty, choć wojna powoduje jednocześnie braki paliwa oraz konieczność sprzedaży złota."
-    },
-    {
-      "name": "Ofiary II wojny światowej",
-      "world": "Historia",
-      "ring": "NEW",
-      "episodes": 3,
-      "channels": 3,
-      "first": "2026-11-26T15:58:16+00:00",
-      "last": "2026-11-29T17:00:10+00:00",
-      "items": [
-        {
-          "id": "RWjrBaByTWA",
-          "channel": "HISTORIA REALNA",
-          "title": "Niewygodne fakty? Prawdziwa skala zbrodni Hitlera, Stalina i UPA? – Norbert Bączyk i Piotr Zychowicz",
-          "published": "2026-11-29T17:00:10+00:00",
-          "claim": "Liczba ofiar polskich etnicznych zginących w wojnie wynosi około 1,5 miliona",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/RWjrBaByTWA?t=157&s=site&k=start"
-        },
-        {
-          "id": "Ht67Vf2xUj4",
-          "channel": "TERAZ WP",
-          "title": "36 km od Łeby wydarzyła się największa tragedia morska w historii | TERAZ Czejarek #2",
-          "published": "2026-11-27T18:00:20+00:00",
-          "claim": "Katastrofa statku Wilhelma Gustloff w 1945 roku spowodowała śmierć około 10 tysięcy osób",
-          "t": "4:00",
-          "url": "https://podcast-digest.novvicki.pl/o/Ht67Vf2xUj4?t=240&s=site&k=moment"
-        },
-        {
-          "id": "GVDXAkTcIQs",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#613 Czy USA Zainspirowały Hitlera Do Holocaustu? Jak Zmuszano Ludzi Do Zabijania? - Norbert Bączyk",
-          "published": "2026-11-26T15:58:16+00:00",
-          "claim": "Niemcy dopuścili się systemowego ludobójstwa jeńców Armii Czerwonej",
-          "t": "1:00:47",
-          "url": "https://podcast-digest.novvicki.pl/o/GVDXAkTcIQs?t=3647&s=site&k=moment"
-        }
-      ],
-      "hype": 14,
-      "impact": 25,
-      "description": "Podcasty wskazują na śmierć 1,5 miliona Polskich etnicznych, 10 tysięcy osób w katastrofie Wilhelma Gustloff oraz systemowe ludobójstwo jeńców Armii Czerwonej. Każdy odcinek skupia się na innej grupie ofiar i innym zdarzeniu."
     },
     {
       "name": "Postrzeganie Polaków",
@@ -2019,6 +2051,29 @@
       "description": ""
     },
     {
+      "name": "Bunt w więzieniu",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-10T15:58:10+00:00",
+      "last": "2026-12-10T15:58:10+00:00",
+      "items": [
+        {
+          "id": "hfBIi2dnPG8",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#617 Kiedy Udawanie Staje Się Prawdą? Co Daje Ci Trzeźwość, Czego Nie Dało Ci Picie? - Borys Szyc",
+          "published": "2026-12-10T15:58:10+00:00",
+          "claim": "Serial Bunt opiera się na faktach o buncie w więzieniu w Czarnem",
+          "t": "48:16",
+          "url": "https://podcast-digest.novvicki.pl/o/hfBIi2dnPG8?t=2896&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Globalizacja",
       "world": "Gospodarka i pieniądze",
       "ring": "NEXT",
@@ -2111,29 +2166,6 @@
       "description": ""
     },
     {
-      "name": "Konflikty w Konfederacji",
-      "world": "Polityka w Polsce",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-07T14:55:31+00:00",
-      "last": "2026-12-07T14:55:31+00:00",
-      "items": [
-        {
-          "id": "m5MQw5Oghps",
-          "channel": "Kanał Otwarty",
-          "title": "PiS z Braunem? Mentzen kontra Bosak? Co się dzieje na polskiej prawicy? Baranowska, Ślubowski",
-          "published": "2026-12-07T14:55:31+00:00",
-          "claim": "Sławomir Mentzen i Krzysztof Bosak rywalizują o pozycję lidera partii",
-          "t": "11:24",
-          "url": "https://podcast-digest.novvicki.pl/o/m5MQw5Oghps?t=684&s=site&k=moment"
-        }
-      ],
-      "hype": 5,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Kryzys autorytetów",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
@@ -2150,29 +2182,6 @@
           "claim": "Nowoczesny autorytet powinien opierać się na relacji i osobistym świadectwie zamiast na formalnym nadaniu",
           "t": "20:52",
           "url": "https://podcast-digest.novvicki.pl/o/TmO72EAV1KE?t=1252&s=site&k=moment"
-        }
-      ],
-      "hype": 5,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Kryzys zadłużenia",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-07T12:44:23+00:00",
-      "last": "2026-12-07T12:44:23+00:00",
-      "items": [
-        {
-          "id": "KSLVAWs-EHE",
-          "channel": "TERAZ WP",
-          "title": "Światowa gospodarka zmierza w niebezpiecznym kierunku I Kuczyński, Zalewski I Teraz WP debata #10",
-          "published": "2026-12-07T12:44:23+00:00",
-          "claim": "Istnieje obawa przed globalnym kryzysem zadłużenia państw",
-          "t": "36:27",
-          "url": "https://podcast-digest.novvicki.pl/o/KSLVAWs-EHE?t=2187&s=site&k=moment"
         }
       ],
       "hype": 5,
@@ -2357,6 +2366,29 @@
           "claim": "Konieczne jest zapewnienie zgodności celów maszyn z ludzkimi przed utratą kontroli nad systemami",
           "t": "26:36",
           "url": "https://podcast-digest.novvicki.pl/o/I9LhJAGeMNU?t=1596&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Terapia testosteronem",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-10T15:58:10+00:00",
+      "last": "2026-12-10T15:58:10+00:00",
+      "items": [
+        {
+          "id": "hfBIi2dnPG8",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#617 Kiedy Udawanie Staje Się Prawdą? Co Daje Ci Trzeźwość, Czego Nie Dało Ci Picie? - Borys Szyc",
+          "published": "2026-12-10T15:58:10+00:00",
+          "claim": "Aktor stosował terapię zastępczą testosteronem pod ścisłą kontrolą lekarską",
+          "t": "13:27",
+          "url": "https://podcast-digest.novvicki.pl/o/hfBIi2dnPG8?t=807&s=site&k=moment"
         }
       ],
       "hype": 5,

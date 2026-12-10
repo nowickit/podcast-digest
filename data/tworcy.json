@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:29:33+00:00",
+  "updated": "2026-12-10T16:47:51+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -136,22 +136,22 @@
     },
     {
       "channel": "Przemek Górczyk Podcast",
-      "episodes": 5,
-      "rated": 5,
+      "episodes": 6,
+      "rated": 6,
       "clickbait": {
-        "nie": 1,
+        "nie": 2,
         "trochę": 2,
         "tak": 2
       },
-      "tracked": 5,
+      "tracked": 6,
       "title_changed": 1,
-      "thumb_tracked": 3,
+      "thumb_tracked": 4,
       "thumb_changed": 2,
       "direct_starts": 0,
-      "last_published": "2026-12-06T15:58:27+00:00",
-      "clickbait_index": 60,
-      "avg_start_s": 163,
-      "avg_duration_s": 6086
+      "last_published": "2026-12-10T15:58:10+00:00",
+      "clickbait_index": 50,
+      "avg_start_s": 160,
+      "avg_duration_s": 5774
     },
     {
       "channel": "Radio Naukowe",
