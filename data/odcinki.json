@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-10T09:47:56+00:00",
+  "updated": "2026-12-10T13:02:42+00:00",
   "items": [
+    {
+      "id": "ZJuXt7WG-Dw",
+      "channel": "Kanał Otwarty",
+      "title": "AfD po raz pierwszy u władzy. Czy Polska powinna obawiać się nowych Niemiec? Janke, Ślubowski",
+      "duration": 1333,
+      "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?s=site&k=start",
+      "start": "1:02",
+      "start_s": 62,
+      "start_url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=62&s=site&k=start",
+      "summary": "Odcinek analizuje przejęcie władzy przez partię AfD w landzie Saksonia-Anhalt oraz potencjalne zmiany w polityce Niemiec. Autorzy wnioskują, że Polska powinna proaktywnie nawiązywać kontakty z tą partią, aby chronić własne interesy.",
+      "title_answer": "Raczej nie: Polska powinna nawiązywać kontakty z AfD zamiast izolować tę partię, aby ją oswoić i promować własne interesy.",
+      "title_answer_t": "17:16",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=1036&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie zapowiadają temat przejęcia władzy przez AfD w jednym z landów.",
+      "thumbnail_text": "AFDU WŁADZY",
+      "thumbnail_answer": "AfD wygrała wybory w landzie Saksonia-Anhalt i przejmuje tam władzę.",
+      "thumbnail_t": "0:08",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=8&s=site&k=thumb",
+      "published": "2026-12-10T12:00:30+00:00",
+      "highlights": [
+        {
+          "t": "5:15",
+          "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=315&s=site&k=moment",
+          "topic": "AfD chce kłaść większy nacisk na postać Bismarcka w edukacji.",
+          "replayed": false
+        },
+        {
+          "t": "9:57",
+          "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=597&s=site&k=moment",
+          "topic": "Partia dąży do odtworzenia relacji handlowych i gazowych z Rosją.",
+          "replayed": false
+        },
+        {
+          "t": "11:00",
+          "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=660&s=site&k=moment",
+          "topic": "Alice Weidel podawała nieprawdziwe informacje o swojej rodzinie i ucieczce ze Śląska.",
+          "replayed": false
+        },
+        {
+          "t": "17:16",
+          "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=1036&s=site&k=moment",
+          "topic": "Polska powinna nawiązywać kontakty z AfD w celu ochrony interesów państwa.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "I9LhJAGeMNU",
       "channel": "This is IT",

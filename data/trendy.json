@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T09:47:56+00:00",
+  "updated": "2026-12-10T13:02:42+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1649,6 +1649,47 @@
       "description": "Omówiono zniesienie limitu kadencji dla włodarzy, porozumienie PSL z Konfederacją i Rozwojem Plus oraz propozycję wyboru sędziów TK przez włodarzy gmin."
     },
     {
+      "name": "Wpływy AfD",
+      "world": "Polityka w Polsce",
+      "ring": "NEW",
+      "episodes": 3,
+      "channels": 1,
+      "first": "2026-12-07T14:53:01+00:00",
+      "last": "2026-12-10T12:00:30+00:00",
+      "items": [
+        {
+          "id": "ZJuXt7WG-Dw",
+          "channel": "Kanał Otwarty",
+          "title": "AfD po raz pierwszy u władzy. Czy Polska powinna obawiać się nowych Niemiec? Janke, Ślubowski",
+          "published": "2026-12-10T12:00:30+00:00",
+          "claim": "Polska powinna nawiązywać kontakty z AfD w celu ochrony interesów państwa",
+          "t": "17:16",
+          "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=1036&s=site&k=moment"
+        },
+        {
+          "id": "f9uhonz7hKs",
+          "channel": "Kanał Otwarty",
+          "title": "9.12: Tusk w Pekinie, AfD z premierem landu, prezydent Nawrocki i ambasadorowie, Ukraina i G-20",
+          "published": "2026-12-09T05:00:24+00:00",
+          "claim": "Ulrich Sigmund z AfD został pierwszym w historii premierem landu Saksonia Anhalt.",
+          "t": "3:06",
+          "url": "https://podcast-digest.novvicki.pl/o/f9uhonz7hKs?t=186&s=site&k=moment"
+        },
+        {
+          "id": "op4vKjzX2mI",
+          "channel": "Kanał Otwarty",
+          "title": "Alice Weidel i historia jej rodziny. Jak Niemcy opowiadają o II wojnie światowej? Dr Krzysztof Rak",
+          "published": "2026-12-07T14:53:01+00:00",
+          "claim": "Wzrost wpływów AfD sprzyja chęci całkowitego zamknięcia tematu zbrodni nazizmu",
+          "t": "31:57",
+          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1917&s=site&k=moment"
+        }
+      ],
+      "hype": 14,
+      "impact": 8,
+      "description": "Wpływy AfD objawiają się poprzez objęcie funkcji premiera landu Saksonia Anhalt przez Ulricha Sigmunda oraz dążenie do zamknięcia tematu zbrodni nazizmu. Pojawia się postulat nawiązywania kontaktów z tą partią dla ochrony interesów Polski."
+    },
+    {
       "name": "Algorytmy internetowe",
       "world": "Nauka i technologia",
       "ring": "NEW",
@@ -1809,6 +1850,38 @@
       "description": "Wczesne chrześcijaństwo opierało się na przekazie ustnym oraz stosowaniu praktyk magicznych utożsamianych z modlitwą. Podcasty nie wskazują punktów wspólnych ani różnic w tych stwierdzeniach."
     },
     {
+      "name": "Niemiecka pamięć historyczna",
+      "world": "Historia",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-07T14:53:01+00:00",
+      "last": "2026-12-10T12:00:30+00:00",
+      "items": [
+        {
+          "id": "ZJuXt7WG-Dw",
+          "channel": "Kanał Otwarty",
+          "title": "AfD po raz pierwszy u władzy. Czy Polska powinna obawiać się nowych Niemiec? Janke, Ślubowski",
+          "published": "2026-12-10T12:00:30+00:00",
+          "claim": "AfD chce kłaść większy nacisk na postać Bismarcka w edukacji",
+          "t": "5:15",
+          "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=315&s=site&k=moment"
+        },
+        {
+          "id": "op4vKjzX2mI",
+          "channel": "Kanał Otwarty",
+          "title": "Alice Weidel i historia jej rodziny. Jak Niemcy opowiadają o II wojnie światowej? Dr Krzysztof Rak",
+          "published": "2026-12-07T14:53:01+00:00",
+          "claim": "69% Niemców uważa że ich przodkowie nie byli sprawcami zbrodni",
+          "t": "6:57",
+          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=417&s=site&k=moment"
+        }
+      ],
+      "hype": 9,
+      "impact": 8,
+      "description": "AfD dąży do zwiększenia roli Bismarcka w edukacji, a 69% Niemców uważa, że ich przodkowie nie byli sprawcami zbrodni."
+    },
+    {
       "name": "Reforma Unii Europejskiej",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -1871,38 +1944,6 @@
       "hype": 9,
       "impact": 8,
       "description": "Teorie spiskowe wynikają z potrzeby kontroli i wyjaśnienia chaosu. W kontekście projektów ustaw pojawiają się zwolennicy niepotwierdzonej naukowo analizy bioenergetycznej."
-    },
-    {
-      "name": "Wpływy AfD",
-      "world": "Polityka w Polsce",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 1,
-      "first": "2026-12-07T14:53:01+00:00",
-      "last": "2026-12-09T05:00:24+00:00",
-      "items": [
-        {
-          "id": "f9uhonz7hKs",
-          "channel": "Kanał Otwarty",
-          "title": "9.12: Tusk w Pekinie, AfD z premierem landu, prezydent Nawrocki i ambasadorowie, Ukraina i G-20",
-          "published": "2026-12-09T05:00:24+00:00",
-          "claim": "Ulrich Sigmund z AfD został pierwszym w historii premierem landu Saksonia Anhalt.",
-          "t": "3:06",
-          "url": "https://podcast-digest.novvicki.pl/o/f9uhonz7hKs?t=186&s=site&k=moment"
-        },
-        {
-          "id": "op4vKjzX2mI",
-          "channel": "Kanał Otwarty",
-          "title": "Alice Weidel i historia jej rodziny. Jak Niemcy opowiadają o II wojnie światowej? Dr Krzysztof Rak",
-          "published": "2026-12-07T14:53:01+00:00",
-          "claim": "Wzrost wpływów AfD sprzyja chęci całkowitego zamknięcia tematu zbrodni nazizmu",
-          "t": "31:57",
-          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1917&s=site&k=moment"
-        }
-      ],
-      "hype": 9,
-      "impact": 8,
-      "description": "AfD zyskało wpływy poprzez objęcie funkcji premiera landu Saksonia Anhalt przez Ulricha Sigmunda. Wzrost znaczenia partii sprzyja dążeniu do całkowitego zamknięcia tematu zbrodni nazizmu."
     },
     {
       "name": "Budżet USA",
@@ -2112,29 +2153,6 @@
       "description": ""
     },
     {
-      "name": "Niemiecka pamięć historyczna",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-07T14:53:01+00:00",
-      "last": "2026-12-07T14:53:01+00:00",
-      "items": [
-        {
-          "id": "op4vKjzX2mI",
-          "channel": "Kanał Otwarty",
-          "title": "Alice Weidel i historia jej rodziny. Jak Niemcy opowiadają o II wojnie światowej? Dr Krzysztof Rak",
-          "published": "2026-12-07T14:53:01+00:00",
-          "claim": "69% Niemców uważa że ich przodkowie nie byli sprawcami zbrodni",
-          "t": "6:57",
-          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=417&s=site&k=moment"
-        }
-      ],
-      "hype": 5,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Obwód królewiecki",
       "world": "Geopolityka i wojna",
       "ring": "NEXT",
@@ -2220,6 +2238,29 @@
           "claim": "Współczesne relacje są w stanie anomii z powodu braku jasnych zasad",
           "t": "2:03",
           "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=123&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Relacje z Rosją",
+      "world": "Geopolityka i wojna",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-10T12:00:30+00:00",
+      "last": "2026-12-10T12:00:30+00:00",
+      "items": [
+        {
+          "id": "ZJuXt7WG-Dw",
+          "channel": "Kanał Otwarty",
+          "title": "AfD po raz pierwszy u władzy. Czy Polska powinna obawiać się nowych Niemiec? Janke, Ślubowski",
+          "published": "2026-12-10T12:00:30+00:00",
+          "claim": "Partia AfD dąży do odtworzenia relacji handlowych i gazowych z Rosją",
+          "t": "9:57",
+          "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=597&s=site&k=moment"
         }
       ],
       "hype": 5,
