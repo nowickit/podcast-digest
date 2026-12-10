@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T19:47:12+00:00",
+  "updated": "2026-12-10T21:03:05+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -223,6 +223,164 @@
       "description": "Podcasty wskazują na problemy Rosjan, ich straty oraz cele kampanii zimowej, a także na wsparcie finansowe i konkurencyjność ukraińskich firm zbrojeniowych. Pojawiają się kwestie polityczne dotyczące Donalda Trumpa oraz rozważań nad złagodzeniem sankcji na Rosję."
     },
     {
+      "name": "Obronność NATO",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 16,
+      "channels": 4,
+      "first": "2026-11-26T20:30:49+00:00",
+      "last": "2026-12-10T08:45:22+00:00",
+      "items": [
+        {
+          "id": "XtMrxqaQoQA",
+          "channel": "HISTORIA REALNA",
+          "title": "Wojna mocarstw? NATO porzuca Polskę? Tusk w Chinach. Gra Bartosiaka - Jacek Bartosiak i Zychowicz",
+          "published": "2026-12-10T08:45:22+00:00",
+          "claim": "NATO nieoficjalnie odmawia pomocy Polsce w walce z zagrożeniami hybrydowymi",
+          "t": "19:10",
+          "url": "https://podcast-digest.novvicki.pl/o/XtMrxqaQoQA?t=1150&s=site&k=moment"
+        },
+        {
+          "id": "HP412D2wqCQ",
+          "channel": "HISTORIA REALNA",
+          "title": "Rakiety Putina! NATO boi się eskalacji: Polsko radź sobie sama - Zbigniew Parafianowicz i Zychowicz",
+          "published": "2026-12-09T17:45:03+00:00",
+          "claim": "Sojusznicy unikają eskalacji i odmawiają pomocy przy neutralizowaniu zagrożeń poniżej progu wojny",
+          "t": "9:10",
+          "url": "https://podcast-digest.novvicki.pl/o/HP412D2wqCQ?t=550&s=site&k=moment"
+        },
+        {
+          "id": "zyS4bmzQdaI",
+          "channel": "Kanał Otwarty",
+          "title": "8.12: Trump ostrzega przed shutdownem, KAS z dostępem do kont bankowych Polaków, delegalizacja AfD",
+          "published": "2026-12-08T05:00:37+00:00",
+          "claim": "Sojusz nie zgadza się obecnie na strącanie rosyjskich pocisków nad Ukrainą",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/zyS4bmzQdaI?t=87&s=site&k=start"
+        },
+        {
+          "id": "14LnZa6JDMA",
+          "channel": "HISTORIA REALNA",
+          "title": "USA naciągają Polskę? Koszta rosną, bazy nie ma. Blef Trumpa? - Marek Stefan i Piotr Zychowicz",
+          "published": "2026-12-04T16:34:11+00:00",
+          "claim": "List generała Kukuły ujawnia brak gotowości Sojuszu do obrony terytorium Polski",
+          "t": "8:46",
+          "url": "https://podcast-digest.novvicki.pl/o/14LnZa6JDMA?t=526&s=site&k=moment"
+        },
+        {
+          "id": "lqziT4vNIBE",
+          "channel": "Kanał Otwarty",
+          "title": "Kreml straszy wojną z NATO. Denis Salnikow ujawnia mechanizm rosyjskiej propagandy",
+          "published": "2026-12-04T16:00:06+00:00",
+          "claim": "Rosja wykorzystuje temat blokady Królewca do mentalnego przygotowania obywateli na konflikt z NATO",
+          "t": "12:53",
+          "url": "https://podcast-digest.novvicki.pl/o/lqziT4vNIBE?t=66&s=site&k=start"
+        },
+        {
+          "id": "OjB91JM2DpM",
+          "channel": "Kanał Otwarty",
+          "title": "Daję 70–80% szans. Andrew Michta o stałej bazie USA w Polsce",
+          "published": "2026-12-04T14:53:54+00:00",
+          "claim": "Europa posiada duże luki w obronie powietrznej i pozostaje krytycznie zależna od wsparcia USA",
+          "t": "25:09",
+          "url": "https://podcast-digest.novvicki.pl/o/OjB91JM2DpM?t=1509&s=site&k=moment"
+        },
+        {
+          "id": "77ur4_t732A",
+          "channel": "Strategy&Future",
+          "title": "Dynamiczna sytuacja bezpieczeństwa w naszym regionie |Jacek Bartosiak Albert Świdziński Marek Stefan",
+          "published": "2026-12-04T14:17:23+00:00",
+          "claim": "Brak konsensusu w NATO pozwala Rosji na dominację eskalacyjną w regionie",
+          "t": "21:19",
+          "url": "https://podcast-digest.novvicki.pl/o/77ur4_t732A?t=1279&s=site&k=moment"
+        },
+        {
+          "id": "dktuNdDMrzw",
+          "channel": "Kanał Otwarty",
+          "title": "Putin nie zatrzyma się na Ukrainie? Rosja szykuje się do kolejnych wojen - Grzegorz Kuczyński",
+          "published": "2026-12-04T12:00:08+00:00",
+          "claim": "Państwa NATO są narażone na hybrydową presję Kremla",
+          "t": "20:38",
+          "url": "https://podcast-digest.novvicki.pl/o/dktuNdDMrzw?t=1238&s=site&k=moment"
+        },
+        {
+          "id": "ogTa-nroHKg",
+          "channel": "Kanał Otwarty",
+          "title": "To oznacza większe ciężary dla Polski -  Marek Budzisz o cenie przegranej Ukrainy. Fragment rozmowy",
+          "published": "2026-12-04T07:00:22+00:00",
+          "claim": "Propozycja Trumpa zakłada wzmocnienie wschodniej flanki sojuszu",
+          "t": "11:07",
+          "url": "https://podcast-digest.novvicki.pl/o/ogTa-nroHKg?t=667&s=site&k=moment"
+        },
+        {
+          "id": "Cj79hBwCxUE",
+          "channel": "Kanał Otwarty",
+          "title": "4.12: Dwukadencyjność zniesiona, zamrożenie cen gazu, kopalnie węgla na nowo, Litwa i podatki",
+          "published": "2026-12-04T05:00:36+00:00",
+          "claim": "Generał Wiesław Kukuła krytykuje stan obrony powietrznej NATO",
+          "t": "4:24",
+          "url": "https://podcast-digest.novvicki.pl/o/Cj79hBwCxUE?t=264&s=site&k=moment"
+        },
+        {
+          "id": "vPXSfbdfUP4",
+          "channel": "HISTORIA REALNA",
+          "title": "Atak na Kijów! Rosja grozi Polsce w sprawie zestrzeliwania rakiet! — Piotr Zychowicz",
+          "published": "2026-12-03T14:48:38+00:00",
+          "claim": "NATO nie popiera zestrzeliwania rakiet nad Ukrainą przez Polskę",
+          "t": "17:19",
+          "url": "https://podcast-digest.novvicki.pl/o/vPXSfbdfUP4?t=1039&s=site&k=moment"
+        },
+        {
+          "id": "LquYtD6fUkc",
+          "channel": "HISTORIA REALNA",
+          "title": "Atak na Moskwę! Eskalacja: USA zgodzą się na zestrzeliwanie rakiet nad Ukrainą? — Piotr Zychowicz",
+          "published": "2026-12-02T08:53:52+00:00",
+          "claim": "USA nie zgodzą się na zestrzeliwanie rakiet nad Ukrainą w ramach NATO",
+          "t": "16:17",
+          "url": "https://podcast-digest.novvicki.pl/o/LquYtD6fUkc?t=977&s=site&k=moment"
+        },
+        {
+          "id": "HWlRrdNOU3M",
+          "channel": "TERAZ WP",
+          "title": "Rosja czy NATO? Kto wyznaczy kolejną granicę? Parafianowicz odpowiada na Wasze pytania | Teraz WP",
+          "published": "2026-11-30T15:31:52+00:00",
+          "claim": "Sojusz nie chce eskalować konfliktu mimo testowania granic przez Rosję",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/HWlRrdNOU3M?s=site&k=start"
+        },
+        {
+          "id": "qfvAgDIecws",
+          "channel": "HISTORIA REALNA",
+          "title": "Wbrew woli NATO? Polska wyśle wojsko na ratunek państwom bałtyckim? - Piotr Zychowicz",
+          "published": "2026-11-30T12:39:15+00:00",
+          "claim": "Samodzielne działanie Polski bez konsultacji z NATO może być ryzykowne i prowadzić do rozpadu sojuszu",
+          "t": "0:36",
+          "url": "https://podcast-digest.novvicki.pl/o/qfvAgDIecws?t=36&s=site&k=moment"
+        },
+        {
+          "id": "KywYYZq-S24",
+          "channel": "HISTORIA REALNA",
+          "title": "Propozycja Polski! No Fly Zone: Odstraszy Rosję czy wciągnie nas do wojny? — Piotr Zychowicz",
+          "published": "2026-11-27T12:42:01+00:00",
+          "claim": "Sojusz NATO sprzeciwia się polskiej propozycji zestrzeliwania rakiet nad Ukrainą",
+          "t": "16:39",
+          "url": "https://podcast-digest.novvicki.pl/o/KywYYZq-S24?t=999&s=site&k=moment"
+        },
+        {
+          "id": "3YVkFFw1ycc",
+          "channel": "Strategy&Future",
+          "title": "Stefan, Budzisz, Świdziński | Rosyjska strategia salami wobec Europy i przyszłość NATO | S&F",
+          "published": "2026-11-26T20:30:49+00:00",
+          "claim": "NATO powinno skupić się na realnych działaniach zamiast na samej wiarygodności",
+          "t": "36:45",
+          "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
+        }
+      ],
+      "hype": 70,
+      "impact": 33,
+      "description": "Podcasty wskazują na brak gotowości NATO do obrony Polski, luki w obronie powietrznej Europy oraz niechęć Sojuszu do pomocy w walce z zagrożeniami hybrydowymi. Podkreślają zależność od USA i wykorzystywanie braku konsensusu przez Rosję do dominacji eskalacyjnej."
+    },
+    {
       "name": "Obronność Polski",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
@@ -366,11 +524,20 @@
       "name": "Sztuczna inteligencja",
       "world": "Nauka i technologia",
       "ring": "NOW",
-      "episodes": 13,
-      "channels": 5,
+      "episodes": 14,
+      "channels": 6,
       "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-10T08:45:22+00:00",
+      "last": "2026-12-10T18:30:11+00:00",
       "items": [
+        {
+          "id": "tmMZnVwEAQo",
+          "channel": "Strategy&Future",
+          "title": "Przedpremierowa Prezentacja Trybu Multiplayer SYSTEMIC WAR by Play of Battle",
+          "published": "2026-12-10T18:30:11+00:00",
+          "claim": "Sztuczna inteligencja skraca czas prototypowania mechanik z tygodni do kilku godzin",
+          "t": "27:04",
+          "url": "https://podcast-digest.novvicki.pl/o/tmMZnVwEAQo?t=1624&s=site&k=moment"
+        },
         {
           "id": "XtMrxqaQoQA",
           "channel": "HISTORIA REALNA",
@@ -489,9 +656,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 57,
-      "impact": 42,
-      "description": "AI generuje kod w grach, rozwiązuje problemy matematyczne i budzi dyskusje o odczuwaniu, podczas gdy Polska oferuje specjalistów i może wyprzedzić Niemcy. Pojawiają się jednak ostrzeżenia przed niespójnymi rekomendacjami oraz ryzykiem przeinwestowania i załamaniem giełdy."
+      "hype": 61,
+      "impact": 50,
+      "description": "AI przyspiesza tworzenie gier i kodu, ale budzi obawy o niespójne rekomendacje oraz ryzyko giełdowe. Pojawiają się opinie o potencjalnej świadomości systemów oraz szansach Polski na przewagę nad Niemcami i eksport specjalistów do Chin."
     },
     {
       "name": "Relacje USA i Polski",
@@ -971,6 +1138,47 @@
       "description": "Podcasty wskazują na śmierć 1,5 miliona Polskich etnicznych, 10 tysięcy osób w katastrofie Wilhelma Gustloff oraz systemowe ludobójstwo jeńców Armii Czerwonej. Każdy odcinek skupia się na innej grupie ofiar i innym zdarzeniu."
     },
     {
+      "name": "Straty demograficzne Rosji",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NOW",
+      "episodes": 3,
+      "channels": 3,
+      "first": "2026-11-26T20:55:02+00:00",
+      "last": "2026-12-10T16:30:11+00:00",
+      "items": [
+        {
+          "id": "IeTA9x9esVc",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "Rosja to UPADŁE MOCARSTWO żuli.",
+          "published": "2026-12-10T16:30:11+00:00",
+          "claim": "Liczba zabitych rosyjskich żołnierzy może przekraczać 700 tysięcy osób",
+          "t": "31:10",
+          "url": "https://podcast-digest.novvicki.pl/o/IeTA9x9esVc?t=1870&s=site&k=moment"
+        },
+        {
+          "id": "aBv37GvtgsY",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Rosja straciła 700 000 żołnierzy",
+          "published": "2026-12-04T15:51:03+00:00",
+          "claim": "Z powodu wojny zmarło 65 procent mężczyzn w wieku od 18 do 24 lat",
+          "t": "5:44",
+          "url": "https://podcast-digest.novvicki.pl/o/aBv37GvtgsY?t=344&s=site&k=moment"
+        },
+        {
+          "id": "0OHolS2Kcmg",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "700 tysięcy poległych? Ilu jeszcze żołnierzy Rosja może stracić? Raport live Mateusza Lachowskiego.",
+          "published": "2026-11-26T20:55:02+00:00",
+          "claim": "Liczba poległych i zaginionych żołnierzy Rosji wyniosła 720 000 do września 2026 roku",
+          "t": "0:01",
+          "url": "https://podcast-digest.novvicki.pl/o/0OHolS2Kcmg?t=1&s=site&k=moment"
+        }
+      ],
+      "hype": 13,
+      "impact": 25,
+      "description": "Podcasty wskazują na ogromne straty Rosji, szacując liczbę zabitych i zaginionych żołnierzy na ponad 700 tysięcy osób. Pojawia się informacja o śmierci 65 procent mężczyzn w wieku od 18 do 24 lat."
+    },
+    {
       "name": "Rynek pracy w Polsce",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
@@ -1309,164 +1517,6 @@
       "description": "Druga połowa życia wymaga przejścia od budowania tożsamości do skupienia na celu. Ciągłe osiąganie sukcesów może stać się pułapką udowadniania własnej wartości."
     },
     {
-      "name": "Obronność NATO",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 16,
-      "channels": 4,
-      "first": "2026-11-26T20:30:49+00:00",
-      "last": "2026-12-10T08:45:22+00:00",
-      "items": [
-        {
-          "id": "XtMrxqaQoQA",
-          "channel": "HISTORIA REALNA",
-          "title": "Wojna mocarstw? NATO porzuca Polskę? Tusk w Chinach. Gra Bartosiaka - Jacek Bartosiak i Zychowicz",
-          "published": "2026-12-10T08:45:22+00:00",
-          "claim": "NATO nieoficjalnie odmawia pomocy Polsce w walce z zagrożeniami hybrydowymi",
-          "t": "19:10",
-          "url": "https://podcast-digest.novvicki.pl/o/XtMrxqaQoQA?t=1150&s=site&k=moment"
-        },
-        {
-          "id": "HP412D2wqCQ",
-          "channel": "HISTORIA REALNA",
-          "title": "Rakiety Putina! NATO boi się eskalacji: Polsko radź sobie sama - Zbigniew Parafianowicz i Zychowicz",
-          "published": "2026-12-09T17:45:03+00:00",
-          "claim": "Sojusznicy unikają eskalacji i odmawiają pomocy przy neutralizowaniu zagrożeń poniżej progu wojny",
-          "t": "9:10",
-          "url": "https://podcast-digest.novvicki.pl/o/HP412D2wqCQ?t=550&s=site&k=moment"
-        },
-        {
-          "id": "zyS4bmzQdaI",
-          "channel": "Kanał Otwarty",
-          "title": "8.12: Trump ostrzega przed shutdownem, KAS z dostępem do kont bankowych Polaków, delegalizacja AfD",
-          "published": "2026-12-08T05:00:37+00:00",
-          "claim": "Sojusz nie zgadza się obecnie na strącanie rosyjskich pocisków nad Ukrainą",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/zyS4bmzQdaI?t=87&s=site&k=start"
-        },
-        {
-          "id": "14LnZa6JDMA",
-          "channel": "HISTORIA REALNA",
-          "title": "USA naciągają Polskę? Koszta rosną, bazy nie ma. Blef Trumpa? - Marek Stefan i Piotr Zychowicz",
-          "published": "2026-12-04T16:34:11+00:00",
-          "claim": "List generała Kukuły ujawnia brak gotowości Sojuszu do obrony terytorium Polski",
-          "t": "8:46",
-          "url": "https://podcast-digest.novvicki.pl/o/14LnZa6JDMA?t=526&s=site&k=moment"
-        },
-        {
-          "id": "lqziT4vNIBE",
-          "channel": "Kanał Otwarty",
-          "title": "Kreml straszy wojną z NATO. Denis Salnikow ujawnia mechanizm rosyjskiej propagandy",
-          "published": "2026-12-04T16:00:06+00:00",
-          "claim": "Rosja wykorzystuje temat blokady Królewca do mentalnego przygotowania obywateli na konflikt z NATO",
-          "t": "12:53",
-          "url": "https://podcast-digest.novvicki.pl/o/lqziT4vNIBE?t=66&s=site&k=start"
-        },
-        {
-          "id": "OjB91JM2DpM",
-          "channel": "Kanał Otwarty",
-          "title": "Daję 70–80% szans. Andrew Michta o stałej bazie USA w Polsce",
-          "published": "2026-12-04T14:53:54+00:00",
-          "claim": "Europa posiada duże luki w obronie powietrznej i pozostaje krytycznie zależna od wsparcia USA",
-          "t": "25:09",
-          "url": "https://podcast-digest.novvicki.pl/o/OjB91JM2DpM?t=1509&s=site&k=moment"
-        },
-        {
-          "id": "77ur4_t732A",
-          "channel": "Strategy&Future",
-          "title": "Dynamiczna sytuacja bezpieczeństwa w naszym regionie |Jacek Bartosiak Albert Świdziński Marek Stefan",
-          "published": "2026-12-04T14:17:23+00:00",
-          "claim": "Brak konsensusu w NATO pozwala Rosji na dominację eskalacyjną w regionie",
-          "t": "21:19",
-          "url": "https://podcast-digest.novvicki.pl/o/77ur4_t732A?t=1279&s=site&k=moment"
-        },
-        {
-          "id": "dktuNdDMrzw",
-          "channel": "Kanał Otwarty",
-          "title": "Putin nie zatrzyma się na Ukrainie? Rosja szykuje się do kolejnych wojen - Grzegorz Kuczyński",
-          "published": "2026-12-04T12:00:08+00:00",
-          "claim": "Państwa NATO są narażone na hybrydową presję Kremla",
-          "t": "20:38",
-          "url": "https://podcast-digest.novvicki.pl/o/dktuNdDMrzw?t=1238&s=site&k=moment"
-        },
-        {
-          "id": "ogTa-nroHKg",
-          "channel": "Kanał Otwarty",
-          "title": "To oznacza większe ciężary dla Polski -  Marek Budzisz o cenie przegranej Ukrainy. Fragment rozmowy",
-          "published": "2026-12-04T07:00:22+00:00",
-          "claim": "Propozycja Trumpa zakłada wzmocnienie wschodniej flanki sojuszu",
-          "t": "11:07",
-          "url": "https://podcast-digest.novvicki.pl/o/ogTa-nroHKg?t=667&s=site&k=moment"
-        },
-        {
-          "id": "Cj79hBwCxUE",
-          "channel": "Kanał Otwarty",
-          "title": "4.12: Dwukadencyjność zniesiona, zamrożenie cen gazu, kopalnie węgla na nowo, Litwa i podatki",
-          "published": "2026-12-04T05:00:36+00:00",
-          "claim": "Generał Wiesław Kukuła krytykuje stan obrony powietrznej NATO",
-          "t": "4:24",
-          "url": "https://podcast-digest.novvicki.pl/o/Cj79hBwCxUE?t=264&s=site&k=moment"
-        },
-        {
-          "id": "vPXSfbdfUP4",
-          "channel": "HISTORIA REALNA",
-          "title": "Atak na Kijów! Rosja grozi Polsce w sprawie zestrzeliwania rakiet! — Piotr Zychowicz",
-          "published": "2026-12-03T14:48:38+00:00",
-          "claim": "NATO nie popiera zestrzeliwania rakiet nad Ukrainą przez Polskę",
-          "t": "17:19",
-          "url": "https://podcast-digest.novvicki.pl/o/vPXSfbdfUP4?t=1039&s=site&k=moment"
-        },
-        {
-          "id": "LquYtD6fUkc",
-          "channel": "HISTORIA REALNA",
-          "title": "Atak na Moskwę! Eskalacja: USA zgodzą się na zestrzeliwanie rakiet nad Ukrainą? — Piotr Zychowicz",
-          "published": "2026-12-02T08:53:52+00:00",
-          "claim": "USA nie zgodzą się na zestrzeliwanie rakiet nad Ukrainą w ramach NATO",
-          "t": "16:17",
-          "url": "https://podcast-digest.novvicki.pl/o/LquYtD6fUkc?t=977&s=site&k=moment"
-        },
-        {
-          "id": "HWlRrdNOU3M",
-          "channel": "TERAZ WP",
-          "title": "Rosja czy NATO? Kto wyznaczy kolejną granicę? Parafianowicz odpowiada na Wasze pytania | Teraz WP",
-          "published": "2026-11-30T15:31:52+00:00",
-          "claim": "Sojusz nie chce eskalować konfliktu mimo testowania granic przez Rosję",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/HWlRrdNOU3M?s=site&k=start"
-        },
-        {
-          "id": "qfvAgDIecws",
-          "channel": "HISTORIA REALNA",
-          "title": "Wbrew woli NATO? Polska wyśle wojsko na ratunek państwom bałtyckim? - Piotr Zychowicz",
-          "published": "2026-11-30T12:39:15+00:00",
-          "claim": "Samodzielne działanie Polski bez konsultacji z NATO może być ryzykowne i prowadzić do rozpadu sojuszu",
-          "t": "0:36",
-          "url": "https://podcast-digest.novvicki.pl/o/qfvAgDIecws?t=36&s=site&k=moment"
-        },
-        {
-          "id": "KywYYZq-S24",
-          "channel": "HISTORIA REALNA",
-          "title": "Propozycja Polski! No Fly Zone: Odstraszy Rosję czy wciągnie nas do wojny? — Piotr Zychowicz",
-          "published": "2026-11-27T12:42:01+00:00",
-          "claim": "Sojusz NATO sprzeciwia się polskiej propozycji zestrzeliwania rakiet nad Ukrainą",
-          "t": "16:39",
-          "url": "https://podcast-digest.novvicki.pl/o/KywYYZq-S24?t=999&s=site&k=moment"
-        },
-        {
-          "id": "3YVkFFw1ycc",
-          "channel": "Strategy&Future",
-          "title": "Stefan, Budzisz, Świdziński | Rosyjska strategia salami wobec Europy i przyszłość NATO | S&F",
-          "published": "2026-11-26T20:30:49+00:00",
-          "claim": "NATO powinno skupić się na realnych działaniach zamiast na samej wiarygodności",
-          "t": "36:45",
-          "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
-        }
-      ],
-      "hype": 70,
-      "impact": 33,
-      "description": "Podcasty wskazują na brak gotowości NATO do obrony Polski, luki w obronie powietrznej Europy oraz niechęć Sojuszu do pomocy w walce z zagrożeniami hybrydowymi. Podkreślają zależność od USA i wykorzystywanie braku konsensusu przez Rosję do dominacji eskalacyjnej."
-    },
-    {
       "name": "Relacje z Chinami",
       "world": "Gospodarka i pieniądze",
       "ring": "NEW",
@@ -1592,47 +1642,6 @@
       "hype": 13,
       "impact": 25,
       "description": "Rosja przeznacza ogromne środki budżetowe na zbrojenia i przyszłe konflikty, choć wojna powoduje jednocześnie braki paliwa oraz konieczność sprzedaży złota."
-    },
-    {
-      "name": "Straty demograficzne Rosji",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEW",
-      "episodes": 3,
-      "channels": 3,
-      "first": "2026-11-26T20:55:02+00:00",
-      "last": "2026-12-10T16:30:11+00:00",
-      "items": [
-        {
-          "id": "IeTA9x9esVc",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "Rosja to UPADŁE MOCARSTWO żuli.",
-          "published": "2026-12-10T16:30:11+00:00",
-          "claim": "Liczba zabitych rosyjskich żołnierzy może przekraczać 700 tysięcy osób",
-          "t": "31:10",
-          "url": "https://podcast-digest.novvicki.pl/o/IeTA9x9esVc?t=1870&s=site&k=moment"
-        },
-        {
-          "id": "aBv37GvtgsY",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Rosja straciła 700 000 żołnierzy",
-          "published": "2026-12-04T15:51:03+00:00",
-          "claim": "Z powodu wojny zmarło 65 procent mężczyzn w wieku od 18 do 24 lat",
-          "t": "5:44",
-          "url": "https://podcast-digest.novvicki.pl/o/aBv37GvtgsY?t=344&s=site&k=moment"
-        },
-        {
-          "id": "0OHolS2Kcmg",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "700 tysięcy poległych? Ilu jeszcze żołnierzy Rosja może stracić? Raport live Mateusza Lachowskiego.",
-          "published": "2026-11-26T20:55:02+00:00",
-          "claim": "Liczba poległych i zaginionych żołnierzy Rosji wyniosła 720 000 do września 2026 roku",
-          "t": "0:01",
-          "url": "https://podcast-digest.novvicki.pl/o/0OHolS2Kcmg?t=1&s=site&k=moment"
-        }
-      ],
-      "hype": 13,
-      "impact": 25,
-      "description": "Podcasty wskazują na ogromne straty Rosji, szacując liczbę zabitych i zaginionych żołnierzy na ponad 700 tysięcy osób. Pojawia się informacja o śmierci 65 procent mężczyzn w wieku od 18 do 24 lat."
     },
     {
       "name": "Postrzeganie Polaków",
@@ -2275,29 +2284,6 @@
       "description": ""
     },
     {
-      "name": "Koalicja PiS z Braunem",
-      "world": "Polityka w Polsce",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-07T14:55:31+00:00",
-      "last": "2026-12-07T14:55:31+00:00",
-      "items": [
-        {
-          "id": "m5MQw5Oghps",
-          "channel": "Kanał Otwarty",
-          "title": "PiS z Braunem? Mentzen kontra Bosak? Co się dzieje na polskiej prawicy? Baranowska, Ślubowski",
-          "published": "2026-12-07T14:55:31+00:00",
-          "claim": "Jarosław Kaczyński nie wyklucza koalicji z Grzegorzem Braunem w celu zmiany władzy",
-          "t": "2:39",
-          "url": "https://podcast-digest.novvicki.pl/o/m5MQw5Oghps?t=159&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Kryzys autorytetów",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
@@ -2475,6 +2461,29 @@
           "claim": "Konieczne jest zapewnienie zgodności celów maszyn z ludzkimi przed utratą kontroli nad systemami",
           "t": "26:36",
           "url": "https://podcast-digest.novvicki.pl/o/I9LhJAGeMNU?t=1596&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Taktyka dronów",
+      "world": "Geopolityka i wojna",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-10T18:30:11+00:00",
+      "last": "2026-12-10T18:30:11+00:00",
+      "items": [
+        {
+          "id": "tmMZnVwEAQo",
+          "channel": "Strategy&Future",
+          "title": "Przedpremierowa Prezentacja Trybu Multiplayer SYSTEMIC WAR by Play of Battle",
+          "published": "2026-12-10T18:30:11+00:00",
+          "claim": "Drony zmieniają geometrię pola walki i wymagają balansowania skuteczności",
+          "t": "21:22",
+          "url": "https://podcast-digest.novvicki.pl/o/tmMZnVwEAQo?t=1282&s=site&k=moment"
         }
       ],
       "hype": 4,

@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-10T19:47:12+00:00",
+  "updated": "2026-12-10T21:03:05+00:00",
   "items": [
+    {
+      "id": "tmMZnVwEAQo",
+      "channel": "Strategy&Future",
+      "title": "Przedpremierowa Prezentacja Trybu Multiplayer SYSTEMIC WAR by Play of Battle",
+      "duration": 6951,
+      "url": "https://podcast-digest.novvicki.pl/o/tmMZnVwEAQo?s=site&k=start",
+      "start": "1:27",
+      "start_s": 87,
+      "start_url": "https://podcast-digest.novvicki.pl/o/tmMZnVwEAQo?t=87&s=site&k=start",
+      "summary": "Prezentacja dotyczy nadchodzącego playtestu trybu wieloosobowego w grze Systemic War. Twórcy omawiają połączenie strategii globalnej z RTS oraz wykorzystanie sztucznej inteligencji w produkcji. Najważniejszym wnioskiem jest kluczowa rola dronów w nowoczesnej taktyce pola walki.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł uczciwie opisuje treść prezentacji.",
+      "thumbnail_text": "",
+      "thumbnail_answer": "",
+      "thumbnail_t": "",
+      "thumbnail_link": "",
+      "published": "2026-12-10T18:30:11+00:00",
+      "highlights": [
+        {
+          "t": "6:43",
+          "url": "https://podcast-digest.novvicki.pl/o/tmMZnVwEAQo?t=403&s=site&k=moment",
+          "topic": "Test multiplayera ma sprawdzić, czy ten tryb powinien znaleźć się w grze.",
+          "replayed": false
+        },
+        {
+          "t": "16:39",
+          "url": "https://podcast-digest.novvicki.pl/o/tmMZnVwEAQo?t=999&s=site&k=moment",
+          "topic": "Gra oferuje sześć frakcji, z których każda ma inny styl rozgrywki.",
+          "replayed": false
+        },
+        {
+          "t": "21:22",
+          "url": "https://podcast-digest.novvicki.pl/o/tmMZnVwEAQo?t=1282&s=site&k=moment",
+          "topic": "Drony znacząco zmieniają geometrię pola walki i wymagają balansowania skuteczności.",
+          "replayed": false
+        },
+        {
+          "t": "27:04",
+          "url": "https://podcast-digest.novvicki.pl/o/tmMZnVwEAQo?t=1624&s=site&k=moment",
+          "topic": "Sztuczna inteligencja przyspiesza prototypowanie mechanik z tygodni do kilku godzin.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "myo0-XcMdkY",
       "channel": "Marcin Iwuć",
