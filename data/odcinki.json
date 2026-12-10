@@ -1,6 +1,100 @@
 {
-  "updated": "2026-12-10T05:50:05+00:00",
+  "updated": "2026-12-10T08:16:31+00:00",
   "items": [
+    {
+      "id": "I9LhJAGeMNU",
+      "channel": "This is IT",
+      "title": "Incydent, który zmienił wszystko. „Systemy AI mają już pewien stopień doświadczania” | Nick Bostrom",
+      "duration": 3047,
+      "url": "https://podcast-digest.novvicki.pl/o/I9LhJAGeMNU?s=site&k=start",
+      "start": "0:00",
+      "start_s": 0,
+      "start_url": "https://podcast-digest.novvicki.pl/o/I9LhJAGeMNU?s=site&k=start",
+      "summary": "Nick Bostrom omawia ryzyka egzystencjalne związane z rozwojem superinteligencji oraz możliwość posiadania świadomości przez AI. Najważniejszym wnioskiem jest konieczność zapewnienia zgodności celów maszyn z ludzkimi przed utratą kontroli, ponieważ możemy mieć tylko jedną szansę na poprawne rozwiązanie tego problemu.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Miniatura stawia kategoryczną tezę o odczuwaniu AI, podczas gdy gość określa to jako poważnie rozważaną możliwość.",
+      "thumbnail_text": "AI ODCZUWA JAK LUDZIE",
+      "thumbnail_answer": "Nick Bostrom poważnie rozważa możliwość, że niektóre dzisiejsze systemy AI posiadają pewne formy i stopnie doświadczenia psychicznego oraz zdolność odczuwania.",
+      "thumbnail_t": "0:00",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/I9LhJAGeMNU?s=site&k=thumb",
+      "published": "2026-12-10T07:30:07+00:00",
+      "highlights": [
+        {
+          "t": "15:45",
+          "url": "https://podcast-digest.novvicki.pl/o/I9LhJAGeMNU?t=945&s=site&k=moment",
+          "topic": "Firma Anthropic wprowadziła przycisk wyjścia dla dobrastanu modelu Claude.",
+          "replayed": false
+        },
+        {
+          "t": "26:36",
+          "url": "https://podcast-digest.novvicki.pl/o/I9LhJAGeMNU?t=1596&s=site&k=moment",
+          "topic": "Incydent z agentami OpenAI i Hugging Face ostrzega przed utratą kontroli.",
+          "replayed": false
+        },
+        {
+          "t": "31:19",
+          "url": "https://podcast-digest.novvicki.pl/o/I9LhJAGeMNU?t=1879&s=site&k=moment",
+          "topic": "Rywalizacja między firmami i państwami utrudnia wspólne ograniczenie tempa rozwoju AI.",
+          "replayed": false
+        },
+        {
+          "t": "40:04",
+          "url": "https://podcast-digest.novvicki.pl/o/I9LhJAGeMNU?t=2404&s=site&k=moment",
+          "topic": "Superinteligencja może pomóc w spowalnianiu lub odwracaniu procesów starzenia.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "T9BKZuZd-nE",
+      "channel": "Radio Naukowe",
+      "title": "Kto zarabia na Twoich zakupach? Globalne Łańcuchy Wartości | prof. Aleksandra Parteka",
+      "duration": 3728,
+      "url": "https://podcast-digest.novvicki.pl/o/T9BKZuZd-nE?s=site&k=start",
+      "start": "2:10",
+      "start_s": 130,
+      "start_url": "https://podcast-digest.novvicki.pl/o/T9BKZuZd-nE?t=130&s=site&k=start",
+      "summary": "Odcinek wyjaśnia mechanizm działania globalnych łańcuchów wartości oraz koncepcję krzywej uśmiechu. Najważniejszym wnioskiem jest to, że największe zyski czerpią podmioty odpowiedzialne za projektowanie oraz marketing, a nie ci, którzy fizycznie wytwarzają produkt.",
+      "title_answer": "Najwięcej zarabiają podmioty na krańcach łańcucha wartości: firmy odpowiedzialne za badania, rozwój i projektowanie na początku oraz marketing i sprzedaż na końcu. Najmniej zyskują kraje nisko rozwinięte, zajmujące się fizycznym wytwarzaniem produktów.",
+      "title_answer_t": "8:48",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/T9BKZuZd-nE?t=528&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie zapowiadają treść rozmowy o ekonomii globalnej.",
+      "thumbnail_text": "DLACZEGO TO SIĘ W OGÓLE OPŁACA?",
+      "thumbnail_answer": "Rozproszona produkcja opłaca się dzięki niskim kosztom transportu oraz ogromnym różnicom w kosztach pracy między krajami. Zyski potęguje masowa skala produkcji liczona w milionach sztuk.",
+      "thumbnail_t": "18:07",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/T9BKZuZd-nE?t=1087&s=site&k=thumb",
+      "published": "2026-12-10T07:00:28+00:00",
+      "highlights": [
+        {
+          "t": "8:48",
+          "url": "https://podcast-digest.novvicki.pl/o/T9BKZuZd-nE?t=528&s=site&k=moment",
+          "topic": "Największą wartość dodaną generują etapy projektowania oraz marketingu i sprzedaży.",
+          "replayed": false
+        },
+        {
+          "t": "10:21",
+          "url": "https://podcast-digest.novvicki.pl/o/T9BKZuZd-nE?t=621&s=site&k=moment",
+          "topic": "Pracownik szyjący markowy t-shirt otrzymuje zaledwie 0,18 euro z ceny produktu.",
+          "replayed": false
+        },
+        {
+          "t": "32:07",
+          "url": "https://podcast-digest.novvicki.pl/o/T9BKZuZd-nE?t=1927&s=site&k=moment",
+          "topic": "Europa jest uzależniona od pierwiastków ziem rzadkich z Chin, Rosji i Malezji.",
+          "replayed": false
+        },
+        {
+          "t": "36:18",
+          "url": "https://podcast-digest.novvicki.pl/o/T9BKZuZd-nE?t=2178&s=site&k=moment",
+          "topic": "Całkowite wycofanie się z procesów globalizacji jest obecnie niemożliwe.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "0al_w4gM1sA",
       "channel": "Kanał Otwarty",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T05:50:05+00:00",
+  "updated": "2026-12-10T08:16:31+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -348,11 +348,20 @@
       "name": "Sztuczna inteligencja",
       "world": "Nauka i technologia",
       "ring": "NOW",
-      "episodes": 10,
+      "episodes": 11,
       "channels": 5,
       "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-09T19:00:09+00:00",
+      "last": "2026-12-10T07:30:07+00:00",
       "items": [
+        {
+          "id": "I9LhJAGeMNU",
+          "channel": "This is IT",
+          "title": "Incydent, który zmienił wszystko. „Systemy AI mają już pewien stopień doświadczania” | Nick Bostrom",
+          "published": "2026-12-10T07:30:07+00:00",
+          "claim": "Niektóre dzisiejsze systemy AI mogą posiadać pewne formy doświadczenia psychicznego i zdolność odczuwania",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/I9LhJAGeMNU?s=site&k=start"
+        },
         {
           "id": "UaTy_gaCRJE",
           "channel": "TERAZ WP",
@@ -444,9 +453,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 45,
+      "hype": 50,
       "impact": 42,
-      "description": "AI rozwiązuje złożone problemy matematyczne, lecz budzi obawy o niespójne rekomendacje, ryzyko giełdowe oraz zależność armii od USA. Wątki obejmują eksport specjalistów do Chin oraz dyskusję nad poprawnością językową terminu sztuczna inteligencja."
+      "description": "AI rozwiązuje złożone problemy matematyczne i hipotezę Riemanna, lecz budzi obawy o niespójne rekomendacje, ryzyko giełdowe oraz zależność armii od USA. Pojawiają się opinie o zdolności AI do odczuwania oraz o roli polskich specjalistów w relacjach z Chinami."
     },
     {
       "name": "Relacje USA i Polski",
@@ -1293,11 +1302,20 @@
       "name": "Relacje z Chinami",
       "world": "Gospodarka i pieniądze",
       "ring": "NEW",
-      "episodes": 7,
-      "channels": 3,
+      "episodes": 8,
+      "channels": 4,
       "first": "2026-11-27T07:00:07+00:00",
-      "last": "2026-12-09T19:00:09+00:00",
+      "last": "2026-12-10T07:00:28+00:00",
       "items": [
+        {
+          "id": "T9BKZuZd-nE",
+          "channel": "Radio Naukowe",
+          "title": "Kto zarabia na Twoich zakupach? Globalne Łańcuchy Wartości | prof. Aleksandra Parteka",
+          "published": "2026-12-10T07:00:28+00:00",
+          "claim": "Europa jest uzależniona od pierwiastków ziem rzadkich z Chin, Rosji i Malezji",
+          "t": "32:07",
+          "url": "https://podcast-digest.novvicki.pl/o/T9BKZuZd-nE?t=1927&s=site&k=moment"
+        },
         {
           "id": "UaTy_gaCRJE",
           "channel": "TERAZ WP",
@@ -1362,9 +1380,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=1864&s=site&k=moment"
         }
       ],
-      "hype": 32,
-      "impact": 25,
-      "description": "Podcasty wskazują na ogromną nierównowagę i deficyt handlowy Polski z Chinami oraz gospodarczą dominację Chin. Zauważają zapowiedzi rozwoju współpracy gospodarczej Donalda Tuska, choć oceniają jego wizytę jako kurtuazyjną i bez przełomowych efektów."
+      "hype": 36,
+      "impact": 33,
+      "description": "Podcasty wskazują na dominację gospodarczą Chin oraz ogromny deficyt handlowy Polski i zależność USA od chińskich leków oraz Europy od pierwiastków ziem rzadkich. Zauważają zapowiedzi rozwoju współpracy gospodarczej Donalda Tuska, choć jego wizyta w Pekinie nie przyniosła przełomowych efektów."
     },
     {
       "name": "Ekonomia Polski",
@@ -1892,6 +1910,52 @@
       "description": ""
     },
     {
+      "name": "Globalizacja",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-10T07:00:28+00:00",
+      "last": "2026-12-10T07:00:28+00:00",
+      "items": [
+        {
+          "id": "T9BKZuZd-nE",
+          "channel": "Radio Naukowe",
+          "title": "Kto zarabia na Twoich zakupach? Globalne Łańcuchy Wartości | prof. Aleksandra Parteka",
+          "published": "2026-12-10T07:00:28+00:00",
+          "claim": "Całkowite wycofanie się z procesów globalizacji jest obecnie niemożliwe",
+          "t": "36:18",
+          "url": "https://podcast-digest.novvicki.pl/o/T9BKZuZd-nE?t=2178&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Globalne łańcuchy wartości",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-10T07:00:28+00:00",
+      "last": "2026-12-10T07:00:28+00:00",
+      "items": [
+        {
+          "id": "T9BKZuZd-nE",
+          "channel": "Radio Naukowe",
+          "title": "Kto zarabia na Twoich zakupach? Globalne Łańcuchy Wartości | prof. Aleksandra Parteka",
+          "published": "2026-12-10T07:00:28+00:00",
+          "claim": "Największe zyski generują etapy projektowania oraz marketingu i sprzedaży",
+          "t": "8:48",
+          "url": "https://podcast-digest.novvicki.pl/o/T9BKZuZd-nE?t=528&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Hazard wśród młodzieży",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
@@ -2053,29 +2117,6 @@
       "description": ""
     },
     {
-      "name": "Nowoczesna chirurgia",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-06T16:00:23+00:00",
-      "last": "2026-12-06T16:00:23+00:00",
-      "items": [
-        {
-          "id": "uGjBKF6oQ7g",
-          "channel": "TERAZ WP",
-          "title": "Jak Sosnowiec stał się największą wsią świata? | prof. Michał Kopczyński I TERAZ Giełzak #9",
-          "published": "2026-12-06T16:00:23+00:00",
-          "claim": "Wprowadzenie znieczulenia przez amerykańskich stomatologów umożliwiło rozwój nowoczesnej chirurgii",
-          "t": "48:53",
-          "url": "https://podcast-digest.novvicki.pl/o/uGjBKF6oQ7g?t=2933&s=site&k=moment"
-        }
-      ],
-      "hype": 5,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Obwód królewiecki",
       "world": "Geopolityka i wojna",
       "ring": "NEXT",
@@ -2115,52 +2156,6 @@
           "claim": "Środowisko prawicowe jest obecnie rozbite i zdominowane przez konflikty personalne",
           "t": "",
           "url": "https://podcast-digest.novvicki.pl/o/m5MQw5Oghps?t=50&s=site&k=start"
-        }
-      ],
-      "hype": 5,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Prawa pracownicze",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-06T16:00:23+00:00",
-      "last": "2026-12-06T16:00:23+00:00",
-      "items": [
-        {
-          "id": "uGjBKF6oQ7g",
-          "channel": "TERAZ WP",
-          "title": "Jak Sosnowiec stał się największą wsią świata? | prof. Michał Kopczyński I TERAZ Giełzak #9",
-          "published": "2026-12-06T16:00:23+00:00",
-          "claim": "Luddyści byli elitą wykwalifikowanych robotników walczącą o prawo do negocjacji",
-          "t": "31:48",
-          "url": "https://podcast-digest.novvicki.pl/o/uGjBKF6oQ7g?t=1908&s=site&k=moment"
-        }
-      ],
-      "hype": 5,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Przemoc w USA",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-07T09:48:52+00:00",
-      "last": "2026-12-07T09:48:52+00:00",
-      "items": [
-        {
-          "id": "1pqwbBRYAm4",
-          "channel": "HISTORIA REALNA",
-          "title": "Kolosalne straty! Co 4 minuty ginie Rosjanin! Tajemniczy lot z USA do Moskwy - Piotr Zychowicz",
-          "published": "2026-12-07T09:48:52+00:00",
-          "claim": "Grupa nastolatków brutalnie zamordowała chińskiego kucharza w nowojorskim metrze",
-          "t": "38:09",
-          "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=2289&s=site&k=moment"
         }
       ],
       "hype": 5,
@@ -2237,22 +2232,22 @@
       "description": ""
     },
     {
-      "name": "Rewolucja przemysłowa",
-      "world": "Historia",
+      "name": "Ryzyka superinteligencji",
+      "world": "Nauka i technologia",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-06T16:00:23+00:00",
-      "last": "2026-12-06T16:00:23+00:00",
+      "first": "2026-12-10T07:30:07+00:00",
+      "last": "2026-12-10T07:30:07+00:00",
       "items": [
         {
-          "id": "uGjBKF6oQ7g",
-          "channel": "TERAZ WP",
-          "title": "Jak Sosnowiec stał się największą wsią świata? | prof. Michał Kopczyński I TERAZ Giełzak #9",
-          "published": "2026-12-06T16:00:23+00:00",
-          "claim": "Rozwój gospodarczy zależy bardziej od stabilnych instytucji i prawa własności niż od odkryć",
-          "t": "1:02:37",
-          "url": "https://podcast-digest.novvicki.pl/o/uGjBKF6oQ7g?t=3757&s=site&k=moment"
+          "id": "I9LhJAGeMNU",
+          "channel": "This is IT",
+          "title": "Incydent, który zmienił wszystko. „Systemy AI mają już pewien stopień doświadczania” | Nick Bostrom",
+          "published": "2026-12-10T07:30:07+00:00",
+          "claim": "Konieczne jest zapewnienie zgodności celów maszyn z ludzkimi przed utratą kontroli nad systemami",
+          "t": "26:36",
+          "url": "https://podcast-digest.novvicki.pl/o/I9LhJAGeMNU?t=1596&s=site&k=moment"
         }
       ],
       "hype": 5,
@@ -2276,6 +2271,29 @@
           "claim": "KAS będzie mogła uzyskać dane o kontach bankowych głównie za zgodą sądu",
           "t": "4:59",
           "url": "https://podcast-digest.novvicki.pl/o/zyS4bmzQdaI?t=299&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Wyścig zbrojeń AI",
+      "world": "Geopolityka i wojna",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-10T07:30:07+00:00",
+      "last": "2026-12-10T07:30:07+00:00",
+      "items": [
+        {
+          "id": "I9LhJAGeMNU",
+          "channel": "This is IT",
+          "title": "Incydent, który zmienił wszystko. „Systemy AI mają już pewien stopień doświadczania” | Nick Bostrom",
+          "published": "2026-12-10T07:30:07+00:00",
+          "claim": "Rywalizacja między państwami i firmami utrudnia wspólne ograniczenie tempa rozwoju sztucznej inteligencji",
+          "t": "31:19",
+          "url": "https://podcast-digest.novvicki.pl/o/I9LhJAGeMNU?t=1879&s=site&k=moment"
         }
       ],
       "hype": 5,

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T05:50:05+00:00",
+  "updated": "2026-12-10T08:16:31+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -155,22 +155,22 @@
     },
     {
       "channel": "Radio Naukowe",
-      "episodes": 3,
-      "rated": 3,
+      "episodes": 4,
+      "rated": 4,
       "clickbait": {
-        "nie": 1,
+        "nie": 2,
         "trochę": 1,
         "tak": 1
       },
-      "tracked": 8,
+      "tracked": 9,
       "title_changed": 0,
-      "thumb_tracked": 8,
+      "thumb_tracked": 9,
       "thumb_changed": 0,
       "direct_starts": 0,
-      "last_published": "2026-12-03T07:00:26+00:00",
-      "clickbait_index": 50,
-      "avg_start_s": 99,
-      "avg_duration_s": 4682
+      "last_published": "2026-12-10T07:00:28+00:00",
+      "clickbait_index": 38,
+      "avg_start_s": 106,
+      "avg_duration_s": 4443
     },
     {
       "channel": "Strategy&Future",
@@ -212,22 +212,22 @@
     },
     {
       "channel": "This is IT",
-      "episodes": 3,
-      "rated": 3,
+      "episodes": 4,
+      "rated": 4,
       "clickbait": {
         "nie": 0,
-        "trochę": 1,
+        "trochę": 2,
         "tak": 2
       },
-      "tracked": 6,
+      "tracked": 7,
       "title_changed": 0,
-      "thumb_tracked": 6,
+      "thumb_tracked": 7,
       "thumb_changed": 0,
-      "direct_starts": 2,
-      "last_published": "2026-12-04T07:30:00+00:00",
-      "clickbait_index": 83,
-      "avg_start_s": 34,
-      "avg_duration_s": 2152
+      "direct_starts": 3,
+      "last_published": "2026-12-10T07:30:07+00:00",
+      "clickbait_index": 75,
+      "avg_start_s": 25,
+      "avg_duration_s": 2376
     }
   ]
 }
