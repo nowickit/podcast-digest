@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T08:16:31+00:00",
+  "updated": "2026-12-10T09:47:56+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -348,7 +348,7 @@
       "name": "Sztuczna inteligencja",
       "world": "Nauka i technologia",
       "ring": "NOW",
-      "episodes": 11,
+      "episodes": 12,
       "channels": 5,
       "first": "2026-11-17T15:20:25+00:00",
       "last": "2026-12-10T07:30:07+00:00",
@@ -379,6 +379,15 @@
           "claim": "Rekomendacje zakupowe AI są niespójne i mogą opierać się na nieoznaczonych treściach sponsorowanych",
           "t": "14:59",
           "url": "https://podcast-digest.novvicki.pl/o/hBnEdXWkIGI?t=899&s=site&k=moment"
+        },
+        {
+          "id": "VzbXFKYKM84",
+          "channel": "Kanał Otwarty",
+          "title": "Niemcy mają się czego obawiać? Polski multimilioner o nadchodzącym przełomie - Tomasz Karwatka",
+          "published": "2026-12-09T08:20:24+00:00",
+          "claim": "Polska może wyprzedzić Niemcy w dziedzinie AI i robotyki przez ich przywiązanie do starych systemów produkcji",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/VzbXFKYKM84?t=57&s=site&k=start"
         },
         {
           "id": "KSLVAWs-EHE",
@@ -453,9 +462,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 50,
+      "hype": 55,
       "impact": 42,
-      "description": "AI rozwiązuje złożone problemy matematyczne i hipotezę Riemanna, lecz budzi obawy o niespójne rekomendacje, ryzyko giełdowe oraz zależność armii od USA. Pojawiają się opinie o zdolności AI do odczuwania oraz o roli polskich specjalistów w relacjach z Chinami."
+      "description": "Podcasty wskazują na potencjał AI w matematyce i gospodarce oraz ryzyka związane z inwestycjami, sponsorowaniem treści i zależnością od USA. Opinie różnią się w kwestii zdolności AI do odczuwania oraz pozycji Polski względem Chin i Niemiec."
     },
     {
       "name": "Relacje USA i Polski",
@@ -1388,7 +1397,7 @@
       "name": "Ekonomia Polski",
       "world": "Gospodarka i pieniądze",
       "ring": "NEW",
-      "episodes": 3,
+      "episodes": 4,
       "channels": 3,
       "first": "2026-11-26T18:00:29+00:00",
       "last": "2026-12-09T10:29:58+00:00",
@@ -1401,6 +1410,15 @@
           "claim": "Deficyt handlowy Polski z Chinami wynosi około 1 do 20",
           "t": "6:59",
           "url": "https://podcast-digest.novvicki.pl/o/2fwvlP3oyxo?t=419&s=site&k=moment"
+        },
+        {
+          "id": "VzbXFKYKM84",
+          "channel": "Kanał Otwarty",
+          "title": "Niemcy mają się czego obawiać? Polski multimilioner o nadchodzącym przełomie - Tomasz Karwatka",
+          "published": "2026-12-09T08:20:24+00:00",
+          "claim": "Polskie firmy technologiczne rejestrują się w USA ze względu na dostęp do największego rynku i inwestorów",
+          "t": "9:05",
+          "url": "https://podcast-digest.novvicki.pl/o/VzbXFKYKM84?t=545&s=site&k=moment"
         },
         {
           "id": "u_Ou800KyOg",
@@ -1421,9 +1439,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
         }
       ],
-      "hype": 14,
+      "hype": 18,
       "impact": 25,
-      "description": "Podcasty wskazują na wzrost eksportu dzięki UE, deficyt handlowy z Chinami oraz fakt, że w Black Friday potaniało 33% produktów e-commerce. Materiały skupiają się na różnych aspektach ekonomii, nie wykazując wspólnych punktów zgody ani różnic."
+      "description": "Polski eksport wzrósł dzięki UE, lecz występuje duży deficyt handlowy z Chinami, a firmy technologiczne przenoszą rejestrację do USA. W e-commerce tylko 33% produktów realnie potaniało podczas Black Friday."
     },
     {
       "name": "Gospodarka wojenna Rosji",
@@ -2186,29 +2204,6 @@
       "description": ""
     },
     {
-      "name": "Relacje USA i Rosji",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-07T09:48:52+00:00",
-      "last": "2026-12-07T09:48:52+00:00",
-      "items": [
-        {
-          "id": "1pqwbBRYAm4",
-          "channel": "HISTORIA REALNA",
-          "title": "Kolosalne straty! Co 4 minuty ginie Rosjanin! Tajemniczy lot z USA do Moskwy - Piotr Zychowicz",
-          "published": "2026-12-07T09:48:52+00:00",
-          "claim": "Amerykański rządowy samolot Boeing 757 wylądował w Moskwie na godzinę",
-          "t": "15:47",
-          "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=947&s=site&k=moment"
-        }
-      ],
-      "hype": 5,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Relacje damsko męskie",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
@@ -2225,6 +2220,29 @@
           "claim": "Współczesne relacje są w stanie anomii z powodu braku jasnych zasad",
           "t": "2:03",
           "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=123&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Robotyka w przemyśle",
+      "world": "Nauka i technologia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-09T08:20:24+00:00",
+      "last": "2026-12-09T08:20:24+00:00",
+      "items": [
+        {
+          "id": "VzbXFKYKM84",
+          "channel": "Kanał Otwarty",
+          "title": "Niemcy mają się czego obawiać? Polski multimilioner o nadchodzącym przełomie - Tomasz Karwatka",
+          "published": "2026-12-09T08:20:24+00:00",
+          "claim": "Polskie startupy robotyczne wykorzystują istniejącą bazę fabryk do trenowania modeli AI",
+          "t": "40:46",
+          "url": "https://podcast-digest.novvicki.pl/o/VzbXFKYKM84?t=2446&s=site&k=moment"
         }
       ],
       "hype": 5,

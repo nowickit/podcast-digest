@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T08:16:31+00:00",
+  "updated": "2026-12-10T09:47:56+00:00",
   "items": [
     {
       "id": "I9LhJAGeMNU",
@@ -51,7 +51,7 @@
     {
       "id": "T9BKZuZd-nE",
       "channel": "Radio Naukowe",
-      "title": "Kto zarabia na Twoich zakupach? Globalne Łańcuchy Wartości | prof. Aleksandra Parteka",
+      "title": "Pół świata pracuje na jeden telefon? Globalne Łańcuchy Wartości | prof. Aleksandra Parteka",
       "duration": 3728,
       "url": "https://podcast-digest.novvicki.pl/o/T9BKZuZd-nE?s=site&k=start",
       "start": "2:10",
@@ -68,6 +68,8 @@
       "thumbnail_t": "18:07",
       "thumbnail_link": "https://podcast-digest.novvicki.pl/o/T9BKZuZd-nE?t=1087&s=site&k=thumb",
       "published": "2026-12-10T07:00:28+00:00",
+      "original_title": "Kto zarabia na Twoich zakupach? Globalne Łańcuchy Wartości | prof. Aleksandra Parteka",
+      "title_changed": "2026-12-10T09:32:05+00:00",
       "highlights": [
         {
           "t": "8:48",
@@ -420,6 +422,53 @@
           "t": "43:42",
           "url": "https://podcast-digest.novvicki.pl/o/2-3lz25_PWs?t=2622&s=site&k=moment",
           "topic": "ABW przeprowadziła operację pod fałszywą flagą przeciwko rzekomemu rosyjskiemu szpiegowi w Bydgoszczy.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "VzbXFKYKM84",
+      "channel": "Kanał Otwarty",
+      "title": "Niemcy mają się czego obawiać? Polski multimilioner o nadchodzącym przełomie - Tomasz Karwatka",
+      "duration": 3713,
+      "url": "https://podcast-digest.novvicki.pl/o/VzbXFKYKM84?s=site&k=start",
+      "start": "0:57",
+      "start_s": 57,
+      "start_url": "https://podcast-digest.novvicki.pl/o/VzbXFKYKM84?t=57&s=site&k=start",
+      "summary": "Tomasz Karwatka omawia potencjał Polski do budowania globalnych firm technologicznych oraz rolę sztucznej inteligencji w gospodarce. Najważniejszym wnioskiem jest teza, że Polska może wyprzedzić Niemcy dzięki połączeniu wysokich kompetencji inżynierskich z istniejącą bazą przemysłową i robotyką.",
+      "title_answer": "Raczej tak: Polska ma szansę wyprzedzić Niemcy w dziedzinie AI i robotyki, ponieważ są oni zbyt przywiązani do starych systemów produkcji.",
+      "title_answer_t": "42:21",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/VzbXFKYKM84?t=2541&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura używają sensacyjnych sformułowań, ale treść odnosi się do realnych szans gospodarczych.",
+      "thumbnail_text": "WIELKA SZANSA POLSKI",
+      "thumbnail_answer": "Szansą jest wykorzystanie AI i robotyki w polskim przemyśle oraz przejmowanie firm rodzinnych przez nowych menedżerów z kompetencjami technologicznymi.",
+      "thumbnail_t": "38:01",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/VzbXFKYKM84?t=2281&s=site&k=thumb",
+      "published": "2026-12-09T08:20:24+00:00",
+      "highlights": [
+        {
+          "t": "7:33",
+          "url": "https://podcast-digest.novvicki.pl/o/VzbXFKYKM84?t=453&s=site&k=moment",
+          "topic": "Polska przeżywa swój Skype Moment dzięki sukcesom firm ElevenLabs i iSci.",
+          "replayed": false
+        },
+        {
+          "t": "9:05",
+          "url": "https://podcast-digest.novvicki.pl/o/VzbXFKYKM84?t=545&s=site&k=moment",
+          "topic": "Polskie firmy rejestrują się w USA z powodu największego rynku i inwestorów.",
+          "replayed": false
+        },
+        {
+          "t": "40:46",
+          "url": "https://podcast-digest.novvicki.pl/o/VzbXFKYKM84?t=2446&s=site&k=moment",
+          "topic": "Polskie startupy robotyczne wykorzystują bazę fabryk do trenowania modeli AI.",
+          "replayed": false
+        },
+        {
+          "t": "44:59",
+          "url": "https://podcast-digest.novvicki.pl/o/VzbXFKYKM84?t=2699&s=site&k=moment",
+          "topic": "Nowi menedżerowie mogą przejąć firmy rodzinne i zmodernizować je technologicznie.",
           "replayed": false
         }
       ]
