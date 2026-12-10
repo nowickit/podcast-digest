@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:45:48+00:00",
+  "updated": "2026-12-10T19:47:12+00:00",
   "items": [
     {
       "id": "myo0-XcMdkY",
@@ -286,7 +286,7 @@
     {
       "id": "I9LhJAGeMNU",
       "channel": "This is IT",
-      "title": "Incydent, który zmienił wszystko. „Systemy AI mają już pewien stopień doświadczania” | Nick Bostrom",
+      "title": "„AI ma już pewien stopień doświadczania”. Incydent, który zmienił wszystko. | Nick Bostrom",
       "duration": 3047,
       "url": "https://podcast-digest.novvicki.pl/o/I9LhJAGeMNU?s=site&k=start",
       "start": "0:00",
@@ -303,6 +303,8 @@
       "thumbnail_t": "0:00",
       "thumbnail_link": "https://podcast-digest.novvicki.pl/o/I9LhJAGeMNU?s=site&k=thumb",
       "published": "2026-12-10T07:30:07+00:00",
+      "original_title": "Incydent, który zmienił wszystko. „Systemy AI mają już pewien stopień doświadczania” | Nick Bostrom",
+      "title_changed": "2026-12-10T19:47:06+00:00",
       "highlights": [
         {
           "t": "15:45",

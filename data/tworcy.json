@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:45:48+00:00",
+  "updated": "2026-12-10T19:47:12+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -181,9 +181,9 @@
         "trochę": 1,
         "tak": 0
       },
-      "tracked": 21,
+      "tracked": 22,
       "title_changed": 1,
-      "thumb_tracked": 20,
+      "thumb_tracked": 21,
       "thumb_changed": 0,
       "direct_starts": 0,
       "last_published": "2026-12-09T19:00:15+00:00",
@@ -220,9 +220,9 @@
         "tak": 2
       },
       "tracked": 7,
-      "title_changed": 0,
+      "title_changed": 1,
       "thumb_tracked": 7,
-      "thumb_changed": 0,
+      "thumb_changed": 1,
       "direct_starts": 3,
       "last_published": "2026-12-10T07:30:07+00:00",
       "clickbait_index": 75,
