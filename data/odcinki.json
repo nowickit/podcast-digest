@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T13:02:42+00:00",
+  "updated": "2026-12-10T14:26:43+00:00",
   "items": [
     {
       "id": "ZJuXt7WG-Dw",
@@ -44,6 +44,53 @@
           "t": "17:16",
           "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=1036&s=site&k=moment",
           "topic": "Polska powinna nawiązywać kontakty z AfD w celu ochrony interesów państwa.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "XtMrxqaQoQA",
+      "channel": "HISTORIA REALNA",
+      "title": "Wojna mocarstw? NATO porzuca Polskę? Tusk w Chinach. Gra Bartosiaka - Jacek Bartosiak i Zychowicz",
+      "duration": 5225,
+      "url": "https://podcast-digest.novvicki.pl/o/XtMrxqaQoQA?s=site&k=start",
+      "start": "0:30",
+      "start_s": 30,
+      "start_url": "https://podcast-digest.novvicki.pl/o/XtMrxqaQoQA?t=30&s=site&k=start",
+      "summary": "Odcinek dotyczy premiery gry Systemic War oraz analizy geopolitycznej z Jackiem Bartosiakiem. Najważniejszym wnioskiem jest konieczność budowy przez Polskę własnych zdolności strategicznych i odstraszania zamiast polegania wyłącznie na sojusznikach.",
+      "title_answer": "NATO nieoficjalnie odmawia pomocy w sprawach poniżej progu wojny, uznając je za hybrydowe. Wizyta Tuska w Chinach to próba polityki wektorowej, a gra Systemic War łączy strategię z walką w czasie rzeczywistym.",
+      "title_answer_t": "19:10",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/XtMrxqaQoQA?t=1150&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura używają sensacyjnych pytań i wielkich liter, ale poruszają omawiane w rozmowie tematy.",
+      "thumbnail_text": "SZEF FBI W MOSKWIE! LIVE Z JACKIEM BARTOSIAKIEM!",
+      "thumbnail_answer": "Szef FBI odbył tajną wizytę w Moskwie, co było kolejnym z serii lotów Amerykanów do Rosji.",
+      "thumbnail_t": "6:47",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/XtMrxqaQoQA?t=407&s=site&k=thumb",
+      "published": "2026-12-10T08:45:22+00:00",
+      "highlights": [
+        {
+          "t": "6:47",
+          "url": "https://podcast-digest.novvicki.pl/o/XtMrxqaQoQA?t=407&s=site&k=moment",
+          "topic": "Szef FBI odbył tajną wizytę w Moskwie",
+          "replayed": false
+        },
+        {
+          "t": "19:10",
+          "url": "https://podcast-digest.novvicki.pl/o/XtMrxqaQoQA?t=1150&s=site&k=moment",
+          "topic": "NATO nieoficjalnie odmawia pomocy Polsce w walce z zagrożeniami hybrydowymi",
+          "replayed": false
+        },
+        {
+          "t": "24:22",
+          "url": "https://podcast-digest.novvicki.pl/o/XtMrxqaQoQA?t=1462&s=site&k=moment",
+          "topic": "Raport Strategy and Future wskazuje na konieczność blokady obwodu królewieckiego",
+          "replayed": false
+        },
+        {
+          "t": "55:29",
+          "url": "https://podcast-digest.novvicki.pl/o/XtMrxqaQoQA?t=3329&s=site&k=moment",
+          "topic": "AI generuje obecnie większość kodu w grze Systemic War",
           "replayed": false
         }
       ]
