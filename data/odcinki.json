@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-09T21:38:38+00:00",
+  "updated": "2026-12-10T05:50:05+00:00",
   "items": [
+    {
+      "id": "0al_w4gM1sA",
+      "channel": "Kanał Otwarty",
+      "title": "10.12: Zełenski krytykuje Trumpa, a prezydent Finlandii Ukrainę. Coraz więcej aut z Chin w Polsce",
+      "duration": 782,
+      "url": "https://podcast-digest.novvicki.pl/o/0al_w4gM1sA?s=site&k=start",
+      "start": "1:23",
+      "start_s": 83,
+      "start_url": "https://podcast-digest.novvicki.pl/o/0al_w4gM1sA?t=83&s=site&k=start",
+      "summary": "Odcinek przedstawia przegląd aktualnych wydarzeń politycznych i gospodarczych z Polski i świata. Najważniejszym wnioskiem jest napięcie w relacjach Ukrainy z USA oraz Finlandią, a także wyzwania polskiego sektora motoryzacyjnego wobec importu z Chin.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura rzetelnie opisują poruszane w odcinku tematy.",
+      "thumbnail_text": "ZEŁENSKI TWIERDZI, ŻE TRUMP NIE CHCE ZWYCIĘSTWA UKRAINY",
+      "thumbnail_answer": "Wołodymyr Zełenski stwierdził w wywiadzie dla Politico, że amerykańskie władze nie chcą zwycięstwa Ukrainy, ponieważ oznaczałoby to porażkę Rosji i dalszą eskalację wojny.",
+      "thumbnail_t": "1:07",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/0al_w4gM1sA?t=67&s=site&k=thumb",
+      "published": "2026-12-10T05:00:23+00:00",
+      "highlights": [
+        {
+          "t": "1:23",
+          "url": "https://podcast-digest.novvicki.pl/o/0al_w4gM1sA?t=83&s=site&k=moment",
+          "topic": "Zełenski uważa, że Donald Trump nie chce zwycięstwa Ukrainy w wojnie.",
+          "replayed": false
+        },
+        {
+          "t": "3:11",
+          "url": "https://podcast-digest.novvicki.pl/o/0al_w4gM1sA?t=191&s=site&k=moment",
+          "topic": "Prezydent Finlandii krytykuje Ukrainę za ataki na statki na Morzu Bałtyckim.",
+          "replayed": false
+        },
+        {
+          "t": "4:40",
+          "url": "https://podcast-digest.novvicki.pl/o/0al_w4gM1sA?t=280&s=site&k=moment",
+          "topic": "Projekt budżetu USA nie przewiduje budowy stałej bazy wojskowej w Polsce.",
+          "replayed": false
+        },
+        {
+          "t": "10:22",
+          "url": "https://podcast-digest.novvicki.pl/o/0al_w4gM1sA?t=622&s=site&k=moment",
+          "topic": "W Polsce zarejestrowano blisko 72 000 aut z Chin w dziesięciu miesiącach.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "bPzDd6s_OtY",
       "channel": "Strategy&Future",

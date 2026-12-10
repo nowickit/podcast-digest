@@ -1,15 +1,24 @@
 {
-  "updated": "2026-12-09T21:38:38+00:00",
+  "updated": "2026-12-10T05:50:05+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 21,
+      "episodes": 22,
       "channels": 6,
       "first": "2026-11-14T00:00:00+00:00",
-      "last": "2026-12-09T19:00:15+00:00",
+      "last": "2026-12-10T05:00:23+00:00",
       "items": [
+        {
+          "id": "0al_w4gM1sA",
+          "channel": "Kanał Otwarty",
+          "title": "10.12: Zełenski krytykuje Trumpa, a prezydent Finlandii Ukrainę. Coraz więcej aut z Chin w Polsce",
+          "published": "2026-12-10T05:00:23+00:00",
+          "claim": "Zełenski twierdzi że Donald Trump nie chce zwycięstwa Ukrainy w wojnie",
+          "t": "1:23",
+          "url": "https://podcast-digest.novvicki.pl/o/0al_w4gM1sA?t=83&s=site&k=moment"
+        },
         {
           "id": "bPzDd6s_OtY",
           "channel": "Strategy&Future",
@@ -202,7 +211,7 @@
       ],
       "hype": 100,
       "impact": 50,
-      "description": "Podcasty wskazują na wysokie straty Rosji, konkurencyjność ukraińskich firm zbrojeniowych oraz wsparcie finansowe z Europy. Różnią się w szacunkach strat rosyjskich, podając liczby od 700 tysięcy do 1,5 miliona."
+      "description": "Podcasty wskazują na wysokie straty Rosji, szacowane od 700 tysięcy do 1,5 miliona, oraz cele Rosji w Donbasie i wsparcie finansowe Europy. Pojawiają się kwestie konkurencyjności ukraińskich firm zbrojeniowych, postawy Trumpa oraz rozważań nad złagodzeniem sankcji."
     },
     {
       "name": "Obronność Polski",
@@ -331,7 +340,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 62,
+      "hype": 59,
       "impact": 50,
       "description": "Podcasty wskazują na braki w polskiej obronie przeciwlotniczej i strategii bezpieczeństwa, podkreślając konieczność zbrojeń. Pojawiają się rozbieżności w ocenie zdolności do zestrzeliwania rakiet oraz sugestie dotyczące wzorowania się na Izraelu."
     },
@@ -435,7 +444,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 48,
+      "hype": 45,
       "impact": 42,
       "description": "AI rozwiązuje złożone problemy matematyczne, lecz budzi obawy o niespójne rekomendacje, ryzyko giełdowe oraz zależność armii od USA. Wątki obejmują eksport specjalistów do Chin oraz dyskusję nad poprawnością językową terminu sztuczna inteligencja."
     },
@@ -443,11 +452,20 @@
       "name": "Relacje USA i Polski",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 7,
+      "episodes": 8,
       "channels": 3,
       "first": "2026-11-20T18:00:10+00:00",
-      "last": "2026-12-09T09:50:36+00:00",
+      "last": "2026-12-10T05:00:23+00:00",
       "items": [
+        {
+          "id": "0al_w4gM1sA",
+          "channel": "Kanał Otwarty",
+          "title": "10.12: Zełenski krytykuje Trumpa, a prezydent Finlandii Ukrainę. Coraz więcej aut z Chin w Polsce",
+          "published": "2026-12-10T05:00:23+00:00",
+          "claim": "Projekt budżetu USA nie przewiduje budowy stałej bazy wojskowej w Polsce",
+          "t": "4:40",
+          "url": "https://podcast-digest.novvicki.pl/o/0al_w4gM1sA?t=280&s=site&k=moment"
+        },
         {
           "id": "2-3lz25_PWs",
           "channel": "HISTORIA REALNA",
@@ -512,9 +530,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
         }
       ],
-      "hype": 33,
+      "hype": 36,
       "impact": 25,
-      "description": "Podcasty analizują kwestię stałej bazy USA w Polsce, wskazując na wysokie szanse jej powstania oraz wysokie koszty i czas budowy. Pojawiają się jednak rozbieżności dotyczące zapisów w ustawie NDAA oraz ostrzeżenia przed nadmiernym poleganiem na gwarancjach USA i wpływami firmy Palantir."
+      "description": "Podcasty analizują kwestię stałej bazy USA w Polsce, wskazując na brak zapisów w projekcie budżetu i NDAA oraz koszty budowy. Pojawiają się rozbieżności w ocenie szans na powstanie bazy oraz opinie o wykorzystywaniu obietnic do nacisków na polskie elity."
     },
     {
       "name": "Bezpieczeństwo w Polsce",
@@ -571,7 +589,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=2737&s=site&k=moment"
         }
       ],
-      "hype": 24,
+      "hype": 23,
       "impact": 25,
       "description": "Podcasty wskazują na niską liczbę przestępstw w Polsce, ale jednocześnie alarmują o sabotażu torów i braku odporności państwa na kryzysy. Poruszane są także kwestie bezpieczeństwa na drogach oraz systemów chłodzenia reaktora AP1000."
     },
@@ -621,7 +639,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=910&s=site&k=moment"
         }
       ],
-      "hype": 19,
+      "hype": 18,
       "impact": 25,
       "description": "Rosja jest przedstawiana jako agresor stosujący taktykę salami oraz agentów jednorazowych. Analizy wskazują na możliwość jej konwencjonalnego pokonania mimo przewagi w ataku."
     },
@@ -671,7 +689,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?s=site&k=start"
         }
       ],
-      "hype": 19,
+      "hype": 18,
       "impact": 25,
       "description": "Strategia inwestycyjna opiera się na dywersyfikacji portfela poprzez akcje, obligacje i złoto, co ogranicza spadki w kryzysie do około 20 procent. Wskazano także na długoterminowe inwestycje Buffetta w spółki japońskie oraz wybór eMaklera na konto IKE lub IKZE w 2026 roku."
     },
@@ -721,7 +739,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
         }
       ],
-      "hype": 19,
+      "hype": 18,
       "impact": 25,
       "description": "Rosja prowadzi wojnę hybrydową poprzez sabotaż, cyberataki, dywersje oraz koncepcję grillowania szaszłyków. Działania obejmują ataki dronów na jednostki w Libii i na Bałtyku oraz możliwe dywersje na statkach."
     },
@@ -771,7 +789,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/884tQHr1G9E?t=751&s=site&k=moment"
         }
       ],
-      "hype": 19,
+      "hype": 18,
       "impact": 17,
       "description": "Tworzenie treści wiąże się z monetyzacją kontrowersji i upokarzaniem osób z niepełnosprawnością lub negatywnym wpływem TikToka na poczucie jakości życia. W kwestii sukcesu wskazuje się na wyższość charyzmy nad strategią."
     },
@@ -926,7 +944,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=132&s=site&k=start"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 17,
       "description": "Jedna publikacja informuje o zamrożeniu cen gazu w 2027 roku, a druga wskazuje na potrzebę współpracy międzynarodowej i norm jakościowych przy budowie elektrowni jądrowej."
     },
@@ -958,7 +976,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/jEGoF2gxePM?t=532&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 17,
       "description": "Populizm językowy jest określany jako pojęcie nieprecyzyjne. Jednocześnie wskazuje się na zniszczenie pojęć politycznych w Polsce przez polityków."
     },
@@ -990,7 +1008,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/DdPoXVdCOj0?t=595&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 17,
       "description": "Firmy opierają ceny na psychologii konsumenta i percepcji wartości. Historia cen w serwisie Ceneo pomaga wykryć sztuczne podwyżki przed Black Friday."
     },
@@ -1022,7 +1040,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/lmjLBDDTOR0?t=1935&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 17,
       "description": "Relacje polsko ukraińskie są analizowane przez pryzmat obecnego traktowania Polski jako przydatnego sojusznika oraz historycznych napięć z okresu przed II wojną światową."
     },
@@ -1054,7 +1072,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/jEGoF2gxePM?t=184&s=site&k=start"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 17,
       "description": "Podcasty wskazują na dążenie Donalda Tuska do utrzymania władzy, orientację europejską oraz zawarcie politycznego dealu z Kaczyńskim w 2020 roku. Materiały nie wykazują wspólnych punktów zgody ani różnic w przedstawionych informacjach."
     },
@@ -1086,7 +1104,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/jEGoF2gxePM?t=3162&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 17,
       "description": "Podcasty wskazują na kryzys Trybunału Konstytucyjnego. Kanał Otwarty mówi o jego trwaniu od 2015 roku przez demontaż, natomiast TERAZ WP omawia rozwiązanie tego kryzysu."
     },
@@ -1118,7 +1136,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/qIwuc4ZSCTo?t=3534&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 8,
       "description": "Druga połowa życia wymaga przejścia od budowania tożsamości do skupienia na celu. Ciągłe osiąganie sukcesów może stać się pułapką udowadniania własnej wartości."
     },
@@ -1267,7 +1285,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 71,
+      "hype": 68,
       "impact": 33,
       "description": "Podcasty wskazują na brak konsensusu w NATO, luki w obronie powietrznej Europy oraz niechęć sojuszników do eskalacji i neutralizowania zagrożeń. Wspólnym mianownikiem jest analiza podatności na presję Rosji, a różnicą propozycja Trumpa dotycząca wzmocnienia wschodniej flanki."
     },
@@ -1344,7 +1362,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=1864&s=site&k=moment"
         }
       ],
-      "hype": 33,
+      "hype": 32,
       "impact": 25,
       "description": "Podcasty wskazują na ogromną nierównowagę i deficyt handlowy Polski z Chinami oraz gospodarczą dominację Chin. Zauważają zapowiedzi rozwoju współpracy gospodarczej Donalda Tuska, choć oceniają jego wizytę jako kurtuazyjną i bez przełomowych efektów."
     },
@@ -1622,9 +1640,41 @@
           "url": "https://podcast-digest.novvicki.pl/o/kstqg03zoMw?t=1375&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 17,
       "description": "Modele językowe generują odpowiedzi w oparciu o rachunek prawdopodobieństwa, natomiast algorytmy internetowe promują teorie spiskowe."
+    },
+    {
+      "name": "Chińskie samochody",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-03T14:59:21+00:00",
+      "last": "2026-12-10T05:00:23+00:00",
+      "items": [
+        {
+          "id": "0al_w4gM1sA",
+          "channel": "Kanał Otwarty",
+          "title": "10.12: Zełenski krytykuje Trumpa, a prezydent Finlandii Ukrainę. Coraz więcej aut z Chin w Polsce",
+          "published": "2026-12-10T05:00:23+00:00",
+          "claim": "W Polsce zarejestrowano blisko 72 000 aut z Chin w dziesięciu miesiącach",
+          "t": "10:22",
+          "url": "https://podcast-digest.novvicki.pl/o/0al_w4gM1sA?t=622&s=site&k=moment"
+        },
+        {
+          "id": "jcC4i1EeBIg",
+          "channel": "TERAZ WP",
+          "title": "Czego Adam Kornacki nauczył się po latach w \"Zakupie Kontrolowanym\"? | TERAZ Korościel #10",
+          "published": "2026-12-03T14:59:21+00:00",
+          "claim": "Chińskie marki stają się konkurencją dla producentów europejskich",
+          "t": "33:06",
+          "url": "https://podcast-digest.novvicki.pl/o/jcC4i1EeBIg?t=1986&s=site&k=moment"
+        }
+      ],
+      "hype": 9,
+      "impact": 17,
+      "description": "W Polsce zarejestrowano blisko 72 000 aut z Chin w dziesięciu miesiącach. Chińskie marki stanowią konkurencję dla producentów europejskich."
     },
     {
       "name": "Męskość",
@@ -1654,7 +1704,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=503&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 17,
       "description": "Męskość jest przedstawiana jako status oparty na sile i pieniądzach lub jako toksyczny model budowany na lęku. Oba ujęcia łączą cechy dominacji i siły."
     },
@@ -1686,7 +1736,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/0OHolS2Kcmg?t=1&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 17,
       "description": "Rosja odnotowała śmierć 65 procent mężczyzn w wieku 18 do 24 lat oraz 720 000 poległych i zaginionych żołnierzy do września 2026 roku."
     },
@@ -1718,7 +1768,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/IIX7m6qceB0?t=1503&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 17,
       "description": "Wczesne chrześcijaństwo opierało się na przekazie ustnym oraz stosowaniu praktyk magicznych utożsamianych z modlitwą. Podcasty nie wskazują punktów wspólnych ani różnic w tych stwierdzeniach."
     },
@@ -1750,7 +1800,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/C4VDqZKj8lM?t=203&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 8,
       "description": "Marine Le Pen planuje reformę UE z Włochami i Hiszpanią, podczas gdy lider partii pracy w Wielkiej Brytanii rozważa odwrócenie Brexitu."
     },
@@ -1782,7 +1832,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/kstqg03zoMw?t=362&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 8,
       "description": "Teorie spiskowe wynikają z potrzeby kontroli i wyjaśnienia chaosu. W kontekście projektów ustaw pojawiają się zwolennicy niepotwierdzonej naukowo analizy bioenergetycznej."
     },
@@ -1814,7 +1864,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1917&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 8,
       "description": "AfD zyskało wpływy poprzez objęcie funkcji premiera landu Saksonia Anhalt przez Ulricha Sigmunda. Wzrost znaczenia partii sprzyja dążeniu do całkowitego zamknięcia tematu zbrodni nazizmu."
     },
