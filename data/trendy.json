@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T08:40:02+00:00",
+  "updated": "2026-12-11T10:56:38+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -2148,6 +2148,38 @@
       "hype": 8,
       "impact": 17,
       "description": "Wczesne chrześcijaństwo opierało się na przekazie ustnym oraz stosowaniu praktyk magicznych utożsamianych z modlitwą. Podcasty nie wskazują punktów wspólnych ani różnic w tych stwierdzeniach."
+    },
+    {
+      "name": "Wpływ w mediach",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-01T17:23:30+00:00",
+      "last": "2026-12-10T11:10:07+00:00",
+      "items": [
+        {
+          "id": "aPklXL2YyS0",
+          "channel": "TERAZ WP",
+          "title": "Najwięksi kłamcy polskiego show-biznesu | Wiktor Słojkowski | TERAZ Korościel #11",
+          "published": "2026-12-10T11:10:07+00:00",
+          "claim": "Polskie gwiazdy kreują fałszywy obraz zamożności poprzez używanie podrabianych luksusowych przedmiotów",
+          "t": "9:01",
+          "url": "https://podcast-digest.novvicki.pl/o/aPklXL2YyS0?t=541&s=site&k=moment"
+        },
+        {
+          "id": "iKE6ytdQIds",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "Spektakularny UPADEK Kuby Wojewódzkiego.",
+          "published": "2026-12-01T17:23:30+00:00",
+          "claim": "Popularność w mediach nie jest równoznaczna z posiadaniem realnego wpływu na debatę publiczną",
+          "t": "22:19",
+          "url": "https://podcast-digest.novvicki.pl/o/iKE6ytdQIds?t=1339&s=site&k=moment"
+        }
+      ],
+      "hype": 8,
+      "impact": 17,
+      "description": "Media analizują rozbieżność między wizerunkiem a rzeczywistością, wskazując na kreowanie fałszywej zamożności przez gwiazdy oraz brak realnego wpływu na debatę publiczną mimo popularności."
     },
     {
       "name": "Niemiecka pamięć historyczna",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T08:40:02+00:00",
+  "updated": "2026-12-11T10:56:38+00:00",
   "items": [
     {
       "id": "KV4q3Y0nR7I",
@@ -377,6 +377,53 @@
           "t": "17:16",
           "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=1036&s=site&k=moment",
           "topic": "Polska powinna nawiązywać kontakty z AfD w celu ochrony interesów państwa.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "aPklXL2YyS0",
+      "channel": "TERAZ WP",
+      "title": "Najwięksi kłamcy polskiego show-biznesu | Wiktor Słojkowski | TERAZ Korościel #11",
+      "duration": 4902,
+      "url": "https://podcast-digest.novvicki.pl/o/aPklXL2YyS0?s=site&k=start",
+      "start": "0:29",
+      "start_s": 29,
+      "start_url": "https://podcast-digest.novvicki.pl/o/aPklXL2YyS0?t=29&s=site&k=start",
+      "summary": "Wiktor Słojkowski opowiada o kulisach polskiego show-biznesu i mechanizmach budowania wizerunku. Najważniejszym wnioskiem jest to, że luksusowe życie gwiazd to często iluzja oparta na pozorach i narcystycznej potrzebie atencji.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł obiecuje zestawienie największych kłamców, a odcinek analizuje ogólną nieuczciwość i kreowanie wizerunku w branży.",
+      "thumbnail_text": "POLSCY CELEBRYCI TO BANDA POZERÓW",
+      "thumbnail_answer": "Polskie gwiazdy często kreują fałszywy obraz zamożności, używając podrabianych luksusowych torebek lub zegarków.",
+      "thumbnail_t": "9:01",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/aPklXL2YyS0?t=541&s=site&k=thumb",
+      "published": "2026-12-10T11:10:07+00:00",
+      "highlights": [
+        {
+          "t": "9:01",
+          "url": "https://podcast-digest.novvicki.pl/o/aPklXL2YyS0?t=541&s=site&k=moment",
+          "topic": "Polskie gwiazdy często udają bogactwo używając podrabianych luksusowych przedmiotów.",
+          "replayed": false
+        },
+        {
+          "t": "11:07",
+          "url": "https://podcast-digest.novvicki.pl/o/aPklXL2YyS0?t=667&s=site&k=moment",
+          "topic": "Znana gwiazda pożyczyła od rozmówcy dwa tysiące złotych na zeszyty.",
+          "replayed": false
+        },
+        {
+          "t": "32:57",
+          "url": "https://podcast-digest.novvicki.pl/o/aPklXL2YyS0?t=1977&s=site&k=moment",
+          "topic": "Ewa Chodakowska oraz Robert i Anna Lewandowski należą do najbogatszych.",
+          "replayed": false
+        },
+        {
+          "t": "1:18:14",
+          "url": "https://podcast-digest.novvicki.pl/o/aPklXL2YyS0?t=4694&s=site&k=moment",
+          "topic": "Największym skandalem w historii polskiego show-biznesu była sprawa Kamila Durczoka.",
           "replayed": false
         }
       ]
