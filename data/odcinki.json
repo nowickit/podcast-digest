@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-11T17:54:35+00:00",
+  "updated": "2026-12-11T19:10:15+00:00",
   "items": [
+    {
+      "id": "qAUwLf80f6E",
+      "channel": "Good Times Bad Times Polska",
+      "title": "Królewiec – rosyjska twierdza czy rosyjski ciężar?",
+      "duration": 2949,
+      "url": "https://podcast-digest.novvicki.pl/o/qAUwLf80f6E?s=site&k=start",
+      "start": "3:23",
+      "start_s": 203,
+      "start_url": "https://podcast-digest.novvicki.pl/o/qAUwLf80f6E?t=203&s=site&k=start",
+      "summary": "Odcinek analizuje strategiczną rolę obwodu królewieckiego w kontekście zmian geopolitycznych po inwazji Rosji na Ukrainę. Głównym wnioskiem jest to, że eksklawa pozostaje groźnym narzędziem nacisku w działaniach hybrydowych, lecz w pełnoskalowej wojnie staje się logistycznym ciężarem i pułapką dla Rosji.",
+      "title_answer": "Raczej jedno i drugie: w działaniach hybrydowych to groźna twierdza, natomiast w pełnej wojnie staje się ciężarem z powodu izolacji i braku głębi operacyjnej.",
+      "title_answer_t": "46:59",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/qAUwLf80f6E?t=2819&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura używają emocjonalnych określeń, ale treść merytorycznie odpowiada na postawione pytania.",
+      "thumbnail_text": "DRAPIEŻNIK CZY OFIARA?",
+      "thumbnail_answer": "Obwód królewiecki jest drapieżnikiem w szarej strefie, gdzie nęka sąsiadów walką radioelektroniczną, ale w razie blokady morskiej i lądowej staje się ofiarą.",
+      "thumbnail_t": "34:02",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/qAUwLf80f6E?t=2042&s=site&k=thumb",
+      "published": "2026-12-11T17:35:20+00:00",
+      "highlights": [
+        {
+          "t": "6:19",
+          "url": "https://podcast-digest.novvicki.pl/o/qAUwLf80f6E?t=379&s=site&k=moment",
+          "topic": "System A2/AD izoluje pole walki i utrudnia pomoc dla Bałtów",
+          "replayed": false
+        },
+        {
+          "t": "13:05",
+          "url": "https://podcast-digest.novvicki.pl/o/qAUwLf80f6E?t=785&s=site&k=moment",
+          "topic": "Wojna na Ukrainie doprowadziła do drenażu wojsk lądowych z obwodu",
+          "replayed": false
+        },
+        {
+          "t": "20:24",
+          "url": "https://podcast-digest.novvicki.pl/o/qAUwLf80f6E?t=1224&s=site&k=moment",
+          "topic": "Eksklawa jest całkowicie uzależniona od dostaw z głębi Rosji",
+          "replayed": false
+        },
+        {
+          "t": "44:52",
+          "url": "https://podcast-digest.novvicki.pl/o/qAUwLf80f6E?t=2692&s=site&k=moment",
+          "topic": "Rosja stosuje doktrynę eskalacji w celu deeskalacji przy użyciu atomu",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "OaJUvtFzXYk",
       "channel": "Kanał Otwarty",

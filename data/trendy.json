@@ -1,15 +1,24 @@
 {
-  "updated": "2026-12-11T17:54:35+00:00",
+  "updated": "2026-12-11T19:10:15+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 24,
+      "episodes": 25,
       "channels": 6,
       "first": "2026-11-14T00:00:00+00:00",
-      "last": "2026-12-11T07:00:30+00:00",
+      "last": "2026-12-11T17:35:20+00:00",
       "items": [
+        {
+          "id": "qAUwLf80f6E",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Królewiec – rosyjska twierdza czy rosyjski ciężar?",
+          "published": "2026-12-11T17:35:20+00:00",
+          "claim": "Konflikt doprowadził do drenażu wojsk lądowych z obwodu królewieckiego",
+          "t": "13:05",
+          "url": "https://podcast-digest.novvicki.pl/o/qAUwLf80f6E?t=785&s=site&k=moment"
+        },
         {
           "id": "KV4q3Y0nR7I",
           "channel": "TERAZ WP",
@@ -229,7 +238,7 @@
       ],
       "hype": 100,
       "impact": 50,
-      "description": "Podcasty wskazują na rosyjskie straty i problemy żołnierzy oraz dążenie Putina do opanowania Donbasu. Wspominają o wsparciu finansowym z Europy, konkurencyjności ukraińskich firm zbrojeniowych i sceptycyzmie Donalda Trumpa wobec zwycięstwa Ukrainy."
+      "description": "Podcasty wskazują na rosyjskie dążenia do opanowania Donbasu oraz problemy żołnierzy i drenaż wojsk, przy jednoczesnym wsparciu finansowym Europy i konkurencyjności ukraińskich firm zbrojeniowych. Pojawiają się kwestie wątpliwości Trumpa co do zwycięstwa Ukrainy oraz prognozy o problemach frontu rosyjskiego pod koniec wiosny."
     },
     {
       "name": "Obronność NATO",
@@ -394,7 +403,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 71,
+      "hype": 68,
       "impact": 33,
       "description": "Podcasty wskazują na brak gotowości NATO do obrony Polski, luki w obronie powietrznej Europy oraz niechęć sojuszników do walki z zagrożeniami hybrydowymi. Podkreślają zależność od USA oraz brak konsensusu w kwestii strącania pocisków nad Ukrainą."
     },
@@ -543,7 +552,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 62,
+      "hype": 60,
       "impact": 50,
       "description": "Sztuczna inteligencja wpływa na zbrojenia, gamedev i gospodarkę, oferując przyspieszenie prototypowania i szanse rozwojowe dla Polski. Pojawiają się jednak obawy o niespójne rekomendacje, ryzyko giełdowe oraz dyskusje nad świadomością systemów AI."
     },
@@ -683,7 +692,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 58,
+      "hype": 56,
       "impact": 50,
       "description": "Podcasty wskazują na braki w polskiej obronie przeciwlotniczej i strategii bezpieczeństwa, podkreślając konieczność asertywności. Pojawiają się rozbieżności w ocenie zdolności do zestrzeliwania rakiet oraz krytyka zbyt późnych decyzji zakupowych i pustych deklaracji władz."
     },
@@ -787,7 +796,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
         }
       ],
-      "hype": 42,
+      "hype": 40,
       "impact": 25,
       "description": "Podcasty analizują kwestię stałej bazy USA w Polsce, wskazując na rozbieżności między wysokimi szansami na jej powstanie a brakiem zapisów w projektach budżetowych i ustawie NDAA. Pojawiają się opinie o wykorzystywaniu obietnicy bazy do nacisków na polskie elity oraz sugestie o zaprzestaniu polegania na gwarancjach USA."
     },
@@ -882,7 +891,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=1864&s=site&k=moment"
         }
       ],
-      "hype": 38,
+      "hype": 36,
       "impact": 33,
       "description": "Podcasty wskazują na silne uzależnienie gospodarcze Europy i USA od Chin oraz ogromny deficyt handlowy Polski. Zauważają dominację Chin w handlu i dostawach leków oraz pierwiastków ziem rzadkich."
     },
@@ -959,9 +968,68 @@
           "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=2737&s=site&k=moment"
         }
       ],
-      "hype": 29,
+      "hype": 28,
       "impact": 42,
       "description": "Podcasty wskazują na niski poziom przestępczości w Polsce i postrzeganie kraju jako bezpieczniejszego od Francji. Jednocześnie pojawiają się informacje o sabotażu torów kolejowych, braku pełnej odporności państwa na kryzysy oraz potrzebie poprawy bezpieczeństwa na drogach."
+    },
+    {
+      "name": "Wojna hybrydowa Rosji",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 5,
+      "channels": 3,
+      "first": "2026-11-24T15:00:31+00:00",
+      "last": "2026-12-11T17:35:20+00:00",
+      "items": [
+        {
+          "id": "qAUwLf80f6E",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Królewiec – rosyjska twierdza czy rosyjski ciężar?",
+          "published": "2026-12-11T17:35:20+00:00",
+          "claim": "Rosja nęka sąsiadów obwodu królewieckiego walką radioelektroniczną",
+          "t": "6:19",
+          "url": "https://podcast-digest.novvicki.pl/o/qAUwLf80f6E?t=379&s=site&k=moment"
+        },
+        {
+          "id": "HP412D2wqCQ",
+          "channel": "HISTORIA REALNA",
+          "title": "Rakiety Putina! NATO boi się eskalacji: Polsko radź sobie sama - Zbigniew Parafianowicz i Zychowicz",
+          "published": "2026-12-09T17:45:03+00:00",
+          "claim": "Rosjanie stosują koncepcję grillowania szaszłyków, aby przeciwnik nie zauważył momentu przegranej",
+          "t": "12:17",
+          "url": "https://podcast-digest.novvicki.pl/o/HP412D2wqCQ?t=737&s=site&k=moment"
+        },
+        {
+          "id": "I-6eTeN3b6Y",
+          "channel": "TERAZ WP",
+          "title": "Armia Putina odtwarza siły, gdzie uderzy po przerwie? Analiza mapy frontu | TERAZ Lewandowski",
+          "published": "2026-12-08T15:00:29+00:00",
+          "claim": "Ukraińskie drony morskie i powietrzne atakowały rosyjskie jednostki w Libii oraz na Bałtyku",
+          "t": "44:28",
+          "url": "https://podcast-digest.novvicki.pl/o/I-6eTeN3b6Y?t=2668&s=site&k=moment"
+        },
+        {
+          "id": "_kiGwypygoM",
+          "channel": "HISTORIA REALNA",
+          "title": "Rosja szykuje atak? Komandosi i samoloty. Napięcie na Bałtyku wzrasta! - Marek Budzisz i Zychowicz",
+          "published": "2026-12-07T15:55:59+00:00",
+          "claim": "Możliwe są ataki na statki oraz dywersje analogiczne do działań na Morzu Czarnym",
+          "t": "34:55",
+          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=2095&s=site&k=moment"
+        },
+        {
+          "id": "USQeWw2BTzI",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Jak Rosja prowadzi wojnę (hybrydową) przeciwko Europie.",
+          "published": "2026-11-24T15:00:31+00:00",
+          "claim": "Rosja prowadzi wojnę w cieniu wykorzystując sabotaż, cyberataki i dywersje przeciwko Europie",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
+        }
+      ],
+      "hype": 20,
+      "impact": 25,
+      "description": "Rosja prowadzi wojnę hybrydową poprzez sabotaż, cyberataki, dywersje oraz walkę radioelektroniczną. Działania obejmują koncepcję grillowania szaszłyków oraz ataki na statki, na co Ukraina odpowiada uderzeniami dronów."
     },
     {
       "name": "Ekonomia Polski",
@@ -1009,7 +1077,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
         }
       ],
-      "hype": 17,
+      "hype": 16,
       "impact": 25,
       "description": "Polski eksport wzrósł dzięki UE, lecz występuje duży deficyt handlowy z Chinami, a firmy technologiczne przenoszą rejestrację do USA. W e-commerce tylko 33% produktów realnie potaniało podczas Black Friday."
     },
@@ -1059,7 +1127,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=910&s=site&k=moment"
         }
       ],
-      "hype": 17,
+      "hype": 16,
       "impact": 25,
       "description": "Rosja jest przedstawiana jako agresor stosujący taktykę salami oraz agentów jednorazowych. Analizy wskazują na możliwość jej konwencjonalnego pokonania mimo przewagi w ataku."
     },
@@ -1109,59 +1177,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?s=site&k=start"
         }
       ],
-      "hype": 17,
+      "hype": 16,
       "impact": 25,
       "description": "Strategia inwestycyjna opiera się na dywersyfikacji portfela poprzez akcje, obligacje i złoto, co ogranicza spadki w kryzysie do około 20 procent. Wskazano także na długoterminowe inwestycje Buffetta w spółki japońskie oraz wybór eMaklera na konto IKE lub IKZE w 2026 roku."
-    },
-    {
-      "name": "Wojna hybrydowa Rosji",
-      "world": "Geopolityka i wojna",
-      "ring": "NOW",
-      "episodes": 4,
-      "channels": 3,
-      "first": "2026-11-24T15:00:31+00:00",
-      "last": "2026-12-09T17:45:03+00:00",
-      "items": [
-        {
-          "id": "HP412D2wqCQ",
-          "channel": "HISTORIA REALNA",
-          "title": "Rakiety Putina! NATO boi się eskalacji: Polsko radź sobie sama - Zbigniew Parafianowicz i Zychowicz",
-          "published": "2026-12-09T17:45:03+00:00",
-          "claim": "Rosjanie stosują koncepcję grillowania szaszłyków, aby przeciwnik nie zauważył momentu przegranej",
-          "t": "12:17",
-          "url": "https://podcast-digest.novvicki.pl/o/HP412D2wqCQ?t=737&s=site&k=moment"
-        },
-        {
-          "id": "I-6eTeN3b6Y",
-          "channel": "TERAZ WP",
-          "title": "Armia Putina odtwarza siły, gdzie uderzy po przerwie? Analiza mapy frontu | TERAZ Lewandowski",
-          "published": "2026-12-08T15:00:29+00:00",
-          "claim": "Ukraińskie drony morskie i powietrzne atakowały rosyjskie jednostki w Libii oraz na Bałtyku",
-          "t": "44:28",
-          "url": "https://podcast-digest.novvicki.pl/o/I-6eTeN3b6Y?t=2668&s=site&k=moment"
-        },
-        {
-          "id": "_kiGwypygoM",
-          "channel": "HISTORIA REALNA",
-          "title": "Rosja szykuje atak? Komandosi i samoloty. Napięcie na Bałtyku wzrasta! - Marek Budzisz i Zychowicz",
-          "published": "2026-12-07T15:55:59+00:00",
-          "claim": "Możliwe są ataki na statki oraz dywersje analogiczne do działań na Morzu Czarnym",
-          "t": "34:55",
-          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=2095&s=site&k=moment"
-        },
-        {
-          "id": "USQeWw2BTzI",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Jak Rosja prowadzi wojnę (hybrydową) przeciwko Europie.",
-          "published": "2026-11-24T15:00:31+00:00",
-          "claim": "Rosja prowadzi wojnę w cieniu wykorzystując sabotaż, cyberataki i dywersje przeciwko Europie",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
-        }
-      ],
-      "hype": 17,
-      "impact": 25,
-      "description": "Rosja prowadzi wojnę hybrydową poprzez sabotaż, cyberataki, dywersje oraz koncepcję grillowania szaszłyków. Działania obejmują ataki dronów na jednostki w Libii i na Bałtyku oraz możliwe dywersje na statkach."
     },
     {
       "name": "Tworzenie treści",
@@ -1209,7 +1227,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/884tQHr1G9E?t=751&s=site&k=moment"
         }
       ],
-      "hype": 17,
+      "hype": 16,
       "impact": 17,
       "description": "Tworzenie treści wiąże się z monetyzacją kontrowersji i upokarzaniem osób z niepełnosprawnością lub negatywnym wpływem TikToka na poczucie jakości życia. W kwestii sukcesu wskazuje się na wyższość charyzmy nad strategią."
     },
@@ -1761,9 +1779,50 @@
           "url": "https://podcast-digest.novvicki.pl/o/u9IWJdiJErw?t=2173&s=site&k=moment"
         }
       ],
-      "hype": 17,
+      "hype": 16,
       "impact": 25,
       "description": "Rosyjska propaganda wykorzystuje dezinformację do destabilizacji Polski, fałszywe stenogramy oraz budowanie wizerunku prezydenta. Władze mogą dopuszczać kontrolowaną krytykę armii jako formę szczepionki."
+    },
+    {
+      "name": "Obwód królewiecki",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 3,
+      "channels": 2,
+      "first": "2026-12-07T15:55:59+00:00",
+      "last": "2026-12-11T17:35:20+00:00",
+      "items": [
+        {
+          "id": "qAUwLf80f6E",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Królewiec – rosyjska twierdza czy rosyjski ciężar?",
+          "published": "2026-12-11T17:35:20+00:00",
+          "claim": "Eksklawa jest groźnym narzędziem nacisku hybrydowego, ale w pełnej wojnie staje się logistycznym ciężarem",
+          "t": "20:24",
+          "url": "https://podcast-digest.novvicki.pl/o/qAUwLf80f6E?t=1224&s=site&k=moment"
+        },
+        {
+          "id": "x1vzCrxAwU0",
+          "channel": "HISTORIA REALNA",
+          "title": "Tuż przy Polsce! 40,000 żołnierzy Rosji w Królewcu! Co szykuje Putin? - Piotr Zychowicz",
+          "published": "2026-12-11T08:56:09+00:00",
+          "claim": "Ukraiński wywiad donosi o planach zwiększenia liczby żołnierzy Rosji w Królewcu do 40 000",
+          "t": "13:06",
+          "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=786&s=site&k=moment"
+        },
+        {
+          "id": "_kiGwypygoM",
+          "channel": "HISTORIA REALNA",
+          "title": "Rosja szykuje atak? Komandosi i samoloty. Napięcie na Bałtyku wzrasta! - Marek Budzisz i Zychowicz",
+          "published": "2026-12-07T15:55:59+00:00",
+          "claim": "Rosjanie interpretują ćwiczenia forsowania Niemna jako przygotowania do ataku na obwód królewiecki",
+          "t": "15:10",
+          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=910&s=site&k=moment"
+        }
+      ],
+      "hype": 12,
+      "impact": 17,
+      "description": "Obwód królewiecki jest postrzegany jako narzędzie nacisku hybrydowego i potencjalny cel ataku, przy czym pojawiają się doniesienia o planach zwiększenia liczby rosyjskich żołnierzy do 40 000."
     },
     {
       "name": "Postrzeganie Polaków",
@@ -2280,38 +2339,6 @@
       "hype": 8,
       "impact": 8,
       "description": "AfD dąży do zwiększenia roli Bismarcka w edukacji, a 69% Niemców uważa, że ich przodkowie nie byli sprawcami zbrodni."
-    },
-    {
-      "name": "Obwód królewiecki",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 1,
-      "first": "2026-12-07T15:55:59+00:00",
-      "last": "2026-12-11T08:56:09+00:00",
-      "items": [
-        {
-          "id": "x1vzCrxAwU0",
-          "channel": "HISTORIA REALNA",
-          "title": "Tuż przy Polsce! 40,000 żołnierzy Rosji w Królewcu! Co szykuje Putin? - Piotr Zychowicz",
-          "published": "2026-12-11T08:56:09+00:00",
-          "claim": "Ukraiński wywiad donosi o planach zwiększenia liczby żołnierzy Rosji w Królewcu do 40 000",
-          "t": "13:06",
-          "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=786&s=site&k=moment"
-        },
-        {
-          "id": "_kiGwypygoM",
-          "channel": "HISTORIA REALNA",
-          "title": "Rosja szykuje atak? Komandosi i samoloty. Napięcie na Bałtyku wzrasta! - Marek Budzisz i Zychowicz",
-          "published": "2026-12-07T15:55:59+00:00",
-          "claim": "Rosjanie interpretują ćwiczenia forsowania Niemna jako przygotowania do ataku na obwód królewiecki",
-          "t": "15:10",
-          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=910&s=site&k=moment"
-        }
-      ],
-      "hype": 8,
-      "impact": 8,
-      "description": "Ukraiński wywiad informuje o planach zwiększenia liczby rosyjskich żołnierzy w Królewcu do 40 000. Rosjanie uznają ćwiczenia forsowania Niemna za przygotowania do ataku na ten obwód."
     },
     {
       "name": "Reforma Unii Europejskiej",

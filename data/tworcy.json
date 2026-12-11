@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T17:54:35+00:00",
+  "updated": "2026-12-11T19:10:15+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -22,22 +22,22 @@
     },
     {
       "channel": "Good Times Bad Times Polska",
-      "episodes": 6,
-      "rated": 6,
+      "episodes": 7,
+      "rated": 7,
       "clickbait": {
         "nie": 4,
-        "trochę": 0,
+        "trochę": 1,
         "tak": 2
       },
-      "tracked": 18,
+      "tracked": 19,
       "title_changed": 3,
-      "thumb_tracked": 16,
+      "thumb_tracked": 17,
       "thumb_changed": 2,
       "direct_starts": 2,
-      "last_published": "2026-12-04T15:51:03+00:00",
-      "clickbait_index": 33,
-      "avg_start_s": 98,
-      "avg_duration_s": 2712
+      "last_published": "2026-12-11T17:35:20+00:00",
+      "clickbait_index": 36,
+      "avg_start_s": 113,
+      "avg_duration_s": 2746
     },
     {
       "channel": "HISTORIA REALNA",
@@ -48,9 +48,9 @@
         "trochę": 12,
         "tak": 5
       },
-      "tracked": 20,
+      "tracked": 21,
       "title_changed": 0,
-      "thumb_tracked": 20,
+      "thumb_tracked": 21,
       "thumb_changed": 0,
       "direct_starts": 1,
       "last_published": "2026-12-11T08:56:09+00:00",
