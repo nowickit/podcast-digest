@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-11T19:10:15+00:00",
+  "updated": "2026-12-11T20:42:01+00:00",
   "items": [
+    {
+      "id": "xN4-MeBR4NU",
+      "channel": "HISTORIA REALNA",
+      "title": "Zwrot na Chiny? Jakie konkrety wizyty? Polska nie chce być wasalem USA?-Bogdan Góralczyk i Zychowicz",
+      "duration": 3655,
+      "url": "https://podcast-digest.novvicki.pl/o/xN4-MeBR4NU?s=site&k=start",
+      "start": "3:01",
+      "start_s": 181,
+      "start_url": "https://podcast-digest.novvicki.pl/o/xN4-MeBR4NU?t=181&s=site&k=start",
+      "summary": "Odcinek analizuje wizytę Donalda Tuska w Chinach i jej znaczenie geopolityczne. Profesor Góralczyk omawia ogromny deficyt handlowy Polski oraz porozumienia dotyczące logistyki w Małaszewiczach i eksportu drobiu. Najważniejszym wnioskiem jest uznanie Polski przez Chiny za poważnego partnera i bramę do Unii Europejskiej.",
+      "title_answer": "Wizyta nie jest pełnym zwrotem, lecz próbą walki z deficytem handlowym wynoszącym 233 miliardy złotych, czego efektem są trzy umowy dotyczące eksportu drobiu, modernizacji przejścia w Małaszewiczach oraz współpracy w obszarze sztucznej inteligencji. Według profesora próba wyjścia z roli wasala USA to raczej życzeniowe myślenie.",
+      "title_answer_t": "6:52",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/xN4-MeBR4NU?t=412&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura stosują sensacyjne pytania, ale treść merytorycznie odnosi się do tych zagadnień.",
+      "thumbnail_text": "CO NA TO USA? TUSK W CHINACH: SUKCES CZY PORAŻKA?",
+      "thumbnail_answer": "USA pod rządami Trumpa prawdopodobnie nie zareagują ostro na tę wizytę. Pod względem protokolarnym była ona sukcesem, ponieważ Xi Jinping złamał zasady i poprosił o rozmowę w cztery oczy.",
+      "thumbnail_t": "4:43",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/xN4-MeBR4NU?t=283&s=site&k=thumb",
+      "published": "2026-12-11T17:35:42+00:00",
+      "highlights": [
+        {
+          "t": "6:52",
+          "url": "https://podcast-digest.novvicki.pl/o/xN4-MeBR4NU?t=412&s=site&k=moment",
+          "topic": "Polska ma ogromny deficyt handlowy z Chinami wynoszący 233 miliardy złotych",
+          "replayed": false
+        },
+        {
+          "t": "12:37",
+          "url": "https://podcast-digest.novvicki.pl/o/xN4-MeBR4NU?t=757&s=site&k=moment",
+          "topic": "Xi Jinping złamał protokół i poprosił o rozmowę w cztery oczy",
+          "replayed": false
+        },
+        {
+          "t": "16:13",
+          "url": "https://podcast-digest.novvicki.pl/o/xN4-MeBR4NU?t=973&s=site&k=moment",
+          "topic": "Podpisano umowy o eksporcie drobiu i modernizacji przejścia w Małaszewiczach",
+          "replayed": false
+        },
+        {
+          "t": "25:42",
+          "url": "https://podcast-digest.novvicki.pl/o/xN4-MeBR4NU?t=1542&s=site&k=moment",
+          "topic": "Donald Trump może nie zareagować negatywnie na polskie zbliżenie z Chinami",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "qAUwLf80f6E",
       "channel": "Good Times Bad Times Polska",
@@ -1041,6 +1088,53 @@
           "t": "47:45",
           "url": "https://podcast-digest.novvicki.pl/o/HP412D2wqCQ?t=2865&s=site&k=moment",
           "topic": "Polska buduje system obrony przeciwlotniczej, lecz decyzje o zakupach zapadły zbyt późno.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "8NVF0VucrkM",
+      "channel": "Strategy&Future",
+      "title": "7 lat S&F — co zmieniliśmy, co jeszcze zmienić i co przyniesie kolejnych 7 lat? | Jacek Bartosiak",
+      "duration": 3972,
+      "url": "https://podcast-digest.novvicki.pl/o/8NVF0VucrkM?s=site&k=start",
+      "start": "0:28",
+      "start_s": 28,
+      "start_url": "https://podcast-digest.novvicki.pl/o/8NVF0VucrkM?t=28&s=site&k=start",
+      "summary": "Zespół Strategy&Future podsumowuje siedem lat swojej działalności i analizuje ewolucję polskiej debaty geopolitycznej. Najważniejszym wnioskiem jest potrzeba stworzenia państwa nowego wzoru, które odzyska sprawczość w obliczu upadku dotychczasowego ładu światowego.",
+      "title_answer": "S&F podniosło poziom debaty geopolitycznej w Polsce i przełamało państwowy monopol na analizy. Należy zmodernizować aparat państwowy, a w kolejnych latach kluczowe będą geopolityka AI oraz relacje z Niemcami i Rosją.",
+      "title_answer_t": "0:46",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/8NVF0VucrkM?t=46&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł uczciwie opisuje treść rozmowy.",
+      "thumbnail_text": "STRATEGY AND FUTURE",
+      "thumbnail_answer": "S&F to niezależne środowisko analizujące ład międzynarodowy i geopolitykę w celu zwiększenia sprawczości państwa polskiego.",
+      "thumbnail_t": "1:16",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/8NVF0VucrkM?t=76&s=site&k=thumb",
+      "published": "2026-12-09T13:45:59+00:00",
+      "highlights": [
+        {
+          "t": "1:47",
+          "url": "https://podcast-digest.novvicki.pl/o/8NVF0VucrkM?t=107&s=site&k=moment",
+          "topic": "Poziom debaty geopolitycznej w Polsce znacząco wzrósł przez ostatnie siedem lat.",
+          "replayed": false
+        },
+        {
+          "t": "10:33",
+          "url": "https://podcast-digest.novvicki.pl/o/8NVF0VucrkM?t=633&s=site&k=moment",
+          "topic": "Prymat Stanów Zjednoczonych ulega strukturalnemu uwiądowi i dekompozycji.",
+          "replayed": false
+        },
+        {
+          "t": "18:31",
+          "url": "https://podcast-digest.novvicki.pl/o/8NVF0VucrkM?t=1111&s=site&k=moment",
+          "topic": "Polska potrzebuje państwa nowego wzoru dostosowanego do współczesnych wyzwań.",
+          "replayed": false
+        },
+        {
+          "t": "27:23",
+          "url": "https://podcast-digest.novvicki.pl/o/8NVF0VucrkM?t=1643&s=site&k=moment",
+          "topic": "Rywalizacja technologiczna i AI będą kluczowe dla podmiotowości średnich państw.",
           "replayed": false
         }
       ]

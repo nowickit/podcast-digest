@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T19:10:15+00:00",
+  "updated": "2026-12-11T20:42:01+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -41,11 +41,11 @@
     },
     {
       "channel": "HISTORIA REALNA",
-      "episodes": 17,
-      "rated": 17,
+      "episodes": 18,
+      "rated": 18,
       "clickbait": {
         "nie": 0,
-        "trochę": 12,
+        "trochę": 13,
         "tak": 5
       },
       "tracked": 21,
@@ -53,10 +53,10 @@
       "thumb_tracked": 21,
       "thumb_changed": 0,
       "direct_starts": 1,
-      "last_published": "2026-12-11T08:56:09+00:00",
-      "clickbait_index": 65,
-      "avg_start_s": 111,
-      "avg_duration_s": 4796
+      "last_published": "2026-12-11T17:35:42+00:00",
+      "clickbait_index": 64,
+      "avg_start_s": 115,
+      "avg_duration_s": 4733
     },
     {
       "channel": "Kanał Otwarty",
@@ -67,9 +67,9 @@
         "trochę": 9,
         "tak": 1
       },
-      "tracked": 26,
+      "tracked": 27,
       "title_changed": 2,
-      "thumb_tracked": 26,
+      "thumb_tracked": 27,
       "thumb_changed": 2,
       "direct_starts": 0,
       "last_published": "2026-12-11T14:07:32+00:00",
@@ -174,10 +174,10 @@
     },
     {
       "channel": "Strategy&Future",
-      "episodes": 5,
-      "rated": 5,
+      "episodes": 6,
+      "rated": 6,
       "clickbait": {
-        "nie": 4,
+        "nie": 5,
         "trochę": 1,
         "tak": 0
       },
@@ -187,9 +187,9 @@
       "thumb_changed": 0,
       "direct_starts": 0,
       "last_published": "2026-12-10T18:30:11+00:00",
-      "clickbait_index": 10,
-      "avg_start_s": 101,
-      "avg_duration_s": 4722
+      "clickbait_index": 8,
+      "avg_start_s": 89,
+      "avg_duration_s": 4597
     },
     {
       "channel": "TERAZ WP",
