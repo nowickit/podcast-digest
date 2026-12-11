@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T07:26:57+00:00",
+  "updated": "2026-12-11T08:40:02+00:00",
   "items": [
     {
       "id": "KV4q3Y0nR7I",
@@ -44,6 +44,53 @@
           "t": "15:21",
           "url": "https://podcast-digest.novvicki.pl/o/KV4q3Y0nR7I?t=921&s=site&k=moment",
           "topic": "Rosja nie szuka kompromisu z Zachodem i zachowuje imperialną ideologię.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "-C6Oysa6ZiU",
+      "channel": "Kanał Otwarty",
+      "title": "Francuz, który od 30 lat mieszka w Polsce. Co go urzekło? Oliver Bault, Kamila Baranowska",
+      "duration": 3184,
+      "url": "https://podcast-digest.novvicki.pl/o/-C6Oysa6ZiU?s=site&k=start",
+      "start": "1:58",
+      "start_s": 118,
+      "start_url": "https://podcast-digest.novvicki.pl/o/-C6Oysa6ZiU?t=118&s=site&k=start",
+      "summary": "Rozmowa dotyczy aktualnej sytuacji politycznej we Francji oraz wzrostu znaczenia Davida Lisnarda. Gość dzieli się swoimi doświadczeniami z 33 lat życia w Polsce i porównuje oba kraje. Najważniejszym wnioskiem jest stwierdzenie, że Polska wyprzedziła Francję pod względem bezpieczeństwa i jakości życia.",
+      "title_answer": "Urzekła go gościnność, serdeczność oraz bliskość mentalna Polaków. Docenia również obecną w polskim społeczeństwie duchowość.",
+      "title_answer_t": "41:34",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/-C6Oysa6ZiU?t=2494&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura rzetelnie opisują treść rozmowy.",
+      "thumbnail_text": "CO FRANCUZI MÓWIĄ O POLSCE?",
+      "thumbnail_answer": "Francuzi postrzegają Polskę jako kraj bezpieczny, czysty i bogaty. Istnieją pozytywne stereotypy o pracowitości Polaków, czego przykładem jest postać polskiego hydraulika.",
+      "thumbnail_t": "43:39",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/-C6Oysa6ZiU?t=2619&s=site&k=thumb",
+      "published": "2026-12-11T07:00:10+00:00",
+      "highlights": [
+        {
+          "t": "2:04",
+          "url": "https://podcast-digest.novvicki.pl/o/-C6Oysa6ZiU?t=124&s=site&k=moment",
+          "topic": "David Lisnard wyrasta na nowego gracza francuskiej prawicy.",
+          "replayed": false
+        },
+        {
+          "t": "18:06",
+          "url": "https://podcast-digest.novvicki.pl/o/-C6Oysa6ZiU?t=1086&s=site&k=moment",
+          "topic": "Marine Le Pen planuje stworzyć blok czterech krajów blokujących decyzje UE.",
+          "replayed": false
+        },
+        {
+          "t": "21:09",
+          "url": "https://podcast-digest.novvicki.pl/o/-C6Oysa6ZiU?t=1269&s=site&k=moment",
+          "topic": "Zadłużenie publiczne Francji wzrosło do poziomu 119 procent PKB.",
+          "replayed": false
+        },
+        {
+          "t": "44:10",
+          "url": "https://podcast-digest.novvicki.pl/o/-C6Oysa6ZiU?t=2650&s=site&k=moment",
+          "topic": "Polska jest postrzegana jako kraj bezpieczniejszy i czystszy od Francji.",
           "replayed": false
         }
       ]

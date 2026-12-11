@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T07:26:57+00:00",
+  "updated": "2026-12-11T08:40:02+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -863,11 +863,20 @@
       "name": "Bezpieczeństwo w Polsce",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
-      "episodes": 5,
-      "channels": 3,
+      "episodes": 6,
+      "channels": 4,
       "first": "2026-11-22T15:57:17+00:00",
-      "last": "2026-12-02T18:00:38+00:00",
+      "last": "2026-12-11T07:00:10+00:00",
       "items": [
+        {
+          "id": "-C6Oysa6ZiU",
+          "channel": "Kanał Otwarty",
+          "title": "Francuz, który od 30 lat mieszka w Polsce. Co go urzekło? Oliver Bault, Kamila Baranowska",
+          "published": "2026-12-11T07:00:10+00:00",
+          "claim": "Polska jest postrzegana jako kraj bezpieczniejszy i czystszy od Francji",
+          "t": "44:10",
+          "url": "https://podcast-digest.novvicki.pl/o/-C6Oysa6ZiU?t=2650&s=site&k=moment"
+        },
         {
           "id": "AqHUAwdxISU",
           "channel": "TERAZ WP",
@@ -914,9 +923,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=2737&s=site&k=moment"
         }
       ],
-      "hype": 21,
-      "impact": 25,
-      "description": "Podcasty wskazują na niską liczbę przestępstw w Polsce, ale jednocześnie alarmują o sabotażu torów i braku odporności państwa na kryzysy. Poruszane są także kwestie bezpieczeństwa na drogach oraz systemów chłodzenia reaktora AP1000."
+      "hype": 25,
+      "impact": 33,
+      "description": "Polska jest postrzegana jako kraj bezpieczniejszy i z niską liczbą przestępstw względem Europy, choć odnotowano sabotaż torów kolejowych i brak pełnej odporności państwa na kryzysy. Wskazano także na potrzebę zmiany mentalności kierowców oraz system chłodzenia reaktora AP1000."
     },
     {
       "name": "Ekonomia Polski",
@@ -1981,6 +1990,38 @@
       "description": "Kupno mieszkania od dewelopera wiąże się z ryzykiem utraty środków, a blisko dwie trzecie transakcji służy celom inwestycyjnym."
     },
     {
+      "name": "Kryzys zadłużenia",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-07T12:44:23+00:00",
+      "last": "2026-12-11T07:00:10+00:00",
+      "items": [
+        {
+          "id": "-C6Oysa6ZiU",
+          "channel": "Kanał Otwarty",
+          "title": "Francuz, który od 30 lat mieszka w Polsce. Co go urzekło? Oliver Bault, Kamila Baranowska",
+          "published": "2026-12-11T07:00:10+00:00",
+          "claim": "Zadłużenie publiczne Francji osiągnęło poziom 119 procent PKB",
+          "t": "21:09",
+          "url": "https://podcast-digest.novvicki.pl/o/-C6Oysa6ZiU?t=1269&s=site&k=moment"
+        },
+        {
+          "id": "KSLVAWs-EHE",
+          "channel": "TERAZ WP",
+          "title": "Światowa gospodarka zmierza w niebezpiecznym kierunku I Kuczyński, Zalewski I Teraz WP debata #10",
+          "published": "2026-12-07T12:44:23+00:00",
+          "claim": "Istnieje obawa przed globalnym kryzysem zadłużenia państw",
+          "t": "36:27",
+          "url": "https://podcast-digest.novvicki.pl/o/KSLVAWs-EHE?t=2187&s=site&k=moment"
+        }
+      ],
+      "hype": 8,
+      "impact": 17,
+      "description": "Podcasty wskazują na problem zadłużenia, przy czym jeden skupia się na poziomie 119 procent PKB we Francji, a drugi na obawie przed globalnym kryzysem państw."
+    },
+    {
       "name": "Męskość",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEW",
@@ -2366,22 +2407,22 @@
       "description": ""
     },
     {
-      "name": "Obwód królewiecki",
+      "name": "Polityka we Francji",
       "world": "Geopolityka i wojna",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-07T15:55:59+00:00",
-      "last": "2026-12-07T15:55:59+00:00",
+      "first": "2026-12-11T07:00:10+00:00",
+      "last": "2026-12-11T07:00:10+00:00",
       "items": [
         {
-          "id": "_kiGwypygoM",
-          "channel": "HISTORIA REALNA",
-          "title": "Rosja szykuje atak? Komandosi i samoloty. Napięcie na Bałtyku wzrasta! - Marek Budzisz i Zychowicz",
-          "published": "2026-12-07T15:55:59+00:00",
-          "claim": "Rosjanie interpretują ćwiczenia forsowania Niemna jako przygotowania do ataku na obwód królewiecki",
-          "t": "15:10",
-          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=910&s=site&k=moment"
+          "id": "-C6Oysa6ZiU",
+          "channel": "Kanał Otwarty",
+          "title": "Francuz, który od 30 lat mieszka w Polsce. Co go urzekło? Oliver Bault, Kamila Baranowska",
+          "published": "2026-12-11T07:00:10+00:00",
+          "claim": "David Lisnard staje się nowym istotnym graczem francuskiej prawicy",
+          "t": "2:04",
+          "url": "https://podcast-digest.novvicki.pl/o/-C6Oysa6ZiU?t=124&s=site&k=moment"
         }
       ],
       "hype": 4,
