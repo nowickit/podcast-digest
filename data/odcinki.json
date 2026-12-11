@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-10T23:04:08+00:00",
+  "updated": "2026-12-11T06:15:07+00:00",
   "items": [
+    {
+      "id": "OIbZCsAHYD8",
+      "channel": "Kanał Otwarty",
+      "title": "11.12: Bruksela odwołuj szczyt, Rosja, USA i centra danych w Afryce, państwa Unii a Ukraina, Macron",
+      "duration": 788,
+      "url": "https://podcast-digest.novvicki.pl/o/OIbZCsAHYD8?s=site&k=start",
+      "start": "1:24",
+      "start_s": 84,
+      "start_url": "https://podcast-digest.novvicki.pl/o/OIbZCsAHYD8?t=84&s=site&k=start",
+      "summary": "Odcinek omawia aktualne wydarzenia międzynarodowe, w tym przesunięcie szczytu budżetowego UE i plany militarne USA w Polsce. Głównym wnioskiem jest rosnący wpływ nowych technologii i niestabilności politycznej na relacje globalne.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "tak",
+      "clickbait_note": "Tytuł błędnie wskazuje Afrykę jako miejsce budowy centrów danych, podczas gdy w odcinku mowa o Arktyce.",
+      "thumbnail_text": "SZEF KANCELARII: PREZYDENT BĘDZIE WETOWAŁ USTAWY PISANE W POŚPIECHU",
+      "thumbnail_answer": "Zbigniew Bogucki zapowiedział, że prezydent Karol Nawrocki będzie wetował ustawy niekonstytucyjne oraz pisane w pośpiechu.",
+      "thumbnail_t": "5:46",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/OIbZCsAHYD8?t=346&s=site&k=thumb",
+      "published": "2026-12-11T05:00:22+00:00",
+      "highlights": [
+        {
+          "t": "1:24",
+          "url": "https://podcast-digest.novvicki.pl/o/OIbZCsAHYD8?t=84&s=site&k=moment",
+          "topic": "Szczyt budżetowy Unii Europejskiej został przesunięty na połowę stycznia.",
+          "replayed": false
+        },
+        {
+          "t": "3:16",
+          "url": "https://podcast-digest.novvicki.pl/o/OIbZCsAHYD8?t=196&s=site&k=moment",
+          "topic": "Rosja i USA rozmawiają o budowie centrów danych w Arktyce.",
+          "replayed": false
+        },
+        {
+          "t": "4:45",
+          "url": "https://podcast-digest.novvicki.pl/o/OIbZCsAHYD8?t=285&s=site&k=moment",
+          "topic": "Donald Trump negocjuje wysłanie 5000 amerykańskich żołnierzy do Polski.",
+          "replayed": false
+        },
+        {
+          "t": "10:45",
+          "url": "https://podcast-digest.novvicki.pl/o/OIbZCsAHYD8?t=645&s=site&k=moment",
+          "topic": "Emmanuel Macron chce inwestować w AI dla transformacji sił zbrojnych.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "tmMZnVwEAQo",
       "channel": "Strategy&Future",
