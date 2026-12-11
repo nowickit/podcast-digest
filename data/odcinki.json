@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-11T06:15:07+00:00",
+  "updated": "2026-12-11T07:26:57+00:00",
   "items": [
+    {
+      "id": "KV4q3Y0nR7I",
+      "channel": "TERAZ WP",
+      "title": "Trzy miliony pytań do Putina i telefony od narodu. Jak Rosja podsumowuje rok? | Anna Maria Dyner",
+      "duration": 1043,
+      "url": "https://podcast-digest.novvicki.pl/o/KV4q3Y0nR7I?s=site&k=start",
+      "start": "1:04",
+      "start_s": 64,
+      "start_url": "https://podcast-digest.novvicki.pl/o/KV4q3Y0nR7I?t=64&s=site&k=start",
+      "summary": "Anna Maria Dyner analizuje połączony format podsumowania roku przez Władimira Putina, składający się z bezpośredniej linii i konferencji prasowej. Głównym wnioskiem jest to, że Rosja pozostaje antyzachodnia, nie szuka kompromisu i jest gotowa do dalszego wysiłku wojennego.",
+      "title_answer": "Rosja podsumowuje rok w ramach połączonej bezpośredniej linii z obywatelami oraz wielkiej konferencji prasowej, podczas których wpłynęło ponad 3 miliony pytań i zgłoszeń.",
+      "title_answer_t": "1:04",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/KV4q3Y0nR7I?t=64&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie opisują format oraz skalę wydarzenia.",
+      "thumbnail_text": "ROSJA PYTA, PUTIN SIĘ TŁUMACZY",
+      "thumbnail_answer": "Obywatele dzwonią do prezydenta z problemami bytowymi, takimi jak inflacja czy brak opieki zdrowotnej, a Putin buduje wizerunek troskliwego cara. Odpowiedzi często służą propagandzie sukcesu lub zrzucaniu odpowiedzialności na stronę ukraińską.",
+      "thumbnail_t": "2:36",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/KV4q3Y0nR7I?t=156&s=site&k=thumb",
+      "published": "2026-12-11T07:00:30+00:00",
+      "highlights": [
+        {
+          "t": "6:08",
+          "url": "https://podcast-digest.novvicki.pl/o/KV4q3Y0nR7I?t=368&s=site&k=moment",
+          "topic": "Putin twierdzi, że Rosja zajęła 10% terytoriów Donbasu w tym roku.",
+          "replayed": false
+        },
+        {
+          "t": "10:02",
+          "url": "https://podcast-digest.novvicki.pl/o/KV4q3Y0nR7I?t=602&s=site&k=moment",
+          "topic": "Mieszkańcy Krymu i Donbasu skarżą się na brak paliw i żywności.",
+          "replayed": false
+        },
+        {
+          "t": "12:41",
+          "url": "https://podcast-digest.novvicki.pl/o/KV4q3Y0nR7I?t=761&s=site&k=moment",
+          "topic": "Bezpośrednia linia służy upuszczeniu pary i budowaniu wizerunku troskliwego prezydenta.",
+          "replayed": false
+        },
+        {
+          "t": "15:21",
+          "url": "https://podcast-digest.novvicki.pl/o/KV4q3Y0nR7I?t=921&s=site&k=moment",
+          "topic": "Rosja nie szuka kompromisu z Zachodem i zachowuje imperialną ideologię.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "OIbZCsAHYD8",
       "channel": "Kanał Otwarty",
@@ -51,7 +98,7 @@
     {
       "id": "tmMZnVwEAQo",
       "channel": "Strategy&Future",
-      "title": "Przedpremierowa Prezentacja Trybu Multiplayer SYSTEMIC WAR by Play of Battle",
+      "title": "Przedpremierowa Prezentacja Trybu Multiplayer SYSTEMIC WAR by Play of Battle | 9.12.2026 |",
       "duration": 6951,
       "url": "https://podcast-digest.novvicki.pl/o/tmMZnVwEAQo?s=site&k=start",
       "start": "1:27",
@@ -68,6 +115,8 @@
       "thumbnail_t": "",
       "thumbnail_link": "",
       "published": "2026-12-10T18:30:11+00:00",
+      "original_title": "Przedpremierowa Prezentacja Trybu Multiplayer SYSTEMIC WAR by Play of Battle",
+      "title_changed": "2026-12-11T07:15:47+00:00",
       "highlights": [
         {
           "t": "6:43",
