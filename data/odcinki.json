@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-11T15:38:04+00:00",
+  "updated": "2026-12-11T17:54:35+00:00",
   "items": [
+    {
+      "id": "OaJUvtFzXYk",
+      "channel": "Kanał Otwarty",
+      "title": "Paweł Rakowski: Wstrząs polityczny w Izraelu. Bójki w Kensecie. Natanjahu odchodzi, ale czy zatonie?",
+      "duration": 3103,
+      "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?s=site&k=start",
+      "start": "2:45",
+      "start_s": 165,
+      "start_url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=165&s=site&k=start",
+      "summary": "Odcinek dotyczy utraty władzy przez Benjamina Netanjahu i powołania nowego premiera, Gadiego Eisenkota. Głównym wnioskiem jest to, że nowy rząd dąży do poprawy relacji międzynarodowych poprzez tzw. debibizację, choć polityczna przyszłość Netanjahu pozostaje otwarta.",
+      "title_answer": "Raczej nie: Netanjahu zapowiada powrót do władzy, a sąd uznał, że jego wina w sprawach korupcyjnych jest niewielka.",
+      "title_answer_t": "2:46",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=166&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura stosują sensacyjne słownictwo, ale treść faktycznie dotyczy zmiany władzy w Izraelu.",
+      "thumbnail_text": "UPADEK BIBIEGO",
+      "thumbnail_answer": "Benjamin Netanjahu, znany jako Bibi, stracił władzę po głosowaniu w Knesecie, a nowym premierem został Gadi Eisenkot.",
+      "thumbnail_t": "2:46",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=166&s=site&k=thumb",
+      "published": "2026-12-11T14:07:32+00:00",
+      "highlights": [
+        {
+          "t": "2:46",
+          "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=166&s=site&k=moment",
+          "topic": "Benjamin Netanjahu stracił władzę po burzliwym głosowaniu w Knesecie.",
+          "replayed": false
+        },
+        {
+          "t": "19:25",
+          "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=1165&s=site&k=moment",
+          "topic": "Gadi Eisenkot jest pierwszym sefardyjczykiem na stanowisku premiera Izraela.",
+          "replayed": false
+        },
+        {
+          "t": "34:15",
+          "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=2055&s=site&k=moment",
+          "topic": "Nowy rząd planuje debibizację, czyli poprawę relacji z Europą i USA.",
+          "replayed": false
+        },
+        {
+          "t": "44:52",
+          "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=2692&s=site&k=moment",
+          "topic": "Relacje z Polską mogą być trudne przez powiązania Yaira Lapida z lewicą.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "x1vzCrxAwU0",
       "channel": "HISTORIA REALNA",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T13:36:06+00:00",
+  "updated": "2026-12-11T17:54:35+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -2122,6 +2122,38 @@
       "description": "Deweloperzy omijają ustawę deweloperską sprzedając lokale użytkowe zamiast mieszkań. Powstają również mikro kawalerki o powierzchni od 10 do 16 metrów kwadratowych."
     },
     {
+      "name": "Polityka Izraela",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-11T08:56:09+00:00",
+      "last": "2026-12-11T14:07:32+00:00",
+      "items": [
+        {
+          "id": "OaJUvtFzXYk",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Wstrząs polityczny w Izraelu. Bójki w Kensecie. Natanjahu odchodzi, ale czy zatonie?",
+          "published": "2026-12-11T14:07:32+00:00",
+          "claim": "Benjamin Netanjahu stracił władzę po głosowaniu w Knesecie a nowym premierem został Gadi Eisenkot",
+          "t": "2:46",
+          "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=166&s=site&k=moment"
+        },
+        {
+          "id": "x1vzCrxAwU0",
+          "channel": "HISTORIA REALNA",
+          "title": "Tuż przy Polsce! 40,000 żołnierzy Rosji w Królewcu! Co szykuje Putin? - Piotr Zychowicz",
+          "published": "2026-12-11T08:56:09+00:00",
+          "claim": "Eisenkot został nowym premierem Izraela po zakończeniu epoki Benjamina Netanjahu",
+          "t": "27:09",
+          "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=1629&s=site&k=moment"
+        }
+      ],
+      "hype": 8,
+      "impact": 17,
+      "description": "Gadi Eisenkot został nowym premierem Izraela po utracie władzy przez Benjamina Netanjahu. Oba podcasty są w tej kwestii zgodne."
+    },
+    {
       "name": "Relacje z Rosją",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -2507,29 +2539,6 @@
       "description": ""
     },
     {
-      "name": "Polityka Izraela",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-11T08:56:09+00:00",
-      "last": "2026-12-11T08:56:09+00:00",
-      "items": [
-        {
-          "id": "x1vzCrxAwU0",
-          "channel": "HISTORIA REALNA",
-          "title": "Tuż przy Polsce! 40,000 żołnierzy Rosji w Królewcu! Co szykuje Putin? - Piotr Zychowicz",
-          "published": "2026-12-11T08:56:09+00:00",
-          "claim": "Eisenkot został nowym premierem Izraela po zakończeniu epoki Benjamina Netanjahu",
-          "t": "27:09",
-          "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=1629&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Polityka we Francji",
       "world": "Geopolityka i wojna",
       "ring": "NEXT",
@@ -2569,6 +2578,52 @@
           "claim": "Błąd hazardzisty to przekonanie że kolejna próba musi przynieść wygraną",
           "t": "5:52",
           "url": "https://podcast-digest.novvicki.pl/o/NClffqBTD5A?t=352&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Relacje Izraela z Zachodem",
+      "world": "Geopolityka i wojna",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-11T14:07:32+00:00",
+      "last": "2026-12-11T14:07:32+00:00",
+      "items": [
+        {
+          "id": "OaJUvtFzXYk",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Wstrząs polityczny w Izraelu. Bójki w Kensecie. Natanjahu odchodzi, ale czy zatonie?",
+          "published": "2026-12-11T14:07:32+00:00",
+          "claim": "Nowy rząd planuje debibizację w celu poprawy relacji z USA i Europą",
+          "t": "34:15",
+          "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=2055&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Relacje z Polską",
+      "world": "Geopolityka i wojna",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-11T14:07:32+00:00",
+      "last": "2026-12-11T14:07:32+00:00",
+      "items": [
+        {
+          "id": "OaJUvtFzXYk",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Wstrząs polityczny w Izraelu. Bójki w Kensecie. Natanjahu odchodzi, ale czy zatonie?",
+          "published": "2026-12-11T14:07:32+00:00",
+          "claim": "Współpraca z Polską może być utrudniona przez powiązania Yaira Lapida z lewicą",
+          "t": "44:52",
+          "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=2692&s=site&k=moment"
         }
       ],
       "hype": 4,
@@ -2684,29 +2739,6 @@
           "claim": "Aktor stosował terapię zastępczą testosteronem pod ścisłą kontrolą lekarską",
           "t": "13:27",
           "url": "https://podcast-digest.novvicki.pl/o/hfBIi2dnPG8?t=807&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Uprawnienia KAS",
-      "world": "Polityka w Polsce",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-08T05:00:37+00:00",
-      "last": "2026-12-08T05:00:37+00:00",
-      "items": [
-        {
-          "id": "zyS4bmzQdaI",
-          "channel": "Kanał Otwarty",
-          "title": "8.12: Trump ostrzega przed shutdownem, KAS z dostępem do kont bankowych Polaków, delegalizacja AfD",
-          "published": "2026-12-08T05:00:37+00:00",
-          "claim": "KAS będzie mogła uzyskać dane o kontach bankowych głównie za zgodą sądu",
-          "t": "4:59",
-          "url": "https://podcast-digest.novvicki.pl/o/zyS4bmzQdaI?t=299&s=site&k=moment"
         }
       ],
       "hype": 4,
