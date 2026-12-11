@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T14:37:32+00:00",
+  "updated": "2026-12-11T15:38:04+00:00",
   "items": [
     {
       "id": "x1vzCrxAwU0",
@@ -337,7 +337,7 @@
     {
       "id": "hfBIi2dnPG8",
       "channel": "Przemek Górczyk Podcast",
-      "title": "#617 Kiedy Udawanie Staje Się Prawdą? Co Daje Ci Trzeźwość, Czego Nie Dało Ci Picie? - Borys Szyc",
+      "title": "#617 Jak Zbudować Formę Życia Mają 48 Lat? Jak Powstają Największe Produkcje Netflixa? - Borys Szyc",
       "duration": 4210,
       "url": "https://podcast-digest.novvicki.pl/o/hfBIi2dnPG8?s=site&k=start",
       "start": "2:26",
@@ -354,6 +354,8 @@
       "thumbnail_t": "4:43",
       "thumbnail_link": "https://podcast-digest.novvicki.pl/o/hfBIi2dnPG8?t=283&s=site&k=thumb",
       "published": "2026-12-10T15:58:10+00:00",
+      "original_title": "#617 Kiedy Udawanie Staje Się Prawdą? Co Daje Ci Trzeźwość, Czego Nie Dało Ci Picie? - Borys Szyc",
+      "title_changed": "2026-12-11T15:37:48+00:00",
       "highlights": [
         {
           "t": "8:02",
@@ -1067,7 +1069,7 @@
         {
           "t": "7:33",
           "url": "https://podcast-digest.novvicki.pl/o/VzbXFKYKM84?t=453&s=site&k=moment",
-          "topic": "Polska przeżywa swój Skype Moment dzięki sukcesom firm ElevenLabs i iSci.",
+          "topic": "Polska przeżywa swój Skype Moment dzięki sukcesom firm ElevenLabs i ICEYE.",
           "replayed": false
         },
         {
