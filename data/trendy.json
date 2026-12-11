@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T10:56:38+00:00",
+  "updated": "2026-12-11T13:36:06+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -235,11 +235,20 @@
       "name": "Obronność NATO",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 16,
+      "episodes": 17,
       "channels": 4,
       "first": "2026-11-26T20:30:49+00:00",
-      "last": "2026-12-10T08:45:22+00:00",
+      "last": "2026-12-10T13:10:59+00:00",
       "items": [
+        {
+          "id": "SroI9KPCOH0",
+          "channel": "Kanał Otwarty",
+          "title": "USA wycofają wojska z Europy? Dr Beata Górka-Winter ostrzega przed decyzjami Trumpa",
+          "published": "2026-12-10T13:10:59+00:00",
+          "claim": "Koncepcja NATO 3.0 może służyć jako kamuflaż do przerzucenia odpowiedzialności za obronę na Europę",
+          "t": "5:59",
+          "url": "https://podcast-digest.novvicki.pl/o/SroI9KPCOH0?t=359&s=site&k=moment"
+        },
         {
           "id": "XtMrxqaQoQA",
           "channel": "HISTORIA REALNA",
@@ -385,9 +394,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 67,
+      "hype": 71,
       "impact": 33,
-      "description": "Podcasty wskazują na brak gotowości NATO do obrony Polski, luki w obronie powietrznej Europy oraz niechęć Sojuszu do pomocy w walce z zagrożeniami hybrydowymi. Podkreślają zależność od USA i wykorzystywanie braku konsensusu przez Rosję do dominacji eskalacyjnej."
+      "description": "Podcasty wskazują na brak gotowości NATO do obrony Polski, luki w obronie powietrznej Europy oraz niechęć sojuszników do walki z zagrożeniami hybrydowymi. Podkreślają zależność od USA oraz brak konsensusu w kwestii strącania pocisków nad Ukrainą."
     },
     {
       "name": "Sztuczna inteligencja",
@@ -682,7 +691,7 @@
       "name": "Relacje USA i Polski",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 9,
+      "episodes": 10,
       "channels": 3,
       "first": "2026-11-20T18:00:10+00:00",
       "last": "2026-12-11T05:00:22+00:00",
@@ -695,6 +704,15 @@
           "claim": "Donald Trump negocjuje wysłanie 5000 amerykańskich żołnierzy do Polski",
           "t": "4:45",
           "url": "https://podcast-digest.novvicki.pl/o/OIbZCsAHYD8?t=285&s=site&k=moment"
+        },
+        {
+          "id": "SroI9KPCOH0",
+          "channel": "Kanał Otwarty",
+          "title": "USA wycofają wojska z Europy? Dr Beata Górka-Winter ostrzega przed decyzjami Trumpa",
+          "published": "2026-12-10T13:10:59+00:00",
+          "claim": "Szanse na stałą bazę USA w Polsce pozostają duże dzięki relacjom bilateralnym",
+          "t": "9:33",
+          "url": "https://podcast-digest.novvicki.pl/o/SroI9KPCOH0?t=573&s=site&k=moment"
         },
         {
           "id": "0al_w4gM1sA",
@@ -769,19 +787,28 @@
           "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
         }
       ],
-      "hype": 38,
+      "hype": 42,
       "impact": 25,
-      "description": "Podcasty analizują kwestię stałej bazy USA w Polsce, wskazując na brak zapisów o niej w budżecie i ustawie NDAA przy jednoczesnych szansach na jej powstanie wynoszących 70 do 80 procent. Pojawiają się opinie o wykorzystywaniu obietnicy bazy do nacisków na polskie elity oraz ryzyku przejęcia kontroli nad systemem wojskowym przez Palantir."
+      "description": "Podcasty analizują kwestię stałej bazy USA w Polsce, wskazując na rozbieżności między wysokimi szansami na jej powstanie a brakiem zapisów w projektach budżetowych i ustawie NDAA. Pojawiają się opinie o wykorzystywaniu obietnicy bazy do nacisków na polskie elity oraz sugestie o zaprzestaniu polegania na gwarancjach USA."
     },
     {
       "name": "Relacje z Chinami",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
-      "episodes": 8,
+      "episodes": 9,
       "channels": 4,
       "first": "2026-11-27T07:00:07+00:00",
-      "last": "2026-12-10T07:00:28+00:00",
+      "last": "2026-12-10T13:10:59+00:00",
       "items": [
+        {
+          "id": "SroI9KPCOH0",
+          "channel": "Kanał Otwarty",
+          "title": "USA wycofają wojska z Europy? Dr Beata Górka-Winter ostrzega przed decyzjami Trumpa",
+          "published": "2026-12-10T13:10:59+00:00",
+          "claim": "Europa ma niewielkie lewary nacisku na Chiny przez duże uzależnienie gospodarcze",
+          "t": "18:58",
+          "url": "https://podcast-digest.novvicki.pl/o/SroI9KPCOH0?t=1138&s=site&k=moment"
+        },
         {
           "id": "T9BKZuZd-nE",
           "channel": "Radio Naukowe",
@@ -855,19 +882,28 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=1864&s=site&k=moment"
         }
       ],
-      "hype": 33,
+      "hype": 38,
       "impact": 33,
-      "description": "Podcasty wskazują na dominację gospodarczą Chin oraz ogromny deficyt handlowy Polski i zależność USA od chińskich leków oraz Europy od pierwiastków ziem rzadkich. Zauważają zapowiedzi rozwoju współpracy gospodarczej Donalda Tuska, choć jego wizyta w Pekinie nie przyniosła przełomowych efektów."
+      "description": "Podcasty wskazują na silne uzależnienie gospodarcze Europy i USA od Chin oraz ogromny deficyt handlowy Polski. Zauważają dominację Chin w handlu i dostawach leków oraz pierwiastków ziem rzadkich."
     },
     {
       "name": "Bezpieczeństwo w Polsce",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
-      "episodes": 6,
-      "channels": 4,
+      "episodes": 7,
+      "channels": 5,
       "first": "2026-11-22T15:57:17+00:00",
-      "last": "2026-12-11T07:00:10+00:00",
+      "last": "2026-12-11T08:56:09+00:00",
       "items": [
+        {
+          "id": "x1vzCrxAwU0",
+          "channel": "HISTORIA REALNA",
+          "title": "Tuż przy Polsce! 40,000 żołnierzy Rosji w Królewcu! Co szykuje Putin? - Piotr Zychowicz",
+          "published": "2026-12-11T08:56:09+00:00",
+          "claim": "Donald Trump chwali Polskę za bardzo niski poziom przestępczości",
+          "t": "40:15",
+          "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=2415&s=site&k=moment"
+        },
         {
           "id": "-C6Oysa6ZiU",
           "channel": "Kanał Otwarty",
@@ -923,9 +959,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=2737&s=site&k=moment"
         }
       ],
-      "hype": 25,
-      "impact": 33,
-      "description": "Polska jest postrzegana jako kraj bezpieczniejszy i z niską liczbą przestępstw względem Europy, choć odnotowano sabotaż torów kolejowych i brak pełnej odporności państwa na kryzysy. Wskazano także na potrzebę zmiany mentalności kierowców oraz system chłodzenia reaktora AP1000."
+      "hype": 29,
+      "impact": 42,
+      "description": "Podcasty wskazują na niski poziom przestępczości w Polsce i postrzeganie kraju jako bezpieczniejszego od Francji. Jednocześnie pojawiają się informacje o sabotażu torów kolejowych, braku pełnej odporności państwa na kryzysy oraz potrzebie poprawy bezpieczeństwa na drogach."
     },
     {
       "name": "Ekonomia Polski",
@@ -2214,6 +2250,38 @@
       "description": "AfD dąży do zwiększenia roli Bismarcka w edukacji, a 69% Niemców uważa, że ich przodkowie nie byli sprawcami zbrodni."
     },
     {
+      "name": "Obwód królewiecki",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-07T15:55:59+00:00",
+      "last": "2026-12-11T08:56:09+00:00",
+      "items": [
+        {
+          "id": "x1vzCrxAwU0",
+          "channel": "HISTORIA REALNA",
+          "title": "Tuż przy Polsce! 40,000 żołnierzy Rosji w Królewcu! Co szykuje Putin? - Piotr Zychowicz",
+          "published": "2026-12-11T08:56:09+00:00",
+          "claim": "Ukraiński wywiad donosi o planach zwiększenia liczby żołnierzy Rosji w Królewcu do 40 000",
+          "t": "13:06",
+          "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=786&s=site&k=moment"
+        },
+        {
+          "id": "_kiGwypygoM",
+          "channel": "HISTORIA REALNA",
+          "title": "Rosja szykuje atak? Komandosi i samoloty. Napięcie na Bałtyku wzrasta! - Marek Budzisz i Zychowicz",
+          "published": "2026-12-07T15:55:59+00:00",
+          "claim": "Rosjanie interpretują ćwiczenia forsowania Niemna jako przygotowania do ataku na obwód królewiecki",
+          "t": "15:10",
+          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=910&s=site&k=moment"
+        }
+      ],
+      "hype": 8,
+      "impact": 8,
+      "description": "Ukraiński wywiad informuje o planach zwiększenia liczby rosyjskich żołnierzy w Królewcu do 40 000. Rosjanie uznają ćwiczenia forsowania Niemna za przygotowania do ataku na ten obwód."
+    },
+    {
       "name": "Reforma Unii Europejskiej",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -2439,6 +2507,29 @@
       "description": ""
     },
     {
+      "name": "Polityka Izraela",
+      "world": "Geopolityka i wojna",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-11T08:56:09+00:00",
+      "last": "2026-12-11T08:56:09+00:00",
+      "items": [
+        {
+          "id": "x1vzCrxAwU0",
+          "channel": "HISTORIA REALNA",
+          "title": "Tuż przy Polsce! 40,000 żołnierzy Rosji w Królewcu! Co szykuje Putin? - Piotr Zychowicz",
+          "published": "2026-12-11T08:56:09+00:00",
+          "claim": "Eisenkot został nowym premierem Izraela po zakończeniu epoki Benjamina Netanjahu",
+          "t": "27:09",
+          "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=1629&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Polityka we Francji",
       "world": "Geopolityka i wojna",
       "ring": "NEXT",
@@ -2478,29 +2569,6 @@
           "claim": "Błąd hazardzisty to przekonanie że kolejna próba musi przynieść wygraną",
           "t": "5:52",
           "url": "https://podcast-digest.novvicki.pl/o/NClffqBTD5A?t=352&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Relacje damsko męskie",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-07T17:00:20+00:00",
-      "last": "2026-12-07T17:00:20+00:00",
-      "items": [
-        {
-          "id": "FCz1lCXJC3U",
-          "channel": "Czasem czuły, czasem barbarzyńca",
-          "title": "Czy kobiety naprawdę chcą wrażliwych mężczyzn? Socjolożka o relacjach damsko-męskich",
-          "published": "2026-12-07T17:00:20+00:00",
-          "claim": "Współczesne relacje są w stanie anomii z powodu braku jasnych zasad",
-          "t": "2:03",
-          "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=123&s=site&k=moment"
         }
       ],
       "hype": 4,
