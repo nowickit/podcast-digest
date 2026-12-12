@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T16:00:51+00:00",
+  "updated": "2026-12-12T18:13:10+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1887,11 +1887,20 @@
       "name": "Rosyjska propaganda",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
-      "episodes": 4,
+      "episodes": 5,
       "channels": 3,
       "first": "2026-11-29T18:02:08+00:00",
-      "last": "2026-12-11T07:00:30+00:00",
+      "last": "2026-12-12T16:00:08+00:00",
       "items": [
+        {
+          "id": "S7c8b5YZY0k",
+          "channel": "Kanał Otwarty",
+          "title": "Berezyna 1812. Wielka klęska Napoleona czy genialne zwycięstwo? Prof. Hieronim Grala",
+          "published": "2026-12-12T16:00:08+00:00",
+          "claim": "Rosja wykorzystała Berezynę w propagandzie jako symbol ostatecznej klęski najeźdźcy",
+          "t": "57:08",
+          "url": "https://podcast-digest.novvicki.pl/o/S7c8b5YZY0k?t=3428&s=site&k=moment"
+        },
         {
           "id": "KV4q3Y0nR7I",
           "channel": "TERAZ WP",
@@ -1929,9 +1938,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/u9IWJdiJErw?t=2173&s=site&k=moment"
         }
       ],
-      "hype": 16,
+      "hype": 20,
       "impact": 25,
-      "description": "Rosyjska propaganda wykorzystuje dezinformację do destabilizacji Polski, fałszywe stenogramy oraz budowanie wizerunku prezydenta. Władze mogą dopuszczać kontrolowaną krytykę armii jako formę szczepionki."
+      "description": "Rosyjska propaganda wykorzystuje dezinformację, fałszywe stenogramy i symbolikę historyczną do destabilizacji Polski oraz budowania wizerunku prezydenta. Wskazano na stosowanie kontrolowanej krytyki armii jako formy szczepionki."
     },
     {
       "name": "Obwód królewiecki",
@@ -2551,29 +2560,6 @@
       "description": ""
     },
     {
-      "name": "Kryzys autorytetów",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-08T14:33:21+00:00",
-      "last": "2026-12-08T14:33:21+00:00",
-      "items": [
-        {
-          "id": "TmO72EAV1KE",
-          "channel": "TERAZ WP",
-          "title": "Grzegorz Braun autorytetem na nowe czasy? I prof. Marcin Matczak I TERAZ Wyżga #11",
-          "published": "2026-12-08T14:33:21+00:00",
-          "claim": "Nowoczesny autorytet powinien opierać się na relacji i osobistym świadectwie zamiast na formalnym nadaniu",
-          "t": "20:52",
-          "url": "https://podcast-digest.novvicki.pl/o/TmO72EAV1KE?t=1252&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Mechanizmy hazardowe w grach",
       "world": "Nauka i technologia",
       "ring": "NEXT",
@@ -2643,22 +2629,22 @@
       "description": ""
     },
     {
-      "name": "Psychologia hazardu",
-      "world": "Społeczeństwo i zdrowie",
+      "name": "Przeprawa przez Berezynę",
+      "world": "Historia",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-08T15:02:19+00:00",
-      "last": "2026-12-08T15:02:19+00:00",
+      "first": "2026-12-12T16:00:08+00:00",
+      "last": "2026-12-12T16:00:08+00:00",
       "items": [
         {
-          "id": "NClffqBTD5A",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "EPIDEMIA HAZARDU 2.0 POGRĄŻA MŁODYCH MĘŻCZYZN",
-          "published": "2026-12-08T15:02:19+00:00",
-          "claim": "Błąd hazardzisty to przekonanie że kolejna próba musi przynieść wygraną",
-          "t": "5:52",
-          "url": "https://podcast-digest.novvicki.pl/o/NClffqBTD5A?t=352&s=site&k=moment"
+          "id": "S7c8b5YZY0k",
+          "channel": "Kanał Otwarty",
+          "title": "Berezyna 1812. Wielka klęska Napoleona czy genialne zwycięstwo? Prof. Hieronim Grala",
+          "published": "2026-12-12T16:00:08+00:00",
+          "claim": "Operacja była strategicznym zwycięstwem Napoleona, który ocalił rdzeń swojej armii",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/S7c8b5YZY0k?t=93&s=site&k=start"
         }
       ],
       "hype": 4,
@@ -2820,6 +2806,29 @@
           "claim": "Aktor stosował terapię zastępczą testosteronem pod ścisłą kontrolą lekarską",
           "t": "13:27",
           "url": "https://podcast-digest.novvicki.pl/o/hfBIi2dnPG8?t=807&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Wyprawa Napoleona na Moskwę",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-12T16:00:08+00:00",
+      "last": "2026-12-12T16:00:08+00:00",
+      "items": [
+        {
+          "id": "S7c8b5YZY0k",
+          "channel": "Kanał Otwarty",
+          "title": "Berezyna 1812. Wielka klęska Napoleona czy genialne zwycięstwo? Prof. Hieronim Grala",
+          "published": "2026-12-12T16:00:08+00:00",
+          "claim": "Straty Napoleona w całej wyprawie na Moskwę sięgały 580 tysięcy żołnierzy",
+          "t": "45:40",
+          "url": "https://podcast-digest.novvicki.pl/o/S7c8b5YZY0k?t=2740&s=site&k=moment"
         }
       ],
       "hype": 4,

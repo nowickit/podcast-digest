@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-12T07:57:59+00:00",
+  "updated": "2026-12-12T18:13:10+00:00",
   "items": [
+    {
+      "id": "S7c8b5YZY0k",
+      "channel": "Kanał Otwarty",
+      "title": "Berezyna 1812. Wielka klęska Napoleona czy genialne zwycięstwo? Prof. Hieronim Grala",
+      "duration": 3836,
+      "url": "https://podcast-digest.novvicki.pl/o/S7c8b5YZY0k?s=site&k=start",
+      "start": "1:33",
+      "start_s": 93,
+      "start_url": "https://podcast-digest.novvicki.pl/o/S7c8b5YZY0k?t=93&s=site&k=start",
+      "summary": "Odcinek analizuje przeprawę przez Berezynę w 1812 roku jako operację militarnie udaną, ale ludzko tragiczną. Najważniejszym wnioskiem jest to, że Napoleon ocalił rdzeń swojej armii, choć wydarzenie stało się symbolem upadku jego potęgi.",
+      "title_answer": "Operacja była strategicznym zwycięstwem, ponieważ Napoleon wyprowadził z okrążenia sprawną część armii i zmylił admirała Czyczagowa. Jednocześnie była to ludzka tragedia, w której zginęło lub dostało się do niewoli kilkadziesiąt tysięcy maruderów.",
+      "title_answer_t": "34:10",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/S7c8b5YZY0k?t=2050&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie zapowiadają tematykę rozmowy o roli Polaków i ocenie bitwy.",
+      "thumbnail_text": "POLACY URATOWALI NAPOLEONA",
+      "thumbnail_answer": "Polscy żołnierze pod dowództwem generałów Zajączka, Dąbrowskiego i Kniaziewicza powstrzymali Rosjan i odrzucili ich od przeprawy. Ich determinacja umożliwiła ewakuację rdzenia Wielkiej Armii.",
+      "thumbnail_t": "28:41",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/S7c8b5YZY0k?t=1721&s=site&k=thumb",
+      "published": "2026-12-12T16:00:08+00:00",
+      "highlights": [
+        {
+          "t": "24:46",
+          "url": "https://podcast-digest.novvicki.pl/o/S7c8b5YZY0k?t=1486&s=site&k=moment",
+          "topic": "Saperzy budowali mosty w lodowatej wodzie, z czego ocalało ośmiu żołnierzy.",
+          "replayed": false
+        },
+        {
+          "t": "30:54",
+          "url": "https://podcast-digest.novvicki.pl/o/S7c8b5YZY0k?t=1854&s=site&k=moment",
+          "topic": "Generał Zajączek prowadził polskie oddziały przeciwko Rosjanom i stracił nogę.",
+          "replayed": false
+        },
+        {
+          "t": "45:40",
+          "url": "https://podcast-digest.novvicki.pl/o/S7c8b5YZY0k?t=2740&s=site&k=moment",
+          "topic": "Straty Napoleona w całej wyprawie na Moskwę sięgały 580 tysięcy żołnierzy.",
+          "replayed": false
+        },
+        {
+          "t": "57:08",
+          "url": "https://podcast-digest.novvicki.pl/o/S7c8b5YZY0k?t=3428&s=site&k=moment",
+          "topic": "Rosja wykorzystała Berezynę w propagandzie jako symbol ostatecznej klęski najeźdźcy.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "xN4-MeBR4NU",
       "channel": "HISTORIA REALNA",
