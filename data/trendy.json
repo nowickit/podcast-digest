@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T09:58:52+00:00",
+  "updated": "2026-12-12T16:00:51+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1596,6 +1596,38 @@
       "description": "Oszczędzanie polega na nawyku płacenia sobie przed zakupami, wyborze produktów o niższym koszcie jednego użycia oraz transferze środków z TFI na tanie konto maklerskie."
     },
     {
+      "name": "Algorytmy internetowe",
+      "world": "Nauka i technologia",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-11-28T16:00:18+00:00",
+      "last": "2026-12-09T18:00:07+00:00",
+      "items": [
+        {
+          "id": "hBnEdXWkIGI",
+          "channel": "Kanał Otwarty",
+          "title": "ChatGPT manipuluje Twoimi zakupami? Raport PromptEye o zakupach z AI",
+          "published": "2026-12-09T18:00:07+00:00",
+          "claim": "Modele językowe generują różne odpowiedzi na to samo pytanie przez rachunek prawdopodobieństwa",
+          "t": "7:31",
+          "url": "https://podcast-digest.novvicki.pl/o/hBnEdXWkIGI?t=451&s=site&k=moment"
+        },
+        {
+          "id": "kstqg03zoMw",
+          "channel": "TERAZ WP",
+          "title": "Teorie spiskowe od kuchni. Dlaczego wierzymy w spiski? | TERAZ Modzelewski #3",
+          "published": "2026-11-28T16:00:18+00:00",
+          "claim": "Algorytmy w internecie promują rozprzestrzenianie się teorii spiskowych",
+          "t": "22:55",
+          "url": "https://podcast-digest.novvicki.pl/o/kstqg03zoMw?t=1375&s=site&k=moment"
+        }
+      ],
+      "hype": 8,
+      "impact": 17,
+      "description": "Modele językowe generują odpowiedzi w oparciu o rachunek prawdopodobieństwa, natomiast algorytmy internetowe promują teorie spiskowe."
+    },
+    {
       "name": "Ceny energii",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
@@ -1818,6 +1850,38 @@
       "hype": 8,
       "impact": 8,
       "description": "Druga połowa życia wymaga przejścia od budowania tożsamości do skupienia na celu. Ciągłe osiąganie sukcesów może stać się pułapką udowadniania własnej wartości."
+    },
+    {
+      "name": "Teorie spiskowe",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-11-28T16:00:18+00:00",
+      "last": "2026-12-04T13:00:35+00:00",
+      "items": [
+        {
+          "id": "VEqCbYt2U4c",
+          "channel": "TERAZ WP",
+          "title": "Pseudonauka z państwowym certyfikatem. Jak kapituluje państwo? | Michał Janczura | Tu i Teraz",
+          "published": "2026-12-04T13:00:35+00:00",
+          "claim": "W grupie roboczej projektu ustawy działają zwolennicy niepotwierdzonej naukowo analizy bioenergetycznej",
+          "t": "9:26",
+          "url": "https://podcast-digest.novvicki.pl/o/VEqCbYt2U4c?t=566&s=site&k=moment"
+        },
+        {
+          "id": "kstqg03zoMw",
+          "channel": "TERAZ WP",
+          "title": "Teorie spiskowe od kuchni. Dlaczego wierzymy w spiski? | TERAZ Modzelewski #3",
+          "published": "2026-11-28T16:00:18+00:00",
+          "claim": "Wierzenie w spiski wynika z potrzeby kontroli i wyjaśnienia chaosu",
+          "t": "6:02",
+          "url": "https://podcast-digest.novvicki.pl/o/kstqg03zoMw?t=362&s=site&k=moment"
+        }
+      ],
+      "hype": 8,
+      "impact": 8,
+      "description": "Teorie spiskowe wynikają z potrzeby kontroli i wyjaśnienia chaosu. W kontekście projektów ustaw pojawiają się zwolennicy niepotwierdzonej naukowo analizy bioenergetycznej."
     },
     {
       "name": "Rosyjska propaganda",
@@ -2073,38 +2137,6 @@
       "hype": 12,
       "impact": 8,
       "description": "Wpływy AfD objawiają się poprzez objęcie funkcji premiera landu Saksonia Anhalt przez Ulricha Sigmunda oraz dążenie do zamknięcia tematu zbrodni nazizmu. Pojawia się postulat nawiązywania kontaktów z tą partią dla ochrony interesów Polski."
-    },
-    {
-      "name": "Algorytmy internetowe",
-      "world": "Nauka i technologia",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-11-28T16:00:18+00:00",
-      "last": "2026-12-09T18:00:07+00:00",
-      "items": [
-        {
-          "id": "hBnEdXWkIGI",
-          "channel": "Kanał Otwarty",
-          "title": "ChatGPT manipuluje Twoimi zakupami? Raport PromptEye o zakupach z AI",
-          "published": "2026-12-09T18:00:07+00:00",
-          "claim": "Modele językowe generują różne odpowiedzi na to samo pytanie przez rachunek prawdopodobieństwa",
-          "t": "7:31",
-          "url": "https://podcast-digest.novvicki.pl/o/hBnEdXWkIGI?t=451&s=site&k=moment"
-        },
-        {
-          "id": "kstqg03zoMw",
-          "channel": "TERAZ WP",
-          "title": "Teorie spiskowe od kuchni. Dlaczego wierzymy w spiski? | TERAZ Modzelewski #3",
-          "published": "2026-11-28T16:00:18+00:00",
-          "claim": "Algorytmy w internecie promują rozprzestrzenianie się teorii spiskowych",
-          "t": "22:55",
-          "url": "https://podcast-digest.novvicki.pl/o/kstqg03zoMw?t=1375&s=site&k=moment"
-        }
-      ],
-      "hype": 8,
-      "impact": 17,
-      "description": "Modele językowe generują odpowiedzi w oparciu o rachunek prawdopodobieństwa, natomiast algorytmy internetowe promują teorie spiskowe."
     },
     {
       "name": "Chińskie samochody",
@@ -2425,38 +2457,6 @@
       "hype": 8,
       "impact": 8,
       "description": "Marine Le Pen planuje reformę UE z Włochami i Hiszpanią, podczas gdy lider partii pracy w Wielkiej Brytanii rozważa odwrócenie Brexitu."
-    },
-    {
-      "name": "Teorie spiskowe",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 1,
-      "first": "2026-11-28T16:00:18+00:00",
-      "last": "2026-12-04T13:00:35+00:00",
-      "items": [
-        {
-          "id": "VEqCbYt2U4c",
-          "channel": "TERAZ WP",
-          "title": "Pseudonauka z państwowym certyfikatem. Jak kapituluje państwo? | Michał Janczura | Tu i Teraz",
-          "published": "2026-12-04T13:00:35+00:00",
-          "claim": "W grupie roboczej projektu ustawy działają zwolennicy niepotwierdzonej naukowo analizy bioenergetycznej",
-          "t": "9:26",
-          "url": "https://podcast-digest.novvicki.pl/o/VEqCbYt2U4c?t=566&s=site&k=moment"
-        },
-        {
-          "id": "kstqg03zoMw",
-          "channel": "TERAZ WP",
-          "title": "Teorie spiskowe od kuchni. Dlaczego wierzymy w spiski? | TERAZ Modzelewski #3",
-          "published": "2026-11-28T16:00:18+00:00",
-          "claim": "Wierzenie w spiski wynika z potrzeby kontroli i wyjaśnienia chaosu",
-          "t": "6:02",
-          "url": "https://podcast-digest.novvicki.pl/o/kstqg03zoMw?t=362&s=site&k=moment"
-        }
-      ],
-      "hype": 8,
-      "impact": 8,
-      "description": "Teorie spiskowe wynikają z potrzeby kontroli i wyjaśnienia chaosu. W kontekście projektów ustaw pojawiają się zwolennicy niepotwierdzonej naukowo analizy bioenergetycznej."
     },
     {
       "name": "Bunt w więzieniu",
