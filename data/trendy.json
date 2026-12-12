@@ -1,15 +1,24 @@
 {
-  "updated": "2026-12-12T18:13:10+00:00",
+  "updated": "2026-12-12T20:23:07+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 25,
+      "episodes": 26,
       "channels": 6,
       "first": "2026-11-14T00:00:00+00:00",
-      "last": "2026-12-11T17:35:20+00:00",
+      "last": "2026-12-12T12:48:51+00:00",
       "items": [
+        {
+          "id": "eWDPAELYq_0",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Trump ogłosił noworoczne zawieszenie broni. Nowy rząd w Izraelu. Raport Mateusza Lachowskiego.",
+          "published": "2026-12-12T12:48:51+00:00",
+          "claim": "Donald Trump ogłosił noworoczny i świąteczny rozejm w Ukrainie",
+          "t": "9:28",
+          "url": "https://podcast-digest.novvicki.pl/o/eWDPAELYq_0?t=568&s=site&k=moment"
+        },
         {
           "id": "qAUwLf80f6E",
           "channel": "Good Times Bad Times Polska",
@@ -238,7 +247,7 @@
       ],
       "hype": 100,
       "impact": 50,
-      "description": "Podcasty wskazują na rosyjskie dążenia do opanowania Donbasu oraz problemy żołnierzy i drenaż wojsk, przy jednoczesnym wsparciu finansowym Europy i konkurencyjności ukraińskich firm zbrojeniowych. Pojawiają się kwestie wątpliwości Trumpa co do zwycięstwa Ukrainy oraz prognozy o problemach frontu rosyjskiego pod koniec wiosny."
+      "description": "Podcasty informują o deklaracjach Donalda Trumpa w kwestii rozejmu oraz braku chęci zwycięstwa Ukrainy, a także o stratach i problemach Rosji na froncie. Wspominają o wsparciu finansowym z Europy oraz konkurencyjności ukraińskich firm zbrojeniowych."
     },
     {
       "name": "Sztuczna inteligencja",
@@ -403,7 +412,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 68,
+      "hype": 65,
       "impact": 50,
       "description": "Sztuczna inteligencja wpływa na współpracę międzynarodową, zbrojenia oraz przyspiesza tworzenie gier i kodu. Dyskusje obejmują zarówno korzyści technologiczne, jak i kwestie etyczne dotyczące odczuwania AI oraz niespójności rekomendacji zakupowych."
     },
@@ -570,7 +579,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 68,
+      "hype": 65,
       "impact": 33,
       "description": "Podcasty wskazują na brak gotowości NATO do obrony Polski, luki w obronie powietrznej Europy oraz niechęć sojuszników do walki z zagrożeniami hybrydowymi. Podkreślają zależność od USA oraz brak konsensusu w kwestii strącania pocisków nad Ukrainą."
     },
@@ -710,7 +719,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 56,
+      "hype": 54,
       "impact": 50,
       "description": "Podcasty wskazują na braki w polskiej obronie przeciwlotniczej i strategii bezpieczeństwa, podkreślając konieczność asertywności. Pojawiają się rozbieżności w ocenie zdolności do zestrzeliwania rakiet oraz krytyka zbyt późnych decyzji zakupowych i pustych deklaracji władz."
     },
@@ -823,7 +832,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
         }
       ],
-      "hype": 44,
+      "hype": 42,
       "impact": 25,
       "description": "Podcasty różnią się w ocenie szans na powstanie stałej bazy USA w Polsce, wskazując zarówno na wysokie prawdopodobieństwo, jak i brak zapisów w projektach budżetowych. Zgadzają się natomiast, że kwestia ta wiąże się z negocjacjami wojskowymi oraz wpływem USA na polskie elity."
     },
@@ -927,7 +936,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=1864&s=site&k=moment"
         }
       ],
-      "hype": 40,
+      "hype": 38,
       "impact": 33,
       "description": "Podcasty wskazują na ogromny deficyt handlowy Polski z Chinami oraz uzależnienie gospodarcze Europy od chińskich pierwiastków ziem rzadkich. Zgadzają się co do dominacji gospodarczej Chin, a różnią się w ocenie wizyty Donalda Tuska, która z jednej strony zapowiadała rozwój współpracy, a z drugiej nie przyniosła przełomowych efektów."
     },
@@ -1004,7 +1013,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=2737&s=site&k=moment"
         }
       ],
-      "hype": 28,
+      "hype": 27,
       "impact": 42,
       "description": "Podcasty wskazują na niski poziom przestępczości w Polsce i postrzeganie kraju jako bezpieczniejszego od Francji. Jednocześnie pojawiają się informacje o sabotażu torów kolejowych, braku pełnej odporności państwa na kryzysy oraz potrzebie poprawy bezpieczeństwa na drogach."
     },
@@ -1012,11 +1021,20 @@
       "name": "Wojna hybrydowa Rosji",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 5,
-      "channels": 3,
+      "episodes": 6,
+      "channels": 4,
       "first": "2026-11-24T15:00:31+00:00",
-      "last": "2026-12-11T17:35:20+00:00",
+      "last": "2026-12-12T12:48:51+00:00",
       "items": [
+        {
+          "id": "eWDPAELYq_0",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Trump ogłosił noworoczne zawieszenie broni. Nowy rząd w Izraelu. Raport Mateusza Lachowskiego.",
+          "published": "2026-12-12T12:48:51+00:00",
+          "claim": "W serbskiej fabryce materiałów wybuchowych doszło do serii potężnych eksplozji",
+          "t": "20:04",
+          "url": "https://podcast-digest.novvicki.pl/o/eWDPAELYq_0?t=1204&s=site&k=moment"
+        },
         {
           "id": "qAUwLf80f6E",
           "channel": "Good Times Bad Times Polska",
@@ -1063,9 +1081,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
         }
       ],
-      "hype": 20,
-      "impact": 25,
-      "description": "Rosja prowadzi wojnę hybrydową poprzez sabotaż, cyberataki, dywersje oraz walkę radioelektroniczną. Działania obejmują koncepcję grillowania szaszłyków oraz ataki na statki, na co Ukraina odpowiada uderzeniami dronów."
+      "hype": 23,
+      "impact": 33,
+      "description": "Rosja prowadzi wojnę hybrydową poprzez sabotaż, cyberataki, walkę radioelektroniczną oraz dywersje w Europie i na morzach. Podcasty wskazują na konkretne działania, takie jak ataki na statki, eksplozje w Serbii czy koncepcję grillowania szaszłyków."
     },
     {
       "name": "Ekonomia Polski",
@@ -1113,7 +1131,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
         }
       ],
-      "hype": 16,
+      "hype": 15,
       "impact": 25,
       "description": "Polski eksport wzrósł dzięki UE, lecz występuje duży deficyt handlowy z Chinami, a firmy technologiczne przenoszą rejestrację do USA. W e-commerce tylko 33% produktów realnie potaniało podczas Black Friday."
     },
@@ -1163,7 +1181,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=910&s=site&k=moment"
         }
       ],
-      "hype": 16,
+      "hype": 15,
       "impact": 25,
       "description": "Rosja jest przedstawiana jako agresor stosujący taktykę salami oraz agentów jednorazowych. Analizy wskazują na możliwość jej konwencjonalnego pokonania mimo przewagi w ataku."
     },
@@ -1213,7 +1231,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?s=site&k=start"
         }
       ],
-      "hype": 16,
+      "hype": 15,
       "impact": 25,
       "description": "Strategia inwestycyjna opiera się na dywersyfikacji portfela poprzez akcje, obligacje i złoto, co ogranicza spadki w kryzysie do około 20 procent. Wskazano także na długoterminowe inwestycje Buffetta w spółki japońskie oraz wybór eMaklera na konto IKE lub IKZE w 2026 roku."
     },
@@ -1263,7 +1281,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/884tQHr1G9E?t=751&s=site&k=moment"
         }
       ],
-      "hype": 16,
+      "hype": 15,
       "impact": 17,
       "description": "Tworzenie treści wiąże się z monetyzacją kontrowersji i upokarzaniem osób z niepełnosprawnością lub negatywnym wpływem TikToka na poczucie jakości życia. W kwestii sukcesu wskazuje się na wyższość charyzmy nad strategią."
     },
@@ -1938,9 +1956,50 @@
           "url": "https://podcast-digest.novvicki.pl/o/u9IWJdiJErw?t=2173&s=site&k=moment"
         }
       ],
-      "hype": 20,
+      "hype": 19,
       "impact": 25,
       "description": "Rosyjska propaganda wykorzystuje dezinformację, fałszywe stenogramy i symbolikę historyczną do destabilizacji Polski oraz budowania wizerunku prezydenta. Wskazano na stosowanie kontrolowanej krytyki armii jako formy szczepionki."
+    },
+    {
+      "name": "Polityka Izraela",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 3,
+      "channels": 3,
+      "first": "2026-12-11T08:56:09+00:00",
+      "last": "2026-12-12T12:48:51+00:00",
+      "items": [
+        {
+          "id": "eWDPAELYq_0",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Trump ogłosił noworoczne zawieszenie broni. Nowy rząd w Izraelu. Raport Mateusza Lachowskiego.",
+          "published": "2026-12-12T12:48:51+00:00",
+          "claim": "Gadi Eisenkot został premierem w nowym rządzie Izraela",
+          "t": "27:55",
+          "url": "https://podcast-digest.novvicki.pl/o/eWDPAELYq_0?t=1675&s=site&k=moment"
+        },
+        {
+          "id": "OaJUvtFzXYk",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Wstrząs polityczny w Izraelu. Bójki w Kensecie. Natanjahu odchodzi, ale czy zatonie?",
+          "published": "2026-12-11T14:07:32+00:00",
+          "claim": "Benjamin Netanjahu stracił władzę po głosowaniu w Knesecie a nowym premierem został Gadi Eisenkot",
+          "t": "2:46",
+          "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=166&s=site&k=moment"
+        },
+        {
+          "id": "x1vzCrxAwU0",
+          "channel": "HISTORIA REALNA",
+          "title": "Tuż przy Polsce! 40,000 żołnierzy Rosji w Królewcu! Co szykuje Putin? - Piotr Zychowicz",
+          "published": "2026-12-11T08:56:09+00:00",
+          "claim": "Eisenkot został nowym premierem Izraela po zakończeniu epoki Benjamina Netanjahu",
+          "t": "27:09",
+          "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=1629&s=site&k=moment"
+        }
+      ],
+      "hype": 12,
+      "impact": 25,
+      "description": "Gadi Eisenkot został nowym premierem Izraela po utracie władzy przez Benjamina Netanjahu. Wszystkie odcinki są zgodne co do zmiany premiera."
     },
     {
       "name": "Obwód królewiecki",
@@ -2306,38 +2365,6 @@
       "hype": 8,
       "impact": 17,
       "description": "Deweloperzy omijają ustawę deweloperską sprzedając lokale użytkowe zamiast mieszkań. Powstają również mikro kawalerki o powierzchni od 10 do 16 metrów kwadratowych."
-    },
-    {
-      "name": "Polityka Izraela",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-12-11T08:56:09+00:00",
-      "last": "2026-12-11T14:07:32+00:00",
-      "items": [
-        {
-          "id": "OaJUvtFzXYk",
-          "channel": "Kanał Otwarty",
-          "title": "Paweł Rakowski: Wstrząs polityczny w Izraelu. Bójki w Kensecie. Natanjahu odchodzi, ale czy zatonie?",
-          "published": "2026-12-11T14:07:32+00:00",
-          "claim": "Benjamin Netanjahu stracił władzę po głosowaniu w Knesecie a nowym premierem został Gadi Eisenkot",
-          "t": "2:46",
-          "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=166&s=site&k=moment"
-        },
-        {
-          "id": "x1vzCrxAwU0",
-          "channel": "HISTORIA REALNA",
-          "title": "Tuż przy Polsce! 40,000 żołnierzy Rosji w Królewcu! Co szykuje Putin? - Piotr Zychowicz",
-          "published": "2026-12-11T08:56:09+00:00",
-          "claim": "Eisenkot został nowym premierem Izraela po zakończeniu epoki Benjamina Netanjahu",
-          "t": "27:09",
-          "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=1629&s=site&k=moment"
-        }
-      ],
-      "hype": 8,
-      "impact": 17,
-      "description": "Gadi Eisenkot został nowym premierem Izraela po utracie władzy przez Benjamina Netanjahu. Oba podcasty są w tej kwestii zgodne."
     },
     {
       "name": "Relacje z Rosją",

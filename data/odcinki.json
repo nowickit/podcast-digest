@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T18:13:10+00:00",
+  "updated": "2026-12-12T20:23:07+00:00",
   "items": [
     {
       "id": "S7c8b5YZY0k",
@@ -44,6 +44,53 @@
           "t": "57:08",
           "url": "https://podcast-digest.novvicki.pl/o/S7c8b5YZY0k?t=3428&s=site&k=moment",
           "topic": "Rosja wykorzystała Berezynę w propagandzie jako symbol ostatecznej klęski najeźdźcy.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "eWDPAELYq_0",
+      "channel": "Mateusz Lachowski - Korespondent PL",
+      "title": "Trump ogłosił noworoczne zawieszenie broni. Nowy rząd w Izraelu. Raport Mateusza Lachowskiego.",
+      "duration": 4107,
+      "url": "https://podcast-digest.novvicki.pl/o/eWDPAELYq_0?s=site&k=start",
+      "start": "0:02",
+      "start_s": 2,
+      "start_url": "https://podcast-digest.novvicki.pl/o/eWDPAELYq_0?t=2&s=site&k=start",
+      "summary": "Mateusz Lachowski omawia ogłoszone przez Donalda Trumpa krótkie zawieszenie broni w wojnie ukraińsko-rosyjskiej oraz powołanie nowego rządu w Izraelu. Autor analizuje potencjalny rosyjski sabotaż w serbskich fabrykach zbrojeniowych i zamach na generała w Kijowie. Najważniejszym wnioskiem jest utrzymująca się niestabilność bezpieczeństwa na wschodniej flance NATO.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł uczciwie opisuje główne tematy poruszone w raporcie.",
+      "thumbnail_text": "",
+      "thumbnail_answer": "",
+      "thumbnail_t": "",
+      "thumbnail_link": "",
+      "published": "2026-12-12T12:48:51+00:00",
+      "highlights": [
+        {
+          "t": "9:28",
+          "url": "https://podcast-digest.novvicki.pl/o/eWDPAELYq_0?t=568&s=site&k=moment",
+          "topic": "Donald Trump ogłosił rozejm noworoczny oraz świąteczny w Ukrainie.",
+          "replayed": false
+        },
+        {
+          "t": "20:04",
+          "url": "https://podcast-digest.novvicki.pl/o/eWDPAELYq_0?t=1204&s=site&k=moment",
+          "topic": "W serbskiej fabryce materiałów wybuchowych doszło do serii potężnych eksplozji.",
+          "replayed": false
+        },
+        {
+          "t": "27:55",
+          "url": "https://podcast-digest.novvicki.pl/o/eWDPAELYq_0?t=1675&s=site&k=moment",
+          "topic": "Gadi Eisenkot objął funkcję premiera w nowym rządzie Izraela.",
+          "replayed": false
+        },
+        {
+          "t": "58:08",
+          "url": "https://podcast-digest.novvicki.pl/o/eWDPAELYq_0?t=3488&s=site&k=moment",
+          "topic": "W centrum Kijowa zginął generał brygady Sergij Sirczenko w zamachu.",
           "replayed": false
         }
       ]
