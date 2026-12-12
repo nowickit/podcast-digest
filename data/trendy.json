@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T07:57:59+00:00",
+  "updated": "2026-12-12T09:58:52+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1756,6 +1756,38 @@
       "description": "Wellness przejawia się w dyscyplinie treningowej prowadzącej do utraty wagi oraz w trendach z TikToka, które czynią zdrowe nawyki produktem i symbolem statusu."
     },
     {
+      "name": "Wczesne chrześcijaństwo",
+      "world": "Historia",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-11-28T09:32:04+00:00",
+      "last": "2026-12-03T15:58:11+00:00",
+      "items": [
+        {
+          "id": "DlTV-UhRU0w",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#615 Czego Nie Wiesz o Egzorcyzmach? Co Demon Robił z Opętanym? - prof. Robert Wiśniewski",
+          "published": "2026-12-03T15:58:11+00:00",
+          "claim": "Chrześcijanie pierwszych wieków stosowali praktyki magiczne i nie odróżniali ich od modlitw",
+          "t": "30:23",
+          "url": "https://podcast-digest.novvicki.pl/o/DlTV-UhRU0w?t=1823&s=site&k=moment"
+        },
+        {
+          "id": "IIX7m6qceB0",
+          "channel": "Radio Naukowe",
+          "title": "Kiedy chrześcijaństwo stało się „porządną religią\"? | Robert Wiśniewski, Łukasz Niesiołowski-Spanò",
+          "published": "2026-11-28T09:32:04+00:00",
+          "claim": "Wczesne chrześcijaństwo opierało się na przekazie ustnym zamiast na tekstach",
+          "t": "25:03",
+          "url": "https://podcast-digest.novvicki.pl/o/IIX7m6qceB0?t=1503&s=site&k=moment"
+        }
+      ],
+      "hype": 8,
+      "impact": 17,
+      "description": "Wczesne chrześcijaństwo opierało się na przekazie ustnym oraz stosowaniu praktyk magicznych utożsamianych z modlitwą. Podcasty nie wskazują punktów wspólnych ani różnic w tych stwierdzeniach."
+    },
+    {
       "name": "Kryzys połowy życia",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
@@ -2297,38 +2329,6 @@
       "hype": 8,
       "impact": 17,
       "description": "Polska wygrała z Rosją w wyborach do jednostki kontrolnej ONZ, natomiast partia AfD dąży do odnowienia relacji handlowych i gazowych z Rosją."
-    },
-    {
-      "name": "Wczesne chrześcijaństwo",
-      "world": "Historia",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-11-28T09:32:04+00:00",
-      "last": "2026-12-03T15:58:11+00:00",
-      "items": [
-        {
-          "id": "DlTV-UhRU0w",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#615 Czego Nie Wiesz o Egzorcyzmach? Co Demon Robił z Opętanym? - prof. Robert Wiśniewski",
-          "published": "2026-12-03T15:58:11+00:00",
-          "claim": "Chrześcijanie pierwszych wieków stosowali praktyki magiczne i nie odróżniali ich od modlitw",
-          "t": "30:23",
-          "url": "https://podcast-digest.novvicki.pl/o/DlTV-UhRU0w?t=1823&s=site&k=moment"
-        },
-        {
-          "id": "IIX7m6qceB0",
-          "channel": "Radio Naukowe",
-          "title": "Kiedy chrześcijaństwo stało się „porządną religią\"? | Robert Wiśniewski, Łukasz Niesiołowski-Spanò",
-          "published": "2026-11-28T09:32:04+00:00",
-          "claim": "Wczesne chrześcijaństwo opierało się na przekazie ustnym zamiast na tekstach",
-          "t": "25:03",
-          "url": "https://podcast-digest.novvicki.pl/o/IIX7m6qceB0?t=1503&s=site&k=moment"
-        }
-      ],
-      "hype": 8,
-      "impact": 17,
-      "description": "Wczesne chrześcijaństwo opierało się na przekazie ustnym oraz stosowaniu praktyk magicznych utożsamianych z modlitwą. Podcasty nie wskazują punktów wspólnych ani różnic w tych stwierdzeniach."
     },
     {
       "name": "Wpływ w mediach",
