@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T20:42:01+00:00",
+  "updated": "2026-12-12T07:57:59+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1473,6 +1473,88 @@
       "description": "W Polsce produktywność godzinowa przewyższa japońską, jednak rynek pracy cechuje się karą za rodzicielstwo dla kobiet oraz niskimi zarobkami osób z wysokimi kwalifikacjami."
     },
     {
+      "name": "Strategie Donalda Tuska",
+      "world": "Polityka w Polsce",
+      "ring": "NOW",
+      "episodes": 3,
+      "channels": 2,
+      "first": "2026-11-24T20:39:45+00:00",
+      "last": "2026-12-11T15:13:56+00:00",
+      "items": [
+        {
+          "id": "k2AZv0rrHC4",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk, Czarzasty i Olbrychski. Kto najbardziej odleciał w tym tygodniu?",
+          "published": "2026-12-11T15:13:56+00:00",
+          "claim": "Donald Tusk miał problemy z płynnością języka angielskiego podczas wizyty w Chinach",
+          "t": "1:00",
+          "url": "https://podcast-digest.novvicki.pl/o/k2AZv0rrHC4?t=60&s=site&k=moment"
+        },
+        {
+          "id": "K9h8TvhkSYI",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk i Kaczyński coraz częściej się zgadzają. Czy ich wojna to teatr? Prof. Wojciuk, Trudnowski",
+          "published": "2026-12-08T14:09:07+00:00",
+          "claim": "Tusk i Kaczyński zawarli polityczny deal podczas wyborów prezydenckich w 2020 roku",
+          "t": "31:02",
+          "url": "https://podcast-digest.novvicki.pl/o/K9h8TvhkSYI?t=1862&s=site&k=moment"
+        },
+        {
+          "id": "jEGoF2gxePM",
+          "channel": "TERAZ WP",
+          "title": "Czy wojna na prawicy zadecyduje o wyniku wyborów 2027?  I prof. Antoni Dudek I TERAZ Wyżga#9",
+          "published": "2026-11-24T20:39:45+00:00",
+          "claim": "Donald Tusk kieruje się chęcią utrzymania władzy oraz europejską orientacją Polski",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/jEGoF2gxePM?t=184&s=site&k=start"
+        }
+      ],
+      "hype": 12,
+      "impact": 17,
+      "description": "Podcasty wskazują na dążenie Tuska do władzy, orientację europejską oraz polityczny deal z Kaczyńskim w 2020 roku. Pojawia się też informacja o jego problemach z płynnością języka angielskiego w Chinach."
+    },
+    {
+      "name": "Trybunał Konstytucyjny",
+      "world": "Polityka w Polsce",
+      "ring": "NOW",
+      "episodes": 3,
+      "channels": 2,
+      "first": "2026-11-24T20:39:45+00:00",
+      "last": "2026-12-11T15:13:56+00:00",
+      "items": [
+        {
+          "id": "k2AZv0rrHC4",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk, Czarzasty i Olbrychski. Kto najbardziej odleciał w tym tygodniu?",
+          "published": "2026-12-11T15:13:56+00:00",
+          "claim": "Daniel Olbrychski zasugerował bezpodstawnie spożycie alkoholu przez Karola Nawrockiego przed wejściem do Trybunału",
+          "t": "13:08",
+          "url": "https://podcast-digest.novvicki.pl/o/k2AZv0rrHC4?t=788&s=site&k=moment"
+        },
+        {
+          "id": "K9h8TvhkSYI",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk i Kaczyński coraz częściej się zgadzają. Czy ich wojna to teatr? Prof. Wojciuk, Trudnowski",
+          "published": "2026-12-08T14:09:07+00:00",
+          "claim": "Kryzys instytucji trwa od 2015 roku przez demontaż Trybunału",
+          "t": "2:08",
+          "url": "https://podcast-digest.novvicki.pl/o/K9h8TvhkSYI?t=128&s=site&k=moment"
+        },
+        {
+          "id": "jEGoF2gxePM",
+          "channel": "TERAZ WP",
+          "title": "Czy wojna na prawicy zadecyduje o wyniku wyborów 2027?  I prof. Antoni Dudek I TERAZ Wyżga#9",
+          "published": "2026-11-24T20:39:45+00:00",
+          "claim": "W odcinku omówiono rozwiązanie kryzysu Trybunału Konstytucyjnego",
+          "t": "52:42",
+          "url": "https://podcast-digest.novvicki.pl/o/jEGoF2gxePM?t=3162&s=site&k=moment"
+        }
+      ],
+      "hype": 12,
+      "impact": 17,
+      "description": "Podcasty wskazują na trwający od 2015 roku kryzys Trybunału Konstytucyjnego oraz omawiają jego rozwiązanie. Pojawia się również bezpodstawna sugestia Daniela Olbrychskiego o spożyciu alkoholu przez Karola Nawrockiego przed wejściem do instytucji."
+    },
+    {
       "name": "Oszczędzanie pieniędzy",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
@@ -1642,38 +1724,6 @@
       "description": "Relacje polsko ukraińskie są analizowane przez pryzmat obecnego traktowania Polski jako przydatnego sojusznika oraz historycznych napięć z okresu przed II wojną światową."
     },
     {
-      "name": "Strategie Donalda Tuska",
-      "world": "Polityka w Polsce",
-      "ring": "NOW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-11-24T20:39:45+00:00",
-      "last": "2026-12-08T14:09:07+00:00",
-      "items": [
-        {
-          "id": "K9h8TvhkSYI",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk i Kaczyński coraz częściej się zgadzają. Czy ich wojna to teatr? Prof. Wojciuk, Trudnowski",
-          "published": "2026-12-08T14:09:07+00:00",
-          "claim": "Tusk i Kaczyński zawarli polityczny deal podczas wyborów prezydenckich w 2020 roku",
-          "t": "31:02",
-          "url": "https://podcast-digest.novvicki.pl/o/K9h8TvhkSYI?t=1862&s=site&k=moment"
-        },
-        {
-          "id": "jEGoF2gxePM",
-          "channel": "TERAZ WP",
-          "title": "Czy wojna na prawicy zadecyduje o wyniku wyborów 2027?  I prof. Antoni Dudek I TERAZ Wyżga#9",
-          "published": "2026-11-24T20:39:45+00:00",
-          "claim": "Donald Tusk kieruje się chęcią utrzymania władzy oraz europejską orientacją Polski",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/jEGoF2gxePM?t=184&s=site&k=start"
-        }
-      ],
-      "hype": 8,
-      "impact": 17,
-      "description": "Podcasty wskazują na dążenie Donalda Tuska do utrzymania władzy, orientację europejską oraz zawarcie politycznego dealu z Kaczyńskim w 2020 roku. Materiały nie wykazują wspólnych punktów zgody ani różnic w przedstawionych informacjach."
-    },
-    {
       "name": "Trendy wellness",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
@@ -1704,38 +1754,6 @@
       "hype": 8,
       "impact": 17,
       "description": "Wellness przejawia się w dyscyplinie treningowej prowadzącej do utraty wagi oraz w trendach z TikToka, które czynią zdrowe nawyki produktem i symbolem statusu."
-    },
-    {
-      "name": "Trybunał Konstytucyjny",
-      "world": "Polityka w Polsce",
-      "ring": "NOW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-11-24T20:39:45+00:00",
-      "last": "2026-12-08T14:09:07+00:00",
-      "items": [
-        {
-          "id": "K9h8TvhkSYI",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk i Kaczyński coraz częściej się zgadzają. Czy ich wojna to teatr? Prof. Wojciuk, Trudnowski",
-          "published": "2026-12-08T14:09:07+00:00",
-          "claim": "Kryzys instytucji trwa od 2015 roku przez demontaż Trybunału",
-          "t": "2:08",
-          "url": "https://podcast-digest.novvicki.pl/o/K9h8TvhkSYI?t=128&s=site&k=moment"
-        },
-        {
-          "id": "jEGoF2gxePM",
-          "channel": "TERAZ WP",
-          "title": "Czy wojna na prawicy zadecyduje o wyniku wyborów 2027?  I prof. Antoni Dudek I TERAZ Wyżga#9",
-          "published": "2026-11-24T20:39:45+00:00",
-          "claim": "W odcinku omówiono rozwiązanie kryzysu Trybunału Konstytucyjnego",
-          "t": "52:42",
-          "url": "https://podcast-digest.novvicki.pl/o/jEGoF2gxePM?t=3162&s=site&k=moment"
-        }
-      ],
-      "hype": 8,
-      "impact": 17,
-      "description": "Podcasty wskazują na kryzys Trybunału Konstytucyjnego. Kanał Otwarty mówi o jego trwaniu od 2015 roku przez demontaż, natomiast TERAZ WP omawia rozwiązanie tego kryzysu."
     },
     {
       "name": "Kryzys połowy życia",

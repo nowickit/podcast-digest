@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T20:42:01+00:00",
+  "updated": "2026-12-12T07:57:59+00:00",
   "items": [
     {
       "id": "xN4-MeBR4NU",
@@ -91,6 +91,53 @@
           "t": "44:52",
           "url": "https://podcast-digest.novvicki.pl/o/qAUwLf80f6E?t=2692&s=site&k=moment",
           "topic": "Rosja stosuje doktrynę eskalacji w celu deeskalacji przy użyciu atomu",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "k2AZv0rrHC4",
+      "channel": "Kanał Otwarty",
+      "title": "Tusk, Czarzasty i Olbrychski. Kto najbardziej odleciał w tym tygodniu?",
+      "duration": 1257,
+      "url": "https://podcast-digest.novvicki.pl/o/k2AZv0rrHC4?s=site&k=start",
+      "start": "1:00",
+      "start_s": 60,
+      "start_url": "https://podcast-digest.novvicki.pl/o/k2AZv0rrHC4?t=60&s=site&k=start",
+      "summary": "Kamila Baranowska omawia absurdalne i kontrowersyjne zachowania polskich polityków oraz osób publicznych z ostatniego tygodnia. Głównym wnioskiem jest to, że osoby publiczne często wykazują się brakiem konsekwencji, dziwnym poczuciem wyższości lub brakiem taktu.",
+      "title_answer": "Odcinek nie wskazuje jednej osoby, lecz prezentuje absurdalne zachowania Donalda Tuska, Włodzimierza Czarzastego, Daniela Olbrychskiego, Małgorzaty Ohmy oraz polityków PSL i Lewicy.",
+      "title_answer_t": "0:08",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/k2AZv0rrHC4?t=8&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł sugeruje wyłonienie jednej osoby, która najbardziej odleciała, podczas gdy odcinek opisuje kilka różnych sytuacji bez wskazywania zwycięzcy.",
+      "thumbnail_text": "KTO BARDZIEJ ODLECIAŁ?",
+      "thumbnail_answer": "Odcinek nie wskazuje jednej osoby, lecz opisuje kuriozalne sytuacje z udziałem Donalda Tuska, Włodzimierza Czarzastego, Daniela Olbrychskiego, Małgorzaty Ohmy oraz polityków PSL i Lewicy.",
+      "thumbnail_t": "0:08",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/k2AZv0rrHC4?t=8&s=site&k=thumb",
+      "published": "2026-12-11T15:13:56+00:00",
+      "highlights": [
+        {
+          "t": "1:00",
+          "url": "https://podcast-digest.novvicki.pl/o/k2AZv0rrHC4?t=60&s=site&k=moment",
+          "topic": "Donald Tusk wykazał problemy z płynnością języka angielskiego podczas wizyty w Chinach.",
+          "replayed": false
+        },
+        {
+          "t": "7:11",
+          "url": "https://podcast-digest.novvicki.pl/o/k2AZv0rrHC4?t=431&s=site&k=moment",
+          "topic": "Politycy z PSL i Lewicy obrażali się nawzajem używając porównań do drobiu.",
+          "replayed": false
+        },
+        {
+          "t": "10:08",
+          "url": "https://podcast-digest.novvicki.pl/o/k2AZv0rrHC4?t=608&s=site&k=moment",
+          "topic": "Włodzimierz Czarzasty pominął nazwę Boże Narodzenie w zaproszeniu na spotkanie opłatkowe.",
+          "replayed": false
+        },
+        {
+          "t": "13:08",
+          "url": "https://podcast-digest.novvicki.pl/o/k2AZv0rrHC4?t=788&s=site&k=moment",
+          "topic": "Daniel Olbrychski bezpodstawnie zasugerował, że Karol Nawrocki pił alkohol przed wejściem do Trybunału.",
           "replayed": false
         }
       ]
