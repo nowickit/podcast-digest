@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T20:23:07+00:00",
+  "updated": "2026-12-13T09:40:35+00:00",
   "items": [
     {
       "id": "S7c8b5YZY0k",
@@ -44,6 +44,53 @@
           "t": "57:08",
           "url": "https://podcast-digest.novvicki.pl/o/S7c8b5YZY0k?t=3428&s=site&k=moment",
           "topic": "Rosja wykorzystała Berezynę w propagandzie jako symbol ostatecznej klęski najeźdźcy.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "TVhHR0SuUB0",
+      "channel": "Kanał Otwarty",
+      "title": "Płk Piotr Lewandowski NATO reaguje, ale nie planuje. Ukraińcy uderzają w rosyjską zbrojeniówkę",
+      "duration": 5337,
+      "url": "https://podcast-digest.novvicki.pl/o/TVhHR0SuUB0?s=site&k=start",
+      "start": "2:13",
+      "start_s": 133,
+      "start_url": "https://podcast-digest.novvicki.pl/o/TVhHR0SuUB0?t=133&s=site&k=start",
+      "summary": "Rozmowa dotyczy dylematu zestrzeliwania rosyjskich pocisków nad Ukrainą w celu ochrony Polski. Pułkownik Piotr Lewandowski analizuje braki w planowaniu strategicznym NATO oraz uderzenia Ukrainy w rosyjski przemysł zbrojeniowy. Głównym wnioskiem jest stwierdzenie, że brak woli politycznej i przygotowania operacyjnego uniemożliwia obecnie takie działania.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie zapowiadają główne wątki rozmowy.",
+      "thumbnail_text": "ZESTRZELIWAĆ RAKIETY NAD UKRAINĄ?",
+      "thumbnail_answer": "Raczej nie: obecnie brakuje woli politycznej oraz odpowiedniego przygotowania operacyjnego NATO do ewentualnej eskalacji ze strony Rosji.",
+      "thumbnail_t": "2:05",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/TVhHR0SuUB0?t=125&s=site&k=thumb",
+      "published": "2026-12-12T15:43:35+00:00",
+      "highlights": [
+        {
+          "t": "2:05",
+          "url": "https://podcast-digest.novvicki.pl/o/TVhHR0SuUB0?t=125&s=site&k=moment",
+          "topic": "Zestrzeliwanie pocisków nad Ukrainą zostanie uznane przez Kreml za eskalację.",
+          "replayed": false
+        },
+        {
+          "t": "24:37",
+          "url": "https://podcast-digest.novvicki.pl/o/TVhHR0SuUB0?t=1477&s=site&k=moment",
+          "topic": "Rosja koncentruje wojska w obwodzie królewieckim, aby przetestować sprawczość NATO.",
+          "replayed": false
+        },
+        {
+          "t": "40:16",
+          "url": "https://podcast-digest.novvicki.pl/o/TVhHR0SuUB0?t=2416&s=site&k=moment",
+          "topic": "Polska powinna zacieśnić współpracę z państwami północno-wschodniej flanki NATO.",
+          "replayed": false
+        },
+        {
+          "t": "1:12:31",
+          "url": "https://podcast-digest.novvicki.pl/o/TVhHR0SuUB0?t=4351&s=site&k=moment",
+          "topic": "Ukraina skutecznie uderza w rosyjskie zakłady produkujące podzespoły do rakiet.",
           "replayed": false
         }
       ]
