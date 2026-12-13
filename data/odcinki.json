@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T19:10:17+00:00",
+  "updated": "2026-12-13T20:21:30+00:00",
   "items": [
     {
       "id": "4bBMuy2yu48",
@@ -3542,6 +3542,53 @@
           "t": "1:10:10",
           "url": "https://podcast-digest.novvicki.pl/o/nEDQA4ZZf6g?t=4210&s=site&k=moment",
           "topic": "Czytelnicy pisać na marginesach, nie jako uszkodzenie",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "9CyRdvIB_xc",
+      "channel": "Mateusz Lachowski - Korespondent PL",
+      "title": "Jak wygląda życie w białoruskim łagrze? Dlaczego wrócił na Białoruś? Andrzej Poczobut i M. Lachowski",
+      "duration": 3208,
+      "url": "https://podcast-digest.novvicki.pl/o/9CyRdvIB_xc?s=site&k=start",
+      "start": "0:33",
+      "start_s": 33,
+      "start_url": "https://podcast-digest.novvicki.pl/o/9CyRdvIB_xc?t=33&s=site&k=start",
+      "summary": "Rozmowa z Andrzejem Poczobutem o jego pięcioletnim więzieniu w białoruskiej kolonii karnej oraz motywach powrotu do ojczyzny. Gość opisuje brutalne warunki bytowe i aktualną sytuację mniejszości polskiej na Białorusi. Głównym wnioskiem jest niezłomność w walce o polskość oraz odpowiedzialność lidera przed swoimi ludźmi.",
+      "title_answer": "Życie w kolonii to ekstremalne zimno, nuda, izolacja w pojedynczych celach oraz tortury w karcerze. Poczobut wrócił na Białoruś z poczucia odpowiedzialności wobec ludzi ze Związku Polaków oraz z powodu więzi z rodziną i domem.",
+      "title_answer_t": "2:06",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/9CyRdvIB_xc?t=126&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł uczciwie opisuje treść rozmowy.",
+      "thumbnail_text": "",
+      "thumbnail_answer": "",
+      "thumbnail_t": "",
+      "thumbnail_link": "",
+      "published": "2026-12-02T23:29:53+00:00",
+      "highlights": [
+        {
+          "t": "2:06",
+          "url": "https://podcast-digest.novvicki.pl/o/9CyRdvIB_xc?t=126&s=site&k=moment",
+          "topic": "Poczobut wrócił na Białoruś z poczucia odpowiedzialności przed Związkiem Polaków.",
+          "replayed": false
+        },
+        {
+          "t": "11:56",
+          "url": "https://podcast-digest.novvicki.pl/o/9CyRdvIB_xc?t=716&s=site&k=moment",
+          "topic": "W karcerze więźniowie śpią na deskach w ekstremalnym zimnie.",
+          "replayed": false
+        },
+        {
+          "t": "24:09",
+          "url": "https://podcast-digest.novvicki.pl/o/9CyRdvIB_xc?t=1449&s=site&k=moment",
+          "topic": "Gospodarka będzie kluczowym czynnikiem określającym politykę po wojnie na Ukrainie.",
+          "replayed": false
+        },
+        {
+          "t": "34:04",
+          "url": "https://podcast-digest.novvicki.pl/o/9CyRdvIB_xc?t=2044&s=site&k=moment",
+          "topic": "Białorusini boją się lajkować treści uznane za ekstremistyczne.",
           "replayed": false
         }
       ]

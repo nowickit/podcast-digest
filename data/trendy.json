@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T19:10:17+00:00",
+  "updated": "2026-12-13T20:21:30+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1762,6 +1762,38 @@
       "hype": 7,
       "impact": 17,
       "description": "Jedna publikacja informuje o zamrożeniu cen gazu w 2027 roku, a druga wskazuje na potrzebę współpracy międzynarodowej i norm jakościowych przy budowie elektrowni jądrowej."
+    },
+    {
+      "name": "Geopolityka Ukrainy",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-11-25T19:00:11+00:00",
+      "last": "2026-12-02T23:29:53+00:00",
+      "items": [
+        {
+          "id": "9CyRdvIB_xc",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Jak wygląda życie w białoruskim łagrze? Dlaczego wrócił na Białoruś? Andrzej Poczobut i M. Lachowski",
+          "published": "2026-12-02T23:29:53+00:00",
+          "claim": "Gospodarka będzie kluczowym czynnikiem określającym politykę po wojnie na Ukrainie",
+          "t": "24:09",
+          "url": "https://podcast-digest.novvicki.pl/o/9CyRdvIB_xc?t=1449&s=site&k=moment"
+        },
+        {
+          "id": "4rZwGmuGtvg",
+          "channel": "HISTORIA REALNA",
+          "title": "Zeleński na celowniku? Rosjanie pozbędą się prezydenta Ukrainy? - Zbigniew Parafianowicz i Zychowicz",
+          "published": "2026-11-25T19:00:11+00:00",
+          "claim": "Analizowane są perspektywy Ukrainy w NATO oraz Unii Europejskiej",
+          "t": "29:50",
+          "url": "https://podcast-digest.novvicki.pl/o/4rZwGmuGtvg?t=1790&s=site&k=moment"
+        }
+      ],
+      "hype": 7,
+      "impact": 17,
+      "description": "Analizowane są perspektywy Ukrainy w NATO i Unii Europejskiej oraz rola gospodarki w kształtowaniu polityki powojennej."
     },
     {
       "name": "Populizm językowy",

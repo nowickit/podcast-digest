@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T19:10:17+00:00",
+  "updated": "2026-12-13T20:21:30+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -98,10 +98,10 @@
     },
     {
       "channel": "Mateusz Lachowski - Korespondent PL",
-      "episodes": 4,
-      "rated": 4,
+      "episodes": 5,
+      "rated": 5,
       "clickbait": {
-        "nie": 1,
+        "nie": 2,
         "trochę": 2,
         "tak": 1
       },
@@ -111,9 +111,9 @@
       "thumb_changed": 2,
       "direct_starts": 1,
       "last_published": "2026-12-12T12:48:51+00:00",
-      "clickbait_index": 50,
-      "avg_start_s": 91,
-      "avg_duration_s": 4871
+      "clickbait_index": 40,
+      "avg_start_s": 80,
+      "avg_duration_s": 4539
     },
     {
       "channel": "Nie wiem, ale się dowiem!",
