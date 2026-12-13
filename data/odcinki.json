@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T17:53:45+00:00",
+  "updated": "2026-12-13T19:10:17+00:00",
   "items": [
     {
       "id": "4bBMuy2yu48",
@@ -51,7 +51,7 @@
     {
       "id": "gn8vJ3bhUUE",
       "channel": "TERAZ WP",
-      "title": "Mroczne wieki Grecji i Macedonii. Aleksander i Filip najwięksi w historii? | TERAZ Giełzak #10",
+      "title": "Podbił świat, wszystko zawdzięcza ojcu. Aleksander Wielki i Filip Macedoński | TERAZ Giełzak #10",
       "duration": 5938,
       "url": "https://podcast-digest.novvicki.pl/o/gn8vJ3bhUUE?s=site&k=start",
       "start": "1:33",
@@ -68,6 +68,8 @@
       "thumbnail_t": "18:11",
       "thumbnail_link": "https://podcast-digest.novvicki.pl/o/gn8vJ3bhUUE?t=1091&s=site&k=thumb",
       "published": "2026-12-13T16:00:10+00:00",
+      "original_title": "Mroczne wieki Grecji i Macedonii. Aleksander i Filip najwięksi w historii? | TERAZ Giełzak #10",
+      "title_changed": "2026-12-13T18:54:15+00:00",
       "highlights": [
         {
           "t": "19:46",
@@ -232,6 +234,53 @@
           "t": "52:04",
           "url": "https://podcast-digest.novvicki.pl/o/oWtT3G0WPyc?t=3124&s=site&k=moment",
           "topic": "Dziki w miastach są inteligentne i pomagają regulować nadmiary pokarmu.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "t7i0FygoKPM",
+      "channel": "HISTORIA REALNA",
+      "title": "Ukraina w szoku! Krwawy atak dronów na cywilów. Trump załatwił rozejm? - Lachowski i Zychowicz",
+      "duration": 4043,
+      "url": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?s=site&k=start",
+      "start": "3:19",
+      "start_s": 199,
+      "start_url": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?t=199&s=site&k=start",
+      "summary": "Odcinek analizuje rosyjskie ataki na cywilów w Zaporożu oraz zamach na wysokich oficerów w Kijowie. Goście omawiają szczegóły świątecznego rozejmu wynegocjowanego przez Donalda Trumpa oraz największą w historii wojny wymianę jeńców. Głównym wnioskiem jest teza o rosyjskiej strategii systematycznego niszczenia Ukrainy i terroryzowania jej społeczeństwa.",
+      "title_answer": "Częściowo: Donald Trump wynegocjował zawieszenie broni od 31 grudnia do 2 stycznia oraz od 6 do 7 stycznia, lecz Putin nie zgodził się na przerwę w dniach 24, 25 i 26 grudnia.",
+      "title_answer_t": "18:41",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?t=1121&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura stosują sensacyjne sformułowania, ale opisane w nich wydarzenia faktycznie wystąpiły.",
+      "thumbnail_text": "ATAK ROSJI NA ZAPOROŻE! MASAKRA W AUTOBUSIE!",
+      "thumbnail_answer": "Rosyjskie drony uderzyły w autobus i mikrobus w Zaporożu, powodując śmierć 25 osób. Ataki te są uznawane za celową strategię terroryzowania cywilów.",
+      "thumbnail_t": "5:44",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?t=344&s=site&k=thumb",
+      "published": "2026-12-13T12:46:38+00:00",
+      "highlights": [
+        {
+          "t": "5:44",
+          "url": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?t=344&s=site&k=moment",
+          "topic": "Ataki dronami na autobusy w Zaporożu spowodowały śmierć 25 cywilów",
+          "replayed": false
+        },
+        {
+          "t": "18:41",
+          "url": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?t=1121&s=site&k=moment",
+          "topic": "Trump wynegocjował rozejm na Nowy Rok i święta prawosławne",
+          "replayed": false
+        },
+        {
+          "t": "28:31",
+          "url": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?t=1711&s=site&k=moment",
+          "topic": "Odbyła się największa wymiana jeńców obejmująca 3404 osoby z obu stron",
+          "replayed": false
+        },
+        {
+          "t": "49:23",
+          "url": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?t=2963&s=site&k=moment",
+          "topic": "W zamachu bombowym w Kijowie zginął generał brygady Siergiej Sirczenko",
           "replayed": false
         }
       ]
