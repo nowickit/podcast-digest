@@ -1,6 +1,100 @@
 {
-  "updated": "2026-12-13T09:40:35+00:00",
+  "updated": "2026-12-13T14:03:12+00:00",
   "items": [
+    {
+      "id": "ZujhLlpcfhg",
+      "channel": "TERAZ WP",
+      "title": "Korzenie odwiecznej wojny o mieszkania | TERAZ Modzelewski #3",
+      "duration": 1328,
+      "url": "https://podcast-digest.novvicki.pl/o/ZujhLlpcfhg?s=site&k=start",
+      "start": "0:30",
+      "start_s": 30,
+      "start_url": "https://podcast-digest.novvicki.pl/o/ZujhLlpcfhg?t=30&s=site&k=start",
+      "summary": "Odcinek analizuje historyczne i systemowe przyczyny kryzysu mieszkaniowego w Polsce, od XIX-wiecznej urbanizacji po współczesne programy dopłat. Głównym wnioskiem jest to, że brak skutecznej polityki państwa oraz błędne mechanizmy rynkowe napędzają wzrost cen i pogłębiają problem braku dostępnych lokali.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie zapowiadają analizę przyczyn kryzysu mieszkaniowego.",
+      "thumbnail_text": "SKĄD WZIĄŁ SIĘ PROBLEM Z MIESZKANIAMI?",
+      "thumbnail_answer": "Problem wynika z gwałtownej urbanizacji w XIX wieku, niedoborów z okresu PRL, masowej sprzedaży mieszkań komunalnych z bonifikatą oraz współczesnych błędów w programach dopłat do kredytów.",
+      "thumbnail_t": "0:31",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/ZujhLlpcfhg?t=31&s=site&k=thumb",
+      "published": "2026-12-13T13:00:25+00:00",
+      "highlights": [
+        {
+          "t": "4:08",
+          "url": "https://podcast-digest.novvicki.pl/o/ZujhLlpcfhg?t=248&s=site&k=moment",
+          "topic": "Wiedeń finansował budownictwo komunalne dzięki specjalnemu podatkowi mieszkaniowemu.",
+          "replayed": false
+        },
+        {
+          "t": "6:46",
+          "url": "https://podcast-digest.novvicki.pl/o/ZujhLlpcfhg?t=406&s=site&k=moment",
+          "topic": "W 1988 roku na mieszkanie w Polsce czekało 2,5 miliona ludzi.",
+          "replayed": false
+        },
+        {
+          "t": "9:21",
+          "url": "https://podcast-digest.novvicki.pl/o/ZujhLlpcfhg?t=561&s=site&k=moment",
+          "topic": "Program bezpieczny kredyt 2% doprowadził do wzrostu cen mieszkań.",
+          "replayed": false
+        },
+        {
+          "t": "16:36",
+          "url": "https://podcast-digest.novvicki.pl/o/ZujhLlpcfhg?t=996&s=site&k=moment",
+          "topic": "Finlandia zredukowała bezdomność dzięki programowi Najpierw mieszkanie.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "oWtT3G0WPyc",
+      "channel": "Radio Naukowe",
+      "title": "Fenomeny polskiej przyrody | dr Piotr Bernatowicz, Staszek Łubieński | Spotkanie autorskie",
+      "duration": 4572,
+      "url": "https://podcast-digest.novvicki.pl/o/oWtT3G0WPyc?s=site&k=start",
+      "start": "1:06",
+      "start_s": 66,
+      "start_url": "https://podcast-digest.novvicki.pl/o/oWtT3G0WPyc?t=66&s=site&k=start",
+      "summary": "Odcinek jest rozmową o książce Inny przewodnik. Fenomeny polskiej przyrody, w której dr Piotr Bernatowicz opisuje mniej spektakularne aspekty biologii. Najważniejszym wnioskiem jest to, że najciekawsze mechanizmy przyrody często kryją się w małych organizmach i ich wzajemnych powiązaniach.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura rzetelnie zapowiadają treść rozmowy o przyrodzie i edukacji.",
+      "thumbnail_text": "SZKOŁA NIE POTRAFI ZACHWYCIĆ PRZYRODA",
+      "thumbnail_answer": "Edukacja szkolna często opiera się na przymusie i wkuwaniu nazw, co utrudnia dostrzeżenie piękna przyrody. Brakuje w niej wyjaśnień, z czego wynikają konkretne cechy organizmów i dlaczego są one fascynujące.",
+      "thumbnail_t": "32:31",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/oWtT3G0WPyc?t=1951&s=site&k=thumb",
+      "published": "2026-12-13T12:57:25+00:00",
+      "highlights": [
+        {
+          "t": "15:53",
+          "url": "https://podcast-digest.novvicki.pl/o/oWtT3G0WPyc?t=953&s=site&k=moment",
+          "topic": "Zmieraczek plażowy to mały skorupiak o niesamowitych przystosowaniach do przetrwania.",
+          "replayed": false
+        },
+        {
+          "t": "25:13",
+          "url": "https://podcast-digest.novvicki.pl/o/oWtT3G0WPyc?t=1513&s=site&k=moment",
+          "topic": "Gatunki dążą do własnego przetrwania, tworząc dynamiczną sieć współzależności.",
+          "replayed": false
+        },
+        {
+          "t": "42:31",
+          "url": "https://podcast-digest.novvicki.pl/o/oWtT3G0WPyc?t=2551&s=site&k=moment",
+          "topic": "Edukacja ekologiczna i wzorce osób cenionych działają lepiej niż zakazy.",
+          "replayed": false
+        },
+        {
+          "t": "52:04",
+          "url": "https://podcast-digest.novvicki.pl/o/oWtT3G0WPyc?t=3124&s=site&k=moment",
+          "topic": "Dziki w miastach są inteligentne i pomagają regulować nadmiary pokarmu.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "S7c8b5YZY0k",
       "channel": "Kanał Otwarty",

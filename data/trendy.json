@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T09:40:35+00:00",
+  "updated": "2026-12-13T14:03:12+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -2029,6 +2029,47 @@
       "description": "Obwód królewiecki służy Rosji do testowania NATO i nacisku hybrydowego, przy czym planowane jest zwiększenie liczby żołnierzy do 40 000. Wskazano na jego rolę jako narzędzia nacisku, choć w pełnej wojnie może stać się ciężarem logistycznym."
     },
     {
+      "name": "Kryzys mieszkaniowy w Polsce",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEW",
+      "episodes": 3,
+      "channels": 3,
+      "first": "2026-12-06T13:47:44+00:00",
+      "last": "2026-12-13T13:00:25+00:00",
+      "items": [
+        {
+          "id": "ZujhLlpcfhg",
+          "channel": "TERAZ WP",
+          "title": "Korzenie odwiecznej wojny o mieszkania | TERAZ Modzelewski #3",
+          "published": "2026-12-13T13:00:25+00:00",
+          "claim": "Program bezpieczny kredyt 2% doprowadził do wzrostu cen mieszkań",
+          "t": "9:21",
+          "url": "https://podcast-digest.novvicki.pl/o/ZujhLlpcfhg?t=561&s=site&k=moment"
+        },
+        {
+          "id": "myo0-XcMdkY",
+          "channel": "Marcin Iwuć",
+          "title": "Kupujesz mieszkanie od dewelopera? Możesz stracić oszczędności życia!",
+          "published": "2026-12-10T16:50:30+00:00",
+          "claim": "Kupno mieszkania od dewelopera wiąże się z ryzykiem utraty środków przez niedoskonałe mechanizmy ochronne",
+          "t": "1:46",
+          "url": "https://podcast-digest.novvicki.pl/o/myo0-XcMdkY?t=106&s=site&k=moment"
+        },
+        {
+          "id": "gvvp3d1Sby8",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "''Normalne mieszkanie'' to dla nich SZCZYT MARZEŃ. Młodzi ludzie BĘDĄ MIESZKAĆ W KURNIKACH",
+          "published": "2026-12-06T13:47:44+00:00",
+          "claim": "Blisko dwie trzecie transakcji mieszkaniowych odbywa się z celów inwestycyjnych",
+          "t": "21:04",
+          "url": "https://podcast-digest.novvicki.pl/o/gvvp3d1Sby8?t=1264&s=site&k=moment"
+        }
+      ],
+      "hype": 11,
+      "impact": 25,
+      "description": "Kryzys mieszkaniowy wiąże się ze wzrostem cen przez program bezpieczny kredyt 2%, ryzykiem utraty środków przy zakupach od dewelopera oraz dominacją celów inwestycyjnych w transakcjach."
+    },
+    {
       "name": "Polityka Izraela",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -2266,36 +2307,36 @@
       "description": "W Polsce zarejestrowano blisko 72 000 aut z Chin w dziesięciu miesiącach. Chińskie marki stanowią konkurencję dla producentów europejskich."
     },
     {
-      "name": "Kryzys mieszkaniowy w Polsce",
-      "world": "Gospodarka i pieniądze",
+      "name": "Dobór naturalny",
+      "world": "Nauka i technologia",
       "ring": "NEW",
       "episodes": 2,
       "channels": 2,
-      "first": "2026-12-06T13:47:44+00:00",
-      "last": "2026-12-10T16:50:30+00:00",
+      "first": "2026-12-04T07:30:00+00:00",
+      "last": "2026-12-13T12:57:25+00:00",
       "items": [
         {
-          "id": "myo0-XcMdkY",
-          "channel": "Marcin Iwuć",
-          "title": "Kupujesz mieszkanie od dewelopera? Możesz stracić oszczędności życia!",
-          "published": "2026-12-10T16:50:30+00:00",
-          "claim": "Kupno mieszkania od dewelopera wiąże się z ryzykiem utraty środków przez niedoskonałe mechanizmy ochronne",
-          "t": "1:46",
-          "url": "https://podcast-digest.novvicki.pl/o/myo0-XcMdkY?t=106&s=site&k=moment"
+          "id": "oWtT3G0WPyc",
+          "channel": "Radio Naukowe",
+          "title": "Fenomeny polskiej przyrody | dr Piotr Bernatowicz, Staszek Łubieński | Spotkanie autorskie",
+          "published": "2026-12-13T12:57:25+00:00",
+          "claim": "Gatunki tworzą dynamiczną sieć współzależności dążąc do własnego przetrwania",
+          "t": "25:13",
+          "url": "https://podcast-digest.novvicki.pl/o/oWtT3G0WPyc?t=1513&s=site&k=moment"
         },
         {
-          "id": "gvvp3d1Sby8",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "''Normalne mieszkanie'' to dla nich SZCZYT MARZEŃ. Młodzi ludzie BĘDĄ MIESZKAĆ W KURNIKACH",
-          "published": "2026-12-06T13:47:44+00:00",
-          "claim": "Blisko dwie trzecie transakcji mieszkaniowych odbywa się z celów inwestycyjnych",
-          "t": "21:04",
-          "url": "https://podcast-digest.novvicki.pl/o/gvvp3d1Sby8?t=1264&s=site&k=moment"
+          "id": "FjJbOManUGI",
+          "channel": "This is IT",
+          "title": "„Nasza inteligencja spada”. Kres biologicznej ewolucji człowieka",
+          "published": "2026-12-04T07:30:00+00:00",
+          "claim": "Medycyna i planowanie rodziny zatrzymały działanie doboru naturalnego",
+          "t": "4:15",
+          "url": "https://podcast-digest.novvicki.pl/o/FjJbOManUGI?t=255&s=site&k=moment"
         }
       ],
       "hype": 7,
       "impact": 17,
-      "description": "Kupno mieszkania od dewelopera wiąże się z ryzykiem utraty środków, a blisko dwie trzecie transakcji służy celom inwestycyjnym."
+      "description": "Radio Naukowe wskazuje na dążenie gatunków do przetrwania w sieci współzależności, podczas gdy This is IT twierdzi, że medycyna i planowanie rodziny zatrzymały dobór naturalny."
     },
     {
       "name": "Kryzys zadłużenia",
@@ -2522,6 +2563,29 @@
       "description": "Marine Le Pen planuje reformę UE z Włochami i Hiszpanią, podczas gdy lider partii pracy w Wielkiej Brytanii rozważa odwrócenie Brexitu."
     },
     {
+      "name": "Budownictwo komunalne",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-13T13:00:25+00:00",
+      "last": "2026-12-13T13:00:25+00:00",
+      "items": [
+        {
+          "id": "ZujhLlpcfhg",
+          "channel": "TERAZ WP",
+          "title": "Korzenie odwiecznej wojny o mieszkania | TERAZ Modzelewski #3",
+          "published": "2026-12-13T13:00:25+00:00",
+          "claim": "Wiedeń finansował budownictwo komunalne dzięki specjalnemu podatkowi mieszkaniowemu",
+          "t": "4:08",
+          "url": "https://podcast-digest.novvicki.pl/o/ZujhLlpcfhg?t=248&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Bunt w więzieniu",
       "world": "Historia",
       "ring": "NEXT",
@@ -2538,6 +2602,29 @@
           "claim": "Serial Bunt opiera się na faktach o buncie w więzieniu w Czarnem",
           "t": "48:16",
           "url": "https://podcast-digest.novvicki.pl/o/hfBIi2dnPG8?t=2896&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Edukacja ekologiczna",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-13T12:57:25+00:00",
+      "last": "2026-12-13T12:57:25+00:00",
+      "items": [
+        {
+          "id": "oWtT3G0WPyc",
+          "channel": "Radio Naukowe",
+          "title": "Fenomeny polskiej przyrody | dr Piotr Bernatowicz, Staszek Łubieński | Spotkanie autorskie",
+          "published": "2026-12-13T12:57:25+00:00",
+          "claim": "Wzorce osób cenionych i edukacja ekologiczna są skuteczniejsze niż zakazy",
+          "t": "42:31",
+          "url": "https://podcast-digest.novvicki.pl/o/oWtT3G0WPyc?t=2551&s=site&k=moment"
         }
       ],
       "hype": 4,
@@ -2584,52 +2671,6 @@
           "claim": "Największe zyski generują etapy projektowania oraz marketingu i sprzedaży",
           "t": "8:48",
           "url": "https://podcast-digest.novvicki.pl/o/T9BKZuZd-nE?t=528&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Hazard wśród młodzieży",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-08T15:02:19+00:00",
-      "last": "2026-12-08T15:02:19+00:00",
-      "items": [
-        {
-          "id": "NClffqBTD5A",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "EPIDEMIA HAZARDU 2.0 POGRĄŻA MŁODYCH MĘŻCZYZN",
-          "published": "2026-12-08T15:02:19+00:00",
-          "claim": "Badanie ESPAD 2024 wskazuje że co piąty polski chłopiec uprawia hazard online",
-          "t": "3:48",
-          "url": "https://podcast-digest.novvicki.pl/o/NClffqBTD5A?t=228&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Mechanizmy hazardowe w grach",
-      "world": "Nauka i technologia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-08T15:02:19+00:00",
-      "last": "2026-12-08T15:02:19+00:00",
-      "items": [
-        {
-          "id": "NClffqBTD5A",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "EPIDEMIA HAZARDU 2.0 POGRĄŻA MŁODYCH MĘŻCZYZN",
-          "published": "2026-12-08T15:02:19+00:00",
-          "claim": "Lootboksy i systemy gacha maskują naturę hazardu pod postacią niewinnej rozrywki",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/NClffqBTD5A?t=108&s=site&k=start"
         }
       ],
       "hype": 4,
@@ -2752,29 +2793,6 @@
       "description": ""
     },
     {
-      "name": "Robotyka w przemyśle",
-      "world": "Nauka i technologia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-09T08:20:24+00:00",
-      "last": "2026-12-09T08:20:24+00:00",
-      "items": [
-        {
-          "id": "VzbXFKYKM84",
-          "channel": "Kanał Otwarty",
-          "title": "Niemcy mają się czego obawiać? Polski multimilioner o nadchodzącym przełomie - Tomasz Karwatka",
-          "published": "2026-12-09T08:20:24+00:00",
-          "claim": "Polskie startupy robotyczne wykorzystują istniejącą bazę fabryk do trenowania modeli AI",
-          "t": "40:46",
-          "url": "https://podcast-digest.novvicki.pl/o/VzbXFKYKM84?t=2446&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Rosyjska ideologia",
       "world": "Geopolityka i wojna",
       "ring": "NEXT",
@@ -2860,6 +2878,29 @@
           "claim": "Aktor stosował terapię zastępczą testosteronem pod ścisłą kontrolą lekarską",
           "t": "13:27",
           "url": "https://podcast-digest.novvicki.pl/o/hfBIi2dnPG8?t=807&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Walka z bezdomnością",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-13T13:00:25+00:00",
+      "last": "2026-12-13T13:00:25+00:00",
+      "items": [
+        {
+          "id": "ZujhLlpcfhg",
+          "channel": "TERAZ WP",
+          "title": "Korzenie odwiecznej wojny o mieszkania | TERAZ Modzelewski #3",
+          "published": "2026-12-13T13:00:25+00:00",
+          "claim": "Finlandia zredukowała bezdomność dzięki programowi Najpierw mieszkanie",
+          "t": "16:36",
+          "url": "https://podcast-digest.novvicki.pl/o/ZujhLlpcfhg?t=996&s=site&k=moment"
         }
       ],
       "hype": 4,
