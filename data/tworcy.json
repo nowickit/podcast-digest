@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T14:03:12+00:00",
+  "updated": "2026-12-13T17:53:45+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -60,22 +60,22 @@
     },
     {
       "channel": "Kanał Otwarty",
-      "episodes": 29,
-      "rated": 29,
+      "episodes": 30,
+      "rated": 30,
       "clickbait": {
-        "nie": 18,
+        "nie": 19,
         "trochę": 10,
         "tak": 1
       },
-      "tracked": 29,
+      "tracked": 30,
       "title_changed": 2,
-      "thumb_tracked": 29,
+      "thumb_tracked": 30,
       "thumb_changed": 2,
       "direct_starts": 0,
-      "last_published": "2026-12-12T16:00:08+00:00",
-      "clickbait_index": 21,
+      "last_published": "2026-12-13T16:00:11+00:00",
+      "clickbait_index": 20,
       "avg_start_s": 84,
-      "avg_duration_s": 2379
+      "avg_duration_s": 2380
     },
     {
       "channel": "Marcin Iwuć",
@@ -106,7 +106,7 @@
         "tak": 1
       },
       "tracked": 10,
-      "title_changed": 0,
+      "title_changed": 1,
       "thumb_tracked": 10,
       "thumb_changed": 2,
       "direct_starts": 1,
@@ -136,22 +136,22 @@
     },
     {
       "channel": "Przemek Górczyk Podcast",
-      "episodes": 6,
-      "rated": 6,
+      "episodes": 7,
+      "rated": 7,
       "clickbait": {
-        "nie": 2,
+        "nie": 3,
         "trochę": 2,
         "tak": 2
       },
-      "tracked": 6,
+      "tracked": 7,
       "title_changed": 2,
-      "thumb_tracked": 4,
+      "thumb_tracked": 5,
       "thumb_changed": 2,
       "direct_starts": 0,
-      "last_published": "2026-12-10T15:58:10+00:00",
-      "clickbait_index": 50,
-      "avg_start_s": 160,
-      "avg_duration_s": 5774
+      "last_published": "2026-12-13T15:57:22+00:00",
+      "clickbait_index": 43,
+      "avg_start_s": 152,
+      "avg_duration_s": 5929
     },
     {
       "channel": "Radio Naukowe",
@@ -193,22 +193,22 @@
     },
     {
       "channel": "TERAZ WP",
-      "episodes": 21,
-      "rated": 21,
+      "episodes": 22,
+      "rated": 22,
       "clickbait": {
         "nie": 9,
-        "trochę": 8,
+        "trochę": 9,
         "tak": 4
       },
-      "tracked": 21,
+      "tracked": 22,
       "title_changed": 6,
-      "thumb_tracked": 20,
+      "thumb_tracked": 21,
       "thumb_changed": 1,
       "direct_starts": 6,
-      "last_published": "2026-12-13T13:00:25+00:00",
-      "clickbait_index": 38,
-      "avg_start_s": 67,
-      "avg_duration_s": 4286
+      "last_published": "2026-12-13T16:00:10+00:00",
+      "clickbait_index": 39,
+      "avg_start_s": 68,
+      "avg_duration_s": 4361
     },
     {
       "channel": "This is IT",

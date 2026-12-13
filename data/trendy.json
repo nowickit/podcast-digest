@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T14:03:12+00:00",
+  "updated": "2026-12-13T17:53:45+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -2070,6 +2070,47 @@
       "description": "Kryzys mieszkaniowy wiąże się ze wzrostem cen przez program bezpieczny kredyt 2%, ryzykiem utraty środków przy zakupach od dewelopera oraz dominacją celów inwestycyjnych w transakcjach."
     },
     {
+      "name": "Męskość",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEW",
+      "episodes": 3,
+      "channels": 3,
+      "first": "2026-12-07T17:00:20+00:00",
+      "last": "2026-12-13T15:57:22+00:00",
+      "items": [
+        {
+          "id": "iywHPoM16o4",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#618 Czego Mężczyzna Boi Się w Łóżku? Jak Mieć Lepszy Seks w Związku? - Patrycja Wonatowska",
+          "published": "2026-12-13T15:57:22+00:00",
+          "claim": "Mężczyźni obawiają się braku erekcji oraz oceny partnerki w łóżku",
+          "t": "17:11",
+          "url": "https://podcast-digest.novvicki.pl/o/iywHPoM16o4?t=1031&s=site&k=moment"
+        },
+        {
+          "id": "TmO72EAV1KE",
+          "channel": "TERAZ WP",
+          "title": "Grzegorz Braun autorytetem na nowe czasy? I prof. Marcin Matczak I TERAZ Wyżga #11",
+          "published": "2026-12-08T14:33:21+00:00",
+          "claim": "Andrew Tate buduje popularność na toksycznej męskości oraz lęku przed byciem ofiarą",
+          "t": "38:50",
+          "url": "https://podcast-digest.novvicki.pl/o/TmO72EAV1KE?t=2330&s=site&k=moment"
+        },
+        {
+          "id": "FCz1lCXJC3U",
+          "channel": "Czasem czuły, czasem barbarzyńca",
+          "title": "Czy kobiety naprawdę chcą wrażliwych mężczyzn? Socjolożka o relacjach damsko-męskich",
+          "published": "2026-12-07T17:00:20+00:00",
+          "claim": "Męskość jest statusem społecznym opartym na sile oraz zarabianiu pieniędzy",
+          "t": "8:23",
+          "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=503&s=site&k=moment"
+        }
+      ],
+      "hype": 11,
+      "impact": 25,
+      "description": "Męskość jest przedstawiana jako status oparty na sile i pieniądzach lub toksyczne budowanie popularności na lęku. Różnice obejmują skupienie na lękach seksualnych oraz społecznych aspektach dominacji."
+    },
+    {
       "name": "Polityka Izraela",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -2371,38 +2412,6 @@
       "description": "Podcasty wskazują na problem zadłużenia, przy czym jeden skupia się na poziomie 119 procent PKB we Francji, a drugi na obawie przed globalnym kryzysem państw."
     },
     {
-      "name": "Męskość",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-12-07T17:00:20+00:00",
-      "last": "2026-12-08T14:33:21+00:00",
-      "items": [
-        {
-          "id": "TmO72EAV1KE",
-          "channel": "TERAZ WP",
-          "title": "Grzegorz Braun autorytetem na nowe czasy? I prof. Marcin Matczak I TERAZ Wyżga #11",
-          "published": "2026-12-08T14:33:21+00:00",
-          "claim": "Andrew Tate buduje popularność na toksycznej męskości oraz lęku przed byciem ofiarą",
-          "t": "38:50",
-          "url": "https://podcast-digest.novvicki.pl/o/TmO72EAV1KE?t=2330&s=site&k=moment"
-        },
-        {
-          "id": "FCz1lCXJC3U",
-          "channel": "Czasem czuły, czasem barbarzyńca",
-          "title": "Czy kobiety naprawdę chcą wrażliwych mężczyzn? Socjolożka o relacjach damsko-męskich",
-          "published": "2026-12-07T17:00:20+00:00",
-          "claim": "Męskość jest statusem społecznym opartym na sile oraz zarabianiu pieniędzy",
-          "t": "8:23",
-          "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=503&s=site&k=moment"
-        }
-      ],
-      "hype": 7,
-      "impact": 17,
-      "description": "Męskość jest przedstawiana jako status oparty na sile i pieniądzach lub jako toksyczny model budowany na lęku. Oba ujęcia łączą cechy dominacji i siły."
-    },
-    {
       "name": "Patologie deweloperskie",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEW",
@@ -2433,6 +2442,38 @@
       "hype": 7,
       "impact": 17,
       "description": "Deweloperzy omijają ustawę deweloperską sprzedając lokale użytkowe zamiast mieszkań. Powstają również mikro kawalerki o powierzchni od 10 do 16 metrów kwadratowych."
+    },
+    {
+      "name": "Relacje damsko męskie",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-07T17:00:20+00:00",
+      "last": "2026-12-13T15:57:22+00:00",
+      "items": [
+        {
+          "id": "iywHPoM16o4",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#618 Czego Mężczyzna Boi Się w Łóżku? Jak Mieć Lepszy Seks w Związku? - Patrycja Wonatowska",
+          "published": "2026-12-13T15:57:22+00:00",
+          "claim": "Satysfakcja z życia intymnego wynika z otwartości i traktowania seksu jako wspólnej zabawy",
+          "t": "46:26",
+          "url": "https://podcast-digest.novvicki.pl/o/iywHPoM16o4?t=2786&s=site&k=moment"
+        },
+        {
+          "id": "FCz1lCXJC3U",
+          "channel": "Czasem czuły, czasem barbarzyńca",
+          "title": "Czy kobiety naprawdę chcą wrażliwych mężczyzn? Socjolożka o relacjach damsko-męskich",
+          "published": "2026-12-07T17:00:20+00:00",
+          "claim": "Współczesne relacje są w stanie anomii z powodu braku jasnych zasad",
+          "t": "2:03",
+          "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=123&s=site&k=moment"
+        }
+      ],
+      "hype": 7,
+      "impact": 17,
+      "description": "Podcasty wskazują na otwartość i zabawę w sferze intymnej oraz na anomię w relacjach wynikającą z braku zasad. Nie wykazują wspólnych punktów zgody ani bezpośrednich różnic."
     },
     {
       "name": "Relacje z Rosją",
@@ -2586,29 +2627,6 @@
       "description": ""
     },
     {
-      "name": "Bunt w więzieniu",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-10T15:58:10+00:00",
-      "last": "2026-12-10T15:58:10+00:00",
-      "items": [
-        {
-          "id": "hfBIi2dnPG8",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#617 Kiedy Udawanie Staje Się Prawdą? Co Daje Ci Trzeźwość, Czego Nie Dało Ci Picie? - Borys Szyc",
-          "published": "2026-12-10T15:58:10+00:00",
-          "claim": "Serial Bunt opiera się na faktach o buncie w więzieniu w Czarnem",
-          "t": "48:16",
-          "url": "https://podcast-digest.novvicki.pl/o/hfBIi2dnPG8?t=2896&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Edukacja ekologiczna",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
@@ -2632,22 +2650,22 @@
       "description": ""
     },
     {
-      "name": "Globalizacja",
-      "world": "Gospodarka i pieniądze",
+      "name": "Emigracja z Albanii",
+      "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-10T07:00:28+00:00",
-      "last": "2026-12-10T07:00:28+00:00",
+      "first": "2026-12-13T16:00:11+00:00",
+      "last": "2026-12-13T16:00:11+00:00",
       "items": [
         {
-          "id": "T9BKZuZd-nE",
-          "channel": "Radio Naukowe",
-          "title": "Kto zarabia na Twoich zakupach? Globalne Łańcuchy Wartości | prof. Aleksandra Parteka",
-          "published": "2026-12-10T07:00:28+00:00",
-          "claim": "Całkowite wycofanie się z procesów globalizacji jest obecnie niemożliwe",
-          "t": "36:18",
-          "url": "https://podcast-digest.novvicki.pl/o/T9BKZuZd-nE?t=2178&s=site&k=moment"
+          "id": "4bBMuy2yu48",
+          "channel": "Kanał Otwarty",
+          "title": "Flamingi kontra miliardy dolarów. Inwestycje rodziny Trumpa w Albanii - reportaż Kanału Otwartego",
+          "published": "2026-12-13T16:00:11+00:00",
+          "claim": "Ponad jedna trzecia albańskich gospodarstw domowych ma członka rodziny na emigracji",
+          "t": "25:18",
+          "url": "https://podcast-digest.novvicki.pl/o/4bBMuy2yu48?t=1518&s=site&k=moment"
         }
       ],
       "hype": 4,
@@ -2655,22 +2673,22 @@
       "description": ""
     },
     {
-      "name": "Globalne łańcuchy wartości",
+      "name": "Inwestycje luksusowe w Albanii",
       "world": "Gospodarka i pieniądze",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-10T07:00:28+00:00",
-      "last": "2026-12-10T07:00:28+00:00",
+      "first": "2026-12-13T16:00:11+00:00",
+      "last": "2026-12-13T16:00:11+00:00",
       "items": [
         {
-          "id": "T9BKZuZd-nE",
-          "channel": "Radio Naukowe",
-          "title": "Kto zarabia na Twoich zakupach? Globalne Łańcuchy Wartości | prof. Aleksandra Parteka",
-          "published": "2026-12-10T07:00:28+00:00",
-          "claim": "Największe zyski generują etapy projektowania oraz marketingu i sprzedaży",
-          "t": "8:48",
-          "url": "https://podcast-digest.novvicki.pl/o/T9BKZuZd-nE?t=528&s=site&k=moment"
+          "id": "4bBMuy2yu48",
+          "channel": "Kanał Otwarty",
+          "title": "Flamingi kontra miliardy dolarów. Inwestycje rodziny Trumpa w Albanii - reportaż Kanału Otwartego",
+          "published": "2026-12-13T16:00:11+00:00",
+          "claim": "Luksusowe kurorty powstają na chronionych terenach i dawnych bazach wojskowych bez przejrzystości",
+          "t": "3:16",
+          "url": "https://podcast-digest.novvicki.pl/o/4bBMuy2yu48?t=196&s=site&k=moment"
         }
       ],
       "hype": 4,
@@ -2678,22 +2696,68 @@
       "description": ""
     },
     {
-      "name": "Państwo nowego wzoru",
-      "world": "Polityka w Polsce",
+      "name": "Macedońska falanga",
+      "world": "Historia",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-09T13:45:59+00:00",
-      "last": "2026-12-09T13:45:59+00:00",
+      "first": "2026-12-13T16:00:10+00:00",
+      "last": "2026-12-13T16:00:10+00:00",
       "items": [
         {
-          "id": "8NVF0VucrkM",
-          "channel": "Strategy&Future",
-          "title": "7 lat S&F — co zmieniliśmy, co jeszcze zmienić i co przyniesie kolejnych 7 lat? | Jacek Bartosiak",
-          "published": "2026-12-09T13:45:59+00:00",
-          "claim": "Polska potrzebuje państwa nowego wzoru dostosowanego do współczesnych wyzwań.",
-          "t": "18:31",
-          "url": "https://podcast-digest.novvicki.pl/o/8NVF0VucrkM?t=1111&s=site&k=moment"
+          "id": "gn8vJ3bhUUE",
+          "channel": "TERAZ WP",
+          "title": "Mroczne wieki Grecji i Macedonii. Aleksander i Filip najwięksi w historii? | TERAZ Giełzak #10",
+          "published": "2026-12-13T16:00:10+00:00",
+          "claim": "Falanga wykorzystywała sarissy o długości od czterech do sześciu metrów",
+          "t": "19:46",
+          "url": "https://podcast-digest.novvicki.pl/o/gn8vJ3bhUUE?t=1186&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Podboje Aleksandra Wielkiego",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-13T16:00:10+00:00",
+      "last": "2026-12-13T16:00:10+00:00",
+      "items": [
+        {
+          "id": "gn8vJ3bhUUE",
+          "channel": "TERAZ WP",
+          "title": "Mroczne wieki Grecji i Macedonii. Aleksander i Filip najwięksi w historii? | TERAZ Giełzak #10",
+          "published": "2026-12-13T16:00:10+00:00",
+          "claim": "Aleksander zbudował imperium dzięki zawodowej armii i taktyce broni połączonych",
+          "t": "1:24:44",
+          "url": "https://podcast-digest.novvicki.pl/o/gn8vJ3bhUUE?t=5084&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Polityka Ediego Ramy",
+      "world": "Geopolityka i wojna",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-13T16:00:11+00:00",
+      "last": "2026-12-13T16:00:11+00:00",
+      "items": [
+        {
+          "id": "4bBMuy2yu48",
+          "channel": "Kanał Otwarty",
+          "title": "Flamingi kontra miliardy dolarów. Inwestycje rodziny Trumpa w Albanii - reportaż Kanału Otwartego",
+          "published": "2026-12-13T16:00:11+00:00",
+          "claim": "Premier Edi Rama rządzi od 2013 roku i stawia na rozwój turystyki kosztem środowiska",
+          "t": "12:10",
+          "url": "https://podcast-digest.novvicki.pl/o/4bBMuy2yu48?t=730&s=site&k=moment"
         }
       ],
       "hype": 4,
@@ -2740,6 +2804,29 @@
           "claim": "Operacja była strategicznym zwycięstwem Napoleona, który ocalił rdzeń swojej armii",
           "t": "",
           "url": "https://podcast-digest.novvicki.pl/o/S7c8b5YZY0k?t=93&s=site&k=start"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Reformy Filipa II",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-13T16:00:10+00:00",
+      "last": "2026-12-13T16:00:10+00:00",
+      "items": [
+        {
+          "id": "gn8vJ3bhUUE",
+          "channel": "TERAZ WP",
+          "title": "Mroczne wieki Grecji i Macedonii. Aleksander i Filip najwięksi w historii? | TERAZ Giełzak #10",
+          "published": "2026-12-13T16:00:10+00:00",
+          "claim": "Filip II stworzył pierwszą w pełni zawodową armię w Europie",
+          "t": "42:02",
+          "url": "https://podcast-digest.novvicki.pl/o/gn8vJ3bhUUE?t=2522&s=site&k=moment"
         }
       ],
       "hype": 4,
@@ -2809,29 +2896,6 @@
           "claim": "Rosja zachowuje imperialną ideologię i nie szuka kompromisu z Zachodem",
           "t": "15:21",
           "url": "https://podcast-digest.novvicki.pl/o/KV4q3Y0nR7I?t=921&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Ryzyka superinteligencji",
-      "world": "Nauka i technologia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-10T07:30:07+00:00",
-      "last": "2026-12-10T07:30:07+00:00",
-      "items": [
-        {
-          "id": "I9LhJAGeMNU",
-          "channel": "This is IT",
-          "title": "Incydent, który zmienił wszystko. „Systemy AI mają już pewien stopień doświadczania” | Nick Bostrom",
-          "published": "2026-12-10T07:30:07+00:00",
-          "claim": "Konieczne jest zapewnienie zgodności celów maszyn z ludzkimi przed utratą kontroli nad systemami",
-          "t": "26:36",
-          "url": "https://podcast-digest.novvicki.pl/o/I9LhJAGeMNU?t=1596&s=site&k=moment"
         }
       ],
       "hype": 4,
@@ -2924,29 +2988,6 @@
           "claim": "Straty Napoleona w całej wyprawie na Moskwę sięgały 580 tysięcy żołnierzy",
           "t": "45:40",
           "url": "https://podcast-digest.novvicki.pl/o/S7c8b5YZY0k?t=2740&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Wyścig zbrojeń AI",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-10T07:30:07+00:00",
-      "last": "2026-12-10T07:30:07+00:00",
-      "items": [
-        {
-          "id": "I9LhJAGeMNU",
-          "channel": "This is IT",
-          "title": "Incydent, który zmienił wszystko. „Systemy AI mają już pewien stopień doświadczania” | Nick Bostrom",
-          "published": "2026-12-10T07:30:07+00:00",
-          "claim": "Rywalizacja między państwami i firmami utrudnia wspólne ograniczenie tempa rozwoju sztucznej inteligencji",
-          "t": "31:19",
-          "url": "https://podcast-digest.novvicki.pl/o/I9LhJAGeMNU?t=1879&s=site&k=moment"
         }
       ],
       "hype": 4,
