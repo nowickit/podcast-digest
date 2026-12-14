@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T08:43:01+00:00",
+  "updated": "2026-12-14T12:58:14+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -751,6 +751,119 @@
       "description": "Podcasty wskazują na braki w polskiej obronie przeciwlotniczej i strategii bezpieczeństwa, podkreślając konieczność asertywności. Pojawiają się rozbieżności w ocenie zdolności do zestrzeliwania rakiet oraz krytyka zbyt późnych decyzji zakupowych i pustych deklaracji władz."
     },
     {
+      "name": "Relacje z Chinami",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 11,
+      "channels": 4,
+      "first": "2026-11-27T07:00:07+00:00",
+      "last": "2026-12-14T12:00:07+00:00",
+      "items": [
+        {
+          "id": "-tkUOrVLWxs",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk wrócił z Chin. Co Polska naprawdę na tym zyska? Paweł Blajer, Grzegorz Ślubowski",
+          "published": "2026-12-14T12:00:07+00:00",
+          "claim": "Wizyta Donalda Tuska przyniosła przywrócenie połączenia lotniczego Szanghaj Warszawa oraz nową izbę gospodarczą",
+          "t": "4:47",
+          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=287&s=site&k=moment"
+        },
+        {
+          "id": "xN4-MeBR4NU",
+          "channel": "HISTORIA REALNA",
+          "title": "Zwrot na Chiny? Jakie konkrety wizyty? Polska nie chce być wasalem USA?-Bogdan Góralczyk i Zychowicz",
+          "published": "2026-12-11T17:35:42+00:00",
+          "claim": "Polska dąży do walki z deficytem handlowym wynoszącym 233 miliardy złotych poprzez nowe umowy eksportowe",
+          "t": "6:52",
+          "url": "https://podcast-digest.novvicki.pl/o/xN4-MeBR4NU?t=412&s=site&k=moment"
+        },
+        {
+          "id": "SroI9KPCOH0",
+          "channel": "Kanał Otwarty",
+          "title": "USA wycofają wojska z Europy? Dr Beata Górka-Winter ostrzega przed decyzjami Trumpa",
+          "published": "2026-12-10T13:10:59+00:00",
+          "claim": "Europa ma niewielkie lewary nacisku na Chiny przez duże uzależnienie gospodarcze",
+          "t": "18:58",
+          "url": "https://podcast-digest.novvicki.pl/o/SroI9KPCOH0?t=1138&s=site&k=moment"
+        },
+        {
+          "id": "T9BKZuZd-nE",
+          "channel": "Radio Naukowe",
+          "title": "Kto zarabia na Twoich zakupach? Globalne Łańcuchy Wartości | prof. Aleksandra Parteka",
+          "published": "2026-12-10T07:00:28+00:00",
+          "claim": "Europa jest uzależniona od pierwiastków ziem rzadkich z Chin, Rosji i Malezji",
+          "t": "32:07",
+          "url": "https://podcast-digest.novvicki.pl/o/T9BKZuZd-nE?t=1927&s=site&k=moment"
+        },
+        {
+          "id": "UaTy_gaCRJE",
+          "channel": "TERAZ WP",
+          "title": "Tusk negocjuje z Pekinem. Co możemy zaoferować Chinom? | prof. B.Góralczyk | TERAZ Parafianowicz #5",
+          "published": "2026-12-09T19:00:09+00:00",
+          "claim": "Bilans handlowy Polski z Chinami jest dramatycznie ujemny w stosunku 1 do 19",
+          "t": "8:53",
+          "url": "https://podcast-digest.novvicki.pl/o/UaTy_gaCRJE?t=533&s=site&k=moment"
+        },
+        {
+          "id": "2fwvlP3oyxo",
+          "channel": "Kanał Otwarty",
+          "title": "Wielkie deklaracje, mało konkretów? Radosław Pyffel o wizycie Tuska w Pekinie",
+          "published": "2026-12-09T10:29:58+00:00",
+          "claim": "Wizyta Donalda Tuska w Chinach miała charakter kurtuazyjny i nie przyniosła przełomowych efektów gospodarczych",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/2fwvlP3oyxo?t=86&s=site&k=start"
+        },
+        {
+          "id": "2-3lz25_PWs",
+          "channel": "HISTORIA REALNA",
+          "title": "Fort Trump skasowany! USA usunęła z budżetu programy współpracy z Polską! — Piotr Zychowicz",
+          "published": "2026-12-09T09:50:36+00:00",
+          "claim": "Deficyt handlowy Polski z Chinami w 2025 roku wyniósł 233 miliardy złotych",
+          "t": "37:27",
+          "url": "https://podcast-digest.novvicki.pl/o/2-3lz25_PWs?t=2247&s=site&k=moment"
+        },
+        {
+          "id": "f9uhonz7hKs",
+          "channel": "Kanał Otwarty",
+          "title": "9.12: Tusk w Pekinie, AfD z premierem landu, prezydent Nawrocki i ambasadorowie, Ukraina i G-20",
+          "published": "2026-12-09T05:00:24+00:00",
+          "claim": "Donald Tusk zapowiedział rozwój współpracy gospodarczej z Chinami podczas wizyty w Pekinie.",
+          "t": "1:17",
+          "url": "https://podcast-digest.novvicki.pl/o/f9uhonz7hKs?t=77&s=site&k=moment"
+        },
+        {
+          "id": "G9PCoSPX4wU",
+          "channel": "Kanał Otwarty",
+          "title": "Europa w kryzysie, potęga Chin, powrót Wielkiej Brytanii do UE i fenomen Buffetta",
+          "published": "2026-12-07T07:00:09+00:00",
+          "claim": "Chiny dominują gospodarczo w handlu i stają się centrum uwagi świata",
+          "t": "14:54",
+          "url": "https://podcast-digest.novvicki.pl/o/G9PCoSPX4wU?t=894&s=site&k=moment"
+        },
+        {
+          "id": "OjB91JM2DpM",
+          "channel": "Kanał Otwarty",
+          "title": "Daję 70–80% szans. Andrew Michta o stałej bazie USA w Polsce",
+          "published": "2026-12-04T14:53:54+00:00",
+          "claim": "Stany Zjednoczone importują z Chin od 80 do 90 procent swoich leków",
+          "t": "46:13",
+          "url": "https://podcast-digest.novvicki.pl/o/OjB91JM2DpM?t=2773&s=site&k=moment"
+        },
+        {
+          "id": "uWqHHtTzKO8",
+          "channel": "TERAZ WP",
+          "title": "Czy Polska jest w stanie zbudować własną strefę wpływów? I Radosław Sikorski I TERAZ Wyżga #10",
+          "published": "2026-11-27T07:00:07+00:00",
+          "claim": "Nierównowaga handlowa z Chinami wynosi 18:1 na korzyść Chin",
+          "t": "31:04",
+          "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=1864&s=site&k=moment"
+        }
+      ],
+      "hype": 39,
+      "impact": 33,
+      "description": "Podcasty wskazują na ogromny deficyt handlowy Polski z Chinami oraz uzależnienie Europy od chińskich pierwiastków ziem rzadkich. Zgadzają się co do dążenia do współpracy gospodarczej, lecz różnią się w ocenie efektów wizyty Donalda Tuska."
+    },
+    {
       "name": "Relacje USA i Polski",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
@@ -862,110 +975,6 @@
       "hype": 39,
       "impact": 25,
       "description": "Podcasty różnią się w ocenie szans na powstanie stałej bazy USA w Polsce, wskazując zarówno na wysokie prawdopodobieństwo, jak i brak zapisów w projektach budżetowych. Zgadzają się natomiast, że kwestia ta wiąże się z negocjacjami wojskowymi oraz wpływem USA na polskie elity."
-    },
-    {
-      "name": "Relacje z Chinami",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NOW",
-      "episodes": 10,
-      "channels": 4,
-      "first": "2026-11-27T07:00:07+00:00",
-      "last": "2026-12-11T17:35:42+00:00",
-      "items": [
-        {
-          "id": "xN4-MeBR4NU",
-          "channel": "HISTORIA REALNA",
-          "title": "Zwrot na Chiny? Jakie konkrety wizyty? Polska nie chce być wasalem USA?-Bogdan Góralczyk i Zychowicz",
-          "published": "2026-12-11T17:35:42+00:00",
-          "claim": "Polska dąży do walki z deficytem handlowym wynoszącym 233 miliardy złotych poprzez nowe umowy eksportowe",
-          "t": "6:52",
-          "url": "https://podcast-digest.novvicki.pl/o/xN4-MeBR4NU?t=412&s=site&k=moment"
-        },
-        {
-          "id": "SroI9KPCOH0",
-          "channel": "Kanał Otwarty",
-          "title": "USA wycofają wojska z Europy? Dr Beata Górka-Winter ostrzega przed decyzjami Trumpa",
-          "published": "2026-12-10T13:10:59+00:00",
-          "claim": "Europa ma niewielkie lewary nacisku na Chiny przez duże uzależnienie gospodarcze",
-          "t": "18:58",
-          "url": "https://podcast-digest.novvicki.pl/o/SroI9KPCOH0?t=1138&s=site&k=moment"
-        },
-        {
-          "id": "T9BKZuZd-nE",
-          "channel": "Radio Naukowe",
-          "title": "Kto zarabia na Twoich zakupach? Globalne Łańcuchy Wartości | prof. Aleksandra Parteka",
-          "published": "2026-12-10T07:00:28+00:00",
-          "claim": "Europa jest uzależniona od pierwiastków ziem rzadkich z Chin, Rosji i Malezji",
-          "t": "32:07",
-          "url": "https://podcast-digest.novvicki.pl/o/T9BKZuZd-nE?t=1927&s=site&k=moment"
-        },
-        {
-          "id": "UaTy_gaCRJE",
-          "channel": "TERAZ WP",
-          "title": "Tusk negocjuje z Pekinem. Co możemy zaoferować Chinom? | prof. B.Góralczyk | TERAZ Parafianowicz #5",
-          "published": "2026-12-09T19:00:09+00:00",
-          "claim": "Bilans handlowy Polski z Chinami jest dramatycznie ujemny w stosunku 1 do 19",
-          "t": "8:53",
-          "url": "https://podcast-digest.novvicki.pl/o/UaTy_gaCRJE?t=533&s=site&k=moment"
-        },
-        {
-          "id": "2fwvlP3oyxo",
-          "channel": "Kanał Otwarty",
-          "title": "Wielkie deklaracje, mało konkretów? Radosław Pyffel o wizycie Tuska w Pekinie",
-          "published": "2026-12-09T10:29:58+00:00",
-          "claim": "Wizyta Donalda Tuska w Chinach miała charakter kurtuazyjny i nie przyniosła przełomowych efektów gospodarczych",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/2fwvlP3oyxo?t=86&s=site&k=start"
-        },
-        {
-          "id": "2-3lz25_PWs",
-          "channel": "HISTORIA REALNA",
-          "title": "Fort Trump skasowany! USA usunęła z budżetu programy współpracy z Polską! — Piotr Zychowicz",
-          "published": "2026-12-09T09:50:36+00:00",
-          "claim": "Deficyt handlowy Polski z Chinami w 2025 roku wyniósł 233 miliardy złotych",
-          "t": "37:27",
-          "url": "https://podcast-digest.novvicki.pl/o/2-3lz25_PWs?t=2247&s=site&k=moment"
-        },
-        {
-          "id": "f9uhonz7hKs",
-          "channel": "Kanał Otwarty",
-          "title": "9.12: Tusk w Pekinie, AfD z premierem landu, prezydent Nawrocki i ambasadorowie, Ukraina i G-20",
-          "published": "2026-12-09T05:00:24+00:00",
-          "claim": "Donald Tusk zapowiedział rozwój współpracy gospodarczej z Chinami podczas wizyty w Pekinie.",
-          "t": "1:17",
-          "url": "https://podcast-digest.novvicki.pl/o/f9uhonz7hKs?t=77&s=site&k=moment"
-        },
-        {
-          "id": "G9PCoSPX4wU",
-          "channel": "Kanał Otwarty",
-          "title": "Europa w kryzysie, potęga Chin, powrót Wielkiej Brytanii do UE i fenomen Buffetta",
-          "published": "2026-12-07T07:00:09+00:00",
-          "claim": "Chiny dominują gospodarczo w handlu i stają się centrum uwagi świata",
-          "t": "14:54",
-          "url": "https://podcast-digest.novvicki.pl/o/G9PCoSPX4wU?t=894&s=site&k=moment"
-        },
-        {
-          "id": "OjB91JM2DpM",
-          "channel": "Kanał Otwarty",
-          "title": "Daję 70–80% szans. Andrew Michta o stałej bazie USA w Polsce",
-          "published": "2026-12-04T14:53:54+00:00",
-          "claim": "Stany Zjednoczone importują z Chin od 80 do 90 procent swoich leków",
-          "t": "46:13",
-          "url": "https://podcast-digest.novvicki.pl/o/OjB91JM2DpM?t=2773&s=site&k=moment"
-        },
-        {
-          "id": "uWqHHtTzKO8",
-          "channel": "TERAZ WP",
-          "title": "Czy Polska jest w stanie zbudować własną strefę wpływów? I Radosław Sikorski I TERAZ Wyżga #10",
-          "published": "2026-11-27T07:00:07+00:00",
-          "claim": "Nierównowaga handlowa z Chinami wynosi 18:1 na korzyść Chin",
-          "t": "31:04",
-          "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=1864&s=site&k=moment"
-        }
-      ],
-      "hype": 36,
-      "impact": 33,
-      "description": "Podcasty wskazują na ogromny deficyt handlowy Polski z Chinami oraz uzależnienie gospodarcze Europy od chińskich pierwiastków ziem rzadkich. Zgadzają się co do dominacji gospodarczej Chin, a różnią się w ocenie wizyty Donalda Tuska, która z jednej strony zapowiadała rozwój współpracy, a z drugiej nie przyniosła przełomowych efektów."
     },
     {
       "name": "Bezpieczeństwo w Polsce",
@@ -2088,6 +2097,56 @@
       "description": "Obwód królewiecki jest przedstawiany jako miejsce koncentracji wojsk i narzędzie nacisku hybrydowego, choć wskazuje się, że w pełnej wojnie może być ciężarem logistycznym. Podcasty zgodnie mówią o zagrożeniach i zwiększaniu liczby żołnierzy, różniąc się w ocenie strategicznej roli eksklawy."
     },
     {
+      "name": "Polityka Izraela",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 4,
+      "channels": 3,
+      "first": "2026-12-11T08:56:09+00:00",
+      "last": "2026-12-14T12:00:07+00:00",
+      "items": [
+        {
+          "id": "-tkUOrVLWxs",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk wrócił z Chin. Co Polska naprawdę na tym zyska? Paweł Blajer, Grzegorz Ślubowski",
+          "published": "2026-12-14T12:00:07+00:00",
+          "claim": "Nowy rząd w Izraelu może dążyć do wygaszenia wojny z Iranem",
+          "t": "33:13",
+          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=1993&s=site&k=moment"
+        },
+        {
+          "id": "eWDPAELYq_0",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Trump ogłosił noworoczne zawieszenie broni. Nowy rząd w Izraelu. Raport Mateusza Lachowskiego.",
+          "published": "2026-12-12T12:48:51+00:00",
+          "claim": "Gadi Eisenkot został premierem w nowym rządzie Izraela",
+          "t": "27:55",
+          "url": "https://podcast-digest.novvicki.pl/o/eWDPAELYq_0?t=1675&s=site&k=moment"
+        },
+        {
+          "id": "OaJUvtFzXYk",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Wstrząs polityczny w Izraelu. Bójki w Kensecie. Natanjahu odchodzi, ale czy zatonie?",
+          "published": "2026-12-11T14:07:32+00:00",
+          "claim": "Benjamin Netanjahu stracił władzę po głosowaniu w Knesecie a nowym premierem został Gadi Eisenkot",
+          "t": "2:46",
+          "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=166&s=site&k=moment"
+        },
+        {
+          "id": "x1vzCrxAwU0",
+          "channel": "HISTORIA REALNA",
+          "title": "Tuż przy Polsce! 40,000 żołnierzy Rosji w Królewcu! Co szykuje Putin? - Piotr Zychowicz",
+          "published": "2026-12-11T08:56:09+00:00",
+          "claim": "Eisenkot został nowym premierem Izraela po zakończeniu epoki Benjamina Netanjahu",
+          "t": "27:09",
+          "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=1629&s=site&k=moment"
+        }
+      ],
+      "hype": 14,
+      "impact": 25,
+      "description": "Gadi Eisenkot został nowym premierem Izraela po utracie władzy przez Benjamina Netanjahu. Nowy rząd może dążyć do wygaszenia wojny z Iranem."
+    },
+    {
       "name": "Relacje USA i Rosji",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -2218,47 +2277,6 @@
       "hype": 11,
       "impact": 25,
       "description": "Męskość jest przedstawiana jako status oparty na sile i pieniądzach lub toksyczne budowanie popularności na lęku. Różnice obejmują skupienie na lękach seksualnych oraz społecznych aspektach dominacji."
-    },
-    {
-      "name": "Polityka Izraela",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 3,
-      "channels": 3,
-      "first": "2026-12-11T08:56:09+00:00",
-      "last": "2026-12-12T12:48:51+00:00",
-      "items": [
-        {
-          "id": "eWDPAELYq_0",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "Trump ogłosił noworoczne zawieszenie broni. Nowy rząd w Izraelu. Raport Mateusza Lachowskiego.",
-          "published": "2026-12-12T12:48:51+00:00",
-          "claim": "Gadi Eisenkot został premierem w nowym rządzie Izraela",
-          "t": "27:55",
-          "url": "https://podcast-digest.novvicki.pl/o/eWDPAELYq_0?t=1675&s=site&k=moment"
-        },
-        {
-          "id": "OaJUvtFzXYk",
-          "channel": "Kanał Otwarty",
-          "title": "Paweł Rakowski: Wstrząs polityczny w Izraelu. Bójki w Kensecie. Natanjahu odchodzi, ale czy zatonie?",
-          "published": "2026-12-11T14:07:32+00:00",
-          "claim": "Benjamin Netanjahu stracił władzę po głosowaniu w Knesecie a nowym premierem został Gadi Eisenkot",
-          "t": "2:46",
-          "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=166&s=site&k=moment"
-        },
-        {
-          "id": "x1vzCrxAwU0",
-          "channel": "HISTORIA REALNA",
-          "title": "Tuż przy Polsce! 40,000 żołnierzy Rosji w Królewcu! Co szykuje Putin? - Piotr Zychowicz",
-          "published": "2026-12-11T08:56:09+00:00",
-          "claim": "Eisenkot został nowym premierem Izraela po zakończeniu epoki Benjamina Netanjahu",
-          "t": "27:09",
-          "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=1629&s=site&k=moment"
-        }
-      ],
-      "hype": 11,
-      "impact": 25,
-      "description": "Gadi Eisenkot został nowym premierem Izraela po utracie władzy przez Benjamina Netanjahu. Wszystkie odcinki są zgodne co do zmiany premiera."
     },
     {
       "name": "Postrzeganie Polaków",
@@ -2681,6 +2699,38 @@
       "description": "Media analizują rozbieżność między wizerunkiem a rzeczywistością, wskazując na kreowanie fałszywej zamożności przez gwiazdy oraz brak realnego wpływu na debatę publiczną mimo popularności."
     },
     {
+      "name": "Grupa G20",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-14T05:00:02+00:00",
+      "last": "2026-12-14T12:00:07+00:00",
+      "items": [
+        {
+          "id": "-tkUOrVLWxs",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk wrócił z Chin. Co Polska naprawdę na tym zyska? Paweł Blajer, Grzegorz Ślubowski",
+          "published": "2026-12-14T12:00:07+00:00",
+          "claim": "Udział Polski w szczycie G20 stanowi nobilitację i wejście do wyższej ligi",
+          "t": "22:23",
+          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=1343&s=site&k=moment"
+        },
+        {
+          "id": "tr1QnwOxuLk",
+          "channel": "Kanał Otwarty",
+          "title": "14.12: Prezydent Nawrocki krytykuje Komisję Europejską, część państw grupy G-20 przeciwko Polsce",
+          "published": "2026-12-14T05:00:02+00:00",
+          "claim": "Państwa BRICS sprzeciwiają się przyjęciu Polski do grupy G20",
+          "t": "3:11",
+          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
+        }
+      ],
+      "hype": 7,
+      "impact": 8,
+      "description": "Udział Polski w G20 jest postrzegany jako nobilitacja i wejście do wyższej ligi. Jednocześnie wskazuje się na sprzeciw państw BRICS wobec przyjęcia Polski do tej grupy."
+    },
+    {
       "name": "Niemiecka pamięć historyczna",
       "world": "Historia",
       "ring": "NEW",
@@ -2775,29 +2825,6 @@
           "claim": "Ponad jedna trzecia albańskich gospodarstw domowych ma członka rodziny na emigracji",
           "t": "25:18",
           "url": "https://podcast-digest.novvicki.pl/o/4bBMuy2yu48?t=1518&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Grupa G20",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-14T05:00:02+00:00",
-      "last": "2026-12-14T05:00:02+00:00",
-      "items": [
-        {
-          "id": "tr1QnwOxuLk",
-          "channel": "Kanał Otwarty",
-          "title": "14.12: Prezydent Nawrocki krytykuje Komisję Europejską, część państw grupy G-20 przeciwko Polsce",
-          "published": "2026-12-14T05:00:02+00:00",
-          "claim": "Państwa BRICS sprzeciwiają się przyjęciu Polski do grupy G20",
-          "t": "3:11",
-          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
         }
       ],
       "hype": 4,
@@ -3051,6 +3078,29 @@
           "claim": "Rosja zachowuje imperialną ideologię i nie szuka kompromisu z Zachodem",
           "t": "15:21",
           "url": "https://podcast-digest.novvicki.pl/o/KV4q3Y0nR7I?t=921&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Taktyka dronów",
+      "world": "Geopolityka i wojna",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-10T18:30:11+00:00",
+      "last": "2026-12-10T18:30:11+00:00",
+      "items": [
+        {
+          "id": "tmMZnVwEAQo",
+          "channel": "Strategy&Future",
+          "title": "Przedpremierowa Prezentacja Trybu Multiplayer SYSTEMIC WAR by Play of Battle",
+          "published": "2026-12-10T18:30:11+00:00",
+          "claim": "Drony zmieniają geometrię pola walki i wymagają balansowania skuteczności",
+          "t": "21:22",
+          "url": "https://podcast-digest.novvicki.pl/o/tmMZnVwEAQo?t=1282&s=site&k=moment"
         }
       ],
       "hype": 4,

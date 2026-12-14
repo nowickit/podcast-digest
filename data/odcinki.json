@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-14T08:43:01+00:00",
+  "updated": "2026-12-14T12:58:14+00:00",
   "items": [
+    {
+      "id": "-tkUOrVLWxs",
+      "channel": "Kanał Otwarty",
+      "title": "Tusk wrócił z Chin. Co Polska naprawdę na tym zyska? Paweł Blajer, Grzegorz Ślubowski",
+      "duration": 2406,
+      "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?s=site&k=start",
+      "start": "2:20",
+      "start_s": 140,
+      "start_url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=140&s=site&k=start",
+      "summary": "Odcinek analizuje efekty wizyty Donalda Tuska w Chinach oraz udział Polski w szczycie G20. Autorzy twierdzą, że pojedyncze wizyty nie rozwiążą problemu deficytu handlowego, a Polska potrzebuje długofalowej strategii gospodarczej.",
+      "title_answer": "Polska zyskała przywrócone połączenie lotnicze między Szanghajem a Warszawą oraz nową chińsko-polską izbę gospodarczą.",
+      "title_answer_t": "4:47",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=287&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura używają sensacyjnych pytań i wielkich liter, choć temat jest realizowany.",
+      "thumbnail_text": "CO TUSK UGRAŁ W CHINACH?",
+      "thumbnail_answer": "Konkretne efekty to nowa izba gospodarcza oraz linia lotnicza łącząca Szanghaj z Warszawą. Autorzy oceniają wizytę jako mało skuteczną w kontekście poprawy bilansu handlowego.",
+      "thumbnail_t": "3:46",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=226&s=site&k=thumb",
+      "published": "2026-12-14T12:00:07+00:00",
+      "highlights": [
+        {
+          "t": "4:47",
+          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=287&s=site&k=moment",
+          "topic": "Konkretami z wizyty są połączenie lotnicze Szanghaj-Warszawa i nowa izba gospodarcza.",
+          "replayed": false
+        },
+        {
+          "t": "13:03",
+          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=783&s=site&k=moment",
+          "topic": "Wizyty dyplomatyczne nie zmienią dramatycznego deficytu handlowego z Chinami.",
+          "replayed": false
+        },
+        {
+          "t": "22:23",
+          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=1343&s=site&k=moment",
+          "topic": "Udział Polski w G20 to nobilitacja i wejście do wyższej ligi.",
+          "replayed": false
+        },
+        {
+          "t": "33:13",
+          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=1993&s=site&k=moment",
+          "topic": "Nowy rząd w Izraelu może dążyć do wygaszenia wojny z Iranem.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "eAgA_h01VR0",
       "channel": "Kanał Otwarty",
