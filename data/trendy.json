@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T05:30:35+00:00",
+  "updated": "2026-12-14T08:43:01+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1116,11 +1116,20 @@
       "name": "Rosyjska propaganda",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 5,
+      "episodes": 6,
       "channels": 3,
       "first": "2026-11-29T18:02:08+00:00",
-      "last": "2026-12-12T16:00:08+00:00",
+      "last": "2026-12-14T07:00:09+00:00",
       "items": [
+        {
+          "id": "eAgA_h01VR0",
+          "channel": "Kanał Otwarty",
+          "title": "Cztery godziny Putina. Co naprawdę powiedział Rosjanom? Denis Salnikow, Igor Janke",
+          "published": "2026-12-14T07:00:09+00:00",
+          "claim": "Reżim utrzymuje kontrolę nad społeczeństwem poprzez propagandę i obarczanie winą lokalnych urzędników",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/eAgA_h01VR0?t=123&s=site&k=start"
+        },
         {
           "id": "S7c8b5YZY0k",
           "channel": "Kanał Otwarty",
@@ -1167,9 +1176,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/u9IWJdiJErw?t=2173&s=site&k=moment"
         }
       ],
-      "hype": 18,
+      "hype": 21,
       "impact": 25,
-      "description": "Rosyjska propaganda wykorzystuje dezinformację, fałszywe stenogramy i symbolikę historyczną do destabilizacji Polski oraz budowania wizerunku prezydenta. Wskazano na stosowanie kontrolowanej krytyki armii jako formy szczepionki."
+      "description": "Rosyjska propaganda służy kontroli społeczeństwa, budowaniu wizerunku prezydenta oraz destabilizacji Polski. Wykorzystuje dezinformację, fałszywe stenogramy i symbole historyczne, dopuszczając jednocześnie kontrolowaną krytykę armii."
     },
     {
       "name": "Ekonomia Polski",
@@ -2023,11 +2032,20 @@
       "name": "Obwód królewiecki",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
-      "episodes": 4,
+      "episodes": 5,
       "channels": 3,
       "first": "2026-12-07T15:55:59+00:00",
-      "last": "2026-12-12T15:43:35+00:00",
+      "last": "2026-12-14T07:00:09+00:00",
       "items": [
+        {
+          "id": "eAgA_h01VR0",
+          "channel": "Kanał Otwarty",
+          "title": "Cztery godziny Putina. Co naprawdę powiedział Rosjanom? Denis Salnikow, Igor Janke",
+          "published": "2026-12-14T07:00:09+00:00",
+          "claim": "Putin grozi twardym odwetem za próby ingerencji w Królewiec",
+          "t": "2:19",
+          "url": "https://podcast-digest.novvicki.pl/o/eAgA_h01VR0?t=139&s=site&k=moment"
+        },
         {
           "id": "TVhHR0SuUB0",
           "channel": "Kanał Otwarty",
@@ -2065,9 +2083,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=910&s=site&k=moment"
         }
       ],
-      "hype": 14,
+      "hype": 18,
       "impact": 25,
-      "description": "Obwód królewiecki służy Rosji do testowania NATO i nacisku hybrydowego, przy czym planowane jest zwiększenie liczby żołnierzy do 40 000. Wskazano na jego rolę jako narzędzia nacisku, choć w pełnej wojnie może stać się ciężarem logistycznym."
+      "description": "Obwód królewiecki jest przedstawiany jako miejsce koncentracji wojsk i narzędzie nacisku hybrydowego, choć wskazuje się, że w pełnej wojnie może być ciężarem logistycznym. Podcasty zgodnie mówią o zagrożeniach i zwiększaniu liczby żołnierzy, różniąc się w ocenie strategicznej roli eksklawy."
     },
     {
       "name": "Relacje USA i Rosji",
@@ -2597,6 +2615,38 @@
       "hype": 7,
       "impact": 17,
       "description": "Polska wygrała z Rosją w wyborach do jednostki kontrolnej ONZ, natomiast partia AfD dąży do odnowienia relacji handlowych i gazowych z Rosją."
+    },
+    {
+      "name": "Rosyjski sektor paliwowy",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-04T15:51:03+00:00",
+      "last": "2026-12-14T07:00:09+00:00",
+      "items": [
+        {
+          "id": "eAgA_h01VR0",
+          "channel": "Kanał Otwarty",
+          "title": "Cztery godziny Putina. Co naprawdę powiedział Rosjanom? Denis Salnikow, Igor Janke",
+          "published": "2026-12-14T07:00:09+00:00",
+          "claim": "Firmy Gazprom Neft i Rosneft wprowadziły ograniczenia sprzedaży paliw",
+          "t": "33:04",
+          "url": "https://podcast-digest.novvicki.pl/o/eAgA_h01VR0?t=1984&s=site&k=moment"
+        },
+        {
+          "id": "aBv37GvtgsY",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Rosja straciła 700 000 żołnierzy",
+          "published": "2026-12-04T15:51:03+00:00",
+          "claim": "Ataki na rafinerie doprowadziły do spadku przetwórstwa o 45 procent",
+          "t": "17:08",
+          "url": "https://podcast-digest.novvicki.pl/o/aBv37GvtgsY?t=1028&s=site&k=moment"
+        }
+      ],
+      "hype": 7,
+      "impact": 17,
+      "description": "Rosyjski sektor paliwowy mierzy się z ograniczeniami sprzedaży paliw przez Gazprom Neft i Rosneft oraz spadkiem przetwórstwa o 45 procent wskutek ataków na rafinerie."
     },
     {
       "name": "Wpływ w mediach",

@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-14T05:30:35+00:00",
+  "updated": "2026-12-14T08:43:01+00:00",
   "items": [
+    {
+      "id": "eAgA_h01VR0",
+      "channel": "Kanał Otwarty",
+      "title": "Cztery godziny Putina. Co naprawdę powiedział Rosjanom? Denis Salnikow, Igor Janke",
+      "duration": 2659,
+      "url": "https://podcast-digest.novvicki.pl/o/eAgA_h01VR0?s=site&k=start",
+      "start": "2:03",
+      "start_s": 123,
+      "start_url": "https://podcast-digest.novvicki.pl/o/eAgA_h01VR0?t=123&s=site&k=start",
+      "summary": "Odcinek analizuje wielogodzinne wystąpienie Władimira Putina oraz rosyjskie groźby dotyczące obwodu królewieckiego. Najważniejszym wnioskiem jest to, że reżim wciąż utrzymuje kontrolę nad społeczeństwem poprzez propagandę, mimo problemów z paliwami i lekami.",
+      "title_answer": "Putin powtórzył tezę o jednym narodzie rosyjsko-ukraińsko-białoruskim, wezwał Ukrainę do wycofania się z Donbasu i stwierdził, że wojna skończy się w kilka miesięcy, jeśli Zachód przestanie finansować Kijów.",
+      "title_answer_t": "9:55",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/eAgA_h01VR0?t=595&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie zapowiadają analizę treści przemówienia Putina.",
+      "thumbnail_text": "CAR DOBRY, BOJARZY ŹLI",
+      "thumbnail_answer": "Program buduje narrację, w której Putin osobiście rozwiązuje problemy obywateli, a winą za niedociągnięcia obarcza lokalnych urzędników.",
+      "thumbnail_t": "8:49",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/eAgA_h01VR0?t=529&s=site&k=thumb",
+      "published": "2026-12-14T07:00:09+00:00",
+      "highlights": [
+        {
+          "t": "2:19",
+          "url": "https://podcast-digest.novvicki.pl/o/eAgA_h01VR0?t=139&s=site&k=moment",
+          "topic": "Putin grozi twardym odwetem za jakiekolwiek próby ingerencji w Królewiec",
+          "replayed": false
+        },
+        {
+          "t": "10:57",
+          "url": "https://podcast-digest.novvicki.pl/o/eAgA_h01VR0?t=657&s=site&k=moment",
+          "topic": "Rosja twierdzi, że wojna na Ukrainie to skutek polonizacji tego kraju",
+          "replayed": false
+        },
+        {
+          "t": "29:17",
+          "url": "https://podcast-digest.novvicki.pl/o/eAgA_h01VR0?t=1757&s=site&k=moment",
+          "topic": "W Rosji brakuje leków dla osób chorych na cukrzycę i raka",
+          "replayed": false
+        },
+        {
+          "t": "33:04",
+          "url": "https://podcast-digest.novvicki.pl/o/eAgA_h01VR0?t=1984&s=site&k=moment",
+          "topic": "Firmy Gazprom Neft i Rosneft wprowadziły ograniczenia sprzedaży paliw",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "tr1QnwOxuLk",
       "channel": "Kanał Otwarty",
