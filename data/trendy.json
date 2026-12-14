@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T14:33:31+00:00",
+  "updated": "2026-12-14T18:00:50+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1572,6 +1572,47 @@
       "description": "Podcasty wskazują na ogromne straty Rosji, szacując liczbę zabitych i zaginionych żołnierzy na ponad 700 tysięcy osób. Pojawia się informacja o śmierci 65 procent mężczyzn w wieku od 18 do 24 lat."
     },
     {
+      "name": "Trendy wellness",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NOW",
+      "episodes": 3,
+      "channels": 3,
+      "first": "2026-11-17T16:51:28+00:00",
+      "last": "2026-12-14T17:00:38+00:00",
+      "items": [
+        {
+          "id": "Qd_PuhcplAQ",
+          "channel": "Czasem czuły, czasem barbarzyńca",
+          "title": "Co po cichu „kastruje” współczesnych mężczyzn? Dr Robert Jarema szokuje faktami",
+          "published": "2026-12-14T17:00:38+00:00",
+          "claim": "Longevity to dążenie do zachowania zdrowia a nie tylko długości życia",
+          "t": "23:11",
+          "url": "https://podcast-digest.novvicki.pl/o/Qd_PuhcplAQ?t=1391&s=site&k=moment"
+        },
+        {
+          "id": "hfBIi2dnPG8",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#617 Kiedy Udawanie Staje Się Prawdą? Co Daje Ci Trzeźwość, Czego Nie Dało Ci Picie? - Borys Szyc",
+          "published": "2026-12-10T15:58:10+00:00",
+          "claim": "Borys Szyc schudł 16 do 17 kilogramów w cztery i pół miesiąca dzięki dyscyplinie treningowej",
+          "t": "8:02",
+          "url": "https://podcast-digest.novvicki.pl/o/hfBIi2dnPG8?t=482&s=site&k=moment"
+        },
+        {
+          "id": "884tQHr1G9E",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "Nie piją, nie palą… nie cieszą się z życia? Pokolenie Z BĘDZIE IDEALNE",
+          "published": "2026-11-17T16:51:28+00:00",
+          "claim": "Trendy wellness na TikToku przekształcają zdrowe nawyki w produkt i symbol statusu",
+          "t": "23:25",
+          "url": "https://podcast-digest.novvicki.pl/o/884tQHr1G9E?t=1405&s=site&k=moment"
+        }
+      ],
+      "hype": 11,
+      "impact": 25,
+      "description": "Wellness obejmuje dążenie do zdrowia w longevity, dyscyplinę treningową w odchudzaniu oraz komercjalizację nawyków na TikToku. Odcinki różnią się podejściem od zdrowia jako celu biologicznego po symbol statusu."
+    },
+    {
       "name": "Rynek pracy w Polsce",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
@@ -1928,38 +1969,6 @@
       "description": "Relacje polsko ukraińskie są analizowane przez pryzmat obecnego traktowania Polski jako przydatnego sojusznika oraz historycznych napięć z okresu przed II wojną światową."
     },
     {
-      "name": "Trendy wellness",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NOW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-11-17T16:51:28+00:00",
-      "last": "2026-12-10T15:58:10+00:00",
-      "items": [
-        {
-          "id": "hfBIi2dnPG8",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#617 Kiedy Udawanie Staje Się Prawdą? Co Daje Ci Trzeźwość, Czego Nie Dało Ci Picie? - Borys Szyc",
-          "published": "2026-12-10T15:58:10+00:00",
-          "claim": "Borys Szyc schudł 16 do 17 kilogramów w cztery i pół miesiąca dzięki dyscyplinie treningowej",
-          "t": "8:02",
-          "url": "https://podcast-digest.novvicki.pl/o/hfBIi2dnPG8?t=482&s=site&k=moment"
-        },
-        {
-          "id": "884tQHr1G9E",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "Nie piją, nie palą… nie cieszą się z życia? Pokolenie Z BĘDZIE IDEALNE",
-          "published": "2026-11-17T16:51:28+00:00",
-          "claim": "Trendy wellness na TikToku przekształcają zdrowe nawyki w produkt i symbol statusu",
-          "t": "23:25",
-          "url": "https://podcast-digest.novvicki.pl/o/884tQHr1G9E?t=1405&s=site&k=moment"
-        }
-      ],
-      "hype": 7,
-      "impact": 17,
-      "description": "Wellness przejawia się w dyscyplinie treningowej prowadzącej do utraty wagi oraz w trendach z TikToka, które czynią zdrowe nawyki produktem i symbolem statusu."
-    },
-    {
       "name": "Wczesne chrześcijaństwo",
       "world": "Historia",
       "ring": "NOW",
@@ -1990,6 +1999,38 @@
       "hype": 7,
       "impact": 17,
       "description": "Wczesne chrześcijaństwo opierało się na przekazie ustnym oraz stosowaniu praktyk magicznych utożsamianych z modlitwą. Podcasty nie wskazują punktów wspólnych ani różnic w tych stwierdzeniach."
+    },
+    {
+      "name": "Impulsywne zakupy",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-11-30T16:51:23+00:00",
+      "last": "2026-12-14T16:50:28+00:00",
+      "items": [
+        {
+          "id": "M3Jv38xfptY",
+          "channel": "Marcin Iwuć",
+          "title": "Raty 0%. Myślisz, że robisz świetny interes? Właśnie na to liczą!",
+          "published": "2026-12-14T16:50:28+00:00",
+          "claim": "Darmowy kredyt służy zwiększeniu wydatków konsumenta i buduje przyzwyczajenie do długu",
+          "t": "5:39",
+          "url": "https://podcast-digest.novvicki.pl/o/M3Jv38xfptY?t=339&s=site&k=moment"
+        },
+        {
+          "id": "g2MG0I02oSM",
+          "channel": "Marcin Iwuć",
+          "title": "Dlaczego kupujesz rzeczy, których NIE potrzebujesz?",
+          "published": "2026-11-30T16:51:23+00:00",
+          "claim": "Zakupy pod wpływem impulsu wynikają z mechanizmów dopaminy i strategii marketingowych",
+          "t": "7:13",
+          "url": "https://podcast-digest.novvicki.pl/o/g2MG0I02oSM?t=433&s=site&k=moment"
+        }
+      ],
+      "hype": 7,
+      "impact": 8,
+      "description": "Impulsywne zakupy wynikają z mechanizmów dopaminy i strategii marketingowych. Darmowy kredyt zwiększa wydatki konsumenta oraz buduje przyzwyczajenie do długu."
     },
     {
       "name": "Kryzys połowy życia",
@@ -2694,6 +2735,38 @@
       "description": "Rosyjski sektor paliwowy mierzy się z ograniczeniami sprzedaży paliw przez Gazprom Neft i Rosneft oraz spadkiem przetwórstwa o 45 procent wskutek ataków na rafinerie."
     },
     {
+      "name": "Terapia testosteronem",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-10T15:58:10+00:00",
+      "last": "2026-12-14T17:00:38+00:00",
+      "items": [
+        {
+          "id": "Qd_PuhcplAQ",
+          "channel": "Czasem czuły, czasem barbarzyńca",
+          "title": "Co po cichu „kastruje” współczesnych mężczyzn? Dr Robert Jarema szokuje faktami",
+          "published": "2026-12-14T17:00:38+00:00",
+          "claim": "Tłuszcz trzewny powoduje chemiczną kastrację poprzez blokowanie testosteronu",
+          "t": "13:24",
+          "url": "https://podcast-digest.novvicki.pl/o/Qd_PuhcplAQ?t=804&s=site&k=moment"
+        },
+        {
+          "id": "hfBIi2dnPG8",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#617 Kiedy Udawanie Staje Się Prawdą? Co Daje Ci Trzeźwość, Czego Nie Dało Ci Picie? - Borys Szyc",
+          "published": "2026-12-10T15:58:10+00:00",
+          "claim": "Aktor stosował terapię zastępczą testosteronem pod ścisłą kontrolą lekarską",
+          "t": "13:27",
+          "url": "https://podcast-digest.novvicki.pl/o/hfBIi2dnPG8?t=807&s=site&k=moment"
+        }
+      ],
+      "hype": 7,
+      "impact": 17,
+      "description": "Tłuszcz trzewny może blokować testosteron, prowadząc do chemicznej kastracji. Terapia zastępcza testosteronem jest stosowana pod ścisłą kontrolą lekarską."
+    },
+    {
       "name": "Wpływ w mediach",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEW",
@@ -2859,6 +2932,29 @@
       "description": ""
     },
     {
+      "name": "Epigenetyka i zdrowie",
+      "world": "Nauka i technologia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-14T17:00:38+00:00",
+      "last": "2026-12-14T17:00:38+00:00",
+      "items": [
+        {
+          "id": "Qd_PuhcplAQ",
+          "channel": "Czasem czuły, czasem barbarzyńca",
+          "title": "Co po cichu „kastruje” współczesnych mężczyzn? Dr Robert Jarema szokuje faktami",
+          "published": "2026-12-14T17:00:38+00:00",
+          "claim": "Aż 85 procent zdrowia zależy od epigenetyki i świadomych wyborów",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/Qd_PuhcplAQ?t=56&s=site&k=start"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Inwestycje luksusowe w Albanii",
       "world": "Gospodarka i pieniądze",
       "ring": "NEXT",
@@ -2974,29 +3070,6 @@
       "description": ""
     },
     {
-      "name": "Polityka we Francji",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-11T07:00:10+00:00",
-      "last": "2026-12-11T07:00:10+00:00",
-      "items": [
-        {
-          "id": "-C6Oysa6ZiU",
-          "channel": "Kanał Otwarty",
-          "title": "Francuz, który od 30 lat mieszka w Polsce. Co go urzekło? Oliver Bault, Kamila Baranowska",
-          "published": "2026-12-11T07:00:10+00:00",
-          "claim": "David Lisnard staje się nowym istotnym graczem francuskiej prawicy",
-          "t": "2:04",
-          "url": "https://podcast-digest.novvicki.pl/o/-C6Oysa6ZiU?t=124&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Przeprawa przez Berezynę",
       "world": "Historia",
       "ring": "NEXT",
@@ -3013,6 +3086,29 @@
           "claim": "Operacja była strategicznym zwycięstwem Napoleona, który ocalił rdzeń swojej armii",
           "t": "",
           "url": "https://podcast-digest.novvicki.pl/o/S7c8b5YZY0k?t=93&s=site&k=start"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Raty 0%",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-14T16:50:28+00:00",
+      "last": "2026-12-14T16:50:28+00:00",
+      "items": [
+        {
+          "id": "M3Jv38xfptY",
+          "channel": "Marcin Iwuć",
+          "title": "Raty 0%. Myślisz, że robisz świetny interes? Właśnie na to liczą!",
+          "published": "2026-12-14T16:50:28+00:00",
+          "claim": "Klienci korzystający z rat 0% wydają w sklepach o 20 do 35% więcej pieniędzy",
+          "t": "5:39",
+          "url": "https://podcast-digest.novvicki.pl/o/M3Jv38xfptY?t=339&s=site&k=moment"
         }
       ],
       "hype": 4,
@@ -3089,52 +3185,6 @@
       "description": ""
     },
     {
-      "name": "Rosyjska ideologia",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-11T07:00:30+00:00",
-      "last": "2026-12-11T07:00:30+00:00",
-      "items": [
-        {
-          "id": "KV4q3Y0nR7I",
-          "channel": "TERAZ WP",
-          "title": "Trzy miliony pytań do Putina i telefony od narodu. Jak Rosja podsumowuje rok? | Anna Maria Dyner",
-          "published": "2026-12-11T07:00:30+00:00",
-          "claim": "Rosja zachowuje imperialną ideologię i nie szuka kompromisu z Zachodem",
-          "t": "15:21",
-          "url": "https://podcast-digest.novvicki.pl/o/KV4q3Y0nR7I?t=921&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Taktyka dronów",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-10T18:30:11+00:00",
-      "last": "2026-12-10T18:30:11+00:00",
-      "items": [
-        {
-          "id": "tmMZnVwEAQo",
-          "channel": "Strategy&Future",
-          "title": "Przedpremierowa Prezentacja Trybu Multiplayer SYSTEMIC WAR by Play of Battle",
-          "published": "2026-12-10T18:30:11+00:00",
-          "claim": "Drony zmieniają geometrię pola walki i wymagają balansowania skuteczności",
-          "t": "21:22",
-          "url": "https://podcast-digest.novvicki.pl/o/tmMZnVwEAQo?t=1282&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Walka z bezdomnością",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
@@ -3197,6 +3247,29 @@
           "claim": "Straty Napoleona w całej wyprawie na Moskwę sięgały 580 tysięcy żołnierzy",
           "t": "45:40",
           "url": "https://podcast-digest.novvicki.pl/o/S7c8b5YZY0k?t=2740&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Zdolność kredytowa",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-14T16:50:28+00:00",
+      "last": "2026-12-14T16:50:28+00:00",
+      "items": [
+        {
+          "id": "M3Jv38xfptY",
+          "channel": "Marcin Iwuć",
+          "title": "Raty 0%. Myślisz, że robisz świetny interes? Właśnie na to liczą!",
+          "published": "2026-12-14T16:50:28+00:00",
+          "claim": "Korzystanie z rat 0% jest widoczne dla banku i obniża zdolność kredytową",
+          "t": "9:51",
+          "url": "https://podcast-digest.novvicki.pl/o/M3Jv38xfptY?t=591&s=site&k=moment"
         }
       ],
       "hype": 4,

@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-14T16:34:50+00:00",
+  "updated": "2026-12-14T18:00:50+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
-      "episodes": 4,
-      "rated": 4,
+      "episodes": 5,
+      "rated": 5,
       "clickbait": {
         "nie": 3,
-        "trochę": 1,
+        "trochę": 2,
         "tak": 0
       },
-      "tracked": 7,
+      "tracked": 8,
       "title_changed": 0,
-      "thumb_tracked": 6,
+      "thumb_tracked": 7,
       "thumb_changed": 0,
       "direct_starts": 1,
-      "last_published": "2026-12-07T17:00:20+00:00",
-      "clickbait_index": 12,
-      "avg_start_s": 32,
-      "avg_duration_s": 2610
+      "last_published": "2026-12-14T17:00:38+00:00",
+      "clickbait_index": 20,
+      "avg_start_s": 37,
+      "avg_duration_s": 2860
     },
     {
       "channel": "Good Times Bad Times Polska",
@@ -79,22 +79,22 @@
     },
     {
       "channel": "Marcin Iwuć",
-      "episodes": 5,
-      "rated": 5,
+      "episodes": 6,
+      "rated": 6,
       "clickbait": {
         "nie": 0,
-        "trochę": 4,
+        "trochę": 5,
         "tak": 1
       },
-      "tracked": 11,
+      "tracked": 12,
       "title_changed": 5,
-      "thumb_tracked": 9,
+      "thumb_tracked": 10,
       "thumb_changed": 3,
       "direct_starts": 3,
-      "last_published": "2026-12-10T16:50:30+00:00",
-      "clickbait_index": 60,
-      "avg_start_s": 15,
-      "avg_duration_s": 1967
+      "last_published": "2026-12-14T16:50:28+00:00",
+      "clickbait_index": 58,
+      "avg_start_s": 22,
+      "avg_duration_s": 1799
     },
     {
       "channel": "Mateusz Lachowski - Korespondent PL",
