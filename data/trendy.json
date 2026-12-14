@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T20:46:37+00:00",
+  "updated": "2026-12-14T23:16:04+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -271,7 +271,7 @@
       "name": "Sztuczna inteligencja",
       "world": "Nauka i technologia",
       "ring": "NOW",
-      "episodes": 18,
+      "episodes": 19,
       "channels": 6,
       "first": "2026-11-17T15:20:25+00:00",
       "last": "2026-12-14T14:51:53+00:00",
@@ -284,6 +284,15 @@
           "claim": "Zagrożeniem jest ryzyko błędnego zrozumienia intencji przez algorytmy",
           "t": "54:28",
           "url": "https://podcast-digest.novvicki.pl/o/32TFIrTVOG8?t=3268&s=site&k=moment"
+        },
+        {
+          "id": "iJ14DiFgLUU",
+          "channel": "TERAZ WP",
+          "title": "Czy rozwój AI ma granice? I dr Tomasz Miller, dr Bartosz Naskręcki I Teraz WP debata #11",
+          "published": "2026-12-14T12:11:03+00:00",
+          "claim": "AI drastycznie przyspiesza odkrycia matematyczne i pomogła udowodnić hipotezę Rimana w języku Lean",
+          "t": "29:02",
+          "url": "https://podcast-digest.novvicki.pl/o/iJ14DiFgLUU?t=1742&s=site&k=moment"
         },
         {
           "id": "xN4-MeBR4NU",
@@ -439,9 +448,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 64,
+      "hype": 68,
       "impact": 50,
-      "description": "Sztuczna inteligencja przyspiesza prototypowanie i tworzenie kodu, ale budzi obawy o błędne intencje algorytmów oraz niespójne rekomendacje. Wskazano na współpracę Polski z Chinami, inwestycje Francji w zbrojenia oraz możliwość posiadania przez AI doświadczeń psychicznych."
+      "description": "Sztuczna inteligencja przyspiesza odkrycia matematyczne, prototypowanie i tworzenie kodu, a także staje się obszarem współpracy międzynarodowej i inwestycji militarnych. Pojawiają się jednak rozbieżne opinie dotyczące ryzyka błędnego rozumienia intencji oraz możliwości posiadania przez AI doświadczeń psychicznych."
     },
     {
       "name": "Obronność NATO",
@@ -3055,6 +3064,29 @@
       "description": ""
     },
     {
+      "name": "Kryptografia postkwantowa",
+      "world": "Nauka i technologia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-14T12:11:03+00:00",
+      "last": "2026-12-14T12:11:03+00:00",
+      "items": [
+        {
+          "id": "iJ14DiFgLUU",
+          "channel": "TERAZ WP",
+          "title": "Czy rozwój AI ma granice? I dr Tomasz Miller, dr Bartosz Naskręcki I Teraz WP debata #11",
+          "published": "2026-12-14T12:11:03+00:00",
+          "claim": "Rozwój technologii stwarza zagrożenia dla współczesnej kryptografii i wymusza wdrożenie nowych protokołów",
+          "t": "1:07:34",
+          "url": "https://podcast-digest.novvicki.pl/o/iJ14DiFgLUU?t=4054&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Macedońska falanga",
       "world": "Historia",
       "ring": "NEXT",
@@ -3140,29 +3172,6 @@
           "claim": "Premier Edi Rama rządzi od 2013 roku i stawia na rozwój turystyki kosztem środowiska",
           "t": "12:10",
           "url": "https://podcast-digest.novvicki.pl/o/4bBMuy2yu48?t=730&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Przeprawa przez Berezynę",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-12T16:00:08+00:00",
-      "last": "2026-12-12T16:00:08+00:00",
-      "items": [
-        {
-          "id": "S7c8b5YZY0k",
-          "channel": "Kanał Otwarty",
-          "title": "Berezyna 1812. Wielka klęska Napoleona czy genialne zwycięstwo? Prof. Hieronim Grala",
-          "published": "2026-12-12T16:00:08+00:00",
-          "claim": "Operacja była strategicznym zwycięstwem Napoleona, który ocalił rdzeń swojej armii",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/S7c8b5YZY0k?t=93&s=site&k=start"
         }
       ],
       "hype": 4,

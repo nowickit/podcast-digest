@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T20:46:37+00:00",
+  "updated": "2026-12-14T23:16:04+00:00",
   "items": [
     {
       "id": "9KCqoow0y-c",
@@ -234,6 +234,53 @@
           "t": "52:52",
           "url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=3172&s=site&k=moment",
           "topic": "Polska powinna zestrzeliwać rosyjskie rakiety nad Ukrainą dla własnego bezpieczeństwa",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "iJ14DiFgLUU",
+      "channel": "TERAZ WP",
+      "title": "Czy rozwój AI ma granice? I dr Tomasz Miller, dr Bartosz Naskręcki I Teraz WP debata #11",
+      "duration": 7875,
+      "url": "https://podcast-digest.novvicki.pl/o/iJ14DiFgLUU?s=site&k=start",
+      "start": "1:42",
+      "start_s": 102,
+      "start_url": "https://podcast-digest.novvicki.pl/o/iJ14DiFgLUU?t=102&s=site&k=start",
+      "summary": "Rozmowa dotyczy przełomu w matematyce dzięki sztucznej inteligencji, w tym udowodnienia hipotezy Rimana. Najważniejszym wnioskiem jest to, że AI drastycznie przyspiesza odkrycia, ale człowiek wciąż jest niezbędny do nadawania kierunku i rozumienia wyników.",
+      "title_answer": "Odcinek nie odpowiada wprost na pytanie o granice rozwoju AI.",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura są sensacyjne, ale treść merytorycznie uzasadnia tezę o przełomie w nauce.",
+      "thumbnail_text": "PUNKT ZWROTNY W DZIEJACH LUDZKOŚCI",
+      "thumbnail_answer": "Jest to kognitywna rewolucja kopernikańska, w której AI staje się centrum intelektualnego kosmosu. Przejawia się to w gwałtownym rozwiązaniu wielu problemów matematycznych, w tym hipotezy Rimana.",
+      "thumbnail_t": "9:50",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/iJ14DiFgLUU?t=590&s=site&k=thumb",
+      "published": "2026-12-14T12:11:03+00:00",
+      "highlights": [
+        {
+          "t": "10:51",
+          "url": "https://podcast-digest.novvicki.pl/o/iJ14DiFgLUU?t=651&s=site&k=moment",
+          "topic": "Wyjaśnienie czym są liczby pierwsze oraz hipoteza Rimana",
+          "replayed": false
+        },
+        {
+          "t": "29:02",
+          "url": "https://podcast-digest.novvicki.pl/o/iJ14DiFgLUU?t=1742&s=site&k=moment",
+          "topic": "Opis dowodu hipotezy Rimana stworzonego przez AI w języku Lean",
+          "replayed": false
+        },
+        {
+          "t": "1:07:34",
+          "url": "https://podcast-digest.novvicki.pl/o/iJ14DiFgLUU?t=4054&s=site&k=moment",
+          "topic": "Zagrożenia dla współczesnej kryptografii i konieczność wdrożenia protokołów postkwantowych",
+          "replayed": false
+        },
+        {
+          "t": "1:21:06",
+          "url": "https://podcast-digest.novvicki.pl/o/iJ14DiFgLUU?t=4866&s=site&k=moment",
+          "topic": "Rozważania nad tym czy matematyka jest uniwersalnym językiem natury",
           "replayed": false
         }
       ]
