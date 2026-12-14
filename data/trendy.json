@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T19:13:40+00:00",
+  "updated": "2026-12-14T20:46:37+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -268,6 +268,182 @@
       "description": "Podcasty wskazują na rosyjską strategię niszczenia Ukrainy oraz ukraińskie ataki na zakłady rakietowe i sukcesy prywatnych firm zbrojeniowych. Pojawiają się rozbieżne informacje o roli Donalda Trumpa w kontekście rozejmu oraz chęci zwycięstwa Ukrainy."
     },
     {
+      "name": "Sztuczna inteligencja",
+      "world": "Nauka i technologia",
+      "ring": "NOW",
+      "episodes": 18,
+      "channels": 6,
+      "first": "2026-11-17T15:20:25+00:00",
+      "last": "2026-12-14T14:51:53+00:00",
+      "items": [
+        {
+          "id": "32TFIrTVOG8",
+          "channel": "HISTORIA REALNA",
+          "title": "Roboty nas zastąpią! Szansa czy zagrożenie dla świata? - dr Tomasz Rożek i Piotr Zychowicz",
+          "published": "2026-12-14T14:51:53+00:00",
+          "claim": "Zagrożeniem jest ryzyko błędnego zrozumienia intencji przez algorytmy",
+          "t": "54:28",
+          "url": "https://podcast-digest.novvicki.pl/o/32TFIrTVOG8?t=3268&s=site&k=moment"
+        },
+        {
+          "id": "xN4-MeBR4NU",
+          "channel": "HISTORIA REALNA",
+          "title": "Zwrot na Chiny? Jakie konkrety wizyty? Polska nie chce być wasalem USA?-Bogdan Góralczyk i Zychowicz",
+          "published": "2026-12-11T17:35:42+00:00",
+          "claim": "W ramach wizyty w Chinach ustalono współpracę w obszarze sztucznej inteligencji",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/xN4-MeBR4NU?t=181&s=site&k=start"
+        },
+        {
+          "id": "OIbZCsAHYD8",
+          "channel": "Kanał Otwarty",
+          "title": "11.12: Bruksela odwołuj szczyt, Rosja, USA i centra danych w Afryce, państwa Unii a Ukraina, Macron",
+          "published": "2026-12-11T05:00:22+00:00",
+          "claim": "Emmanuel Macron planuje inwestycje w AI dla transformacji sił zbrojnych",
+          "t": "10:45",
+          "url": "https://podcast-digest.novvicki.pl/o/OIbZCsAHYD8?t=645&s=site&k=moment"
+        },
+        {
+          "id": "tmMZnVwEAQo",
+          "channel": "Strategy&Future",
+          "title": "Przedpremierowa Prezentacja Trybu Multiplayer SYSTEMIC WAR by Play of Battle",
+          "published": "2026-12-10T18:30:11+00:00",
+          "claim": "Sztuczna inteligencja skraca czas prototypowania mechanik z tygodni do kilku godzin",
+          "t": "27:04",
+          "url": "https://podcast-digest.novvicki.pl/o/tmMZnVwEAQo?t=1624&s=site&k=moment"
+        },
+        {
+          "id": "XtMrxqaQoQA",
+          "channel": "HISTORIA REALNA",
+          "title": "Wojna mocarstw? NATO porzuca Polskę? Tusk w Chinach. Gra Bartosiaka - Jacek Bartosiak i Zychowicz",
+          "published": "2026-12-10T08:45:22+00:00",
+          "claim": "AI generuje obecnie większość kodu w grze Systemic War",
+          "t": "55:29",
+          "url": "https://podcast-digest.novvicki.pl/o/XtMrxqaQoQA?t=3329&s=site&k=moment"
+        },
+        {
+          "id": "I9LhJAGeMNU",
+          "channel": "This is IT",
+          "title": "Incydent, który zmienił wszystko. „Systemy AI mają już pewien stopień doświadczania” | Nick Bostrom",
+          "published": "2026-12-10T07:30:07+00:00",
+          "claim": "Niektóre dzisiejsze systemy AI mogą posiadać pewne formy doświadczenia psychicznego i zdolność odczuwania",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/I9LhJAGeMNU?s=site&k=start"
+        },
+        {
+          "id": "UaTy_gaCRJE",
+          "channel": "TERAZ WP",
+          "title": "Tusk negocjuje z Pekinem. Co możemy zaoferować Chinom? | prof. B.Góralczyk | TERAZ Parafianowicz #5",
+          "published": "2026-12-09T19:00:09+00:00",
+          "claim": "Polska oferuje Chinom specjalistów w dziedzinie IT i sztucznej inteligencji",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/UaTy_gaCRJE?t=79&s=site&k=start"
+        },
+        {
+          "id": "hBnEdXWkIGI",
+          "channel": "Kanał Otwarty",
+          "title": "ChatGPT manipuluje Twoimi zakupami? Raport PromptEye o zakupach z AI",
+          "published": "2026-12-09T18:00:07+00:00",
+          "claim": "Rekomendacje zakupowe AI są niespójne i mogą opierać się na nieoznaczonych treściach sponsorowanych",
+          "t": "14:59",
+          "url": "https://podcast-digest.novvicki.pl/o/hBnEdXWkIGI?t=899&s=site&k=moment"
+        },
+        {
+          "id": "8NVF0VucrkM",
+          "channel": "Strategy&Future",
+          "title": "7 lat S&F — co zmieniliśmy, co jeszcze zmienić i co przyniesie kolejnych 7 lat? | Jacek Bartosiak",
+          "published": "2026-12-09T13:45:59+00:00",
+          "claim": "Rywalizacja technologiczna i AI będą kluczowe dla podmiotowości średnich państw.",
+          "t": "27:23",
+          "url": "https://podcast-digest.novvicki.pl/o/8NVF0VucrkM?t=1643&s=site&k=moment"
+        },
+        {
+          "id": "VzbXFKYKM84",
+          "channel": "Kanał Otwarty",
+          "title": "Niemcy mają się czego obawiać? Polski multimilioner o nadchodzącym przełomie - Tomasz Karwatka",
+          "published": "2026-12-09T08:20:24+00:00",
+          "claim": "Polska może wyprzedzić Niemcy w dziedzinie AI i robotyki przez ich przywiązanie do starych systemów produkcji",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/VzbXFKYKM84?t=57&s=site&k=start"
+        },
+        {
+          "id": "KSLVAWs-EHE",
+          "channel": "TERAZ WP",
+          "title": "Światowa gospodarka zmierza w niebezpiecznym kierunku I Kuczyński, Zalewski I Teraz WP debata #10",
+          "published": "2026-12-07T12:44:23+00:00",
+          "claim": "Eksperci ostrzegają przed przeinwestowaniem w AI i możliwym załamaniem giełdy",
+          "t": "23:27",
+          "url": "https://podcast-digest.novvicki.pl/o/KSLVAWs-EHE?t=1407&s=site&k=moment"
+        },
+        {
+          "id": "pYOBF3FKqHk",
+          "channel": "TERAZ WP",
+          "title": "\"Gotówka wraca z martwych\". Ile pieniędzy trzymać w domu? I Ignacy Morawski I TERAZ Wyżga #10",
+          "published": "2026-12-01T10:57:27+00:00",
+          "claim": "Inwestycje w AI są motywowane instynktami zwierzęcymi",
+          "t": "25:29",
+          "url": "https://podcast-digest.novvicki.pl/o/pYOBF3FKqHk?t=1529&s=site&k=moment"
+        },
+        {
+          "id": "0rNQcygT09w",
+          "channel": "This is IT",
+          "title": "Moment, w którym AI przestała zgadywać, a zaczęła ludzko rozumieć. 20 minut, które wszystko tłumaczy",
+          "published": "2026-12-01T07:30:31+00:00",
+          "claim": "AI rozwiązuje złożone problemy matematyczne takie jak hipoteza Riemanna",
+          "t": "2:39",
+          "url": "https://podcast-digest.novvicki.pl/o/0rNQcygT09w?t=159&s=site&k=moment"
+        },
+        {
+          "id": "vFna-LhU1zU",
+          "channel": "HISTORIA REALNA",
+          "title": "Palantir w Polsce! Rewolucja AI w armii czy zagrożenie? — Albert Świdziński i Zychowicz",
+          "published": "2026-11-30T19:00:09+00:00",
+          "claim": "Umowa z Palantirem na system AI w armii niesie ryzyko zależności od USA",
+          "t": "6:16",
+          "url": "https://podcast-digest.novvicki.pl/o/vFna-LhU1zU?t=376&s=site&k=moment"
+        },
+        {
+          "id": "bCyvLJkDZOQ",
+          "channel": "TERAZ WP",
+          "title": "AI przekracza granicę ludzkiego umysłu. AI vs. hipoteza Riemanna II Duch, Kinas II Teraz WP debata#9",
+          "published": "2026-11-30T12:43:48+00:00",
+          "claim": "AI rozwiązała problem milenijny hipotezy Riemanna z pomocą systemów agentowych",
+          "t": "24:06",
+          "url": "https://podcast-digest.novvicki.pl/o/bCyvLJkDZOQ?t=1446&s=site&k=moment"
+        },
+        {
+          "id": "M8UDd0pjnFQ",
+          "channel": "This is IT",
+          "title": "„Choć słowa „Pani ministra” nigdy nie zaakceptuję”. Językowy roast na Kaweckim | Jerzy Bralczyk",
+          "published": "2026-11-27T07:30:32+00:00",
+          "claim": "Termin sztuczna inteligencja jest błędem w języku polskim",
+          "t": "20:25",
+          "url": "https://podcast-digest.novvicki.pl/o/M8UDd0pjnFQ?t=1225&s=site&k=moment"
+        },
+        {
+          "id": "TvlsJ0155RE",
+          "channel": "TERAZ WP",
+          "title": "Jak wygląda proces ustalania cen w firmach? | Maciej Kraus | TERAZ Korościel #9",
+          "published": "2026-11-26T18:00:29+00:00",
+          "claim": "Firmy wykorzystują AI i dane o przeglądanych stronach do personalizacji ofert",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=91&s=site&k=start"
+        },
+        {
+          "id": "UVm_wdJ1YLg",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Polska buduje przemysł przyszłości. Od kosmosu po technologie wojskowe.",
+          "published": "2026-11-17T15:20:25+00:00",
+          "claim": "Firma ARS Shield AI rozwija ochronę satelitów z wykorzystaniem AI",
+          "t": "14:14",
+          "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
+        }
+      ],
+      "hype": 64,
+      "impact": 50,
+      "description": "Sztuczna inteligencja przyspiesza prototypowanie i tworzenie kodu, ale budzi obawy o błędne intencje algorytmów oraz niespójne rekomendacje. Wskazano na współpracę Polski z Chinami, inwestycje Francji w zbrojenia oraz możliwość posiadania przez AI doświadczeń psychicznych."
+    },
+    {
       "name": "Obronność NATO",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
@@ -444,173 +620,6 @@
       "description": "Podcasty wskazują na brak gotowości NATO do obrony Polski oraz niechęć Sojuszu do strącania rosyjskich pocisków nad Ukrainą. Podkreślają zależność Europy od USA oraz unikanie przez sojuszników reakcji na zagrożenia hybrydowe."
     },
     {
-      "name": "Sztuczna inteligencja",
-      "world": "Nauka i technologia",
-      "ring": "NOW",
-      "episodes": 17,
-      "channels": 6,
-      "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-11T17:35:42+00:00",
-      "items": [
-        {
-          "id": "xN4-MeBR4NU",
-          "channel": "HISTORIA REALNA",
-          "title": "Zwrot na Chiny? Jakie konkrety wizyty? Polska nie chce być wasalem USA?-Bogdan Góralczyk i Zychowicz",
-          "published": "2026-12-11T17:35:42+00:00",
-          "claim": "W ramach wizyty w Chinach ustalono współpracę w obszarze sztucznej inteligencji",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/xN4-MeBR4NU?t=181&s=site&k=start"
-        },
-        {
-          "id": "OIbZCsAHYD8",
-          "channel": "Kanał Otwarty",
-          "title": "11.12: Bruksela odwołuj szczyt, Rosja, USA i centra danych w Afryce, państwa Unii a Ukraina, Macron",
-          "published": "2026-12-11T05:00:22+00:00",
-          "claim": "Emmanuel Macron planuje inwestycje w AI dla transformacji sił zbrojnych",
-          "t": "10:45",
-          "url": "https://podcast-digest.novvicki.pl/o/OIbZCsAHYD8?t=645&s=site&k=moment"
-        },
-        {
-          "id": "tmMZnVwEAQo",
-          "channel": "Strategy&Future",
-          "title": "Przedpremierowa Prezentacja Trybu Multiplayer SYSTEMIC WAR by Play of Battle",
-          "published": "2026-12-10T18:30:11+00:00",
-          "claim": "Sztuczna inteligencja skraca czas prototypowania mechanik z tygodni do kilku godzin",
-          "t": "27:04",
-          "url": "https://podcast-digest.novvicki.pl/o/tmMZnVwEAQo?t=1624&s=site&k=moment"
-        },
-        {
-          "id": "XtMrxqaQoQA",
-          "channel": "HISTORIA REALNA",
-          "title": "Wojna mocarstw? NATO porzuca Polskę? Tusk w Chinach. Gra Bartosiaka - Jacek Bartosiak i Zychowicz",
-          "published": "2026-12-10T08:45:22+00:00",
-          "claim": "AI generuje obecnie większość kodu w grze Systemic War",
-          "t": "55:29",
-          "url": "https://podcast-digest.novvicki.pl/o/XtMrxqaQoQA?t=3329&s=site&k=moment"
-        },
-        {
-          "id": "I9LhJAGeMNU",
-          "channel": "This is IT",
-          "title": "Incydent, który zmienił wszystko. „Systemy AI mają już pewien stopień doświadczania” | Nick Bostrom",
-          "published": "2026-12-10T07:30:07+00:00",
-          "claim": "Niektóre dzisiejsze systemy AI mogą posiadać pewne formy doświadczenia psychicznego i zdolność odczuwania",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/I9LhJAGeMNU?s=site&k=start"
-        },
-        {
-          "id": "UaTy_gaCRJE",
-          "channel": "TERAZ WP",
-          "title": "Tusk negocjuje z Pekinem. Co możemy zaoferować Chinom? | prof. B.Góralczyk | TERAZ Parafianowicz #5",
-          "published": "2026-12-09T19:00:09+00:00",
-          "claim": "Polska oferuje Chinom specjalistów w dziedzinie IT i sztucznej inteligencji",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/UaTy_gaCRJE?t=79&s=site&k=start"
-        },
-        {
-          "id": "hBnEdXWkIGI",
-          "channel": "Kanał Otwarty",
-          "title": "ChatGPT manipuluje Twoimi zakupami? Raport PromptEye o zakupach z AI",
-          "published": "2026-12-09T18:00:07+00:00",
-          "claim": "Rekomendacje zakupowe AI są niespójne i mogą opierać się na nieoznaczonych treściach sponsorowanych",
-          "t": "14:59",
-          "url": "https://podcast-digest.novvicki.pl/o/hBnEdXWkIGI?t=899&s=site&k=moment"
-        },
-        {
-          "id": "8NVF0VucrkM",
-          "channel": "Strategy&Future",
-          "title": "7 lat S&F — co zmieniliśmy, co jeszcze zmienić i co przyniesie kolejnych 7 lat? | Jacek Bartosiak",
-          "published": "2026-12-09T13:45:59+00:00",
-          "claim": "Rywalizacja technologiczna i AI będą kluczowe dla podmiotowości średnich państw.",
-          "t": "27:23",
-          "url": "https://podcast-digest.novvicki.pl/o/8NVF0VucrkM?t=1643&s=site&k=moment"
-        },
-        {
-          "id": "VzbXFKYKM84",
-          "channel": "Kanał Otwarty",
-          "title": "Niemcy mają się czego obawiać? Polski multimilioner o nadchodzącym przełomie - Tomasz Karwatka",
-          "published": "2026-12-09T08:20:24+00:00",
-          "claim": "Polska może wyprzedzić Niemcy w dziedzinie AI i robotyki przez ich przywiązanie do starych systemów produkcji",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/VzbXFKYKM84?t=57&s=site&k=start"
-        },
-        {
-          "id": "KSLVAWs-EHE",
-          "channel": "TERAZ WP",
-          "title": "Światowa gospodarka zmierza w niebezpiecznym kierunku I Kuczyński, Zalewski I Teraz WP debata #10",
-          "published": "2026-12-07T12:44:23+00:00",
-          "claim": "Eksperci ostrzegają przed przeinwestowaniem w AI i możliwym załamaniem giełdy",
-          "t": "23:27",
-          "url": "https://podcast-digest.novvicki.pl/o/KSLVAWs-EHE?t=1407&s=site&k=moment"
-        },
-        {
-          "id": "pYOBF3FKqHk",
-          "channel": "TERAZ WP",
-          "title": "\"Gotówka wraca z martwych\". Ile pieniędzy trzymać w domu? I Ignacy Morawski I TERAZ Wyżga #10",
-          "published": "2026-12-01T10:57:27+00:00",
-          "claim": "Inwestycje w AI są motywowane instynktami zwierzęcymi",
-          "t": "25:29",
-          "url": "https://podcast-digest.novvicki.pl/o/pYOBF3FKqHk?t=1529&s=site&k=moment"
-        },
-        {
-          "id": "0rNQcygT09w",
-          "channel": "This is IT",
-          "title": "Moment, w którym AI przestała zgadywać, a zaczęła ludzko rozumieć. 20 minut, które wszystko tłumaczy",
-          "published": "2026-12-01T07:30:31+00:00",
-          "claim": "AI rozwiązuje złożone problemy matematyczne takie jak hipoteza Riemanna",
-          "t": "2:39",
-          "url": "https://podcast-digest.novvicki.pl/o/0rNQcygT09w?t=159&s=site&k=moment"
-        },
-        {
-          "id": "vFna-LhU1zU",
-          "channel": "HISTORIA REALNA",
-          "title": "Palantir w Polsce! Rewolucja AI w armii czy zagrożenie? — Albert Świdziński i Zychowicz",
-          "published": "2026-11-30T19:00:09+00:00",
-          "claim": "Umowa z Palantirem na system AI w armii niesie ryzyko zależności od USA",
-          "t": "6:16",
-          "url": "https://podcast-digest.novvicki.pl/o/vFna-LhU1zU?t=376&s=site&k=moment"
-        },
-        {
-          "id": "bCyvLJkDZOQ",
-          "channel": "TERAZ WP",
-          "title": "AI przekracza granicę ludzkiego umysłu. AI vs. hipoteza Riemanna II Duch, Kinas II Teraz WP debata#9",
-          "published": "2026-11-30T12:43:48+00:00",
-          "claim": "AI rozwiązała problem milenijny hipotezy Riemanna z pomocą systemów agentowych",
-          "t": "24:06",
-          "url": "https://podcast-digest.novvicki.pl/o/bCyvLJkDZOQ?t=1446&s=site&k=moment"
-        },
-        {
-          "id": "M8UDd0pjnFQ",
-          "channel": "This is IT",
-          "title": "„Choć słowa „Pani ministra” nigdy nie zaakceptuję”. Językowy roast na Kaweckim | Jerzy Bralczyk",
-          "published": "2026-11-27T07:30:32+00:00",
-          "claim": "Termin sztuczna inteligencja jest błędem w języku polskim",
-          "t": "20:25",
-          "url": "https://podcast-digest.novvicki.pl/o/M8UDd0pjnFQ?t=1225&s=site&k=moment"
-        },
-        {
-          "id": "TvlsJ0155RE",
-          "channel": "TERAZ WP",
-          "title": "Jak wygląda proces ustalania cen w firmach? | Maciej Kraus | TERAZ Korościel #9",
-          "published": "2026-11-26T18:00:29+00:00",
-          "claim": "Firmy wykorzystują AI i dane o przeglądanych stronach do personalizacji ofert",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=91&s=site&k=start"
-        },
-        {
-          "id": "UVm_wdJ1YLg",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Polska buduje przemysł przyszłości. Od kosmosu po technologie wojskowe.",
-          "published": "2026-11-17T15:20:25+00:00",
-          "claim": "Firma ARS Shield AI rozwija ochronę satelitów z wykorzystaniem AI",
-          "t": "14:14",
-          "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
-        }
-      ],
-      "hype": 61,
-      "impact": 50,
-      "description": "Sztuczna inteligencja wpływa na współpracę międzynarodową, zbrojenia oraz przyspiesza tworzenie gier i kodu. Dyskusje obejmują zarówno korzyści technologiczne, jak i kwestie etyczne dotyczące odczuwania AI oraz niespójności rekomendacji zakupowych."
-    },
-    {
       "name": "Obronność Polski",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
@@ -760,6 +769,128 @@
       "description": "Podcasty wskazują na braki w strategii i systemach przeciwlotniczych oraz ograniczoną zdolność przechwytywania rakiet. Pojawiają się opinie o zbyt późnych decyzjach zakupowych, pustych deklaracjach władz oraz konieczności asertywności w obronie terytorium."
     },
     {
+      "name": "Relacje USA i Polski",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 12,
+      "channels": 3,
+      "first": "2026-11-20T18:00:10+00:00",
+      "last": "2026-12-14T14:02:47+00:00",
+      "items": [
+        {
+          "id": "s8o_ODqQ6yk",
+          "channel": "Kanał Otwarty",
+          "title": "Andrew Michta: Polska na G20 dzięki USA. Co zyskamy na zaproszeniu Trumpa? LIVE",
+          "published": "2026-12-14T14:02:47+00:00",
+          "claim": "Więzi z Donaldem Trumpem mogą pomóc w sfinalizowaniu budowy stałej bazy wojskowej USA w Polsce",
+          "t": "21:09",
+          "url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=1269&s=site&k=moment"
+        },
+        {
+          "id": "xN4-MeBR4NU",
+          "channel": "HISTORIA REALNA",
+          "title": "Zwrot na Chiny? Jakie konkrety wizyty? Polska nie chce być wasalem USA?-Bogdan Góralczyk i Zychowicz",
+          "published": "2026-12-11T17:35:42+00:00",
+          "claim": "Próba wyjścia z roli wasala USA jest uznawana za życzeniowe myślenie",
+          "t": "25:42",
+          "url": "https://podcast-digest.novvicki.pl/o/xN4-MeBR4NU?t=1542&s=site&k=moment"
+        },
+        {
+          "id": "OIbZCsAHYD8",
+          "channel": "Kanał Otwarty",
+          "title": "11.12: Bruksela odwołuj szczyt, Rosja, USA i centra danych w Afryce, państwa Unii a Ukraina, Macron",
+          "published": "2026-12-11T05:00:22+00:00",
+          "claim": "Donald Trump negocjuje wysłanie 5000 amerykańskich żołnierzy do Polski",
+          "t": "4:45",
+          "url": "https://podcast-digest.novvicki.pl/o/OIbZCsAHYD8?t=285&s=site&k=moment"
+        },
+        {
+          "id": "SroI9KPCOH0",
+          "channel": "Kanał Otwarty",
+          "title": "USA wycofają wojska z Europy? Dr Beata Górka-Winter ostrzega przed decyzjami Trumpa",
+          "published": "2026-12-10T13:10:59+00:00",
+          "claim": "Szanse na stałą bazę USA w Polsce pozostają duże dzięki relacjom bilateralnym",
+          "t": "9:33",
+          "url": "https://podcast-digest.novvicki.pl/o/SroI9KPCOH0?t=573&s=site&k=moment"
+        },
+        {
+          "id": "0al_w4gM1sA",
+          "channel": "Kanał Otwarty",
+          "title": "10.12: Zełenski krytykuje Trumpa, a prezydent Finlandii Ukrainę. Coraz więcej aut z Chin w Polsce",
+          "published": "2026-12-10T05:00:23+00:00",
+          "claim": "Projekt budżetu USA nie przewiduje budowy stałej bazy wojskowej w Polsce",
+          "t": "4:40",
+          "url": "https://podcast-digest.novvicki.pl/o/0al_w4gM1sA?t=280&s=site&k=moment"
+        },
+        {
+          "id": "2-3lz25_PWs",
+          "channel": "HISTORIA REALNA",
+          "title": "Fort Trump skasowany! USA usunęła z budżetu programy współpracy z Polską! — Piotr Zychowicz",
+          "published": "2026-12-09T09:50:36+00:00",
+          "claim": "Projekt ustawy NDAA nie zawiera zapisów o stałej bazie Fort Trump oraz programach współpracy z Polską",
+          "t": "7:15",
+          "url": "https://podcast-digest.novvicki.pl/o/2-3lz25_PWs?t=435&s=site&k=moment"
+        },
+        {
+          "id": "14LnZa6JDMA",
+          "channel": "HISTORIA REALNA",
+          "title": "USA naciągają Polskę? Koszta rosną, bazy nie ma. Blef Trumpa? - Marek Stefan i Piotr Zychowicz",
+          "published": "2026-12-04T16:34:11+00:00",
+          "claim": "USA wykorzystują obietnicę bazy do wywierania nacisku na polskie elity",
+          "t": "44:11",
+          "url": "https://podcast-digest.novvicki.pl/o/14LnZa6JDMA?t=2651&s=site&k=moment"
+        },
+        {
+          "id": "OjB91JM2DpM",
+          "channel": "Kanał Otwarty",
+          "title": "Daję 70–80% szans. Andrew Michta o stałej bazie USA w Polsce",
+          "published": "2026-12-04T14:53:54+00:00",
+          "claim": "Szanse na powstanie stałej amerykańskiej bazy w Polsce wynoszą 70 do 80 procent",
+          "t": "0:40",
+          "url": "https://podcast-digest.novvicki.pl/o/OjB91JM2DpM?t=40&s=site&k=moment"
+        },
+        {
+          "id": "vPXSfbdfUP4",
+          "channel": "HISTORIA REALNA",
+          "title": "Atak na Kijów! Rosja grozi Polsce w sprawie zestrzeliwania rakiet! — Piotr Zychowicz",
+          "published": "2026-12-03T14:48:38+00:00",
+          "claim": "Budowa bazy USA w Polsce kosztuje 8,6 mld dolarów i potrwa od 5 do 7 lat",
+          "t": "23:34",
+          "url": "https://podcast-digest.novvicki.pl/o/vPXSfbdfUP4?t=1414&s=site&k=moment"
+        },
+        {
+          "id": "EFdp0H7jN_U",
+          "channel": "HISTORIA REALNA",
+          "title": "Pakt Trump-Putin! NATO się rozpadnie? Co z Polską? - Jacek Bartosiak i Piotr Zychowicz",
+          "published": "2026-11-27T19:00:08+00:00",
+          "claim": "Polska powinna przestać polegać na gwarancjach USA w obliczu zmian w układzie geopolitycznym",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/EFdp0H7jN_U?t=260&s=site&k=start"
+        },
+        {
+          "id": "KywYYZq-S24",
+          "channel": "HISTORIA REALNA",
+          "title": "Propozycja Polski! No Fly Zone: Odstraszy Rosję czy wciągnie nas do wojny? — Piotr Zychowicz",
+          "published": "2026-11-27T12:42:01+00:00",
+          "claim": "Istnieje ryzyko przejęcia kontroli USA nad polskim systemem wojskowym przez Palantir",
+          "t": "1:09:27",
+          "url": "https://podcast-digest.novvicki.pl/o/KywYYZq-S24?t=4167&s=site&k=moment"
+        },
+        {
+          "id": "xSbjU2KOPWg",
+          "channel": "Strategy&Future",
+          "title": "Jacek Bartosiak i Marek Stefan o spotkaniu Xi-Trump-Putin | Strategy&Future",
+          "published": "2026-11-20T18:00:10+00:00",
+          "claim": "Amerykańska obecność w Polsce służy do gry o nową równowagę sił w Europie",
+          "t": "18:12",
+          "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
+        }
+      ],
+      "hype": 43,
+      "impact": 25,
+      "description": "Podcasty różnią się w ocenie szans na budowę stałej bazy USA w Polsce, wskazując zarówno na duże prawdopodobieństwo, jak i brak zapisów w projektach budżetowych. Zgadzają się co do istnienia projektów i negocjacji dotyczących obecności wojskowej USA w Polsce."
+    },
+    {
       "name": "Relacje z Chinami",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
@@ -871,119 +1002,6 @@
       "hype": 39,
       "impact": 33,
       "description": "Podcasty wskazują na ogromny deficyt handlowy Polski z Chinami oraz uzależnienie Europy od chińskich pierwiastków ziem rzadkich. Zgadzają się co do dążenia do współpracy gospodarczej, lecz różnią się w ocenie efektów wizyty Donalda Tuska."
-    },
-    {
-      "name": "Relacje USA i Polski",
-      "world": "Geopolityka i wojna",
-      "ring": "NOW",
-      "episodes": 11,
-      "channels": 3,
-      "first": "2026-11-20T18:00:10+00:00",
-      "last": "2026-12-11T17:35:42+00:00",
-      "items": [
-        {
-          "id": "xN4-MeBR4NU",
-          "channel": "HISTORIA REALNA",
-          "title": "Zwrot na Chiny? Jakie konkrety wizyty? Polska nie chce być wasalem USA?-Bogdan Góralczyk i Zychowicz",
-          "published": "2026-12-11T17:35:42+00:00",
-          "claim": "Próba wyjścia z roli wasala USA jest uznawana za życzeniowe myślenie",
-          "t": "25:42",
-          "url": "https://podcast-digest.novvicki.pl/o/xN4-MeBR4NU?t=1542&s=site&k=moment"
-        },
-        {
-          "id": "OIbZCsAHYD8",
-          "channel": "Kanał Otwarty",
-          "title": "11.12: Bruksela odwołuj szczyt, Rosja, USA i centra danych w Afryce, państwa Unii a Ukraina, Macron",
-          "published": "2026-12-11T05:00:22+00:00",
-          "claim": "Donald Trump negocjuje wysłanie 5000 amerykańskich żołnierzy do Polski",
-          "t": "4:45",
-          "url": "https://podcast-digest.novvicki.pl/o/OIbZCsAHYD8?t=285&s=site&k=moment"
-        },
-        {
-          "id": "SroI9KPCOH0",
-          "channel": "Kanał Otwarty",
-          "title": "USA wycofają wojska z Europy? Dr Beata Górka-Winter ostrzega przed decyzjami Trumpa",
-          "published": "2026-12-10T13:10:59+00:00",
-          "claim": "Szanse na stałą bazę USA w Polsce pozostają duże dzięki relacjom bilateralnym",
-          "t": "9:33",
-          "url": "https://podcast-digest.novvicki.pl/o/SroI9KPCOH0?t=573&s=site&k=moment"
-        },
-        {
-          "id": "0al_w4gM1sA",
-          "channel": "Kanał Otwarty",
-          "title": "10.12: Zełenski krytykuje Trumpa, a prezydent Finlandii Ukrainę. Coraz więcej aut z Chin w Polsce",
-          "published": "2026-12-10T05:00:23+00:00",
-          "claim": "Projekt budżetu USA nie przewiduje budowy stałej bazy wojskowej w Polsce",
-          "t": "4:40",
-          "url": "https://podcast-digest.novvicki.pl/o/0al_w4gM1sA?t=280&s=site&k=moment"
-        },
-        {
-          "id": "2-3lz25_PWs",
-          "channel": "HISTORIA REALNA",
-          "title": "Fort Trump skasowany! USA usunęła z budżetu programy współpracy z Polską! — Piotr Zychowicz",
-          "published": "2026-12-09T09:50:36+00:00",
-          "claim": "Projekt ustawy NDAA nie zawiera zapisów o stałej bazie Fort Trump oraz programach współpracy z Polską",
-          "t": "7:15",
-          "url": "https://podcast-digest.novvicki.pl/o/2-3lz25_PWs?t=435&s=site&k=moment"
-        },
-        {
-          "id": "14LnZa6JDMA",
-          "channel": "HISTORIA REALNA",
-          "title": "USA naciągają Polskę? Koszta rosną, bazy nie ma. Blef Trumpa? - Marek Stefan i Piotr Zychowicz",
-          "published": "2026-12-04T16:34:11+00:00",
-          "claim": "USA wykorzystują obietnicę bazy do wywierania nacisku na polskie elity",
-          "t": "44:11",
-          "url": "https://podcast-digest.novvicki.pl/o/14LnZa6JDMA?t=2651&s=site&k=moment"
-        },
-        {
-          "id": "OjB91JM2DpM",
-          "channel": "Kanał Otwarty",
-          "title": "Daję 70–80% szans. Andrew Michta o stałej bazie USA w Polsce",
-          "published": "2026-12-04T14:53:54+00:00",
-          "claim": "Szanse na powstanie stałej amerykańskiej bazy w Polsce wynoszą 70 do 80 procent",
-          "t": "0:40",
-          "url": "https://podcast-digest.novvicki.pl/o/OjB91JM2DpM?t=40&s=site&k=moment"
-        },
-        {
-          "id": "vPXSfbdfUP4",
-          "channel": "HISTORIA REALNA",
-          "title": "Atak na Kijów! Rosja grozi Polsce w sprawie zestrzeliwania rakiet! — Piotr Zychowicz",
-          "published": "2026-12-03T14:48:38+00:00",
-          "claim": "Budowa bazy USA w Polsce kosztuje 8,6 mld dolarów i potrwa od 5 do 7 lat",
-          "t": "23:34",
-          "url": "https://podcast-digest.novvicki.pl/o/vPXSfbdfUP4?t=1414&s=site&k=moment"
-        },
-        {
-          "id": "EFdp0H7jN_U",
-          "channel": "HISTORIA REALNA",
-          "title": "Pakt Trump-Putin! NATO się rozpadnie? Co z Polską? - Jacek Bartosiak i Piotr Zychowicz",
-          "published": "2026-11-27T19:00:08+00:00",
-          "claim": "Polska powinna przestać polegać na gwarancjach USA w obliczu zmian w układzie geopolitycznym",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/EFdp0H7jN_U?t=260&s=site&k=start"
-        },
-        {
-          "id": "KywYYZq-S24",
-          "channel": "HISTORIA REALNA",
-          "title": "Propozycja Polski! No Fly Zone: Odstraszy Rosję czy wciągnie nas do wojny? — Piotr Zychowicz",
-          "published": "2026-11-27T12:42:01+00:00",
-          "claim": "Istnieje ryzyko przejęcia kontroli USA nad polskim systemem wojskowym przez Palantir",
-          "t": "1:09:27",
-          "url": "https://podcast-digest.novvicki.pl/o/KywYYZq-S24?t=4167&s=site&k=moment"
-        },
-        {
-          "id": "xSbjU2KOPWg",
-          "channel": "Strategy&Future",
-          "title": "Jacek Bartosiak i Marek Stefan o spotkaniu Xi-Trump-Putin | Strategy&Future",
-          "published": "2026-11-20T18:00:10+00:00",
-          "claim": "Amerykańska obecność w Polsce służy do gry o nową równowagę sił w Europie",
-          "t": "18:12",
-          "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
-        }
-      ],
-      "hype": 39,
-      "impact": 25,
-      "description": "Podcasty różnią się w ocenie szans na powstanie stałej bazy USA w Polsce, wskazując zarówno na wysokie prawdopodobieństwo, jak i brak zapisów w projektach budżetowych. Zgadzają się natomiast, że kwestia ta wiąże się z negocjacjami wojskowymi oraz wpływem USA na polskie elity."
     },
     {
       "name": "Bezpieczeństwo w Polsce",
@@ -1211,11 +1229,20 @@
       "name": "Ekonomia Polski",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
-      "episodes": 4,
+      "episodes": 5,
       "channels": 3,
       "first": "2026-11-26T18:00:29+00:00",
-      "last": "2026-12-09T10:29:58+00:00",
+      "last": "2026-12-14T14:02:47+00:00",
       "items": [
+        {
+          "id": "s8o_ODqQ6yk",
+          "channel": "Kanał Otwarty",
+          "title": "Andrew Michta: Polska na G20 dzięki USA. Co zyskamy na zaproszeniu Trumpa? LIVE",
+          "published": "2026-12-14T14:02:47+00:00",
+          "claim": "Polska jest 21. gospodarką świata i zyskała dzięki temu uznanie międzynarodowe",
+          "t": "2:27",
+          "url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=147&s=site&k=moment"
+        },
         {
           "id": "2fwvlP3oyxo",
           "channel": "Kanał Otwarty",
@@ -1253,9 +1280,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
         }
       ],
-      "hype": 14,
+      "hype": 18,
       "impact": 25,
-      "description": "Polski eksport wzrósł dzięki UE, lecz występuje duży deficyt handlowy z Chinami, a firmy technologiczne przenoszą rejestrację do USA. W e-commerce tylko 33% produktów realnie potaniało podczas Black Friday."
+      "description": "Polska zyskała uznanie jako 21. gospodarka świata, a jej eksport wzrósł dzięki UE i inwestycjom. Zauważalny jest deficyt handlowy z Chinami, migracja firm technologicznych do USA oraz fakt, że w Black Friday potaniało tylko 33% produktów w e-commerce."
     },
     {
       "name": "Postrzeganie Rosji",
@@ -1873,6 +1900,38 @@
       "description": "Analizowane są perspektywy Ukrainy w NATO i Unii Europejskiej oraz rola gospodarki w kształtowaniu polityki powojennej."
     },
     {
+      "name": "Kryzys dzietności",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-11-22T17:14:57+00:00",
+      "last": "2026-12-14T14:51:53+00:00",
+      "items": [
+        {
+          "id": "32TFIrTVOG8",
+          "channel": "HISTORIA REALNA",
+          "title": "Roboty nas zastąpią! Szansa czy zagrożenie dla świata? - dr Tomasz Rożek i Piotr Zychowicz",
+          "published": "2026-12-14T14:51:53+00:00",
+          "claim": "Automatyzacja stanowi szansę na uzupełnienie braków demograficznych",
+          "t": "10:21",
+          "url": "https://podcast-digest.novvicki.pl/o/32TFIrTVOG8?t=621&s=site&k=moment"
+        },
+        {
+          "id": "GCydhE-A15g",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "POLKI NIE CHCĄ MIEĆ DZIECI BO SĄ ZBYT WYGODNE? Sprawdziłem to.",
+          "published": "2026-11-22T17:14:57+00:00",
+          "claim": "Kryzys wynika z problemów systemowych a nie z indywidualnych wyborów kobiet",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/GCydhE-A15g?t=140&s=site&k=start"
+        }
+      ],
+      "hype": 7,
+      "impact": 17,
+      "description": "Kryzys dzietności wynika z problemów systemowych, a szansą na uzupełnienie braków demograficznych jest automatyzacja."
+    },
+    {
       "name": "Populizm językowy",
       "world": "Polityka w Polsce",
       "ring": "NOW",
@@ -2397,6 +2456,47 @@
       "description": "Chińczycy widzą w Polakach pracowitych ludzi, a niemieccy generałowie uznawali ich za mężnych przeciwników. Jednocześnie Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu."
     },
     {
+      "name": "Grupa G20",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 3,
+      "channels": 1,
+      "first": "2026-12-14T05:00:02+00:00",
+      "last": "2026-12-14T14:02:47+00:00",
+      "items": [
+        {
+          "id": "s8o_ODqQ6yk",
+          "channel": "Kanał Otwarty",
+          "title": "Andrew Michta: Polska na G20 dzięki USA. Co zyskamy na zaproszeniu Trumpa? LIVE",
+          "published": "2026-12-14T14:02:47+00:00",
+          "claim": "Polska uczestniczy w szczycie, podczas gdy Władimir Putin łączy się z nim tylko przez wideokonferencję",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=112&s=site&k=start"
+        },
+        {
+          "id": "-tkUOrVLWxs",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk wrócił z Chin. Co Polska naprawdę na tym zyska? Paweł Blajer, Grzegorz Ślubowski",
+          "published": "2026-12-14T12:00:07+00:00",
+          "claim": "Udział Polski w szczycie G20 stanowi nobilitację i wejście do wyższej ligi",
+          "t": "22:23",
+          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=1343&s=site&k=moment"
+        },
+        {
+          "id": "tr1QnwOxuLk",
+          "channel": "Kanał Otwarty",
+          "title": "14.12: Prezydent Nawrocki krytykuje Komisję Europejską, część państw grupy G-20 przeciwko Polsce",
+          "published": "2026-12-14T05:00:02+00:00",
+          "claim": "Państwa BRICS sprzeciwiają się przyjęciu Polski do grupy G20",
+          "t": "3:11",
+          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
+        }
+      ],
+      "hype": 11,
+      "impact": 8,
+      "description": "Polska uczestniczy w szczycie G20, co jest uznawane za nobilitację, choć państwa BRICS sprzeciwiają się jej przyjęciu do grupy. Władimir Putin łączy się z wydarzeniem jedynie przez wideokonferencję."
+    },
+    {
       "name": "Polityka samorządowa",
       "world": "Polityka w Polsce",
       "ring": "NEW",
@@ -2808,38 +2908,6 @@
       "description": "Media analizują rozbieżność między wizerunkiem a rzeczywistością, wskazując na kreowanie fałszywej zamożności przez gwiazdy oraz brak realnego wpływu na debatę publiczną mimo popularności."
     },
     {
-      "name": "Grupa G20",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 1,
-      "first": "2026-12-14T05:00:02+00:00",
-      "last": "2026-12-14T12:00:07+00:00",
-      "items": [
-        {
-          "id": "-tkUOrVLWxs",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk wrócił z Chin. Co Polska naprawdę na tym zyska? Paweł Blajer, Grzegorz Ślubowski",
-          "published": "2026-12-14T12:00:07+00:00",
-          "claim": "Udział Polski w szczycie G20 stanowi nobilitację i wejście do wyższej ligi",
-          "t": "22:23",
-          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=1343&s=site&k=moment"
-        },
-        {
-          "id": "tr1QnwOxuLk",
-          "channel": "Kanał Otwarty",
-          "title": "14.12: Prezydent Nawrocki krytykuje Komisję Europejską, część państw grupy G-20 przeciwko Polsce",
-          "published": "2026-12-14T05:00:02+00:00",
-          "claim": "Państwa BRICS sprzeciwiają się przyjęciu Polski do grupy G20",
-          "t": "3:11",
-          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
-        }
-      ],
-      "hype": 7,
-      "impact": 8,
-      "description": "Udział Polski w G20 jest postrzegany jako nobilitacja i wejście do wyższej ligi. Jednocześnie wskazuje się na sprzeciw państw BRICS wobec przyjęcia Polski do tej grupy."
-    },
-    {
       "name": "Niemiecka pamięć historyczna",
       "world": "Historia",
       "ring": "NEW",
@@ -3171,6 +3239,29 @@
       "description": ""
     },
     {
+      "name": "Roboty humanoidalne",
+      "world": "Nauka i technologia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-14T14:51:53+00:00",
+      "last": "2026-12-14T14:51:53+00:00",
+      "items": [
+        {
+          "id": "32TFIrTVOG8",
+          "channel": "HISTORIA REALNA",
+          "title": "Roboty nas zastąpią! Szansa czy zagrożenie dla świata? - dr Tomasz Rożek i Piotr Zychowicz",
+          "published": "2026-12-14T14:51:53+00:00",
+          "claim": "Masowe wprowadzenie robotów domowych ograniczają wysokie koszty oraz problemy z magazynowaniem energii",
+          "t": "36:08",
+          "url": "https://podcast-digest.novvicki.pl/o/32TFIrTVOG8?t=2168&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Samotność mężczyzn",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
@@ -3233,29 +3324,6 @@
           "claim": "Odbyła się największa w historii wojny wymiana obejmująca 3404 osoby z obu stron",
           "t": "28:31",
           "url": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?t=1711&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Wyprawa Napoleona na Moskwę",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-12T16:00:08+00:00",
-      "last": "2026-12-12T16:00:08+00:00",
-      "items": [
-        {
-          "id": "S7c8b5YZY0k",
-          "channel": "Kanał Otwarty",
-          "title": "Berezyna 1812. Wielka klęska Napoleona czy genialne zwycięstwo? Prof. Hieronim Grala",
-          "published": "2026-12-12T16:00:08+00:00",
-          "claim": "Straty Napoleona w całej wyprawie na Moskwę sięgały 580 tysięcy żołnierzy",
-          "t": "45:40",
-          "url": "https://podcast-digest.novvicki.pl/o/S7c8b5YZY0k?t=2740&s=site&k=moment"
         }
       ],
       "hype": 4,

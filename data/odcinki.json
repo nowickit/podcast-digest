@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T19:13:40+00:00",
+  "updated": "2026-12-14T20:46:37+00:00",
   "items": [
     {
       "id": "9KCqoow0y-c",
@@ -98,7 +98,7 @@
     {
       "id": "M3Jv38xfptY",
       "channel": "Marcin Iwuć",
-      "title": "Raty 0%. Myślisz, że robisz świetny interes? Właśnie na to liczą!",
+      "title": "Dlaczego tak bardzo chcą, żebyś kupował na raty 0%?",
       "duration": 960,
       "url": "https://podcast-digest.novvicki.pl/o/M3Jv38xfptY?s=site&k=start",
       "start": "0:57",
@@ -115,6 +115,8 @@
       "thumbnail_t": "5:39",
       "thumbnail_link": "https://podcast-digest.novvicki.pl/o/M3Jv38xfptY?t=339&s=site&k=thumb",
       "published": "2026-12-14T16:50:28+00:00",
+      "original_title": "Raty 0%. Myślisz, że robisz świetny interes? Właśnie na to liczą!",
+      "title_changed": "2026-12-14T20:13:56+00:00",
       "highlights": [
         {
           "t": "2:33",
@@ -138,6 +140,100 @@
           "t": "9:51",
           "url": "https://podcast-digest.novvicki.pl/o/M3Jv38xfptY?t=591&s=site&k=moment",
           "topic": "Raty 0% są widoczne dla banku i obniżają zdolność kredytową.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "32TFIrTVOG8",
+      "channel": "HISTORIA REALNA",
+      "title": "Roboty nas zastąpią! Szansa czy zagrożenie dla świata? - dr Tomasz Rożek i Piotr Zychowicz",
+      "duration": 3630,
+      "url": "https://podcast-digest.novvicki.pl/o/32TFIrTVOG8?s=site&k=start",
+      "start": "2:47",
+      "start_s": 167,
+      "start_url": "https://podcast-digest.novvicki.pl/o/32TFIrTVOG8?t=167&s=site&k=start",
+      "summary": "Odcinek analizuje techniczne i społeczne aspekty tworzenia robotów humanoidalnych. Głównym wnioskiem jest teza, że uniwersalne roboty domowe nie pojawią się masowo w najbliższym czasie z powodu wysokich kosztów oraz problemów z magazynowaniem energii.",
+      "title_answer": "Raczej szansa na uzupełnienie braków demograficznych, jednak zagrożeniem jest ryzyko błędnego zrozumienia intencji przez algorytmy.",
+      "title_answer_t": "54:28",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/32TFIrTVOG8?t=3268&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura używają sensacyjnych sformułowań o zastąpieniu ludzi i zagładzie, podczas gdy rozmówcy są sceptyczni wobec tych wizji.",
+      "thumbnail_text": "HUMANOID DLA KAŻDEGO? BUNT ROBOTÓW: ZAGŁADA LUDZKOŚCI?",
+      "thumbnail_answer": "Raczej nie: roboty humanoidalne są zbyt drogie i energochłonne, by były dostępne dla każdego, a bunt maszyn to raczej ryzyko dosłownego wykonania poleceń w sposób nieprzewidziany przez człowieka.",
+      "thumbnail_t": "32:21",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/32TFIrTVOG8?t=1941&s=site&k=thumb",
+      "published": "2026-12-14T14:51:53+00:00",
+      "highlights": [
+        {
+          "t": "10:21",
+          "url": "https://podcast-digest.novvicki.pl/o/32TFIrTVOG8?t=621&s=site&k=moment",
+          "topic": "Kryzys demograficzny i brak rekrutów w armiach wymuszają automatyzację.",
+          "replayed": false
+        },
+        {
+          "t": "16:39",
+          "url": "https://podcast-digest.novvicki.pl/o/32TFIrTVOG8?t=999&s=site&k=moment",
+          "topic": "Utrzymanie równowagi przez robota na dwóch nogach jest ekstremalnie trudne.",
+          "replayed": false
+        },
+        {
+          "t": "36:08",
+          "url": "https://podcast-digest.novvicki.pl/o/32TFIrTVOG8?t=2168&s=site&k=moment",
+          "topic": "Brak przełomu w magazynowaniu energii ogranicza rozwój uniwersalnych maszyn.",
+          "replayed": false
+        },
+        {
+          "t": "54:28",
+          "url": "https://podcast-digest.novvicki.pl/o/32TFIrTVOG8?t=3268&s=site&k=moment",
+          "topic": "Niebezpieczeństwem jest nadmierna gorliwość algorytmów w realizacji poleceń.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "s8o_ODqQ6yk",
+      "channel": "Kanał Otwarty",
+      "title": "Andrew Michta: Polska na G20 dzięki USA. Co zyskamy na zaproszeniu Trumpa? LIVE",
+      "duration": 5942,
+      "url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?s=site&k=start",
+      "start": "1:52",
+      "start_s": 112,
+      "start_url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=112&s=site&k=start",
+      "summary": "Odcinek analizuje obecność Polski na szczycie G20 oraz strategiczne relacje z USA pod przywództwem Donalda Trumpa. Najważniejszym wnioskiem jest teza, że wzrost gospodarczy i osobiste więzi dyplomatyczne mogą przynieść Polsce stałe gwarancje bezpieczeństwa w postaci amerykańskiej bazy.",
+      "title_answer": "Polska zyska uznanie swojej pozycji jako 21. gospodarka świata oraz rosnącego znaczenia międzynarodowego. Zaproszenie otwiera drogę do wzmocnienia relacji w obszarze bezpieczeństwa i sfinalizowania budowy stałej bazy wojskowej USA w Polsce.",
+      "title_answer_t": "2:27",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=147&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie zapowiadają tematykę rozmowy o G20 i relacjach z USA.",
+      "thumbnail_text": "POLSKA I PUTIN NA G20",
+      "thumbnail_answer": "Polska uczestniczy w szczycie, natomiast Władimir Putin łączy się z nim wyłącznie za pośrednictwem wideokonferencji.",
+      "thumbnail_t": "1:52",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=112&s=site&k=thumb",
+      "published": "2026-12-14T14:02:47+00:00",
+      "highlights": [
+        {
+          "t": "2:27",
+          "url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=147&s=site&k=moment",
+          "topic": "Polska jest 21. gospodarką świata i zyskała uznanie międzynarodowe",
+          "replayed": false
+        },
+        {
+          "t": "8:08",
+          "url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=488&s=site&k=moment",
+          "topic": "USA stawiają na deregulację, energię i reindustrializację swojego przemysłu",
+          "replayed": false
+        },
+        {
+          "t": "21:09",
+          "url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=1269&s=site&k=moment",
+          "topic": "Relacje personalne z Trumpem mogą pomóc w budowie stałej bazy",
+          "replayed": false
+        },
+        {
+          "t": "52:52",
+          "url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=3172&s=site&k=moment",
+          "topic": "Polska powinna zestrzeliwać rosyjskie rakiety nad Ukrainą dla własnego bezpieczeństwa",
           "replayed": false
         }
       ]

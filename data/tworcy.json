@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T19:13:40+00:00",
+  "updated": "2026-12-14T20:46:37+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -41,11 +41,11 @@
     },
     {
       "channel": "HISTORIA REALNA",
-      "episodes": 20,
-      "rated": 20,
+      "episodes": 21,
+      "rated": 21,
       "clickbait": {
         "nie": 1,
-        "trochę": 14,
+        "trochę": 15,
         "tak": 5
       },
       "tracked": 24,
@@ -53,17 +53,17 @@
       "thumb_tracked": 24,
       "thumb_changed": 0,
       "direct_starts": 1,
-      "last_published": "2026-12-14T09:58:18+00:00",
+      "last_published": "2026-12-14T14:51:53+00:00",
       "clickbait_index": 60,
-      "avg_start_s": 132,
-      "avg_duration_s": 4770
+      "avg_start_s": 134,
+      "avg_duration_s": 4716
     },
     {
       "channel": "Kanał Otwarty",
-      "episodes": 33,
-      "rated": 33,
+      "episodes": 34,
+      "rated": 34,
       "clickbait": {
-        "nie": 20,
+        "nie": 21,
         "trochę": 12,
         "tak": 1
       },
@@ -72,10 +72,10 @@
       "thumb_tracked": 34,
       "thumb_changed": 2,
       "direct_starts": 0,
-      "last_published": "2026-12-14T12:00:07+00:00",
+      "last_published": "2026-12-14T14:02:47+00:00",
       "clickbait_index": 21,
       "avg_start_s": 87,
-      "avg_duration_s": 2341
+      "avg_duration_s": 2447
     },
     {
       "channel": "Marcin Iwuć",
@@ -87,9 +87,9 @@
         "tak": 1
       },
       "tracked": 12,
-      "title_changed": 5,
+      "title_changed": 6,
       "thumb_tracked": 10,
-      "thumb_changed": 3,
+      "thumb_changed": 4,
       "direct_starts": 3,
       "last_published": "2026-12-14T16:50:28+00:00",
       "clickbait_index": 58,
