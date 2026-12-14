@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T12:58:14+00:00",
+  "updated": "2026-12-14T14:33:31+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -614,11 +614,20 @@
       "name": "Obronność Polski",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 14,
+      "episodes": 15,
       "channels": 6,
       "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-10T10:58:05+00:00",
+      "last": "2026-12-14T09:58:18+00:00",
       "items": [
+        {
+          "id": "K3bmtM_oWhs",
+          "channel": "HISTORIA REALNA",
+          "title": "1,800 rannych! Gigantyczna eksplozja fabryki amunicji. Trump broni Putina! - Piotr Zychowicz",
+          "published": "2026-12-14T09:58:18+00:00",
+          "claim": "Zakład Nitrochem w Bydgoszczy jest ostatnim dużym producentem trotylu w Europie poza Rosją",
+          "t": "18:23",
+          "url": "https://podcast-digest.novvicki.pl/o/K3bmtM_oWhs?t=1103&s=site&k=moment"
+        },
         {
           "id": "U6YEqUROqB0",
           "channel": "Kanał Otwarty",
@@ -746,9 +755,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 50,
+      "hype": 54,
       "impact": 50,
-      "description": "Podcasty wskazują na braki w polskiej obronie przeciwlotniczej i strategii bezpieczeństwa, podkreślając konieczność asertywności. Pojawiają się rozbieżności w ocenie zdolności do zestrzeliwania rakiet oraz krytyka zbyt późnych decyzji zakupowych i pustych deklaracji władz."
+      "description": "Podcasty wskazują na braki w strategii i systemach przeciwlotniczych oraz ograniczoną zdolność przechwytywania rakiet. Pojawiają się opinie o zbyt późnych decyzjach zakupowych, pustych deklaracjach władz oraz konieczności asertywności w obronie terytorium."
     },
     {
       "name": "Relacje z Chinami",
@@ -1057,11 +1066,20 @@
       "name": "Wojna hybrydowa Rosji",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 6,
+      "episodes": 7,
       "channels": 4,
       "first": "2026-11-24T15:00:31+00:00",
-      "last": "2026-12-12T12:48:51+00:00",
+      "last": "2026-12-14T09:58:18+00:00",
       "items": [
+        {
+          "id": "K3bmtM_oWhs",
+          "channel": "HISTORIA REALNA",
+          "title": "1,800 rannych! Gigantyczna eksplozja fabryki amunicji. Trump broni Putina! - Piotr Zychowicz",
+          "published": "2026-12-14T09:58:18+00:00",
+          "claim": "Rosyjskie służby mogły dokonać sabotażu w serbskiej fabryce Prvda Iskra w ramach kary za dostawy amunicji na Ukrainę",
+          "t": "6:50",
+          "url": "https://podcast-digest.novvicki.pl/o/K3bmtM_oWhs?t=410&s=site&k=moment"
+        },
         {
           "id": "eWDPAELYq_0",
           "channel": "Mateusz Lachowski - Korespondent PL",
@@ -1117,9 +1135,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
         }
       ],
-      "hype": 21,
+      "hype": 25,
       "impact": 33,
-      "description": "Rosja prowadzi wojnę hybrydową poprzez sabotaż, cyberataki, walkę radioelektroniczną oraz dywersje w Europie i na morzach. Podcasty wskazują na konkretne działania, takie jak ataki na statki, eksplozje w Serbii czy koncepcję grillowania szaszłyków."
+      "description": "Rosja prowadzi wojnę hybrydową poprzez sabotaż w Serbii, walkę radioelektroniczną przy obwodzie królewieckim oraz cyberataki i dywersje w Europie. Podcasty wskazują na konkretne działania rosyjskie oraz ukraińskie ataki dronami w Libii i na Bałtyku."
     },
     {
       "name": "Rosyjska propaganda",
@@ -2041,11 +2059,20 @@
       "name": "Obwód królewiecki",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
-      "episodes": 5,
+      "episodes": 6,
       "channels": 3,
       "first": "2026-12-07T15:55:59+00:00",
-      "last": "2026-12-14T07:00:09+00:00",
+      "last": "2026-12-14T09:58:18+00:00",
       "items": [
+        {
+          "id": "K3bmtM_oWhs",
+          "channel": "HISTORIA REALNA",
+          "title": "1,800 rannych! Gigantyczna eksplozja fabryki amunicji. Trump broni Putina! - Piotr Zychowicz",
+          "published": "2026-12-14T09:58:18+00:00",
+          "claim": "Rosja może rozmieścić taktyczną broń jądrową w obwodzie królewieckim",
+          "t": "40:48",
+          "url": "https://podcast-digest.novvicki.pl/o/K3bmtM_oWhs?t=2448&s=site&k=moment"
+        },
         {
           "id": "eAgA_h01VR0",
           "channel": "Kanał Otwarty",
@@ -2092,9 +2119,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=910&s=site&k=moment"
         }
       ],
-      "hype": 18,
+      "hype": 21,
       "impact": 25,
-      "description": "Obwód królewiecki jest przedstawiany jako miejsce koncentracji wojsk i narzędzie nacisku hybrydowego, choć wskazuje się, że w pełnej wojnie może być ciężarem logistycznym. Podcasty zgodnie mówią o zagrożeniach i zwiększaniu liczby żołnierzy, różniąc się w ocenie strategicznej roli eksklawy."
+      "description": "Obwód królewiecki jest przedstawiany jako narzędzie nacisku hybrydowego i miejsce koncentracji wojsk oraz potencjalnego rozmieszczenia broni jądrowej. Podcasty wskazują na zagrożenia militarne i polityczne, choć jedna z nich zauważa, że w pełnej wojnie eksklawa staje się ciężarem logistycznym."
     },
     {
       "name": "Polityka Izraela",

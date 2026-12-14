@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T12:58:14+00:00",
+  "updated": "2026-12-14T14:33:31+00:00",
   "items": [
     {
       "id": "-tkUOrVLWxs",
@@ -44,6 +44,53 @@
           "t": "33:13",
           "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=1993&s=site&k=moment",
           "topic": "Nowy rząd w Izraelu może dążyć do wygaszenia wojny z Iranem.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "K3bmtM_oWhs",
+      "channel": "HISTORIA REALNA",
+      "title": "1,800 rannych! Gigantyczna eksplozja fabryki amunicji. Trump broni Putina! - Piotr Zychowicz",
+      "duration": 6170,
+      "url": "https://podcast-digest.novvicki.pl/o/K3bmtM_oWhs?s=site&k=start",
+      "start": "6:28",
+      "start_s": 388,
+      "start_url": "https://podcast-digest.novvicki.pl/o/K3bmtM_oWhs?t=388&s=site&k=start",
+      "summary": "Piotr Zychowicz omawia wybuch w serbskiej fabryce amunicji oraz wynikające z tego zagrożenie dla polskiego zakładu Nitrochem. Analizuje przebieg szczytu G20 w Miami, rosyjskie ruchy wojsk w Kaliningradzie oraz sytuację polityczną w Izraelu i Niemczech. Głównym wnioskiem jest wysoka podatność europejskiego przemysłu zbrojeniowego na rosyjskie ataki hybrydowe.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura rzetelnie opisują główne wątki odcinka.",
+      "thumbnail_text": "KTO STOI ZA WYBUCHEM W SERBII?",
+      "thumbnail_answer": "Rosyjskie służby specjalne mogły dokonać sabotażu w fabryce Prvda Iskra w ramach kary za potajemne dostawy amunicji na Ukrainę.",
+      "thumbnail_t": "6:50",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/K3bmtM_oWhs?t=410&s=site&k=thumb",
+      "published": "2026-12-14T09:58:18+00:00",
+      "highlights": [
+        {
+          "t": "6:50",
+          "url": "https://podcast-digest.novvicki.pl/o/K3bmtM_oWhs?t=410&s=site&k=moment",
+          "topic": "Eksplozja w serbskiej fabryce Prvda Iskra spowodowała 14 zgonów i 1700 rannych.",
+          "replayed": false
+        },
+        {
+          "t": "18:23",
+          "url": "https://podcast-digest.novvicki.pl/o/K3bmtM_oWhs?t=1103&s=site&k=moment",
+          "topic": "Nitrochem w Bydgoszczy to ostatni duży producent trotylu w Europie poza Rosją.",
+          "replayed": false
+        },
+        {
+          "t": "40:48",
+          "url": "https://podcast-digest.novvicki.pl/o/K3bmtM_oWhs?t=2448&s=site&k=moment",
+          "topic": "Rosja może rozmieścić taktyczną broń jądrową w obwodzie królewieckim.",
+          "replayed": false
+        },
+        {
+          "t": "48:45",
+          "url": "https://podcast-digest.novvicki.pl/o/K3bmtM_oWhs?t=2925&s=site&k=moment",
+          "topic": "Zwolennicy Netanjahu i Bengwira wywołują zamieszki w Izraelu przeciwko nowemu rządowi.",
           "replayed": false
         }
       ]
