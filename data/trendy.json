@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T18:00:50+00:00",
+  "updated": "2026-12-14T19:13:40+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -2165,6 +2165,56 @@
       "description": "Obwód królewiecki jest przedstawiany jako narzędzie nacisku hybrydowego i miejsce koncentracji wojsk oraz potencjalnego rozmieszczenia broni jądrowej. Podcasty wskazują na zagrożenia militarne i polityczne, choć jedna z nich zauważa, że w pełnej wojnie eksklawa staje się ciężarem logistycznym."
     },
     {
+      "name": "Męskość",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEW",
+      "episodes": 4,
+      "channels": 4,
+      "first": "2026-12-07T17:00:20+00:00",
+      "last": "2026-12-14T18:29:43+00:00",
+      "items": [
+        {
+          "id": "9KCqoow0y-c",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "Rozwiązanie EPIDEMII SAMOTNOŚCI MĘŻCZYZN? Czym jest RED PILL?",
+          "published": "2026-12-14T18:29:43+00:00",
+          "claim": "Prawdziwa męskość w kontekście red pillu wiąże się ze stabilnością emocjonalną, racjonalnością i dbaniem o status społeczny",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/9KCqoow0y-c?t=158&s=site&k=start"
+        },
+        {
+          "id": "iywHPoM16o4",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#618 Czego Mężczyzna Boi Się w Łóżku? Jak Mieć Lepszy Seks w Związku? - Patrycja Wonatowska",
+          "published": "2026-12-13T15:57:22+00:00",
+          "claim": "Mężczyźni obawiają się braku erekcji oraz oceny partnerki w łóżku",
+          "t": "17:11",
+          "url": "https://podcast-digest.novvicki.pl/o/iywHPoM16o4?t=1031&s=site&k=moment"
+        },
+        {
+          "id": "TmO72EAV1KE",
+          "channel": "TERAZ WP",
+          "title": "Grzegorz Braun autorytetem na nowe czasy? I prof. Marcin Matczak I TERAZ Wyżga #11",
+          "published": "2026-12-08T14:33:21+00:00",
+          "claim": "Andrew Tate buduje popularność na toksycznej męskości oraz lęku przed byciem ofiarą",
+          "t": "38:50",
+          "url": "https://podcast-digest.novvicki.pl/o/TmO72EAV1KE?t=2330&s=site&k=moment"
+        },
+        {
+          "id": "FCz1lCXJC3U",
+          "channel": "Czasem czuły, czasem barbarzyńca",
+          "title": "Czy kobiety naprawdę chcą wrażliwych mężczyzn? Socjolożka o relacjach damsko-męskich",
+          "published": "2026-12-07T17:00:20+00:00",
+          "claim": "Męskość jest statusem społecznym opartym na sile oraz zarabianiu pieniędzy",
+          "t": "8:23",
+          "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=503&s=site&k=moment"
+        }
+      ],
+      "hype": 14,
+      "impact": 33,
+      "description": "Męskość jest definiowana przez status społeczny, pieniądze, racjonalność lub toksyczne wzorce i lęk przed byciem ofiarą. Różnice pojawiają się w kwestii stabilności emocjonalnej oraz obaw dotyczących sprawności seksualnej i oceny partnerki."
+    },
+    {
       "name": "Polityka Izraela",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -2304,47 +2354,6 @@
       "hype": 11,
       "impact": 25,
       "description": "Kryzys mieszkaniowy wiąże się ze wzrostem cen przez program bezpieczny kredyt 2%, ryzykiem utraty środków przy zakupach od dewelopera oraz dominacją celów inwestycyjnych w transakcjach."
-    },
-    {
-      "name": "Męskość",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEW",
-      "episodes": 3,
-      "channels": 3,
-      "first": "2026-12-07T17:00:20+00:00",
-      "last": "2026-12-13T15:57:22+00:00",
-      "items": [
-        {
-          "id": "iywHPoM16o4",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#618 Czego Mężczyzna Boi Się w Łóżku? Jak Mieć Lepszy Seks w Związku? - Patrycja Wonatowska",
-          "published": "2026-12-13T15:57:22+00:00",
-          "claim": "Mężczyźni obawiają się braku erekcji oraz oceny partnerki w łóżku",
-          "t": "17:11",
-          "url": "https://podcast-digest.novvicki.pl/o/iywHPoM16o4?t=1031&s=site&k=moment"
-        },
-        {
-          "id": "TmO72EAV1KE",
-          "channel": "TERAZ WP",
-          "title": "Grzegorz Braun autorytetem na nowe czasy? I prof. Marcin Matczak I TERAZ Wyżga #11",
-          "published": "2026-12-08T14:33:21+00:00",
-          "claim": "Andrew Tate buduje popularność na toksycznej męskości oraz lęku przed byciem ofiarą",
-          "t": "38:50",
-          "url": "https://podcast-digest.novvicki.pl/o/TmO72EAV1KE?t=2330&s=site&k=moment"
-        },
-        {
-          "id": "FCz1lCXJC3U",
-          "channel": "Czasem czuły, czasem barbarzyńca",
-          "title": "Czy kobiety naprawdę chcą wrażliwych mężczyzn? Socjolożka o relacjach damsko-męskich",
-          "published": "2026-12-07T17:00:20+00:00",
-          "claim": "Męskość jest statusem społecznym opartym na sile oraz zarabianiu pieniędzy",
-          "t": "8:23",
-          "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=503&s=site&k=moment"
-        }
-      ],
-      "hype": 11,
-      "impact": 25,
-      "description": "Męskość jest przedstawiana jako status oparty na sile i pieniądzach lub toksyczne budowanie popularności na lęku. Różnice obejmują skupienie na lękach seksualnych oraz społecznych aspektach dominacji."
     },
     {
       "name": "Postrzeganie Polaków",
@@ -3116,6 +3125,29 @@
       "description": ""
     },
     {
+      "name": "Red pill",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-14T18:29:43+00:00",
+      "last": "2026-12-14T18:29:43+00:00",
+      "items": [
+        {
+          "id": "9KCqoow0y-c",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "Rozwiązanie EPIDEMII SAMOTNOŚCI MĘŻCZYZN? Czym jest RED PILL?",
+          "published": "2026-12-14T18:29:43+00:00",
+          "claim": "Red pill to system rozumienia relacji oparty na psychologii ewolucyjnej oferujący mężczyznom narzędzia do poprawy życia",
+          "t": "2:38",
+          "url": "https://podcast-digest.novvicki.pl/o/9KCqoow0y-c?t=158&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Reformy Filipa II",
       "world": "Historia",
       "ring": "NEXT",
@@ -3139,45 +3171,22 @@
       "description": ""
     },
     {
-      "name": "Relacje Izraela z Zachodem",
-      "world": "Geopolityka i wojna",
+      "name": "Samotność mężczyzn",
+      "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-11T14:07:32+00:00",
-      "last": "2026-12-11T14:07:32+00:00",
+      "first": "2026-12-14T18:29:43+00:00",
+      "last": "2026-12-14T18:29:43+00:00",
       "items": [
         {
-          "id": "OaJUvtFzXYk",
-          "channel": "Kanał Otwarty",
-          "title": "Paweł Rakowski: Wstrząs polityczny w Izraelu. Bójki w Kensecie. Natanjahu odchodzi, ale czy zatonie?",
-          "published": "2026-12-11T14:07:32+00:00",
-          "claim": "Nowy rząd planuje debibizację w celu poprawy relacji z USA i Europą",
-          "t": "34:15",
-          "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=2055&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Relacje z Polską",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-11T14:07:32+00:00",
-      "last": "2026-12-11T14:07:32+00:00",
-      "items": [
-        {
-          "id": "OaJUvtFzXYk",
-          "channel": "Kanał Otwarty",
-          "title": "Paweł Rakowski: Wstrząs polityczny w Izraelu. Bójki w Kensecie. Natanjahu odchodzi, ale czy zatonie?",
-          "published": "2026-12-11T14:07:32+00:00",
-          "claim": "Współpraca z Polską może być utrudniona przez powiązania Yaira Lapida z lewicą",
-          "t": "44:52",
-          "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=2692&s=site&k=moment"
+          "id": "9KCqoow0y-c",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "Rozwiązanie EPIDEMII SAMOTNOŚCI MĘŻCZYZN? Czym jest RED PILL?",
+          "published": "2026-12-14T18:29:43+00:00",
+          "claim": "Ponad 50% młodych mężczyzn w Polsce odczuwa wysoką samotność",
+          "t": "12:58",
+          "url": "https://podcast-digest.novvicki.pl/o/9KCqoow0y-c?t=778&s=site&k=moment"
         }
       ],
       "hype": 4,

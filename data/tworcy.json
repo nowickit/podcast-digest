@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T18:00:50+00:00",
+  "updated": "2026-12-14T19:13:40+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -117,22 +117,22 @@
     },
     {
       "channel": "Nie wiem, ale się dowiem!",
-      "episodes": 11,
-      "rated": 11,
+      "episodes": 12,
+      "rated": 12,
       "clickbait": {
         "nie": 1,
-        "trochę": 7,
+        "trochę": 8,
         "tak": 3
       },
-      "tracked": 12,
+      "tracked": 13,
       "title_changed": 3,
-      "thumb_tracked": 11,
+      "thumb_tracked": 12,
       "thumb_changed": 0,
       "direct_starts": 0,
-      "last_published": "2026-12-10T16:30:11+00:00",
-      "clickbait_index": 59,
-      "avg_start_s": 146,
-      "avg_duration_s": 2280
+      "last_published": "2026-12-14T18:29:43+00:00",
+      "clickbait_index": 58,
+      "avg_start_s": 147,
+      "avg_duration_s": 2256
     },
     {
       "channel": "Przemek Górczyk Podcast",
