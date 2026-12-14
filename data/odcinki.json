@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-13T20:21:30+00:00",
+  "updated": "2026-12-14T05:30:35+00:00",
   "items": [
+    {
+      "id": "tr1QnwOxuLk",
+      "channel": "Kanał Otwarty",
+      "title": "14.12: Prezydent Nawrocki krytykuje Komisję Europejską, część państw grupy G-20 przeciwko Polsce",
+      "duration": 795,
+      "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?s=site&k=start",
+      "start": "1:24",
+      "start_s": 84,
+      "start_url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=84&s=site&k=start",
+      "summary": "Odcinek stanowi przegląd aktualnych wydarzeń politycznych z Polski i świata. Najważniejszym wnioskiem jest narastający konflikt między suwerennością państw członkowskich a polityką Komisji Europejskiej oraz dążenie do zmian w globalnych układach gospodarczych.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Napis na miniaturze sugeruje potwierdzony sabotaż, podczas gdy w treści mowa o tym, że władze Serbii nie wykluczają takiej możliwości.",
+      "thumbnail_text": "SABOTAŻ W SERBII",
+      "thumbnail_answer": "W fabryce materiałów wybuchowych w Bariczu zginęło 14 osób, a ponad 1800 zostało rannych. Serbskie władze nie wykluczają, że przyczyną wybuchu był sabotaż.",
+      "thumbnail_t": "4:13",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=253&s=site&k=thumb",
+      "published": "2026-12-14T05:00:02+00:00",
+      "highlights": [
+        {
+          "t": "1:24",
+          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=84&s=site&k=moment",
+          "topic": "Prezydent Karol Nawrocki zarzuca Komisji Europejskiej odbieranie wolności decydowania o prawie",
+          "replayed": false
+        },
+        {
+          "t": "3:11",
+          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment",
+          "topic": "Państwa BRICS sprzeciwiają się przyjęciu Polski do grupy G20",
+          "replayed": false
+        },
+        {
+          "t": "5:58",
+          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=358&s=site&k=moment",
+          "topic": "JD Vance wzywa amerykańskie korporacje do przejścia na patriotyzm gospodarczy",
+          "replayed": false
+        },
+        {
+          "t": "10:47",
+          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=647&s=site&k=moment",
+          "topic": "Partia Razem wystartuje samodzielnie w przyszłych wyborach parlamentarnych",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "4bBMuy2yu48",
       "channel": "Kanał Otwarty",

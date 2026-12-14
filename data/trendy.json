@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T20:21:30+00:00",
+  "updated": "2026-12-14T05:30:35+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -2325,6 +2325,47 @@
       "description": "Omówiono zniesienie limitu kadencji dla włodarzy, porozumienie PSL z Konfederacją i Rozwojem Plus oraz propozycję wyboru sędziów TK przez włodarzy gmin."
     },
     {
+      "name": "Reforma Unii Europejskiej",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 3,
+      "channels": 1,
+      "first": "2026-12-07T05:00:02+00:00",
+      "last": "2026-12-14T05:00:02+00:00",
+      "items": [
+        {
+          "id": "tr1QnwOxuLk",
+          "channel": "Kanał Otwarty",
+          "title": "14.12: Prezydent Nawrocki krytykuje Komisję Europejską, część państw grupy G-20 przeciwko Polsce",
+          "published": "2026-12-14T05:00:02+00:00",
+          "claim": "Prezydent Karol Nawrocki krytykuje Komisję Europejską za odbieranie państwom wolności decydowania o prawie",
+          "t": "1:24",
+          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=84&s=site&k=moment"
+        },
+        {
+          "id": "G9PCoSPX4wU",
+          "channel": "Kanał Otwarty",
+          "title": "Europa w kryzysie, potęga Chin, powrót Wielkiej Brytanii do UE i fenomen Buffetta",
+          "published": "2026-12-07T07:00:09+00:00",
+          "claim": "Lider partii pracy w Wielkiej Brytanii rozważa odwrócenie Brexitu",
+          "t": "26:50",
+          "url": "https://podcast-digest.novvicki.pl/o/G9PCoSPX4wU?t=1610&s=site&k=moment"
+        },
+        {
+          "id": "C4VDqZKj8lM",
+          "channel": "Kanał Otwarty",
+          "title": "7.12: Le Pen chce reformować UE, plany pokojowe i sankcje na Rosję,były prezydent Duda z Morawieckim",
+          "published": "2026-12-07T05:00:02+00:00",
+          "claim": "Marine Le Pen planuje reformę UE we współpracy z Włochami i Hiszpanią",
+          "t": "3:23",
+          "url": "https://podcast-digest.novvicki.pl/o/C4VDqZKj8lM?t=203&s=site&k=moment"
+        }
+      ],
+      "hype": 11,
+      "impact": 8,
+      "description": "Podcasty wskazują na krytykę Komisji Europejskiej przez Karola Nawrockiego, plany reformy UE Marine Le Pen oraz rozważania lidera partii pracy o odwróceniu Brexitu."
+    },
+    {
       "name": "Wpływy AfD",
       "world": "Polityka w Polsce",
       "ring": "NEW",
@@ -2622,38 +2663,6 @@
       "description": "AfD dąży do zwiększenia roli Bismarcka w edukacji, a 69% Niemców uważa, że ich przodkowie nie byli sprawcami zbrodni."
     },
     {
-      "name": "Reforma Unii Europejskiej",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 1,
-      "first": "2026-12-07T05:00:02+00:00",
-      "last": "2026-12-07T07:00:09+00:00",
-      "items": [
-        {
-          "id": "G9PCoSPX4wU",
-          "channel": "Kanał Otwarty",
-          "title": "Europa w kryzysie, potęga Chin, powrót Wielkiej Brytanii do UE i fenomen Buffetta",
-          "published": "2026-12-07T07:00:09+00:00",
-          "claim": "Lider partii pracy w Wielkiej Brytanii rozważa odwrócenie Brexitu",
-          "t": "26:50",
-          "url": "https://podcast-digest.novvicki.pl/o/G9PCoSPX4wU?t=1610&s=site&k=moment"
-        },
-        {
-          "id": "C4VDqZKj8lM",
-          "channel": "Kanał Otwarty",
-          "title": "7.12: Le Pen chce reformować UE, plany pokojowe i sankcje na Rosję,były prezydent Duda z Morawieckim",
-          "published": "2026-12-07T05:00:02+00:00",
-          "claim": "Marine Le Pen planuje reformę UE we współpracy z Włochami i Hiszpanią",
-          "t": "3:23",
-          "url": "https://podcast-digest.novvicki.pl/o/C4VDqZKj8lM?t=203&s=site&k=moment"
-        }
-      ],
-      "hype": 7,
-      "impact": 8,
-      "description": "Marine Le Pen planuje reformę UE z Włochami i Hiszpanią, podczas gdy lider partii pracy w Wielkiej Brytanii rozważa odwrócenie Brexitu."
-    },
-    {
       "name": "Budownictwo komunalne",
       "world": "Historia",
       "ring": "NEXT",
@@ -2723,6 +2732,29 @@
       "description": ""
     },
     {
+      "name": "Grupa G20",
+      "world": "Geopolityka i wojna",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-14T05:00:02+00:00",
+      "last": "2026-12-14T05:00:02+00:00",
+      "items": [
+        {
+          "id": "tr1QnwOxuLk",
+          "channel": "Kanał Otwarty",
+          "title": "14.12: Prezydent Nawrocki krytykuje Komisję Europejską, część państw grupy G-20 przeciwko Polsce",
+          "published": "2026-12-14T05:00:02+00:00",
+          "claim": "Państwa BRICS sprzeciwiają się przyjęciu Polski do grupy G20",
+          "t": "3:11",
+          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Inwestycje luksusowe w Albanii",
       "world": "Gospodarka i pieniądze",
       "ring": "NEXT",
@@ -2762,6 +2794,29 @@
           "claim": "Falanga wykorzystywała sarissy o długości od czterech do sześciu metrów",
           "t": "19:46",
           "url": "https://podcast-digest.novvicki.pl/o/gn8vJ3bhUUE?t=1186&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Patriotyzm gospodarczy",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-14T05:00:02+00:00",
+      "last": "2026-12-14T05:00:02+00:00",
+      "items": [
+        {
+          "id": "tr1QnwOxuLk",
+          "channel": "Kanał Otwarty",
+          "title": "14.12: Prezydent Nawrocki krytykuje Komisję Europejską, część państw grupy G-20 przeciwko Polsce",
+          "published": "2026-12-14T05:00:02+00:00",
+          "claim": "JD Vance wzywa amerykańskie korporacje do przejścia na patriotyzm gospodarczy",
+          "t": "5:58",
+          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=358&s=site&k=moment"
         }
       ],
       "hype": 4,
@@ -2953,29 +3008,6 @@
       "description": ""
     },
     {
-      "name": "Taktyka dronów",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-10T18:30:11+00:00",
-      "last": "2026-12-10T18:30:11+00:00",
-      "items": [
-        {
-          "id": "tmMZnVwEAQo",
-          "channel": "Strategy&Future",
-          "title": "Przedpremierowa Prezentacja Trybu Multiplayer SYSTEMIC WAR by Play of Battle",
-          "published": "2026-12-10T18:30:11+00:00",
-          "claim": "Drony zmieniają geometrię pola walki i wymagają balansowania skuteczności",
-          "t": "21:22",
-          "url": "https://podcast-digest.novvicki.pl/o/tmMZnVwEAQo?t=1282&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Walka z bezdomnością",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
@@ -3038,29 +3070,6 @@
           "claim": "Straty Napoleona w całej wyprawie na Moskwę sięgały 580 tysięcy żołnierzy",
           "t": "45:40",
           "url": "https://podcast-digest.novvicki.pl/o/S7c8b5YZY0k?t=2740&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Zależność technologiczna Rosji",
-      "world": "Nauka i technologia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-10T16:30:11+00:00",
-      "last": "2026-12-10T16:30:11+00:00",
-      "items": [
-        {
-          "id": "IeTA9x9esVc",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "Rosja to UPADŁE MOCARSTWO żuli.",
-          "published": "2026-12-10T16:30:11+00:00",
-          "claim": "Rosja stała się technologicznie uzależniona od Chin i ich woli",
-          "t": "14:25",
-          "url": "https://podcast-digest.novvicki.pl/o/IeTA9x9esVc?t=865&s=site&k=moment"
         }
       ],
       "hype": 4,
