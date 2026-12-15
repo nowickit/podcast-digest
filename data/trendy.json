@@ -1,15 +1,24 @@
 {
-  "updated": "2026-12-14T23:16:04+00:00",
+  "updated": "2026-12-15T05:25:21+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 28,
+      "episodes": 29,
       "channels": 6,
       "first": "2026-11-14T00:00:00+00:00",
-      "last": "2026-12-13T12:46:38+00:00",
+      "last": "2026-12-15T05:00:39+00:00",
       "items": [
+        {
+          "id": "8i8X1JZ_-nI",
+          "channel": "Kanał Otwarty",
+          "title": "15.12: Rosja zapowiada zawieszenie broni, wojsko będzie ochraniać polskie fabryki amunicji",
+          "published": "2026-12-15T05:00:39+00:00",
+          "claim": "Rosja zapowiedziała trzy rozejmy w okresie świątecznym i noworocznym",
+          "t": "2:52",
+          "url": "https://podcast-digest.novvicki.pl/o/8i8X1JZ_-nI?t=172&s=site&k=moment"
+        },
         {
           "id": "t7i0FygoKPM",
           "channel": "HISTORIA REALNA",
@@ -265,7 +274,7 @@
       ],
       "hype": 100,
       "impact": 50,
-      "description": "Podcasty wskazują na rosyjską strategię niszczenia Ukrainy oraz ukraińskie ataki na zakłady rakietowe i sukcesy prywatnych firm zbrojeniowych. Pojawiają się rozbieżne informacje o roli Donalda Trumpa w kontekście rozejmu oraz chęci zwycięstwa Ukrainy."
+      "description": "Podcasty informują o rosyjskiej strategii niszczenia Ukrainy, atakach na zakłady rakietowe oraz drenażu wojsk z obwodu królewieckiego. Pojawiają się sprzeczne doniesienia o rozejmach zapowiadanych przez Rosję i Donalda Trumpa oraz twierdzenia Putina o zajęciu 10% Donbasu."
     },
     {
       "name": "Sztuczna inteligencja",
@@ -448,7 +457,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 68,
+      "hype": 66,
       "impact": 50,
       "description": "Sztuczna inteligencja przyspiesza odkrycia matematyczne, prototypowanie i tworzenie kodu, a także staje się obszarem współpracy międzynarodowej i inwestycji militarnych. Pojawiają się jednak rozbieżne opinie dotyczące ryzyka błędnego rozumienia intencji oraz możliwości posiadania przez AI doświadczeń psychicznych."
     },
@@ -624,7 +633,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 64,
+      "hype": 62,
       "impact": 33,
       "description": "Podcasty wskazują na brak gotowości NATO do obrony Polski oraz niechęć Sojuszu do strącania rosyjskich pocisków nad Ukrainą. Podkreślają zależność Europy od USA oraz unikanie przez sojuszników reakcji na zagrożenia hybrydowe."
     },
@@ -632,11 +641,20 @@
       "name": "Obronność Polski",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 15,
+      "episodes": 16,
       "channels": 6,
       "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-14T09:58:18+00:00",
+      "last": "2026-12-15T05:00:39+00:00",
       "items": [
+        {
+          "id": "8i8X1JZ_-nI",
+          "channel": "Kanał Otwarty",
+          "title": "15.12: Rosja zapowiada zawieszenie broni, wojsko będzie ochraniać polskie fabryki amunicji",
+          "published": "2026-12-15T05:00:39+00:00",
+          "claim": "Wojsko będzie chronić fabryki amunicji przed aktami sabotażu",
+          "t": "5:40",
+          "url": "https://podcast-digest.novvicki.pl/o/8i8X1JZ_-nI?t=340&s=site&k=moment"
+        },
         {
           "id": "K3bmtM_oWhs",
           "channel": "HISTORIA REALNA",
@@ -773,9 +791,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 54,
+      "hype": 55,
       "impact": 50,
-      "description": "Podcasty wskazują na braki w strategii i systemach przeciwlotniczych oraz ograniczoną zdolność przechwytywania rakiet. Pojawiają się opinie o zbyt późnych decyzjach zakupowych, pustych deklaracjach władz oraz konieczności asertywności w obronie terytorium."
+      "description": "Podcasty wskazują na braki w obronie przeciwlotniczej i konieczność ochrony fabryk amunicji. Pojawiają się opinie o zbyt późnych decyzjach zakupowych oraz pustych deklaracjach władz niezgodnych z realnymi zdolnościami."
     },
     {
       "name": "Relacje USA i Polski",
@@ -895,7 +913,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
         }
       ],
-      "hype": 43,
+      "hype": 41,
       "impact": 25,
       "description": "Podcasty różnią się w ocenie szans na budowę stałej bazy USA w Polsce, wskazując zarówno na duże prawdopodobieństwo, jak i brak zapisów w projektach budżetowych. Zgadzają się co do istnienia projektów i negocjacji dotyczących obecności wojskowej USA w Polsce."
     },
@@ -1008,7 +1026,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=1864&s=site&k=moment"
         }
       ],
-      "hype": 39,
+      "hype": 38,
       "impact": 33,
       "description": "Podcasty wskazują na ogromny deficyt handlowy Polski z Chinami oraz uzależnienie Europy od chińskich pierwiastków ziem rzadkich. Zgadzają się co do dążenia do współpracy gospodarczej, lecz różnią się w ocenie efektów wizyty Donalda Tuska."
     },
@@ -1085,7 +1103,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=2737&s=site&k=moment"
         }
       ],
-      "hype": 25,
+      "hype": 24,
       "impact": 42,
       "description": "Podcasty wskazują na niski poziom przestępczości w Polsce i postrzeganie kraju jako bezpieczniejszego od Francji. Jednocześnie pojawiają się informacje o sabotażu torów kolejowych, braku pełnej odporności państwa na kryzysy oraz potrzebie poprawy bezpieczeństwa na drogach."
     },
@@ -1162,7 +1180,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
         }
       ],
-      "hype": 25,
+      "hype": 24,
       "impact": 33,
       "description": "Rosja prowadzi wojnę hybrydową poprzez sabotaż w Serbii, walkę radioelektroniczną przy obwodzie królewieckim oraz cyberataki i dywersje w Europie. Podcasty wskazują na konkretne działania rosyjskie oraz ukraińskie ataki dronami w Libii i na Bałtyku."
     },
@@ -1289,7 +1307,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
         }
       ],
-      "hype": 18,
+      "hype": 17,
       "impact": 25,
       "description": "Polska zyskała uznanie jako 21. gospodarka świata, a jej eksport wzrósł dzięki UE i inwestycjom. Zauważalny jest deficyt handlowy z Chinami, migracja firm technologicznych do USA oraz fakt, że w Black Friday potaniało tylko 33% produktów w e-commerce."
     },
@@ -1480,7 +1498,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/qIwuc4ZSCTo?t=255&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 25,
       "description": "Mężczyźni mają trudności z wyrażaniem emocji, są zagubieni przez zmiany ról społecznych oraz nie rozpoznają własnych potrzeb. Podcasty wskazują na różne aspekty problemów mężczyzn, od kwestii komunikacyjnych po społeczne i egzystencjalne."
     },
@@ -1521,7 +1539,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=818&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 25,
       "description": "Rosja przeznacza ogromne środki budżetowe na zbrojenia i przyszłe konflikty, choć wojna powoduje jednocześnie braki paliwa oraz konieczność sprzedaży złota."
     },
@@ -1562,7 +1580,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/GVDXAkTcIQs?t=3647&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 25,
       "description": "Podcasty wskazują na śmierć 1,5 miliona Polskich etnicznych, 10 tysięcy osób w katastrofie Wilhelma Gustloff oraz systemowe ludobójstwo jeńców Armii Czerwonej. Każdy odcinek skupia się na innej grupie ofiar i innym zdarzeniu."
     },
@@ -1603,7 +1621,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/0OHolS2Kcmg?t=1&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 25,
       "description": "Podcasty wskazują na ogromne straty Rosji, szacując liczbę zabitych i zaginionych żołnierzy na ponad 700 tysięcy osób. Pojawia się informacja o śmierci 65 procent mężczyzn w wieku od 18 do 24 lat."
     },
@@ -1644,7 +1662,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/884tQHr1G9E?t=1405&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 25,
       "description": "Wellness obejmuje dążenie do zdrowia w longevity, dyscyplinę treningową w odchudzaniu oraz komercjalizację nawyków na TikToku. Odcinki różnią się podejściem od zdrowia jako celu biologicznego po symbol statusu."
     },
@@ -1685,7 +1703,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/c0nGWITuobY?t=373&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 17,
       "description": "W Polsce produktywność godzinowa przewyższa japońską, jednak rynek pracy cechuje się karą za rodzicielstwo dla kobiet oraz niskimi zarobkami osób z wysokimi kwalifikacjami."
     },
@@ -1726,7 +1744,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/jEGoF2gxePM?t=184&s=site&k=start"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 17,
       "description": "Podcasty wskazują na dążenie Tuska do władzy, orientację europejską oraz polityczny deal z Kaczyńskim w 2020 roku. Pojawia się też informacja o jego problemach z płynnością języka angielskiego w Chinach."
     },
@@ -1767,7 +1785,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/jEGoF2gxePM?t=3162&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 17,
       "description": "Podcasty wskazują na trwający od 2015 roku kryzys Trybunału Konstytucyjnego oraz omawiają jego rozwiązanie. Pojawia się również bezpodstawna sugestia Daniela Olbrychskiego o spożyciu alkoholu przez Karola Nawrockiego przed wejściem do instytucji."
     },
@@ -1808,7 +1826,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?t=562&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 8,
       "description": "Oszczędzanie polega na nawyku płacenia sobie przed zakupami, wyborze produktów o niższym koszcie jednego użycia oraz transferze środków z TFI na tanie konto maklerskie."
     },
@@ -2233,6 +2251,65 @@
       "description": "Obwód królewiecki jest przedstawiany jako narzędzie nacisku hybrydowego i miejsce koncentracji wojsk oraz potencjalnego rozmieszczenia broni jądrowej. Podcasty wskazują na zagrożenia militarne i polityczne, choć jedna z nich zauważa, że w pełnej wojnie eksklawa staje się ciężarem logistycznym."
     },
     {
+      "name": "Polityka Izraela",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 5,
+      "channels": 3,
+      "first": "2026-12-11T08:56:09+00:00",
+      "last": "2026-12-15T05:00:39+00:00",
+      "items": [
+        {
+          "id": "8i8X1JZ_-nI",
+          "channel": "Kanał Otwarty",
+          "title": "15.12: Rosja zapowiada zawieszenie broni, wojsko będzie ochraniać polskie fabryki amunicji",
+          "published": "2026-12-15T05:00:39+00:00",
+          "claim": "Izrael powołał komisję śledczą do zbadania ataku Hamasu z 2023 roku",
+          "t": "7:20",
+          "url": "https://podcast-digest.novvicki.pl/o/8i8X1JZ_-nI?t=440&s=site&k=moment"
+        },
+        {
+          "id": "-tkUOrVLWxs",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk wrócił z Chin. Co Polska naprawdę na tym zyska? Paweł Blajer, Grzegorz Ślubowski",
+          "published": "2026-12-14T12:00:07+00:00",
+          "claim": "Nowy rząd w Izraelu może dążyć do wygaszenia wojny z Iranem",
+          "t": "33:13",
+          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=1993&s=site&k=moment"
+        },
+        {
+          "id": "eWDPAELYq_0",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Trump ogłosił noworoczne zawieszenie broni. Nowy rząd w Izraelu. Raport Mateusza Lachowskiego.",
+          "published": "2026-12-12T12:48:51+00:00",
+          "claim": "Gadi Eisenkot został premierem w nowym rządzie Izraela",
+          "t": "27:55",
+          "url": "https://podcast-digest.novvicki.pl/o/eWDPAELYq_0?t=1675&s=site&k=moment"
+        },
+        {
+          "id": "OaJUvtFzXYk",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Wstrząs polityczny w Izraelu. Bójki w Kensecie. Natanjahu odchodzi, ale czy zatonie?",
+          "published": "2026-12-11T14:07:32+00:00",
+          "claim": "Benjamin Netanjahu stracił władzę po głosowaniu w Knesecie a nowym premierem został Gadi Eisenkot",
+          "t": "2:46",
+          "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=166&s=site&k=moment"
+        },
+        {
+          "id": "x1vzCrxAwU0",
+          "channel": "HISTORIA REALNA",
+          "title": "Tuż przy Polsce! 40,000 żołnierzy Rosji w Królewcu! Co szykuje Putin? - Piotr Zychowicz",
+          "published": "2026-12-11T08:56:09+00:00",
+          "claim": "Eisenkot został nowym premierem Izraela po zakończeniu epoki Benjamina Netanjahu",
+          "t": "27:09",
+          "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=1629&s=site&k=moment"
+        }
+      ],
+      "hype": 17,
+      "impact": 25,
+      "description": "Benjamin Netanjahu stracił władzę a nowym premierem Izraela został Gadi Eisenkot. Nowy rząd może dążyć do wygaszenia wojny z Iranem, a powołano komisję śledczą w sprawie ataku Hamasu z 2023 roku."
+    },
+    {
       "name": "Męskość",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEW",
@@ -2281,56 +2358,6 @@
       "hype": 14,
       "impact": 33,
       "description": "Męskość jest definiowana przez status społeczny, pieniądze, racjonalność lub toksyczne wzorce i lęk przed byciem ofiarą. Różnice pojawiają się w kwestii stabilności emocjonalnej oraz obaw dotyczących sprawności seksualnej i oceny partnerki."
-    },
-    {
-      "name": "Polityka Izraela",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 4,
-      "channels": 3,
-      "first": "2026-12-11T08:56:09+00:00",
-      "last": "2026-12-14T12:00:07+00:00",
-      "items": [
-        {
-          "id": "-tkUOrVLWxs",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk wrócił z Chin. Co Polska naprawdę na tym zyska? Paweł Blajer, Grzegorz Ślubowski",
-          "published": "2026-12-14T12:00:07+00:00",
-          "claim": "Nowy rząd w Izraelu może dążyć do wygaszenia wojny z Iranem",
-          "t": "33:13",
-          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=1993&s=site&k=moment"
-        },
-        {
-          "id": "eWDPAELYq_0",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "Trump ogłosił noworoczne zawieszenie broni. Nowy rząd w Izraelu. Raport Mateusza Lachowskiego.",
-          "published": "2026-12-12T12:48:51+00:00",
-          "claim": "Gadi Eisenkot został premierem w nowym rządzie Izraela",
-          "t": "27:55",
-          "url": "https://podcast-digest.novvicki.pl/o/eWDPAELYq_0?t=1675&s=site&k=moment"
-        },
-        {
-          "id": "OaJUvtFzXYk",
-          "channel": "Kanał Otwarty",
-          "title": "Paweł Rakowski: Wstrząs polityczny w Izraelu. Bójki w Kensecie. Natanjahu odchodzi, ale czy zatonie?",
-          "published": "2026-12-11T14:07:32+00:00",
-          "claim": "Benjamin Netanjahu stracił władzę po głosowaniu w Knesecie a nowym premierem został Gadi Eisenkot",
-          "t": "2:46",
-          "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=166&s=site&k=moment"
-        },
-        {
-          "id": "x1vzCrxAwU0",
-          "channel": "HISTORIA REALNA",
-          "title": "Tuż przy Polsce! 40,000 żołnierzy Rosji w Królewcu! Co szykuje Putin? - Piotr Zychowicz",
-          "published": "2026-12-11T08:56:09+00:00",
-          "claim": "Eisenkot został nowym premierem Izraela po zakończeniu epoki Benjamina Netanjahu",
-          "t": "27:09",
-          "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=1629&s=site&k=moment"
-        }
-      ],
-      "hype": 14,
-      "impact": 25,
-      "description": "Gadi Eisenkot został nowym premierem Izraela po utracie władzy przez Benjamina Netanjahu. Nowy rząd może dążyć do wygaszenia wojny z Iranem."
     },
     {
       "name": "Relacje USA i Rosji",
@@ -2419,7 +2446,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/gvvp3d1Sby8?t=1264&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 25,
       "description": "Kryzys mieszkaniowy wiąże się ze wzrostem cen przez program bezpieczny kredyt 2%, ryzykiem utraty środków przy zakupach od dewelopera oraz dominacją celów inwestycyjnych w transakcjach."
     },
@@ -2460,7 +2487,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Kdbn-79RC4o?t=2015&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 17,
       "description": "Chińczycy widzą w Polakach pracowitych ludzi, a niemieccy generałowie uznawali ich za mężnych przeciwników. Jednocześnie Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu."
     },
@@ -2501,7 +2528,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 8,
       "description": "Polska uczestniczy w szczycie G20, co jest uznawane za nobilitację, choć państwa BRICS sprzeciwiają się jej przyjęciu do grupy. Władimir Putin łączy się z wydarzeniem jedynie przez wideokonferencję."
     },
@@ -2542,7 +2569,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Cj79hBwCxUE?t=82&s=site&k=start"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 8,
       "description": "Omówiono zniesienie limitu kadencji dla włodarzy, porozumienie PSL z Konfederacją i Rozwojem Plus oraz propozycję wyboru sędziów TK przez włodarzy gmin."
     },
@@ -2583,7 +2610,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/C4VDqZKj8lM?t=203&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 8,
       "description": "Podcasty wskazują na krytykę Komisji Europejskiej przez Karola Nawrockiego, plany reformy UE Marine Le Pen oraz rozważania lidera partii pracy o odwróceniu Brexitu."
     },
@@ -2624,7 +2651,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1917&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 8,
       "description": "Wpływy AfD objawiają się poprzez objęcie funkcji premiera landu Saksonia Anhalt przez Ulricha Sigmunda oraz dążenie do zamknięcia tematu zbrodni nazizmu. Pojawia się postulat nawiązywania kontaktów z tą partią dla ochrony interesów Polski."
     },
@@ -2967,7 +2994,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/ZujhLlpcfhg?t=248&s=site&k=moment"
         }
       ],
-      "hype": 4,
+      "hype": 3,
       "impact": 8,
       "description": ""
     },
@@ -2990,7 +3017,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/oWtT3G0WPyc?t=2551&s=site&k=moment"
         }
       ],
-      "hype": 4,
+      "hype": 3,
       "impact": 8,
       "description": ""
     },
@@ -3013,7 +3040,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/4bBMuy2yu48?t=1518&s=site&k=moment"
         }
       ],
-      "hype": 4,
+      "hype": 3,
       "impact": 8,
       "description": ""
     },
@@ -3036,7 +3063,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Qd_PuhcplAQ?t=56&s=site&k=start"
         }
       ],
-      "hype": 4,
+      "hype": 3,
       "impact": 8,
       "description": ""
     },
@@ -3059,7 +3086,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/4bBMuy2yu48?t=196&s=site&k=moment"
         }
       ],
-      "hype": 4,
+      "hype": 3,
       "impact": 8,
       "description": ""
     },
@@ -3082,7 +3109,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/iJ14DiFgLUU?t=4054&s=site&k=moment"
         }
       ],
-      "hype": 4,
+      "hype": 3,
       "impact": 8,
       "description": ""
     },
@@ -3105,7 +3132,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/gn8vJ3bhUUE?t=1186&s=site&k=moment"
         }
       ],
-      "hype": 4,
+      "hype": 3,
       "impact": 8,
       "description": ""
     },
@@ -3128,7 +3155,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=358&s=site&k=moment"
         }
       ],
-      "hype": 4,
+      "hype": 3,
       "impact": 8,
       "description": ""
     },
@@ -3151,7 +3178,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/gn8vJ3bhUUE?t=5084&s=site&k=moment"
         }
       ],
-      "hype": 4,
+      "hype": 3,
       "impact": 8,
       "description": ""
     },
@@ -3174,7 +3201,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/4bBMuy2yu48?t=730&s=site&k=moment"
         }
       ],
-      "hype": 4,
+      "hype": 3,
       "impact": 8,
       "description": ""
     },
@@ -3197,7 +3224,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/M3Jv38xfptY?t=339&s=site&k=moment"
         }
       ],
-      "hype": 4,
+      "hype": 3,
       "impact": 8,
       "description": ""
     },
@@ -3220,7 +3247,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/9KCqoow0y-c?t=158&s=site&k=moment"
         }
       ],
-      "hype": 4,
+      "hype": 3,
       "impact": 8,
       "description": ""
     },
@@ -3243,7 +3270,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/gn8vJ3bhUUE?t=2522&s=site&k=moment"
         }
       ],
-      "hype": 4,
+      "hype": 3,
       "impact": 8,
       "description": ""
     },
@@ -3266,7 +3293,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/32TFIrTVOG8?t=2168&s=site&k=moment"
         }
       ],
-      "hype": 4,
+      "hype": 3,
       "impact": 8,
       "description": ""
     },
@@ -3289,7 +3316,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/9KCqoow0y-c?t=778&s=site&k=moment"
         }
       ],
-      "hype": 4,
+      "hype": 3,
       "impact": 8,
       "description": ""
     },
@@ -3312,7 +3339,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/ZujhLlpcfhg?t=996&s=site&k=moment"
         }
       ],
-      "hype": 4,
+      "hype": 3,
       "impact": 8,
       "description": ""
     },
@@ -3335,7 +3362,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?t=1711&s=site&k=moment"
         }
       ],
-      "hype": 4,
+      "hype": 3,
       "impact": 8,
       "description": ""
     },
@@ -3358,7 +3385,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/M3Jv38xfptY?t=591&s=site&k=moment"
         }
       ],
-      "hype": 4,
+      "hype": 3,
       "impact": 8,
       "description": ""
     }

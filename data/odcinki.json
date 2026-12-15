@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-14T23:16:04+00:00",
+  "updated": "2026-12-15T05:25:21+00:00",
   "items": [
+    {
+      "id": "8i8X1JZ_-nI",
+      "channel": "Kanał Otwarty",
+      "title": "15.12: Rosja zapowiada zawieszenie broni, wojsko będzie ochraniać polskie fabryki amunicji",
+      "duration": 780,
+      "url": "https://podcast-digest.novvicki.pl/o/8i8X1JZ_-nI?s=site&k=start",
+      "start": "1:22",
+      "start_s": 82,
+      "start_url": "https://podcast-digest.novvicki.pl/o/8i8X1JZ_-nI?t=82&s=site&k=start",
+      "summary": "Odcinek omawia aktualne wydarzenia ze świata, w tym zapowiedź świątecznych rozejmów na Ukrainie oraz ochronę polskich fabryk amunicji przez wojsko. Najważniejszym wnioskiem jest wzrost zagrożeń sabotażem oraz skomplikowana sytuacja dyplomatyczna w ramach UE i G20.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura rzetelnie opisują poruszane w odcinku tematy.",
+      "thumbnail_text": "PUTIN NA G20 KRYTYKUJE SANKCJE",
+      "thumbnail_answer": "Władimir Putin podczas szczytu G20 skrytykował zachodnie sankcje, twierdząc, że prowadzą one do deindustrializacji Europy.",
+      "thumbnail_t": "1:06",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/8i8X1JZ_-nI?t=66&s=site&k=thumb",
+      "published": "2026-12-15T05:00:39+00:00",
+      "highlights": [
+        {
+          "t": "2:52",
+          "url": "https://podcast-digest.novvicki.pl/o/8i8X1JZ_-nI?t=172&s=site&k=moment",
+          "topic": "Rosja zapowiedziała trzy rozejmy w okresie świątecznym i noworocznym.",
+          "replayed": false
+        },
+        {
+          "t": "5:40",
+          "url": "https://podcast-digest.novvicki.pl/o/8i8X1JZ_-nI?t=340&s=site&k=moment",
+          "topic": "Wojsko będzie chronić fabryki amunicji przed aktami sabotażu.",
+          "replayed": false
+        },
+        {
+          "t": "7:20",
+          "url": "https://podcast-digest.novvicki.pl/o/8i8X1JZ_-nI?t=440&s=site&k=moment",
+          "topic": "Izrael powołał komisję śledczą do zbadania ataku Hamasu z 2023 roku.",
+          "replayed": false
+        },
+        {
+          "t": "10:35",
+          "url": "https://podcast-digest.novvicki.pl/o/8i8X1JZ_-nI?t=635&s=site&k=moment",
+          "topic": "Polska i kraje Beneluksu są największymi producentami narkotyków syntetycznych w Europie.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "9KCqoow0y-c",
       "channel": "Nie wiem, ale się dowiem!",
