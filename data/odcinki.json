@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-15T08:45:32+00:00",
+  "updated": "2026-12-15T13:02:33+00:00",
   "items": [
+    {
+      "id": "1cGC1o3kjOk",
+      "channel": "Kanał Otwarty",
+      "title": "Płk Piotr Lewandowski: Putin wzmacnia Królewiec. Dlaczego NATO może mieć problem z odpowiedzią?",
+      "duration": 2937,
+      "url": "https://podcast-digest.novvicki.pl/o/1cGC1o3kjOk?s=site&k=start",
+      "start": "2:19",
+      "start_s": 139,
+      "start_url": "https://podcast-digest.novvicki.pl/o/1cGC1o3kjOk?t=139&s=site&k=start",
+      "summary": "Rozmowa dotyczy wyzwań militarnych i politycznych NATO w obliczu rosyjskich prowokacji, w tym militaryzacji Królewca. Najważniejszym wnioskiem jest brak woli politycznej oraz niedobór sił wysokiej gotowości do przeciwdziałania działaniom poniżej progu wojny.",
+      "title_answer": "NATO nie posiada wystarczającej woli politycznej do poniesienia kosztów eskalacji i dysponuje jedynie około 10 procentami z planowanych 100 tysięcy sił wysokiej gotowości.",
+      "title_answer_t": "33:01",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/1cGC1o3kjOk?t=1981&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie zapowiadają tematy poruszane w rozmowie.",
+      "thumbnail_text": "CO PUTIN PLANUJE W KRÓLEWCU?",
+      "thumbnail_answer": "Putin koncentruje w obwodzie królewieckim wojska, obronę powietrzną i siły rakietowe, aby przetestować determinację NATO i odpowiedzieć na zamykanie granic w państwach bałtyckich.",
+      "thumbnail_t": "23:06",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/1cGC1o3kjOk?t=1386&s=site&k=thumb",
+      "published": "2026-12-15T12:00:00+00:00",
+      "highlights": [
+        {
+          "t": "3:44",
+          "url": "https://podcast-digest.novvicki.pl/o/1cGC1o3kjOk?t=224&s=site&k=moment",
+          "topic": "Zestrzelenie dronów nad Ukrainą zostanie uznane przez Kreml za eskalację.",
+          "replayed": false
+        },
+        {
+          "t": "10:31",
+          "url": "https://podcast-digest.novvicki.pl/o/1cGC1o3kjOk?t=631&s=site&k=moment",
+          "topic": "Rosyjskie ataki mają udowodnić niewydolność NATO i podważyć wiarę Polaków.",
+          "replayed": false
+        },
+        {
+          "t": "33:01",
+          "url": "https://podcast-digest.novvicki.pl/o/1cGC1o3kjOk?t=1981&s=site&k=moment",
+          "topic": "NATO dysponuje jedynie około 10 procent z planowanych 100 tysięcy sił wysokiej gotowości.",
+          "replayed": false
+        },
+        {
+          "t": "46:06",
+          "url": "https://podcast-digest.novvicki.pl/o/1cGC1o3kjOk?t=2766&s=site&k=moment",
+          "topic": "Wspólne ćwiczenia z Finlandią i Szwecją są ważniejsze niż bazy USA.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "-If2VgjiPyE",
       "channel": "This is IT",

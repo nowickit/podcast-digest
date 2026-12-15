@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T08:45:32+00:00",
+  "updated": "2026-12-15T13:02:33+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -474,11 +474,20 @@
       "name": "Obronność NATO",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 18,
+      "episodes": 19,
       "channels": 4,
       "first": "2026-11-26T20:30:49+00:00",
-      "last": "2026-12-12T15:43:35+00:00",
+      "last": "2026-12-15T12:00:00+00:00",
       "items": [
+        {
+          "id": "1cGC1o3kjOk",
+          "channel": "Kanał Otwarty",
+          "title": "Płk Piotr Lewandowski: Putin wzmacnia Królewiec. Dlaczego NATO może mieć problem z odpowiedzią?",
+          "published": "2026-12-15T12:00:00+00:00",
+          "claim": "Sojusz dysponuje jedynie około 10 procentami z planowanych 100 tysięcy sił wysokiej gotowości",
+          "t": "33:01",
+          "url": "https://podcast-digest.novvicki.pl/o/1cGC1o3kjOk?t=1981&s=site&k=moment"
+        },
         {
           "id": "TVhHR0SuUB0",
           "channel": "Kanał Otwarty",
@@ -642,9 +651,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 62,
+      "hype": 66,
       "impact": 33,
-      "description": "Podcasty wskazują na brak gotowości NATO do obrony Polski oraz niechęć Sojuszu do strącania rosyjskich pocisków nad Ukrainą. Podkreślają zależność Europy od USA oraz unikanie przez sojuszników reakcji na zagrożenia hybrydowe."
+      "description": "Podcasty wskazują na brak gotowości operacyjnej NATO oraz niechęć Sojuszu do interwencji w sytuacjach poniżej progu wojny i strącania pocisków nad Ukrainą. Podkreślają problemy z obroną terytorium Polski oraz ryzyko przerzucenia odpowiedzialności za obronę na Europę."
     },
     {
       "name": "Obronność Polski",
@@ -2195,11 +2204,20 @@
       "name": "Obwód królewiecki",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
-      "episodes": 6,
+      "episodes": 7,
       "channels": 3,
       "first": "2026-12-07T15:55:59+00:00",
-      "last": "2026-12-14T09:58:18+00:00",
+      "last": "2026-12-15T12:00:00+00:00",
       "items": [
+        {
+          "id": "1cGC1o3kjOk",
+          "channel": "Kanał Otwarty",
+          "title": "Płk Piotr Lewandowski: Putin wzmacnia Królewiec. Dlaczego NATO może mieć problem z odpowiedzią?",
+          "published": "2026-12-15T12:00:00+00:00",
+          "claim": "Putin koncentruje tam wojska i siły rakietowe aby przetestować determinację NATO",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/1cGC1o3kjOk?t=139&s=site&k=start"
+        },
         {
           "id": "K3bmtM_oWhs",
           "channel": "HISTORIA REALNA",
@@ -2255,9 +2273,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=910&s=site&k=moment"
         }
       ],
-      "hype": 21,
+      "hype": 24,
       "impact": 25,
-      "description": "Obwód królewiecki jest przedstawiany jako narzędzie nacisku hybrydowego i miejsce koncentracji wojsk oraz potencjalnego rozmieszczenia broni jądrowej. Podcasty wskazują na zagrożenia militarne i polityczne, choć jedna z nich zauważa, że w pełnej wojnie eksklawa staje się ciężarem logistycznym."
+      "description": "Obwód królewiecki służy Rosji do koncentracji wojsk, rakiet i potencjalnej broni jądrowej w celu testowania NATO oraz wywierania nacisku hybrydowego. Pojawiają się informacje o planach zwiększenia liczby żołnierzy do 40 000 oraz opinia, że w pełnej wojnie eksklawa będzie ciężarem logistycznym."
     },
     {
       "name": "Polityka Izraela",
