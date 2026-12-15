@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T13:02:33+00:00",
+  "updated": "2026-12-15T17:37:02+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -659,11 +659,20 @@
       "name": "Obronność Polski",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 16,
+      "episodes": 17,
       "channels": 6,
       "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-15T05:00:39+00:00",
+      "last": "2026-12-15T09:54:24+00:00",
       "items": [
+        {
+          "id": "onUlhmVnh7E",
+          "channel": "HISTORIA REALNA",
+          "title": "Nawrocki u Trumpa! Przemówienie Putina. Ławrow na bankiecie. Kulisy G20 — Piotr Zychowicz",
+          "published": "2026-12-15T09:54:24+00:00",
+          "claim": "Polska podpisała umowę na zakup bezzałogowych pojazdów rozpoznawczo bojowych Goblin",
+          "t": "51:23",
+          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=3083&s=site&k=moment"
+        },
         {
           "id": "8i8X1JZ_-nI",
           "channel": "Kanał Otwarty",
@@ -809,9 +818,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 55,
+      "hype": 59,
       "impact": 50,
-      "description": "Podcasty wskazują na braki w obronie przeciwlotniczej i konieczność ochrony fabryk amunicji. Pojawiają się opinie o zbyt późnych decyzjach zakupowych oraz pustych deklaracjach władz niezgodnych z realnymi zdolnościami."
+      "description": "Podcasty wskazują na zakupy pojazdów Goblin, ochronę fabryk amunicji oraz braki w systemach przeciwlotniczych i zdolnościach przechwytywania rakiet. Pojawiają się rozbieżności między deklaracjami władz a realnymi zdolnościami obronnymi oraz dyskusje o konieczności asertywności i potencjalnym wzroście wydatków na zbrojenia do 15% PKB."
     },
     {
       "name": "Relacje USA i Polski",
@@ -2105,6 +2114,38 @@
       "description": "Wczesne chrześcijaństwo opierało się na przekazie ustnym oraz stosowaniu praktyk magicznych utożsamianych z modlitwą. Podcasty nie wskazują punktów wspólnych ani różnic w tych stwierdzeniach."
     },
     {
+      "name": "Wpływ w mediach",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-01T17:23:30+00:00",
+      "last": "2026-12-10T11:10:07+00:00",
+      "items": [
+        {
+          "id": "aPklXL2YyS0",
+          "channel": "TERAZ WP",
+          "title": "Najwięksi kłamcy polskiego show-biznesu | Wiktor Słojkowski | TERAZ Korościel #11",
+          "published": "2026-12-10T11:10:07+00:00",
+          "claim": "Polskie gwiazdy kreują fałszywy obraz zamożności poprzez używanie podrabianych luksusowych przedmiotów",
+          "t": "9:01",
+          "url": "https://podcast-digest.novvicki.pl/o/aPklXL2YyS0?t=541&s=site&k=moment"
+        },
+        {
+          "id": "iKE6ytdQIds",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "Spektakularny UPADEK Kuby Wojewódzkiego.",
+          "published": "2026-12-01T17:23:30+00:00",
+          "claim": "Popularność w mediach nie jest równoznaczna z posiadaniem realnego wpływu na debatę publiczną",
+          "t": "22:19",
+          "url": "https://podcast-digest.novvicki.pl/o/iKE6ytdQIds?t=1339&s=site&k=moment"
+        }
+      ],
+      "hype": 7,
+      "impact": 17,
+      "description": "Media analizują rozbieżność między wizerunkiem a rzeczywistością, wskazując na kreowanie fałszywej zamożności przez gwiazdy oraz brak realnego wpływu na debatę publiczną mimo popularności."
+    },
+    {
       "name": "Impulsywne zakupy",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
@@ -2337,6 +2378,65 @@
       "description": "Benjamin Netanjahu stracił władzę a nowym premierem Izraela został Gadi Eisenkot. Nowy rząd może dążyć do wygaszenia wojny z Iranem, a powołano komisję śledczą w sprawie ataku Hamasu z 2023 roku."
     },
     {
+      "name": "Relacje USA i Rosji",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 5,
+      "channels": 2,
+      "first": "2026-12-07T09:48:52+00:00",
+      "last": "2026-12-15T09:54:24+00:00",
+      "items": [
+        {
+          "id": "onUlhmVnh7E",
+          "channel": "HISTORIA REALNA",
+          "title": "Nawrocki u Trumpa! Przemówienie Putina. Ławrow na bankiecie. Kulisy G20 — Piotr Zychowicz",
+          "published": "2026-12-15T09:54:24+00:00",
+          "claim": "Trump poinformował o zgodzie Putina na rozejm między 24 a 26 grudnia",
+          "t": "14:09",
+          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=849&s=site&k=moment"
+        },
+        {
+          "id": "t7i0FygoKPM",
+          "channel": "HISTORIA REALNA",
+          "title": "Ukraina w szoku! Krwawy atak dronów na cywilów. Trump załatwił rozejm? - Lachowski i Zychowicz",
+          "published": "2026-12-13T12:46:38+00:00",
+          "claim": "Donald Trump wynegocjował częściowe zawieszenie broni na Nowy Rok i święta prawosławne",
+          "t": "18:41",
+          "url": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?t=1121&s=site&k=moment"
+        },
+        {
+          "id": "U6YEqUROqB0",
+          "channel": "Kanał Otwarty",
+          "title": "Szef FBI w Moskwie. Co Amerykanie potajemnie ustalają z Rosją? ppłk rez. Maciej Korowaj",
+          "published": "2026-12-10T10:58:05+00:00",
+          "claim": "Wizyta szefa FBI w Moskwie mogła dotyczyć cyberbezpieczeństwa i wysłania sygnału do Chin",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/U6YEqUROqB0?t=68&s=site&k=start"
+        },
+        {
+          "id": "XtMrxqaQoQA",
+          "channel": "HISTORIA REALNA",
+          "title": "Wojna mocarstw? NATO porzuca Polskę? Tusk w Chinach. Gra Bartosiaka - Jacek Bartosiak i Zychowicz",
+          "published": "2026-12-10T08:45:22+00:00",
+          "claim": "Szef FBI odbył tajną wizytę w Moskwie",
+          "t": "6:47",
+          "url": "https://podcast-digest.novvicki.pl/o/XtMrxqaQoQA?t=407&s=site&k=moment"
+        },
+        {
+          "id": "1pqwbBRYAm4",
+          "channel": "HISTORIA REALNA",
+          "title": "Kolosalne straty! Co 4 minuty ginie Rosjanin! Tajemniczy lot z USA do Moskwy - Piotr Zychowicz",
+          "published": "2026-12-07T09:48:52+00:00",
+          "claim": "Amerykański rządowy samolot Boeing 757 wylądował w Moskwie na godzinę",
+          "t": "15:47",
+          "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=947&s=site&k=moment"
+        }
+      ],
+      "hype": 17,
+      "impact": 17,
+      "description": "Podcasty informują o negocjacjach Donalda Trumpa w sprawie rozejmu oraz o tajnej wizycie szefa FBI w Moskwie. Wskazują na kwestie zawieszenia broni w święta oraz potencjalne rozmowy o cyberbezpieczeństwie i Chinach."
+    },
+    {
       "name": "Męskość",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEW",
@@ -2387,54 +2487,154 @@
       "description": "Męskość jest definiowana przez status społeczny, pieniądze, racjonalność lub toksyczne wzorce i lęk przed byciem ofiarą. Różnice pojawiają się w kwestii stabilności emocjonalnej oraz obaw dotyczących sprawności seksualnej i oceny partnerki."
     },
     {
-      "name": "Relacje USA i Rosji",
+      "name": "Grupa G20",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
       "episodes": 4,
       "channels": 2,
-      "first": "2026-12-07T09:48:52+00:00",
-      "last": "2026-12-13T12:46:38+00:00",
+      "first": "2026-12-14T05:00:02+00:00",
+      "last": "2026-12-15T09:54:24+00:00",
       "items": [
         {
-          "id": "t7i0FygoKPM",
+          "id": "onUlhmVnh7E",
           "channel": "HISTORIA REALNA",
-          "title": "Ukraina w szoku! Krwawy atak dronów na cywilów. Trump załatwił rozejm? - Lachowski i Zychowicz",
-          "published": "2026-12-13T12:46:38+00:00",
-          "claim": "Donald Trump wynegocjował częściowe zawieszenie broni na Nowy Rok i święta prawosławne",
-          "t": "18:41",
-          "url": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?t=1121&s=site&k=moment"
+          "title": "Nawrocki u Trumpa! Przemówienie Putina. Ławrow na bankiecie. Kulisy G20 — Piotr Zychowicz",
+          "published": "2026-12-15T09:54:24+00:00",
+          "claim": "Polska po raz pierwszy uczestniczyła w szczycie G20 dzięki przekroczeniu biliona dolarów PKB",
+          "t": "21:00",
+          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=1260&s=site&k=moment"
         },
         {
-          "id": "U6YEqUROqB0",
+          "id": "s8o_ODqQ6yk",
           "channel": "Kanał Otwarty",
-          "title": "Szef FBI w Moskwie. Co Amerykanie potajemnie ustalają z Rosją? ppłk rez. Maciej Korowaj",
-          "published": "2026-12-10T10:58:05+00:00",
-          "claim": "Wizyta szefa FBI w Moskwie mogła dotyczyć cyberbezpieczeństwa i wysłania sygnału do Chin",
+          "title": "Andrew Michta: Polska na G20 dzięki USA. Co zyskamy na zaproszeniu Trumpa? LIVE",
+          "published": "2026-12-14T14:02:47+00:00",
+          "claim": "Polska uczestniczy w szczycie, podczas gdy Władimir Putin łączy się z nim tylko przez wideokonferencję",
           "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/U6YEqUROqB0?t=68&s=site&k=start"
+          "url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=112&s=site&k=start"
         },
         {
-          "id": "XtMrxqaQoQA",
-          "channel": "HISTORIA REALNA",
-          "title": "Wojna mocarstw? NATO porzuca Polskę? Tusk w Chinach. Gra Bartosiaka - Jacek Bartosiak i Zychowicz",
-          "published": "2026-12-10T08:45:22+00:00",
-          "claim": "Szef FBI odbył tajną wizytę w Moskwie",
-          "t": "6:47",
-          "url": "https://podcast-digest.novvicki.pl/o/XtMrxqaQoQA?t=407&s=site&k=moment"
+          "id": "-tkUOrVLWxs",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk wrócił z Chin. Co Polska naprawdę na tym zyska? Paweł Blajer, Grzegorz Ślubowski",
+          "published": "2026-12-14T12:00:07+00:00",
+          "claim": "Udział Polski w szczycie G20 stanowi nobilitację i wejście do wyższej ligi",
+          "t": "22:23",
+          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=1343&s=site&k=moment"
         },
         {
-          "id": "1pqwbBRYAm4",
-          "channel": "HISTORIA REALNA",
-          "title": "Kolosalne straty! Co 4 minuty ginie Rosjanin! Tajemniczy lot z USA do Moskwy - Piotr Zychowicz",
-          "published": "2026-12-07T09:48:52+00:00",
-          "claim": "Amerykański rządowy samolot Boeing 757 wylądował w Moskwie na godzinę",
-          "t": "15:47",
-          "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=947&s=site&k=moment"
+          "id": "tr1QnwOxuLk",
+          "channel": "Kanał Otwarty",
+          "title": "14.12: Prezydent Nawrocki krytykuje Komisję Europejską, część państw grupy G-20 przeciwko Polsce",
+          "published": "2026-12-14T05:00:02+00:00",
+          "claim": "Państwa BRICS sprzeciwiają się przyjęciu Polski do grupy G20",
+          "t": "3:11",
+          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
         }
       ],
       "hype": 14,
       "impact": 17,
-      "description": "Podcasty informują o tajnej wizycie szefa FBI w Moskwie oraz negocjacjach Donalda Trumpa w sprawie częściowego zawieszenia broni. W kwestii wizyty szefa FBI pojawia się sugestia dotycząca cyberbezpieczeństwa i sygnału do Chin."
+      "description": "Udział Polski w szczycie G20 po przekroczeniu biliona dolarów PKB jest postrzegany jako nobilitacja, choć państwa BRICS sprzeciwiają się temu przyjęciu. Odnotowano także fakt uczestnictwa Władimira Putina w wydarzeniu jedynie przez wideokonferencję."
+    },
+    {
+      "name": "Relacje z Rosją",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 4,
+      "channels": 2,
+      "first": "2026-12-10T12:00:30+00:00",
+      "last": "2026-12-15T16:00:08+00:00",
+      "items": [
+        {
+          "id": "O1HzkAb8KrU",
+          "channel": "Kanał Otwarty",
+          "title": "Potężny wybuch w Serbii. Czy to rosyjski sabotaż?  Dominika Ćosić, Igor Janke",
+          "published": "2026-12-15T16:00:08+00:00",
+          "claim": "Sentyment do Rosji w Serbii buduje pamięć o nalotach NATO z 1999 roku",
+          "t": "27:01",
+          "url": "https://podcast-digest.novvicki.pl/o/O1HzkAb8KrU?t=1621&s=site&k=moment"
+        },
+        {
+          "id": "OqhTJnKP8uw",
+          "channel": "Kanał Otwarty",
+          "title": "Nowy rywal Marine Le Pen. Kim jest David Lisnard, który chce zmienić Francję? Jędrzej Bielecki",
+          "published": "2026-12-14T12:38:54+00:00",
+          "claim": "David Lisnard popiera wsparcie dla Ukrainy i postrzega Rosję jako zagrożenie",
+          "t": "18:44",
+          "url": "https://podcast-digest.novvicki.pl/o/OqhTJnKP8uw?t=1124&s=site&k=moment"
+        },
+        {
+          "id": "IeTA9x9esVc",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "Rosja to UPADŁE MOCARSTWO żuli.",
+          "published": "2026-12-10T16:30:11+00:00",
+          "claim": "Polska pokonała Rosję w wyborach do jednostki kontrolnej ONZ",
+          "t": "26:28",
+          "url": "https://podcast-digest.novvicki.pl/o/IeTA9x9esVc?t=1588&s=site&k=moment"
+        },
+        {
+          "id": "ZJuXt7WG-Dw",
+          "channel": "Kanał Otwarty",
+          "title": "AfD po raz pierwszy u władzy. Czy Polska powinna obawiać się nowych Niemiec? Janke, Ślubowski",
+          "published": "2026-12-10T12:00:30+00:00",
+          "claim": "Partia AfD dąży do odtworzenia relacji handlowych i gazowych z Rosją",
+          "t": "9:57",
+          "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=597&s=site&k=moment"
+        }
+      ],
+      "hype": 14,
+      "impact": 17,
+      "description": "Relacje z Rosją są przedstawiane jako zagrożenie i obszar rywalizacji w ONZ, ale także jako cel odbudowy handlu przez AfD. Wpływ na sentyment do Rosji w Serbii ma pamięć o nalotach NATO."
+    },
+    {
+      "name": "Reforma Unii Europejskiej",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 4,
+      "channels": 1,
+      "first": "2026-12-07T05:00:02+00:00",
+      "last": "2026-12-15T16:00:08+00:00",
+      "items": [
+        {
+          "id": "O1HzkAb8KrU",
+          "channel": "Kanał Otwarty",
+          "title": "Potężny wybuch w Serbii. Czy to rosyjski sabotaż?  Dominika Ćosić, Igor Janke",
+          "published": "2026-12-15T16:00:08+00:00",
+          "claim": "Unia Europejska zniechęciła mieszkańców Bałkanów polityką wymagań bez bonusów",
+          "t": "34:25",
+          "url": "https://podcast-digest.novvicki.pl/o/O1HzkAb8KrU?t=2065&s=site&k=moment"
+        },
+        {
+          "id": "tr1QnwOxuLk",
+          "channel": "Kanał Otwarty",
+          "title": "14.12: Prezydent Nawrocki krytykuje Komisję Europejską, część państw grupy G-20 przeciwko Polsce",
+          "published": "2026-12-14T05:00:02+00:00",
+          "claim": "Prezydent Karol Nawrocki krytykuje Komisję Europejską za odbieranie państwom wolności decydowania o prawie",
+          "t": "1:24",
+          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=84&s=site&k=moment"
+        },
+        {
+          "id": "G9PCoSPX4wU",
+          "channel": "Kanał Otwarty",
+          "title": "Europa w kryzysie, potęga Chin, powrót Wielkiej Brytanii do UE i fenomen Buffetta",
+          "published": "2026-12-07T07:00:09+00:00",
+          "claim": "Lider partii pracy w Wielkiej Brytanii rozważa odwrócenie Brexitu",
+          "t": "26:50",
+          "url": "https://podcast-digest.novvicki.pl/o/G9PCoSPX4wU?t=1610&s=site&k=moment"
+        },
+        {
+          "id": "C4VDqZKj8lM",
+          "channel": "Kanał Otwarty",
+          "title": "7.12: Le Pen chce reformować UE, plany pokojowe i sankcje na Rosję,były prezydent Duda z Morawieckim",
+          "published": "2026-12-07T05:00:02+00:00",
+          "claim": "Marine Le Pen planuje reformę UE we współpracy z Włochami i Hiszpanią",
+          "t": "3:23",
+          "url": "https://podcast-digest.novvicki.pl/o/C4VDqZKj8lM?t=203&s=site&k=moment"
+        }
+      ],
+      "hype": 14,
+      "impact": 8,
+      "description": "Dyskusje dotyczą krytyki Komisji Europejskiej, zniechęcenia mieszkańców Bałkanów oraz planów reformy UE przez Marine Le Pen i rozważań nad odwróceniem Brexitu. Odcinki różnią się perspektywą, skupiając się na różnych krajach i politykach."
     },
     {
       "name": "Kryzys mieszkaniowy w Polsce",
@@ -2519,88 +2719,6 @@
       "description": "Chińczycy widzą w Polakach pracowitych ludzi, a niemieccy generałowie uznawali ich za mężnych przeciwników. Jednocześnie Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu."
     },
     {
-      "name": "Relacje z Rosją",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 3,
-      "channels": 2,
-      "first": "2026-12-10T12:00:30+00:00",
-      "last": "2026-12-14T12:38:54+00:00",
-      "items": [
-        {
-          "id": "OqhTJnKP8uw",
-          "channel": "Kanał Otwarty",
-          "title": "Nowy rywal Marine Le Pen. Kim jest David Lisnard, który chce zmienić Francję? Jędrzej Bielecki",
-          "published": "2026-12-14T12:38:54+00:00",
-          "claim": "David Lisnard popiera wsparcie dla Ukrainy i postrzega Rosję jako zagrożenie",
-          "t": "18:44",
-          "url": "https://podcast-digest.novvicki.pl/o/OqhTJnKP8uw?t=1124&s=site&k=moment"
-        },
-        {
-          "id": "IeTA9x9esVc",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "Rosja to UPADŁE MOCARSTWO żuli.",
-          "published": "2026-12-10T16:30:11+00:00",
-          "claim": "Polska pokonała Rosję w wyborach do jednostki kontrolnej ONZ",
-          "t": "26:28",
-          "url": "https://podcast-digest.novvicki.pl/o/IeTA9x9esVc?t=1588&s=site&k=moment"
-        },
-        {
-          "id": "ZJuXt7WG-Dw",
-          "channel": "Kanał Otwarty",
-          "title": "AfD po raz pierwszy u władzy. Czy Polska powinna obawiać się nowych Niemiec? Janke, Ślubowski",
-          "published": "2026-12-10T12:00:30+00:00",
-          "claim": "Partia AfD dąży do odtworzenia relacji handlowych i gazowych z Rosją",
-          "t": "9:57",
-          "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=597&s=site&k=moment"
-        }
-      ],
-      "hype": 10,
-      "impact": 17,
-      "description": "Podcasty wskazują na postrzeganie Rosji jako zagrożenia i sukces Polski w ONZ, przy jednoczesnym dążeniu partii AfD do wznowienia relacji handlowych i gazowych."
-    },
-    {
-      "name": "Grupa G20",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 3,
-      "channels": 1,
-      "first": "2026-12-14T05:00:02+00:00",
-      "last": "2026-12-14T14:02:47+00:00",
-      "items": [
-        {
-          "id": "s8o_ODqQ6yk",
-          "channel": "Kanał Otwarty",
-          "title": "Andrew Michta: Polska na G20 dzięki USA. Co zyskamy na zaproszeniu Trumpa? LIVE",
-          "published": "2026-12-14T14:02:47+00:00",
-          "claim": "Polska uczestniczy w szczycie, podczas gdy Władimir Putin łączy się z nim tylko przez wideokonferencję",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=112&s=site&k=start"
-        },
-        {
-          "id": "-tkUOrVLWxs",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk wrócił z Chin. Co Polska naprawdę na tym zyska? Paweł Blajer, Grzegorz Ślubowski",
-          "published": "2026-12-14T12:00:07+00:00",
-          "claim": "Udział Polski w szczycie G20 stanowi nobilitację i wejście do wyższej ligi",
-          "t": "22:23",
-          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=1343&s=site&k=moment"
-        },
-        {
-          "id": "tr1QnwOxuLk",
-          "channel": "Kanał Otwarty",
-          "title": "14.12: Prezydent Nawrocki krytykuje Komisję Europejską, część państw grupy G-20 przeciwko Polsce",
-          "published": "2026-12-14T05:00:02+00:00",
-          "claim": "Państwa BRICS sprzeciwiają się przyjęciu Polski do grupy G20",
-          "t": "3:11",
-          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
-        }
-      ],
-      "hype": 10,
-      "impact": 8,
-      "description": "Polska uczestniczy w szczycie G20, co jest uznawane za nobilitację, choć państwa BRICS sprzeciwiają się jej przyjęciu do grupy. Władimir Putin łączy się z wydarzeniem jedynie przez wideokonferencję."
-    },
-    {
       "name": "Polityka samorządowa",
       "world": "Polityka w Polsce",
       "ring": "NEW",
@@ -2640,47 +2758,6 @@
       "hype": 10,
       "impact": 8,
       "description": "Omówiono zniesienie limitu kadencji dla włodarzy, porozumienie PSL z Konfederacją i Rozwojem Plus oraz propozycję wyboru sędziów TK przez włodarzy gmin."
-    },
-    {
-      "name": "Reforma Unii Europejskiej",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 3,
-      "channels": 1,
-      "first": "2026-12-07T05:00:02+00:00",
-      "last": "2026-12-14T05:00:02+00:00",
-      "items": [
-        {
-          "id": "tr1QnwOxuLk",
-          "channel": "Kanał Otwarty",
-          "title": "14.12: Prezydent Nawrocki krytykuje Komisję Europejską, część państw grupy G-20 przeciwko Polsce",
-          "published": "2026-12-14T05:00:02+00:00",
-          "claim": "Prezydent Karol Nawrocki krytykuje Komisję Europejską za odbieranie państwom wolności decydowania o prawie",
-          "t": "1:24",
-          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=84&s=site&k=moment"
-        },
-        {
-          "id": "G9PCoSPX4wU",
-          "channel": "Kanał Otwarty",
-          "title": "Europa w kryzysie, potęga Chin, powrót Wielkiej Brytanii do UE i fenomen Buffetta",
-          "published": "2026-12-07T07:00:09+00:00",
-          "claim": "Lider partii pracy w Wielkiej Brytanii rozważa odwrócenie Brexitu",
-          "t": "26:50",
-          "url": "https://podcast-digest.novvicki.pl/o/G9PCoSPX4wU?t=1610&s=site&k=moment"
-        },
-        {
-          "id": "C4VDqZKj8lM",
-          "channel": "Kanał Otwarty",
-          "title": "7.12: Le Pen chce reformować UE, plany pokojowe i sankcje na Rosję,były prezydent Duda z Morawieckim",
-          "published": "2026-12-07T05:00:02+00:00",
-          "claim": "Marine Le Pen planuje reformę UE we współpracy z Włochami i Hiszpanią",
-          "t": "3:23",
-          "url": "https://podcast-digest.novvicki.pl/o/C4VDqZKj8lM?t=203&s=site&k=moment"
-        }
-      ],
-      "hype": 10,
-      "impact": 8,
-      "description": "Podcasty wskazują na krytykę Komisji Europejskiej przez Karola Nawrockiego, plany reformy UE Marine Le Pen oraz rozważania lidera partii pracy o odwróceniu Brexitu."
     },
     {
       "name": "Wpływy AfD",
@@ -2948,38 +3025,6 @@
       "description": "Tłuszcz trzewny może blokować testosteron, prowadząc do chemicznej kastracji. Terapia zastępcza testosteronem jest stosowana pod ścisłą kontrolą lekarską."
     },
     {
-      "name": "Wpływ w mediach",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-12-01T17:23:30+00:00",
-      "last": "2026-12-10T11:10:07+00:00",
-      "items": [
-        {
-          "id": "aPklXL2YyS0",
-          "channel": "TERAZ WP",
-          "title": "Najwięksi kłamcy polskiego show-biznesu | Wiktor Słojkowski | TERAZ Korościel #11",
-          "published": "2026-12-10T11:10:07+00:00",
-          "claim": "Polskie gwiazdy kreują fałszywy obraz zamożności poprzez używanie podrabianych luksusowych przedmiotów",
-          "t": "9:01",
-          "url": "https://podcast-digest.novvicki.pl/o/aPklXL2YyS0?t=541&s=site&k=moment"
-        },
-        {
-          "id": "iKE6ytdQIds",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "Spektakularny UPADEK Kuby Wojewódzkiego.",
-          "published": "2026-12-01T17:23:30+00:00",
-          "claim": "Popularność w mediach nie jest równoznaczna z posiadaniem realnego wpływu na debatę publiczną",
-          "t": "22:19",
-          "url": "https://podcast-digest.novvicki.pl/o/iKE6ytdQIds?t=1339&s=site&k=moment"
-        }
-      ],
-      "hype": 7,
-      "impact": 17,
-      "description": "Media analizują rozbieżność między wizerunkiem a rzeczywistością, wskazując na kreowanie fałszywej zamożności przez gwiazdy oraz brak realnego wpływu na debatę publiczną mimo popularności."
-    },
-    {
       "name": "Niemiecka pamięć historyczna",
       "world": "Historia",
       "ring": "NEW",
@@ -3152,6 +3197,29 @@
           "claim": "Fizyka wymaga eksperymentów i aparatury, podczas gdy matematyka jest przedsięwzięciem intelektualnym",
           "t": "2:10",
           "url": "https://podcast-digest.novvicki.pl/o/-If2VgjiPyE?t=130&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Geopolityka Serbii",
+      "world": "Geopolityka i wojna",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-15T16:00:08+00:00",
+      "last": "2026-12-15T16:00:08+00:00",
+      "items": [
+        {
+          "id": "O1HzkAb8KrU",
+          "channel": "Kanał Otwarty",
+          "title": "Potężny wybuch w Serbii. Czy to rosyjski sabotaż?  Dominika Ćosić, Igor Janke",
+          "published": "2026-12-15T16:00:08+00:00",
+          "claim": "Kierunek geopolityczny kraju jest niepewny, a zmiana rządu nie musi oznaczać odejścia od Rosji",
+          "t": "4:12",
+          "url": "https://podcast-digest.novvicki.pl/o/O1HzkAb8KrU?t=252&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -3405,29 +3473,6 @@
           "claim": "Ponad 50% młodych mężczyzn w Polsce odczuwa wysoką samotność",
           "t": "12:58",
           "url": "https://podcast-digest.novvicki.pl/o/9KCqoow0y-c?t=778&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Walka z bezdomnością",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-13T13:00:25+00:00",
-      "last": "2026-12-13T13:00:25+00:00",
-      "items": [
-        {
-          "id": "ZujhLlpcfhg",
-          "channel": "TERAZ WP",
-          "title": "Korzenie odwiecznej wojny o mieszkania | TERAZ Modzelewski #3",
-          "published": "2026-12-13T13:00:25+00:00",
-          "claim": "Finlandia zredukowała bezdomność dzięki programowi Najpierw mieszkanie",
-          "t": "16:36",
-          "url": "https://podcast-digest.novvicki.pl/o/ZujhLlpcfhg?t=996&s=site&k=moment"
         }
       ],
       "hype": 3,

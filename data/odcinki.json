@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-15T13:02:33+00:00",
+  "updated": "2026-12-15T17:37:02+00:00",
   "items": [
+    {
+      "id": "O1HzkAb8KrU",
+      "channel": "Kanał Otwarty",
+      "title": "Potężny wybuch w Serbii. Czy to rosyjski sabotaż?  Dominika Ćosić, Igor Janke",
+      "duration": 2928,
+      "url": "https://podcast-digest.novvicki.pl/o/O1HzkAb8KrU?s=site&k=start",
+      "start": "1:24",
+      "start_s": 84,
+      "start_url": "https://podcast-digest.novvicki.pl/o/O1HzkAb8KrU?t=84&s=site&k=start",
+      "summary": "Odcinek analizuje przyczyny wybuchu w zakładach Prva Iskra oraz obecną sytuację polityczną w Serbii. Najważniejszym wnioskiem jest to, że sprawca katastrofy pozostaje nieznany, a przyszły kierunek geopolityczny kraju jest niepewny.",
+      "title_answer": "Nie ustalono sprawcy, ponieważ śledztwo dopiero się rozpoczęło, a Rosja jest jedną z pięciu rozważanych hipotez.",
+      "title_answer_t": "10:58",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/O1HzkAb8KrU?t=658&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura stawiają pytania sugerujące przełomowe zmiany, podczas gdy treść opiera się na hipotezach i analizie niepewnej sytuacji.",
+      "thumbnail_text": "ROSJA TRACI SERBIĘ?",
+      "thumbnail_answer": "Raczej nie: zdaniem rozmówcy zmiana rządu nie musi oznaczać całkowitego odejścia od Rosji z powodu silnych więzi historycznych i różnorodności poglądów w nowym ruchu politycznym.",
+      "thumbnail_t": "17:45",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/O1HzkAb8KrU?t=1065&s=site&k=thumb",
+      "published": "2026-12-15T16:00:08+00:00",
+      "highlights": [
+        {
+          "t": "10:58",
+          "url": "https://podcast-digest.novvicki.pl/o/O1HzkAb8KrU?t=658&s=site&k=moment",
+          "topic": "Pięć hipotez sprawcy wybuchu obejmuje Rosję, Ukrainę, Izrael, Wielką Brytanię oraz błąd techniczny.",
+          "replayed": false
+        },
+        {
+          "t": "4:12",
+          "url": "https://podcast-digest.novvicki.pl/o/O1HzkAb8KrU?t=252&s=site&k=moment",
+          "topic": "Serbia przechodzi proces demontażu władzy Aleksandra Vučicia przed nadchodzącymi wyborami prezydenckimi.",
+          "replayed": false
+        },
+        {
+          "t": "27:01",
+          "url": "https://podcast-digest.novvicki.pl/o/O1HzkAb8KrU?t=1621&s=site&k=moment",
+          "topic": "Pamięć o nalotach NATO z 1999 roku buduje w Serbii sentyment do Rosji.",
+          "replayed": false
+        },
+        {
+          "t": "34:25",
+          "url": "https://podcast-digest.novvicki.pl/o/O1HzkAb8KrU?t=2065&s=site&k=moment",
+          "topic": "Unia Europejska zniechęciła mieszkańców Bałkanów polityką stawiania wymagań bez dawania bonusów.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "1cGC1o3kjOk",
       "channel": "Kanał Otwarty",
@@ -44,6 +91,53 @@
           "t": "46:06",
           "url": "https://podcast-digest.novvicki.pl/o/1cGC1o3kjOk?t=2766&s=site&k=moment",
           "topic": "Wspólne ćwiczenia z Finlandią i Szwecją są ważniejsze niż bazy USA.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "onUlhmVnh7E",
+      "channel": "HISTORIA REALNA",
+      "title": "Nawrocki u Trumpa! Przemówienie Putina. Ławrow na bankiecie. Kulisy G20 — Piotr Zychowicz",
+      "duration": 5999,
+      "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?s=site&k=start",
+      "start": "5:54",
+      "start_s": 354,
+      "start_url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=354&s=site&k=start",
+      "summary": "Odcinek analizuje przebieg szczytu G20 w Miami, w tym pierwsze uczestnictwo Polski oraz wystąpienie Putina przez Zoom. Głównym wnioskiem jest dążenie USA do resetu w relacjach z Rosją, co może być ryzykowne dla bezpieczeństwa Polski.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł sugeruje istotne spotkanie Nawrockiego z Trumpem, podczas gdy była to tylko 15 sekundowa wymiana uprzejmości.",
+      "thumbnail_text": "CO SIĘ DZIAŁO NA SZCZYCIE G20?",
+      "thumbnail_answer": "Szczyt G20 w Miami zdominowały kwestie wojny na Ukrainie, wystąpienie Putina przez Zooma oraz zachowanie Trumpa. Polska po raz pierwszy wzięła w nim udział, a przywódcy ustalili zawieszenie broni na Boże Narodzenie.",
+      "thumbnail_t": "5:49",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=349&s=site&k=thumb",
+      "published": "2026-12-15T09:54:24+00:00",
+      "highlights": [
+        {
+          "t": "8:25",
+          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=505&s=site&k=moment",
+          "topic": "Putin wystąpił zdalnie i wezwał do respektowania prawa narodów do samostanowienia",
+          "replayed": false
+        },
+        {
+          "t": "14:09",
+          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=849&s=site&k=moment",
+          "topic": "Trump poinformował o zgodzie Putina na rozejm między 24 a 26 grudnia",
+          "replayed": false
+        },
+        {
+          "t": "21:00",
+          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=1260&s=site&k=moment",
+          "topic": "Polska po raz pierwszy uczestniczyła w G20 dzięki przekroczeniu biliona dolarów PKB",
+          "replayed": false
+        },
+        {
+          "t": "31:57",
+          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=1917&s=site&k=moment",
+          "topic": "Spotkanie Karola Nawrockiego z Donaldem Trumpem trwało zaledwie 15 sekund",
           "replayed": false
         }
       ]
