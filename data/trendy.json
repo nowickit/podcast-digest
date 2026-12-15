@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T05:25:21+00:00",
+  "updated": "2026-12-15T08:45:32+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -280,11 +280,20 @@
       "name": "Sztuczna inteligencja",
       "world": "Nauka i technologia",
       "ring": "NOW",
-      "episodes": 19,
+      "episodes": 20,
       "channels": 6,
       "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-14T14:51:53+00:00",
+      "last": "2026-12-15T07:30:05+00:00",
       "items": [
+        {
+          "id": "-If2VgjiPyE",
+          "channel": "This is IT",
+          "title": "4 dni temu odebrał Nobla. Dziś mówi nam o AI i Teorii Wszystkiego | prof. Francis Halzen",
+          "published": "2026-12-15T07:30:05+00:00",
+          "claim": "Uczenie maszynowe umożliwiło odkrycie Drogi Mlecznej w danych neutrinowych po 10 latach",
+          "t": "18:21",
+          "url": "https://podcast-digest.novvicki.pl/o/-If2VgjiPyE?t=1101&s=site&k=moment"
+        },
         {
           "id": "32TFIrTVOG8",
           "channel": "HISTORIA REALNA",
@@ -457,9 +466,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 66,
+      "hype": 69,
       "impact": 50,
-      "description": "Sztuczna inteligencja przyspiesza odkrycia matematyczne, prototypowanie i tworzenie kodu, a także staje się obszarem współpracy międzynarodowej i inwestycji militarnych. Pojawiają się jednak rozbieżne opinie dotyczące ryzyka błędnego rozumienia intencji oraz możliwości posiadania przez AI doświadczeń psychicznych."
+      "description": "Sztuczna inteligencja przyspiesza odkrycia naukowe, prototypowanie i tworzenie kodu, a także wpływa na zbrojenia i współpracę międzynarodową. Wskazano na ryzyko błędnego rozumienia intencji oraz możliwość posiadania przez AI doświadczeń psychicznych."
     },
     {
       "name": "Obronność NATO",
@@ -2492,6 +2501,47 @@
       "description": "Chińczycy widzą w Polakach pracowitych ludzi, a niemieccy generałowie uznawali ich za mężnych przeciwników. Jednocześnie Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu."
     },
     {
+      "name": "Relacje z Rosją",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 3,
+      "channels": 2,
+      "first": "2026-12-10T12:00:30+00:00",
+      "last": "2026-12-14T12:38:54+00:00",
+      "items": [
+        {
+          "id": "OqhTJnKP8uw",
+          "channel": "Kanał Otwarty",
+          "title": "Nowy rywal Marine Le Pen. Kim jest David Lisnard, który chce zmienić Francję? Jędrzej Bielecki",
+          "published": "2026-12-14T12:38:54+00:00",
+          "claim": "David Lisnard popiera wsparcie dla Ukrainy i postrzega Rosję jako zagrożenie",
+          "t": "18:44",
+          "url": "https://podcast-digest.novvicki.pl/o/OqhTJnKP8uw?t=1124&s=site&k=moment"
+        },
+        {
+          "id": "IeTA9x9esVc",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "Rosja to UPADŁE MOCARSTWO żuli.",
+          "published": "2026-12-10T16:30:11+00:00",
+          "claim": "Polska pokonała Rosję w wyborach do jednostki kontrolnej ONZ",
+          "t": "26:28",
+          "url": "https://podcast-digest.novvicki.pl/o/IeTA9x9esVc?t=1588&s=site&k=moment"
+        },
+        {
+          "id": "ZJuXt7WG-Dw",
+          "channel": "Kanał Otwarty",
+          "title": "AfD po raz pierwszy u władzy. Czy Polska powinna obawiać się nowych Niemiec? Janke, Ślubowski",
+          "published": "2026-12-10T12:00:30+00:00",
+          "claim": "Partia AfD dąży do odtworzenia relacji handlowych i gazowych z Rosją",
+          "t": "9:57",
+          "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=597&s=site&k=moment"
+        }
+      ],
+      "hype": 10,
+      "impact": 17,
+      "description": "Podcasty wskazują na postrzeganie Rosji jako zagrożenia i sukces Polski w ONZ, przy jednoczesnym dążeniu partii AfD do wznowienia relacji handlowych i gazowych."
+    },
+    {
       "name": "Grupa G20",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -2816,38 +2866,6 @@
       "description": "Podcasty wskazują na otwartość i zabawę w sferze intymnej oraz na anomię w relacjach wynikającą z braku zasad. Nie wykazują wspólnych punktów zgody ani bezpośrednich różnic."
     },
     {
-      "name": "Relacje z Rosją",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-12-10T12:00:30+00:00",
-      "last": "2026-12-10T16:30:11+00:00",
-      "items": [
-        {
-          "id": "IeTA9x9esVc",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "Rosja to UPADŁE MOCARSTWO żuli.",
-          "published": "2026-12-10T16:30:11+00:00",
-          "claim": "Polska pokonała Rosję w wyborach do jednostki kontrolnej ONZ",
-          "t": "26:28",
-          "url": "https://podcast-digest.novvicki.pl/o/IeTA9x9esVc?t=1588&s=site&k=moment"
-        },
-        {
-          "id": "ZJuXt7WG-Dw",
-          "channel": "Kanał Otwarty",
-          "title": "AfD po raz pierwszy u władzy. Czy Polska powinna obawiać się nowych Niemiec? Janke, Ślubowski",
-          "published": "2026-12-10T12:00:30+00:00",
-          "claim": "Partia AfD dąży do odtworzenia relacji handlowych i gazowych z Rosją",
-          "t": "9:57",
-          "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=597&s=site&k=moment"
-        }
-      ],
-      "hype": 7,
-      "impact": 17,
-      "description": "Polska wygrała z Rosją w wyborach do jednostki kontrolnej ONZ, natomiast partia AfD dąży do odnowienia relacji handlowych i gazowych z Rosją."
-    },
-    {
       "name": "Rosyjski sektor paliwowy",
       "world": "Gospodarka i pieniądze",
       "ring": "NEW",
@@ -2976,6 +2994,61 @@
       "description": "AfD dąży do zwiększenia roli Bismarcka w edukacji, a 69% Niemców uważa, że ich przodkowie nie byli sprawcami zbrodni."
     },
     {
+      "name": "Polityka we Francji",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-11T07:00:10+00:00",
+      "last": "2026-12-14T12:38:54+00:00",
+      "items": [
+        {
+          "id": "OqhTJnKP8uw",
+          "channel": "Kanał Otwarty",
+          "title": "Nowy rywal Marine Le Pen. Kim jest David Lisnard, który chce zmienić Francję? Jędrzej Bielecki",
+          "published": "2026-12-14T12:38:54+00:00",
+          "claim": "David Lisnard jest kandydatem mającym szansę pokonać Marine Le Pen w drugiej turze wyborów",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/OqhTJnKP8uw?t=72&s=site&k=start"
+        },
+        {
+          "id": "-C6Oysa6ZiU",
+          "channel": "Kanał Otwarty",
+          "title": "Francuz, który od 30 lat mieszka w Polsce. Co go urzekło? Oliver Bault, Kamila Baranowska",
+          "published": "2026-12-11T07:00:10+00:00",
+          "claim": "David Lisnard staje się nowym istotnym graczem francuskiej prawicy",
+          "t": "2:04",
+          "url": "https://podcast-digest.novvicki.pl/o/-C6Oysa6ZiU?t=124&s=site&k=moment"
+        }
+      ],
+      "hype": 7,
+      "impact": 8,
+      "description": "David Lisnard staje się istotnym graczem francuskiej prawicy i ma szansę pokonać Marine Le Pen w drugiej turze wyborów."
+    },
+    {
+      "name": "Badania neutrin",
+      "world": "Nauka i technologia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-15T07:30:05+00:00",
+      "last": "2026-12-15T07:30:05+00:00",
+      "items": [
+        {
+          "id": "-If2VgjiPyE",
+          "channel": "This is IT",
+          "title": "4 dni temu odebrał Nobla. Dziś mówi nam o AI i Teorii Wszystkiego | prof. Francis Halzen",
+          "published": "2026-12-15T07:30:05+00:00",
+          "claim": "Obserwatorium IceCube służy do badania neutrin i poszukiwania ciemnej materii",
+          "t": "6:52",
+          "url": "https://podcast-digest.novvicki.pl/o/-If2VgjiPyE?t=412&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Budownictwo komunalne",
       "world": "Historia",
       "ring": "NEXT",
@@ -2992,29 +3065,6 @@
           "claim": "Wiedeń finansował budownictwo komunalne dzięki specjalnemu podatkowi mieszkaniowemu",
           "t": "4:08",
           "url": "https://podcast-digest.novvicki.pl/o/ZujhLlpcfhg?t=248&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Edukacja ekologiczna",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-13T12:57:25+00:00",
-      "last": "2026-12-13T12:57:25+00:00",
-      "items": [
-        {
-          "id": "oWtT3G0WPyc",
-          "channel": "Radio Naukowe",
-          "title": "Fenomeny polskiej przyrody | dr Piotr Bernatowicz, Staszek Łubieński | Spotkanie autorskie",
-          "published": "2026-12-13T12:57:25+00:00",
-          "claim": "Wzorce osób cenionych i edukacja ekologiczna są skuteczniejsze niż zakazy",
-          "t": "42:31",
-          "url": "https://podcast-digest.novvicki.pl/o/oWtT3G0WPyc?t=2551&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -3061,6 +3111,29 @@
           "claim": "Aż 85 procent zdrowia zależy od epigenetyki i świadomych wyborów",
           "t": "",
           "url": "https://podcast-digest.novvicki.pl/o/Qd_PuhcplAQ?t=56&s=site&k=start"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Fizyka i matematyka",
+      "world": "Nauka i technologia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-15T07:30:05+00:00",
+      "last": "2026-12-15T07:30:05+00:00",
+      "items": [
+        {
+          "id": "-If2VgjiPyE",
+          "channel": "This is IT",
+          "title": "4 dni temu odebrał Nobla. Dziś mówi nam o AI i Teorii Wszystkiego | prof. Francis Halzen",
+          "published": "2026-12-15T07:30:05+00:00",
+          "claim": "Fizyka wymaga eksperymentów i aparatury, podczas gdy matematyka jest przedsięwzięciem intelektualnym",
+          "t": "2:10",
+          "url": "https://podcast-digest.novvicki.pl/o/-If2VgjiPyE?t=130&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -3337,29 +3410,6 @@
           "claim": "Finlandia zredukowała bezdomność dzięki programowi Najpierw mieszkanie",
           "t": "16:36",
           "url": "https://podcast-digest.novvicki.pl/o/ZujhLlpcfhg?t=996&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Wymiana jeńców",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-13T12:46:38+00:00",
-      "last": "2026-12-13T12:46:38+00:00",
-      "items": [
-        {
-          "id": "t7i0FygoKPM",
-          "channel": "HISTORIA REALNA",
-          "title": "Ukraina w szoku! Krwawy atak dronów na cywilów. Trump załatwił rozejm? - Lachowski i Zychowicz",
-          "published": "2026-12-13T12:46:38+00:00",
-          "claim": "Odbyła się największa w historii wojny wymiana obejmująca 3404 osoby z obu stron",
-          "t": "28:31",
-          "url": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?t=1711&s=site&k=moment"
         }
       ],
       "hype": 3,

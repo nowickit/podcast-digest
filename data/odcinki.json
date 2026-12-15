@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-15T05:25:21+00:00",
+  "updated": "2026-12-15T08:45:32+00:00",
   "items": [
+    {
+      "id": "-If2VgjiPyE",
+      "channel": "This is IT",
+      "title": "4 dni temu odebrał Nobla. Dziś mówi nam o AI i Teorii Wszystkiego | prof. Francis Halzen",
+      "duration": 1200,
+      "url": "https://podcast-digest.novvicki.pl/o/-If2VgjiPyE?s=site&k=start",
+      "start": "1:52",
+      "start_s": 112,
+      "start_url": "https://podcast-digest.novvicki.pl/o/-If2VgjiPyE?t=112&s=site&k=start",
+      "summary": "Profesor Francis Halzen wyjaśnia różnice między matematyką a fizyką, podkreślając kluczową rolę eksperymentów w naukach przyrodniczych. Rozmówca omawia wpływ sztucznej inteligencji na naukę oraz znaczenie obserwatorium IceCube w badaniu neutrin.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura rzetelnie zapowiadają główne wątki rozmowy.",
+      "thumbnail_text": "MATEMATYKA NIE JEST NAUKA",
+      "thumbnail_answer": "Matematyka jest czysto intelektualnym przedsięwzięciem bliższym filozofii, ponieważ nie wymaga aparatury ani eksperymentów do potwierdzania twierdzeń.",
+      "thumbnail_t": "0:00",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/-If2VgjiPyE?s=site&k=thumb",
+      "published": "2026-12-15T07:30:05+00:00",
+      "highlights": [
+        {
+          "t": "2:10",
+          "url": "https://podcast-digest.novvicki.pl/o/-If2VgjiPyE?t=130&s=site&k=moment",
+          "topic": "Fizyka różni się od matematyki koniecznością przeprowadzania eksperymentów i używania aparatury",
+          "replayed": false
+        },
+        {
+          "t": "5:17",
+          "url": "https://podcast-digest.novvicki.pl/o/-If2VgjiPyE?t=317&s=site&k=moment",
+          "topic": "Teoria wszystkiego dostarczona przez AI musi zostać sprawdzona w eksperymentach",
+          "replayed": false
+        },
+        {
+          "t": "6:52",
+          "url": "https://podcast-digest.novvicki.pl/o/-If2VgjiPyE?t=412&s=site&k=moment",
+          "topic": "Nadzieja na odkrycie ciemnej materii poprzez cud wimpów okazała się rozczarowaniem",
+          "replayed": false
+        },
+        {
+          "t": "18:21",
+          "url": "https://podcast-digest.novvicki.pl/o/-If2VgjiPyE?t=1101&s=site&k=moment",
+          "topic": "Uczenie maszynowe pozwoliło odkryć Drogę Mleczną w danych neutrinowych po 10 latach",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "8i8X1JZ_-nI",
       "channel": "Kanał Otwarty",
@@ -281,6 +328,53 @@
           "t": "52:52",
           "url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=3172&s=site&k=moment",
           "topic": "Polska powinna zestrzeliwać rosyjskie rakiety nad Ukrainą dla własnego bezpieczeństwa",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "OqhTJnKP8uw",
+      "channel": "Kanał Otwarty",
+      "title": "Nowy rywal Marine Le Pen. Kim jest David Lisnard, który chce zmienić Francję? Jędrzej Bielecki",
+      "duration": 2666,
+      "url": "https://podcast-digest.novvicki.pl/o/OqhTJnKP8uw?s=site&k=start",
+      "start": "1:12",
+      "start_s": 72,
+      "start_url": "https://podcast-digest.novvicki.pl/o/OqhTJnKP8uw?t=72&s=site&k=start",
+      "summary": "Odcinek analizuje polityczny wzrost Davida Lisnarda, mera Cannes, który proponuje radykalne reformy gospodarcze wzorowane na polityce Javiera Mileia. Najważniejszym wnioskiem jest to, że Lisnard staje się realną alternatywą dla Marine Le Pen i może przyciągnąć wyborców zmęczonych obecnym establishmentem.",
+      "title_answer": "David Lisnard to burmistrz Cannes i założyciel ugrupowania Nouvelle Energie, który łączy ultraliberalizm gospodarczy z konserwatywnym światopoglądem. Proponuje radykalne cięcia w administracji, w tym usunięcie 400 000 urzędników, oraz przejście na kapitałowy system emerytalny.",
+      "title_answer_t": "1:12",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/OqhTJnKP8uw?t=72&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie zapowiadają profil nowego kandydata oraz analizę jego szans w starciu z Marine Le Pen.",
+      "thumbnail_text": "KTO ZATRZYMA LE PEN?",
+      "thumbnail_answer": "Raczej David Lisnard, który według niektórych sondaży jest obecnie jedynym kandydatem mającym szansę pokonać liderkę Zjednoczenia Narodowego w drugiej turze wyborów.",
+      "thumbnail_t": "3:17",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/OqhTJnKP8uw?t=197&s=site&k=thumb",
+      "published": "2026-12-14T12:38:54+00:00",
+      "highlights": [
+        {
+          "t": "1:44",
+          "url": "https://podcast-digest.novvicki.pl/o/OqhTJnKP8uw?t=104&s=site&k=moment",
+          "topic": "Lisnard chce usunąć 400 000 urzędników i wprowadzić kapitałowy system emerytalny.",
+          "replayed": false
+        },
+        {
+          "t": "13:06",
+          "url": "https://podcast-digest.novvicki.pl/o/OqhTJnKP8uw?t=786&s=site&k=moment",
+          "topic": "Lisnard łączy ultraliberalizm gospodarczy z bardzo konserwatywnym podejściem do imigracji.",
+          "replayed": false
+        },
+        {
+          "t": "18:44",
+          "url": "https://podcast-digest.novvicki.pl/o/OqhTJnKP8uw?t=1124&s=site&k=moment",
+          "topic": "Kandydat popiera wsparcie dla Ukrainy i widzi w Rosji zagrożenie.",
+          "replayed": false
+        },
+        {
+          "t": "39:05",
+          "url": "https://podcast-digest.novvicki.pl/o/OqhTJnKP8uw?t=2345&s=site&k=moment",
+          "topic": "Pojawienie się Lisnarda obniżyło rentowność francuskich obligacji na rynkach finansowych.",
           "replayed": false
         }
       ]
