@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T17:37:02+00:00",
+  "updated": "2026-12-15T23:05:00+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -2929,6 +2929,38 @@
       "description": "Deweloperzy omijają ustawę deweloperską sprzedając lokale użytkowe zamiast mieszkań. Powstają również mikro kawalerki o powierzchni od 10 do 16 metrów kwadratowych."
     },
     {
+      "name": "Polska prawica",
+      "world": "Polityka w Polsce",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-07T14:55:31+00:00",
+      "last": "2026-12-15T13:06:42+00:00",
+      "items": [
+        {
+          "id": "BUf9S7rJyxc",
+          "channel": "TERAZ WP",
+          "title": "Analiza wariantów roku wyborczego. Dlaczego PiS nie zyskuje? I prof. Antoni Dudek I TERAZ Wyżga #12",
+          "published": "2026-12-15T13:06:42+00:00",
+          "claim": "Konfederacja staje się realną alternatywą na prawicy ze względu na starzenie się Jarosława Kaczyńskiego",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/BUf9S7rJyxc?t=36&s=site&k=start"
+        },
+        {
+          "id": "m5MQw5Oghps",
+          "channel": "Kanał Otwarty",
+          "title": "PiS z Braunem? Mentzen kontra Bosak? Co się dzieje na polskiej prawicy? Baranowska, Ślubowski",
+          "published": "2026-12-07T14:55:31+00:00",
+          "claim": "Środowisko prawicowe jest obecnie rozbite i zdominowane przez konflikty personalne",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/m5MQw5Oghps?t=50&s=site&k=start"
+        }
+      ],
+      "hype": 7,
+      "impact": 17,
+      "description": "Polska prawica jest przedstawiana jako środowisko rozbite i zdominowane przez konflikty personalne. Jednocześnie Konfederacja staje się realną alternatywą ze względu na starzenie się Jarosława Kaczyńskiego."
+    },
+    {
       "name": "Relacje damsko męskie",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEW",
@@ -3105,29 +3137,6 @@
           "claim": "Obserwatorium IceCube służy do badania neutrin i poszukiwania ciemnej materii",
           "t": "6:52",
           "url": "https://podcast-digest.novvicki.pl/o/-If2VgjiPyE?t=412&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Budownictwo komunalne",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-13T13:00:25+00:00",
-      "last": "2026-12-13T13:00:25+00:00",
-      "items": [
-        {
-          "id": "ZujhLlpcfhg",
-          "channel": "TERAZ WP",
-          "title": "Korzenie odwiecznej wojny o mieszkania | TERAZ Modzelewski #3",
-          "published": "2026-12-13T13:00:25+00:00",
-          "claim": "Wiedeń finansował budownictwo komunalne dzięki specjalnemu podatkowi mieszkaniowemu",
-          "t": "4:08",
-          "url": "https://podcast-digest.novvicki.pl/o/ZujhLlpcfhg?t=248&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -3473,6 +3482,29 @@
           "claim": "Ponad 50% młodych mężczyzn w Polsce odczuwa wysoką samotność",
           "t": "12:58",
           "url": "https://podcast-digest.novvicki.pl/o/9KCqoow0y-c?t=778&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Wybory 2027",
+      "world": "Polityka w Polsce",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-15T13:06:42+00:00",
+      "last": "2026-12-15T13:06:42+00:00",
+      "items": [
+        {
+          "id": "BUf9S7rJyxc",
+          "channel": "TERAZ WP",
+          "title": "Analiza wariantów roku wyborczego. Dlaczego PiS nie zyskuje? I prof. Antoni Dudek I TERAZ Wyżga #12",
+          "published": "2026-12-15T13:06:42+00:00",
+          "claim": "Donald Tusk i Jarosław Kaczyński mogą obaj zostać przegranymi wyborów w 2027 roku",
+          "t": "1:37",
+          "url": "https://podcast-digest.novvicki.pl/o/BUf9S7rJyxc?t=97&s=site&k=moment"
         }
       ],
       "hype": 3,

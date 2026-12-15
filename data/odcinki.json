@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T17:37:02+00:00",
+  "updated": "2026-12-15T23:05:00+00:00",
   "items": [
     {
       "id": "O1HzkAb8KrU",
@@ -44,6 +44,53 @@
           "t": "34:25",
           "url": "https://podcast-digest.novvicki.pl/o/O1HzkAb8KrU?t=2065&s=site&k=moment",
           "topic": "Unia Europejska zniechęciła mieszkańców Bałkanów polityką stawiania wymagań bez dawania bonusów.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "BUf9S7rJyxc",
+      "channel": "TERAZ WP",
+      "title": "Analiza wariantów roku wyborczego. Dlaczego PiS nie zyskuje? I prof. Antoni Dudek I TERAZ Wyżga #12",
+      "duration": 6003,
+      "url": "https://podcast-digest.novvicki.pl/o/BUf9S7rJyxc?s=site&k=start",
+      "start": "0:36",
+      "start_s": 36,
+      "start_url": "https://podcast-digest.novvicki.pl/o/BUf9S7rJyxc?t=36&s=site&k=start",
+      "summary": "Profesor Antoni Dudek analizuje potencjalne scenariusze wyborów w 2027 roku i proces rozpadu politycznego duopolu Tuska oraz Kaczyńskiego. Wskazuje na słabość obu liderów oraz wzrost znaczenia Konfederacji na prawicy.",
+      "title_answer": "Przyczyną jest starzenie się Jarosława Kaczyńskiego oraz wzrost siły Konfederacji, która staje się realną alternatywą na prawicy.",
+      "title_answer_t": "6:47",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/BUf9S7rJyxc?t=407&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura stawiają pytania, na które profesor odpowiada w formie analizy i prognoz.",
+      "thumbnail_text": "TUSK CZY KACZYŃSKI KTO PRZEGRA 2027 ROK?",
+      "thumbnail_answer": "Raczej obaj mogą przegrać: Donald Tusk, jeśli nie utrzyma władzy, a Jarosław Kaczyński, który już stracił dawną dominację i może doświadczyć całkowitego schyłku przywództwa.",
+      "thumbnail_t": "1:37",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/BUf9S7rJyxc?t=97&s=site&k=thumb",
+      "published": "2026-12-15T13:06:42+00:00",
+      "highlights": [
+        {
+          "t": "1:37",
+          "url": "https://podcast-digest.novvicki.pl/o/BUf9S7rJyxc?t=97&s=site&k=moment",
+          "topic": "Obaj liderzy mogą zostać przegranymi wyborów w 2027 roku",
+          "replayed": false
+        },
+        {
+          "t": "4:41",
+          "url": "https://podcast-digest.novvicki.pl/o/BUf9S7rJyxc?t=281&s=site&k=moment",
+          "topic": "Koniec duopolu nastąpi jeśli Donald Tusk straci władzę",
+          "replayed": false
+        },
+        {
+          "t": "16:05",
+          "url": "https://podcast-digest.novvicki.pl/o/BUf9S7rJyxc?t=965&s=site&k=moment",
+          "topic": "Utrata pierwszego miejsca w Sejmie oznacza koniec PiS",
+          "replayed": false
+        },
+        {
+          "t": "44:33",
+          "url": "https://podcast-digest.novvicki.pl/o/BUf9S7rJyxc?t=2673&s=site&k=moment",
+          "topic": "Aparat partyjny pozwala formacjom przetrwać lata poza parlamentem",
           "replayed": false
         }
       ]
