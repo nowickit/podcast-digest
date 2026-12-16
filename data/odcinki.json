@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-15T23:05:00+00:00",
+  "updated": "2026-12-16T06:17:00+00:00",
   "items": [
+    {
+      "id": "IM_LcXg2PPY",
+      "channel": "Kanał Otwarty",
+      "title": "16.12: Prezydent ostrzega, Ukraińcy ewakuują miejscowości,208 miliardów złotych deficytu budżetowego",
+      "duration": 771,
+      "url": "https://podcast-digest.novvicki.pl/o/IM_LcXg2PPY?s=site&k=start",
+      "start": "1:20",
+      "start_s": 80,
+      "start_url": "https://podcast-digest.novvicki.pl/o/IM_LcXg2PPY?t=80&s=site&k=start",
+      "summary": "Odcinek przedstawia aktualne wydarzenia polityczne i gospodarcze, w tym ostrzeżenia prezydenta Nawrockiego na szczycie G20 oraz spór o finansowanie bazy USA w Polsce. Omówiono także ewakuacje na Ukrainie, wysoki deficyt budżetowy oraz działania CBA wobec prezesa PZPN.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura rzetelnie zapowiadają poruszane w odcinku tematy.",
+      "thumbnail_text": "NIE BĘDZIE BAZY USA?",
+      "thumbnail_answer": "Materiał opisuje spór o finansowanie infrastruktury, nie dając jednoznacznej odpowiedzi. Wiceminister Paweł Zalewski twierdzi, że środki są zabezpieczone, a decyzja zależy od Donalda Trumpa.",
+      "thumbnail_t": "2:40",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/IM_LcXg2PPY?t=160&s=site&k=thumb",
+      "published": "2026-12-16T05:00:30+00:00",
+      "highlights": [
+        {
+          "t": "1:20",
+          "url": "https://podcast-digest.novvicki.pl/o/IM_LcXg2PPY?t=80&s=site&k=moment",
+          "topic": "Prezydent Nawrocki ostrzegł na szczycie G20 przed traktowaniem energetyki jako broni.",
+          "replayed": false
+        },
+        {
+          "t": "2:58",
+          "url": "https://podcast-digest.novvicki.pl/o/IM_LcXg2PPY?t=178&s=site&k=moment",
+          "topic": "Polska ma zapłacić 4,6 miliarda dolarów za budowę bazy wojskowej USA.",
+          "replayed": false
+        },
+        {
+          "t": "5:42",
+          "url": "https://podcast-digest.novvicki.pl/o/IM_LcXg2PPY?t=342&s=site&k=moment",
+          "topic": "Deficyt budżetowy do listopada wyniósł około 208,7 miliarda złotych.",
+          "replayed": false
+        },
+        {
+          "t": "10:23",
+          "url": "https://podcast-digest.novvicki.pl/o/IM_LcXg2PPY?t=623&s=site&k=moment",
+          "topic": "CBA przeszukało mieszkanie Cezarego Kuleszy w związku ze spółką Publicon Sport.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "O1HzkAb8KrU",
       "channel": "Kanał Otwarty",

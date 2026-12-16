@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T23:05:00+00:00",
+  "updated": "2026-12-16T06:17:00+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -826,11 +826,20 @@
       "name": "Relacje USA i Polski",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 12,
+      "episodes": 13,
       "channels": 3,
       "first": "2026-11-20T18:00:10+00:00",
-      "last": "2026-12-14T14:02:47+00:00",
+      "last": "2026-12-16T05:00:30+00:00",
       "items": [
+        {
+          "id": "IM_LcXg2PPY",
+          "channel": "Kanał Otwarty",
+          "title": "16.12: Prezydent ostrzega, Ukraińcy ewakuują miejscowości,208 miliardów złotych deficytu budżetowego",
+          "published": "2026-12-16T05:00:30+00:00",
+          "claim": "Polska ma zapłacić 4,6 miliarda dolarów za budowę bazy wojskowej USA",
+          "t": "2:58",
+          "url": "https://podcast-digest.novvicki.pl/o/IM_LcXg2PPY?t=178&s=site&k=moment"
+        },
         {
           "id": "s8o_ODqQ6yk",
           "channel": "Kanał Otwarty",
@@ -940,9 +949,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
         }
       ],
-      "hype": 41,
+      "hype": 45,
       "impact": 25,
-      "description": "Podcasty różnią się w ocenie szans na budowę stałej bazy USA w Polsce, wskazując zarówno na duże prawdopodobieństwo, jak i brak zapisów w projektach budżetowych. Zgadzają się co do istnienia projektów i negocjacji dotyczących obecności wojskowej USA w Polsce."
+      "description": "Podcasty wskazują na dyskusje o budowie stałej bazy USA w Polsce i roli Donalda Trumpa w tym procesie. Różnią się w ocenie szans na realizację projektu, wskazując zarówno na duże prawdopodobieństwo, jak i brak zapisów w budżecie USA oraz ustawie NDAA."
     },
     {
       "name": "Relacje z Chinami",
@@ -1212,6 +1221,74 @@
       "description": "Rosja prowadzi wojnę hybrydową poprzez sabotaż w Serbii, walkę radioelektroniczną przy obwodzie królewieckim oraz cyberataki i dywersje w Europie. Podcasty wskazują na konkretne działania rosyjskie oraz ukraińskie ataki dronami w Libii i na Bałtyku."
     },
     {
+      "name": "Ekonomia Polski",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 6,
+      "channels": 3,
+      "first": "2026-11-26T18:00:29+00:00",
+      "last": "2026-12-16T05:00:30+00:00",
+      "items": [
+        {
+          "id": "IM_LcXg2PPY",
+          "channel": "Kanał Otwarty",
+          "title": "16.12: Prezydent ostrzega, Ukraińcy ewakuują miejscowości,208 miliardów złotych deficytu budżetowego",
+          "published": "2026-12-16T05:00:30+00:00",
+          "claim": "Deficyt budżetowy do listopada wyniósł około 208,7 miliarda złotych",
+          "t": "5:42",
+          "url": "https://podcast-digest.novvicki.pl/o/IM_LcXg2PPY?t=342&s=site&k=moment"
+        },
+        {
+          "id": "s8o_ODqQ6yk",
+          "channel": "Kanał Otwarty",
+          "title": "Andrew Michta: Polska na G20 dzięki USA. Co zyskamy na zaproszeniu Trumpa? LIVE",
+          "published": "2026-12-14T14:02:47+00:00",
+          "claim": "Polska jest 21. gospodarką świata i zyskała dzięki temu uznanie międzynarodowe",
+          "t": "2:27",
+          "url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=147&s=site&k=moment"
+        },
+        {
+          "id": "2fwvlP3oyxo",
+          "channel": "Kanał Otwarty",
+          "title": "Wielkie deklaracje, mało konkretów? Radosław Pyffel o wizycie Tuska w Pekinie",
+          "published": "2026-12-09T10:29:58+00:00",
+          "claim": "Deficyt handlowy Polski z Chinami wynosi około 1 do 20",
+          "t": "6:59",
+          "url": "https://podcast-digest.novvicki.pl/o/2fwvlP3oyxo?t=419&s=site&k=moment"
+        },
+        {
+          "id": "VzbXFKYKM84",
+          "channel": "Kanał Otwarty",
+          "title": "Niemcy mają się czego obawiać? Polski multimilioner o nadchodzącym przełomie - Tomasz Karwatka",
+          "published": "2026-12-09T08:20:24+00:00",
+          "claim": "Polskie firmy technologiczne rejestrują się w USA ze względu na dostęp do największego rynku i inwestorów",
+          "t": "9:05",
+          "url": "https://podcast-digest.novvicki.pl/o/VzbXFKYKM84?t=545&s=site&k=moment"
+        },
+        {
+          "id": "u_Ou800KyOg",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Bogatsi niż Japonia? Ekonomia Polandmaxxingu",
+          "published": "2026-11-27T10:22:34+00:00",
+          "claim": "Eksport Polski wzrósł dziesięciokrotnie dzięki integracji z UE i inwestycjom",
+          "t": "21:48",
+          "url": "https://podcast-digest.novvicki.pl/o/u_Ou800KyOg?t=1308&s=site&k=moment"
+        },
+        {
+          "id": "TvlsJ0155RE",
+          "channel": "TERAZ WP",
+          "title": "Jak wygląda proces ustalania cen w firmach? | Maciej Kraus | TERAZ Korościel #9",
+          "published": "2026-11-26T18:00:29+00:00",
+          "claim": "W polskim e-commerce tylko 33% produktów faktycznie potaniało w Black Friday",
+          "t": "21:13",
+          "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
+        }
+      ],
+      "hype": 21,
+      "impact": 25,
+      "description": "Ekonomia Polski charakteryzuje się wzrostem eksportu dzięki UE oraz wysoką pozycją 21. gospodarki świata, przy jednoczesnym deficycie budżetowym i handlowym z Chinami. Odnotowano również migrację firm technologicznych do USA oraz niską realną liczbę obniżek w e-commerce podczas Black Friday."
+    },
+    {
       "name": "Rosyjska propaganda",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
@@ -1278,65 +1355,6 @@
       "hype": 21,
       "impact": 25,
       "description": "Rosyjska propaganda służy kontroli społeczeństwa, budowaniu wizerunku prezydenta oraz destabilizacji Polski. Wykorzystuje dezinformację, fałszywe stenogramy i symbole historyczne, dopuszczając jednocześnie kontrolowaną krytykę armii."
-    },
-    {
-      "name": "Ekonomia Polski",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NOW",
-      "episodes": 5,
-      "channels": 3,
-      "first": "2026-11-26T18:00:29+00:00",
-      "last": "2026-12-14T14:02:47+00:00",
-      "items": [
-        {
-          "id": "s8o_ODqQ6yk",
-          "channel": "Kanał Otwarty",
-          "title": "Andrew Michta: Polska na G20 dzięki USA. Co zyskamy na zaproszeniu Trumpa? LIVE",
-          "published": "2026-12-14T14:02:47+00:00",
-          "claim": "Polska jest 21. gospodarką świata i zyskała dzięki temu uznanie międzynarodowe",
-          "t": "2:27",
-          "url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=147&s=site&k=moment"
-        },
-        {
-          "id": "2fwvlP3oyxo",
-          "channel": "Kanał Otwarty",
-          "title": "Wielkie deklaracje, mało konkretów? Radosław Pyffel o wizycie Tuska w Pekinie",
-          "published": "2026-12-09T10:29:58+00:00",
-          "claim": "Deficyt handlowy Polski z Chinami wynosi około 1 do 20",
-          "t": "6:59",
-          "url": "https://podcast-digest.novvicki.pl/o/2fwvlP3oyxo?t=419&s=site&k=moment"
-        },
-        {
-          "id": "VzbXFKYKM84",
-          "channel": "Kanał Otwarty",
-          "title": "Niemcy mają się czego obawiać? Polski multimilioner o nadchodzącym przełomie - Tomasz Karwatka",
-          "published": "2026-12-09T08:20:24+00:00",
-          "claim": "Polskie firmy technologiczne rejestrują się w USA ze względu na dostęp do największego rynku i inwestorów",
-          "t": "9:05",
-          "url": "https://podcast-digest.novvicki.pl/o/VzbXFKYKM84?t=545&s=site&k=moment"
-        },
-        {
-          "id": "u_Ou800KyOg",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Bogatsi niż Japonia? Ekonomia Polandmaxxingu",
-          "published": "2026-11-27T10:22:34+00:00",
-          "claim": "Eksport Polski wzrósł dziesięciokrotnie dzięki integracji z UE i inwestycjom",
-          "t": "21:48",
-          "url": "https://podcast-digest.novvicki.pl/o/u_Ou800KyOg?t=1308&s=site&k=moment"
-        },
-        {
-          "id": "TvlsJ0155RE",
-          "channel": "TERAZ WP",
-          "title": "Jak wygląda proces ustalania cen w firmach? | Maciej Kraus | TERAZ Korościel #9",
-          "published": "2026-11-26T18:00:29+00:00",
-          "claim": "W polskim e-commerce tylko 33% produktów faktycznie potaniało w Black Friday",
-          "t": "21:13",
-          "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
-        }
-      ],
-      "hype": 17,
-      "impact": 25,
-      "description": "Polska zyskała uznanie jako 21. gospodarka świata, a jej eksport wzrósł dzięki UE i inwestycjom. Zauważalny jest deficyt handlowy z Chinami, migracja firm technologicznych do USA oraz fakt, że w Black Friday potaniało tylko 33% produktów w e-commerce."
     },
     {
       "name": "Postrzeganie Rosji",
@@ -2378,6 +2396,65 @@
       "description": "Benjamin Netanjahu stracił władzę a nowym premierem Izraela został Gadi Eisenkot. Nowy rząd może dążyć do wygaszenia wojny z Iranem, a powołano komisję śledczą w sprawie ataku Hamasu z 2023 roku."
     },
     {
+      "name": "Grupa G20",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 5,
+      "channels": 2,
+      "first": "2026-12-14T05:00:02+00:00",
+      "last": "2026-12-16T05:00:30+00:00",
+      "items": [
+        {
+          "id": "IM_LcXg2PPY",
+          "channel": "Kanał Otwarty",
+          "title": "16.12: Prezydent ostrzega, Ukraińcy ewakuują miejscowości,208 miliardów złotych deficytu budżetowego",
+          "published": "2026-12-16T05:00:30+00:00",
+          "claim": "Prezydent Nawrocki ostrzegł przed wykorzystywaniem energetyki jako broni",
+          "t": "1:20",
+          "url": "https://podcast-digest.novvicki.pl/o/IM_LcXg2PPY?t=80&s=site&k=moment"
+        },
+        {
+          "id": "onUlhmVnh7E",
+          "channel": "HISTORIA REALNA",
+          "title": "Nawrocki u Trumpa! Przemówienie Putina. Ławrow na bankiecie. Kulisy G20 — Piotr Zychowicz",
+          "published": "2026-12-15T09:54:24+00:00",
+          "claim": "Polska po raz pierwszy uczestniczyła w szczycie G20 dzięki przekroczeniu biliona dolarów PKB",
+          "t": "21:00",
+          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=1260&s=site&k=moment"
+        },
+        {
+          "id": "s8o_ODqQ6yk",
+          "channel": "Kanał Otwarty",
+          "title": "Andrew Michta: Polska na G20 dzięki USA. Co zyskamy na zaproszeniu Trumpa? LIVE",
+          "published": "2026-12-14T14:02:47+00:00",
+          "claim": "Polska uczestniczy w szczycie, podczas gdy Władimir Putin łączy się z nim tylko przez wideokonferencję",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=112&s=site&k=start"
+        },
+        {
+          "id": "-tkUOrVLWxs",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk wrócił z Chin. Co Polska naprawdę na tym zyska? Paweł Blajer, Grzegorz Ślubowski",
+          "published": "2026-12-14T12:00:07+00:00",
+          "claim": "Udział Polski w szczycie G20 stanowi nobilitację i wejście do wyższej ligi",
+          "t": "22:23",
+          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=1343&s=site&k=moment"
+        },
+        {
+          "id": "tr1QnwOxuLk",
+          "channel": "Kanał Otwarty",
+          "title": "14.12: Prezydent Nawrocki krytykuje Komisję Europejską, część państw grupy G-20 przeciwko Polsce",
+          "published": "2026-12-14T05:00:02+00:00",
+          "claim": "Państwa BRICS sprzeciwiają się przyjęciu Polski do grupy G20",
+          "t": "3:11",
+          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
+        }
+      ],
+      "hype": 17,
+      "impact": 17,
+      "description": "Podcasty wskazują na nobilitację Polski dzięki udziałowi w szczycie G20 po przekroczeniu biliona dolarów PKB. Zauważają sprzeciw państw BRICS wobec przyjęcia Polski do grupy oraz fakt wideokonferencyjnego połączenia Władimira Putina."
+    },
+    {
       "name": "Relacje USA i Rosji",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -2485,56 +2562,6 @@
       "hype": 14,
       "impact": 33,
       "description": "Męskość jest definiowana przez status społeczny, pieniądze, racjonalność lub toksyczne wzorce i lęk przed byciem ofiarą. Różnice pojawiają się w kwestii stabilności emocjonalnej oraz obaw dotyczących sprawności seksualnej i oceny partnerki."
-    },
-    {
-      "name": "Grupa G20",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 4,
-      "channels": 2,
-      "first": "2026-12-14T05:00:02+00:00",
-      "last": "2026-12-15T09:54:24+00:00",
-      "items": [
-        {
-          "id": "onUlhmVnh7E",
-          "channel": "HISTORIA REALNA",
-          "title": "Nawrocki u Trumpa! Przemówienie Putina. Ławrow na bankiecie. Kulisy G20 — Piotr Zychowicz",
-          "published": "2026-12-15T09:54:24+00:00",
-          "claim": "Polska po raz pierwszy uczestniczyła w szczycie G20 dzięki przekroczeniu biliona dolarów PKB",
-          "t": "21:00",
-          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=1260&s=site&k=moment"
-        },
-        {
-          "id": "s8o_ODqQ6yk",
-          "channel": "Kanał Otwarty",
-          "title": "Andrew Michta: Polska na G20 dzięki USA. Co zyskamy na zaproszeniu Trumpa? LIVE",
-          "published": "2026-12-14T14:02:47+00:00",
-          "claim": "Polska uczestniczy w szczycie, podczas gdy Władimir Putin łączy się z nim tylko przez wideokonferencję",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=112&s=site&k=start"
-        },
-        {
-          "id": "-tkUOrVLWxs",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk wrócił z Chin. Co Polska naprawdę na tym zyska? Paweł Blajer, Grzegorz Ślubowski",
-          "published": "2026-12-14T12:00:07+00:00",
-          "claim": "Udział Polski w szczycie G20 stanowi nobilitację i wejście do wyższej ligi",
-          "t": "22:23",
-          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=1343&s=site&k=moment"
-        },
-        {
-          "id": "tr1QnwOxuLk",
-          "channel": "Kanał Otwarty",
-          "title": "14.12: Prezydent Nawrocki krytykuje Komisję Europejską, część państw grupy G-20 przeciwko Polsce",
-          "published": "2026-12-14T05:00:02+00:00",
-          "claim": "Państwa BRICS sprzeciwiają się przyjęciu Polski do grupy G20",
-          "t": "3:11",
-          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
-        }
-      ],
-      "hype": 14,
-      "impact": 17,
-      "description": "Udział Polski w szczycie G20 po przekroczeniu biliona dolarów PKB jest postrzegany jako nobilitacja, choć państwa BRICS sprzeciwiają się temu przyjęciu. Odnotowano także fakt uczestnictwa Władimira Putina w wydarzeniu jedynie przez wideokonferencję."
     },
     {
       "name": "Relacje z Rosją",
