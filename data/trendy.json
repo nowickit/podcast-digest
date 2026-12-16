@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T19:04:15+00:00",
+  "updated": "2026-12-16T20:18:33+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -844,11 +844,20 @@
       "name": "Relacje USA i Polski",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 13,
+      "episodes": 14,
       "channels": 3,
       "first": "2026-11-20T18:00:10+00:00",
-      "last": "2026-12-16T05:00:30+00:00",
+      "last": "2026-12-16T18:07:09+00:00",
       "items": [
+        {
+          "id": "lZ7BDAO6le0",
+          "channel": "HISTORIA REALNA",
+          "title": "Spotkanie z Trumpem! Czy możemy ufać USA? Podsumowanie szczytu G20 - Krzysztof Rak i Piotr Zychowicz",
+          "published": "2026-12-16T18:07:09+00:00",
+          "claim": "USA realizują własne interesy i wykorzystują obecność wojskową do ograniczania suwerenności krajów stacjonowania",
+          "t": "48:08",
+          "url": "https://podcast-digest.novvicki.pl/o/lZ7BDAO6le0?t=2888&s=site&k=moment"
+        },
         {
           "id": "IM_LcXg2PPY",
           "channel": "Kanał Otwarty",
@@ -967,9 +976,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
         }
       ],
-      "hype": 45,
+      "hype": 48,
       "impact": 25,
-      "description": "Podcasty wskazują na dyskusje o budowie stałej bazy USA w Polsce i roli Donalda Trumpa w tym procesie. Różnią się w ocenie szans na realizację projektu, wskazując zarówno na duże prawdopodobieństwo, jak i brak zapisów w budżecie USA oraz ustawie NDAA."
+      "description": "Podcasty wskazują na dążenia do budowy stałej bazy USA w Polsce i negocjacje dotyczące żołnierzy, lecz różnią się w ocenie szans na jej realizację oraz skutków dla suwerenności Polski."
     },
     {
       "name": "Relacje z Chinami",
@@ -2364,6 +2373,142 @@
       "description": "Obwód królewiecki służy Rosji do koncentracji wojsk, rakiet i potencjalnej broni jądrowej w celu testowania NATO oraz wywierania nacisku hybrydowego. Pojawiają się informacje o planach zwiększenia liczby żołnierzy do 40 000 oraz opinia, że w pełnej wojnie eksklawa będzie ciężarem logistycznym."
     },
     {
+      "name": "Grupa G20",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 6,
+      "channels": 2,
+      "first": "2026-12-14T05:00:02+00:00",
+      "last": "2026-12-16T18:07:09+00:00",
+      "items": [
+        {
+          "id": "lZ7BDAO6le0",
+          "channel": "HISTORIA REALNA",
+          "title": "Spotkanie z Trumpem! Czy możemy ufać USA? Podsumowanie szczytu G20 - Krzysztof Rak i Piotr Zychowicz",
+          "published": "2026-12-16T18:07:09+00:00",
+          "claim": "Polska po raz pierwszy uczestniczyła w szczycie G20",
+          "t": "7:49",
+          "url": "https://podcast-digest.novvicki.pl/o/lZ7BDAO6le0?t=469&s=site&k=moment"
+        },
+        {
+          "id": "IM_LcXg2PPY",
+          "channel": "Kanał Otwarty",
+          "title": "16.12: Prezydent ostrzega, Ukraińcy ewakuują miejscowości,208 miliardów złotych deficytu budżetowego",
+          "published": "2026-12-16T05:00:30+00:00",
+          "claim": "Prezydent Nawrocki ostrzegł przed wykorzystywaniem energetyki jako broni",
+          "t": "1:20",
+          "url": "https://podcast-digest.novvicki.pl/o/IM_LcXg2PPY?t=80&s=site&k=moment"
+        },
+        {
+          "id": "onUlhmVnh7E",
+          "channel": "HISTORIA REALNA",
+          "title": "Nawrocki u Trumpa! Przemówienie Putina. Ławrow na bankiecie. Kulisy G20 — Piotr Zychowicz",
+          "published": "2026-12-15T09:54:24+00:00",
+          "claim": "Polska po raz pierwszy uczestniczyła w szczycie G20 dzięki przekroczeniu biliona dolarów PKB",
+          "t": "21:00",
+          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=1260&s=site&k=moment"
+        },
+        {
+          "id": "s8o_ODqQ6yk",
+          "channel": "Kanał Otwarty",
+          "title": "Andrew Michta: Polska na G20 dzięki USA. Co zyskamy na zaproszeniu Trumpa? LIVE",
+          "published": "2026-12-14T14:02:47+00:00",
+          "claim": "Polska uczestniczy w szczycie, podczas gdy Władimir Putin łączy się z nim tylko przez wideokonferencję",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=112&s=site&k=start"
+        },
+        {
+          "id": "-tkUOrVLWxs",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk wrócił z Chin. Co Polska naprawdę na tym zyska? Paweł Blajer, Grzegorz Ślubowski",
+          "published": "2026-12-14T12:00:07+00:00",
+          "claim": "Udział Polski w szczycie G20 stanowi nobilitację i wejście do wyższej ligi",
+          "t": "22:23",
+          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=1343&s=site&k=moment"
+        },
+        {
+          "id": "tr1QnwOxuLk",
+          "channel": "Kanał Otwarty",
+          "title": "14.12: Prezydent Nawrocki krytykuje Komisję Europejską, część państw grupy G-20 przeciwko Polsce",
+          "published": "2026-12-14T05:00:02+00:00",
+          "claim": "Państwa BRICS sprzeciwiają się przyjęciu Polski do grupy G20",
+          "t": "3:11",
+          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
+        }
+      ],
+      "hype": 21,
+      "impact": 17,
+      "description": "Podcasty wskazują na udział Polski w szczycie G20 jako nobilitację wynikającą z przekroczenia biliona dolarów PKB. Zauważają sprzeciw państw BRICS wobec przyjęcia Polski do grupy oraz fakt wideokonferencyjnego połączenia Władimira Putina."
+    },
+    {
+      "name": "Relacje USA i Rosji",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 6,
+      "channels": 2,
+      "first": "2026-12-07T09:48:52+00:00",
+      "last": "2026-12-16T18:07:09+00:00",
+      "items": [
+        {
+          "id": "lZ7BDAO6le0",
+          "channel": "HISTORIA REALNA",
+          "title": "Spotkanie z Trumpem! Czy możemy ufać USA? Podsumowanie szczytu G20 - Krzysztof Rak i Piotr Zychowicz",
+          "published": "2026-12-16T18:07:09+00:00",
+          "claim": "Donald Trump dąży do osłabienia związków łączących Pekin z Moskwą",
+          "t": "18:10",
+          "url": "https://podcast-digest.novvicki.pl/o/lZ7BDAO6le0?t=1090&s=site&k=moment"
+        },
+        {
+          "id": "onUlhmVnh7E",
+          "channel": "HISTORIA REALNA",
+          "title": "Nawrocki u Trumpa! Przemówienie Putina. Ławrow na bankiecie. Kulisy G20 — Piotr Zychowicz",
+          "published": "2026-12-15T09:54:24+00:00",
+          "claim": "Trump poinformował o zgodzie Putina na rozejm między 24 a 26 grudnia",
+          "t": "14:09",
+          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=849&s=site&k=moment"
+        },
+        {
+          "id": "t7i0FygoKPM",
+          "channel": "HISTORIA REALNA",
+          "title": "Ukraina w szoku! Krwawy atak dronów na cywilów. Trump załatwił rozejm? - Lachowski i Zychowicz",
+          "published": "2026-12-13T12:46:38+00:00",
+          "claim": "Donald Trump wynegocjował częściowe zawieszenie broni na Nowy Rok i święta prawosławne",
+          "t": "18:41",
+          "url": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?t=1121&s=site&k=moment"
+        },
+        {
+          "id": "U6YEqUROqB0",
+          "channel": "Kanał Otwarty",
+          "title": "Szef FBI w Moskwie. Co Amerykanie potajemnie ustalają z Rosją? ppłk rez. Maciej Korowaj",
+          "published": "2026-12-10T10:58:05+00:00",
+          "claim": "Wizyta szefa FBI w Moskwie mogła dotyczyć cyberbezpieczeństwa i wysłania sygnału do Chin",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/U6YEqUROqB0?t=68&s=site&k=start"
+        },
+        {
+          "id": "XtMrxqaQoQA",
+          "channel": "HISTORIA REALNA",
+          "title": "Wojna mocarstw? NATO porzuca Polskę? Tusk w Chinach. Gra Bartosiaka - Jacek Bartosiak i Zychowicz",
+          "published": "2026-12-10T08:45:22+00:00",
+          "claim": "Szef FBI odbył tajną wizytę w Moskwie",
+          "t": "6:47",
+          "url": "https://podcast-digest.novvicki.pl/o/XtMrxqaQoQA?t=407&s=site&k=moment"
+        },
+        {
+          "id": "1pqwbBRYAm4",
+          "channel": "HISTORIA REALNA",
+          "title": "Kolosalne straty! Co 4 minuty ginie Rosjanin! Tajemniczy lot z USA do Moskwy - Piotr Zychowicz",
+          "published": "2026-12-07T09:48:52+00:00",
+          "claim": "Amerykański rządowy samolot Boeing 757 wylądował w Moskwie na godzinę",
+          "t": "15:47",
+          "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=947&s=site&k=moment"
+        }
+      ],
+      "hype": 21,
+      "impact": 17,
+      "description": "Donald Trump dąży do osłabienia relacji Pekinu z Moskwą i negocjuje zawieszenia broni. Odnotowano również tajną wizytę szefa FBI w Moskwie dotyczącą cyberbezpieczeństwa i sygnałów do Chin."
+    },
+    {
       "name": "Polityka Izraela",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -2421,124 +2566,6 @@
       "hype": 17,
       "impact": 25,
       "description": "Benjamin Netanjahu stracił władzę a nowym premierem Izraela został Gadi Eisenkot. Nowy rząd może dążyć do wygaszenia wojny z Iranem, a powołano komisję śledczą w sprawie ataku Hamasu z 2023 roku."
-    },
-    {
-      "name": "Grupa G20",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 5,
-      "channels": 2,
-      "first": "2026-12-14T05:00:02+00:00",
-      "last": "2026-12-16T05:00:30+00:00",
-      "items": [
-        {
-          "id": "IM_LcXg2PPY",
-          "channel": "Kanał Otwarty",
-          "title": "16.12: Prezydent ostrzega, Ukraińcy ewakuują miejscowości,208 miliardów złotych deficytu budżetowego",
-          "published": "2026-12-16T05:00:30+00:00",
-          "claim": "Prezydent Nawrocki ostrzegł przed wykorzystywaniem energetyki jako broni",
-          "t": "1:20",
-          "url": "https://podcast-digest.novvicki.pl/o/IM_LcXg2PPY?t=80&s=site&k=moment"
-        },
-        {
-          "id": "onUlhmVnh7E",
-          "channel": "HISTORIA REALNA",
-          "title": "Nawrocki u Trumpa! Przemówienie Putina. Ławrow na bankiecie. Kulisy G20 — Piotr Zychowicz",
-          "published": "2026-12-15T09:54:24+00:00",
-          "claim": "Polska po raz pierwszy uczestniczyła w szczycie G20 dzięki przekroczeniu biliona dolarów PKB",
-          "t": "21:00",
-          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=1260&s=site&k=moment"
-        },
-        {
-          "id": "s8o_ODqQ6yk",
-          "channel": "Kanał Otwarty",
-          "title": "Andrew Michta: Polska na G20 dzięki USA. Co zyskamy na zaproszeniu Trumpa? LIVE",
-          "published": "2026-12-14T14:02:47+00:00",
-          "claim": "Polska uczestniczy w szczycie, podczas gdy Władimir Putin łączy się z nim tylko przez wideokonferencję",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=112&s=site&k=start"
-        },
-        {
-          "id": "-tkUOrVLWxs",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk wrócił z Chin. Co Polska naprawdę na tym zyska? Paweł Blajer, Grzegorz Ślubowski",
-          "published": "2026-12-14T12:00:07+00:00",
-          "claim": "Udział Polski w szczycie G20 stanowi nobilitację i wejście do wyższej ligi",
-          "t": "22:23",
-          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=1343&s=site&k=moment"
-        },
-        {
-          "id": "tr1QnwOxuLk",
-          "channel": "Kanał Otwarty",
-          "title": "14.12: Prezydent Nawrocki krytykuje Komisję Europejską, część państw grupy G-20 przeciwko Polsce",
-          "published": "2026-12-14T05:00:02+00:00",
-          "claim": "Państwa BRICS sprzeciwiają się przyjęciu Polski do grupy G20",
-          "t": "3:11",
-          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
-        }
-      ],
-      "hype": 17,
-      "impact": 17,
-      "description": "Podcasty wskazują na nobilitację Polski dzięki udziałowi w szczycie G20 po przekroczeniu biliona dolarów PKB. Zauważają sprzeciw państw BRICS wobec przyjęcia Polski do grupy oraz fakt wideokonferencyjnego połączenia Władimira Putina."
-    },
-    {
-      "name": "Relacje USA i Rosji",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 5,
-      "channels": 2,
-      "first": "2026-12-07T09:48:52+00:00",
-      "last": "2026-12-15T09:54:24+00:00",
-      "items": [
-        {
-          "id": "onUlhmVnh7E",
-          "channel": "HISTORIA REALNA",
-          "title": "Nawrocki u Trumpa! Przemówienie Putina. Ławrow na bankiecie. Kulisy G20 — Piotr Zychowicz",
-          "published": "2026-12-15T09:54:24+00:00",
-          "claim": "Trump poinformował o zgodzie Putina na rozejm między 24 a 26 grudnia",
-          "t": "14:09",
-          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=849&s=site&k=moment"
-        },
-        {
-          "id": "t7i0FygoKPM",
-          "channel": "HISTORIA REALNA",
-          "title": "Ukraina w szoku! Krwawy atak dronów na cywilów. Trump załatwił rozejm? - Lachowski i Zychowicz",
-          "published": "2026-12-13T12:46:38+00:00",
-          "claim": "Donald Trump wynegocjował częściowe zawieszenie broni na Nowy Rok i święta prawosławne",
-          "t": "18:41",
-          "url": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?t=1121&s=site&k=moment"
-        },
-        {
-          "id": "U6YEqUROqB0",
-          "channel": "Kanał Otwarty",
-          "title": "Szef FBI w Moskwie. Co Amerykanie potajemnie ustalają z Rosją? ppłk rez. Maciej Korowaj",
-          "published": "2026-12-10T10:58:05+00:00",
-          "claim": "Wizyta szefa FBI w Moskwie mogła dotyczyć cyberbezpieczeństwa i wysłania sygnału do Chin",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/U6YEqUROqB0?t=68&s=site&k=start"
-        },
-        {
-          "id": "XtMrxqaQoQA",
-          "channel": "HISTORIA REALNA",
-          "title": "Wojna mocarstw? NATO porzuca Polskę? Tusk w Chinach. Gra Bartosiaka - Jacek Bartosiak i Zychowicz",
-          "published": "2026-12-10T08:45:22+00:00",
-          "claim": "Szef FBI odbył tajną wizytę w Moskwie",
-          "t": "6:47",
-          "url": "https://podcast-digest.novvicki.pl/o/XtMrxqaQoQA?t=407&s=site&k=moment"
-        },
-        {
-          "id": "1pqwbBRYAm4",
-          "channel": "HISTORIA REALNA",
-          "title": "Kolosalne straty! Co 4 minuty ginie Rosjanin! Tajemniczy lot z USA do Moskwy - Piotr Zychowicz",
-          "published": "2026-12-07T09:48:52+00:00",
-          "claim": "Amerykański rządowy samolot Boeing 757 wylądował w Moskwie na godzinę",
-          "t": "15:47",
-          "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=947&s=site&k=moment"
-        }
-      ],
-      "hype": 17,
-      "impact": 17,
-      "description": "Podcasty informują o negocjacjach Donalda Trumpa w sprawie rozejmu oraz o tajnej wizycie szefa FBI w Moskwie. Wskazują na kwestie zawieszenia broni w święta oraz potencjalne rozmowy o cyberbezpieczeństwie i Chinach."
     },
     {
       "name": "Męskość",

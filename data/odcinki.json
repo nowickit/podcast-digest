@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-16T19:04:15+00:00",
+  "updated": "2026-12-16T20:18:33+00:00",
   "items": [
+    {
+      "id": "lZ7BDAO6le0",
+      "channel": "HISTORIA REALNA",
+      "title": "Spotkanie z Trumpem! Czy możemy ufać USA? Podsumowanie szczytu G20 - Krzysztof Rak i Piotr Zychowicz",
+      "duration": 3727,
+      "url": "https://podcast-digest.novvicki.pl/o/lZ7BDAO6le0?s=site&k=start",
+      "start": "5:19",
+      "start_s": 319,
+      "start_url": "https://podcast-digest.novvicki.pl/o/lZ7BDAO6le0?t=319&s=site&k=start",
+      "summary": "Odcinek analizuje przebieg szczytu G20 oraz spotkanie prezydenta Nawrockiego z Donaldem Trumpem. Najważniejszym wnioskiem jest teza, że Polska powinna balansować między mocarstwami, ponieważ USA realizują własne interesy i wykorzystują obecność wojskową do ograniczania wpływów innych państw w Europie.",
+      "title_answer": "Raczej nie: USA prowadzą politykę opartą na własnych interesach, a ich obecność w Europie służy przede wszystkim ograniczaniu suwerenności mocarstw europejskich, takich jak Niemcy.",
+      "title_answer_t": "29:09",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/lZ7BDAO6le0?t=1749&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura zapowiadają tematy, które są szczegółowo omówione w rozmowie.",
+      "thumbnail_text": "TRUMP OBIECAŁ NAWROCKIEMU BAZĘ?",
+      "thumbnail_answer": "Częściowo: prezydent Nawrocki twierdzi, że Trump podtrzymał deklarację o budowie stałej bazy, lecz decyzja ta jest elementem szerszej gry negocjacyjnej z Rosją i Niemcami.",
+      "thumbnail_t": "7:49",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/lZ7BDAO6le0?t=469&s=site&k=thumb",
+      "published": "2026-12-16T18:07:09+00:00",
+      "highlights": [
+        {
+          "t": "7:49",
+          "url": "https://podcast-digest.novvicki.pl/o/lZ7BDAO6le0?t=469&s=site&k=moment",
+          "topic": "Polska po raz pierwszy uczestniczyła w szczycie G20",
+          "replayed": false
+        },
+        {
+          "t": "18:10",
+          "url": "https://podcast-digest.novvicki.pl/o/lZ7BDAO6le0?t=1090&s=site&k=moment",
+          "topic": "Trump chce osłabić związki między Pekinem a Moskwą",
+          "replayed": false
+        },
+        {
+          "t": "35:25",
+          "url": "https://podcast-digest.novvicki.pl/o/lZ7BDAO6le0?t=2125&s=site&k=moment",
+          "topic": "Mocarstwa zawierają kompromisy kosztem państw średnich i małych",
+          "replayed": false
+        },
+        {
+          "t": "48:08",
+          "url": "https://podcast-digest.novvicki.pl/o/lZ7BDAO6le0?t=2888&s=site&k=moment",
+          "topic": "Wojska USA w Europie ograniczają suwerenność krajów stacjonowania",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "axCFsHQWjnU",
       "channel": "TERAZ WP",
