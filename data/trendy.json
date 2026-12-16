@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T06:17:00+00:00",
+  "updated": "2026-12-16T08:40:40+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -474,11 +474,20 @@
       "name": "Obronność NATO",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 19,
+      "episodes": 20,
       "channels": 4,
       "first": "2026-11-26T20:30:49+00:00",
-      "last": "2026-12-15T12:00:00+00:00",
+      "last": "2026-12-16T07:00:10+00:00",
       "items": [
+        {
+          "id": "8xXzExl-AQ0",
+          "channel": "Kanał Otwarty",
+          "title": "Rosyjskie wojska przetrwałyby 2 tygodnie?Płk Piotr Lewandowski o możliwym ataku na państwa bałtyckie",
+          "published": "2026-12-16T07:00:10+00:00",
+          "claim": "Zmasowane uderzenie powietrzne NATO mogłoby zniszczyć rosyjskie siły lądowe w dwa tygodnie",
+          "t": "4:17",
+          "url": "https://podcast-digest.novvicki.pl/o/8xXzExl-AQ0?t=257&s=site&k=moment"
+        },
         {
           "id": "1cGC1o3kjOk",
           "channel": "Kanał Otwarty",
@@ -651,19 +660,28 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 66,
+      "hype": 69,
       "impact": 33,
-      "description": "Podcasty wskazują na brak gotowości operacyjnej NATO oraz niechęć Sojuszu do interwencji w sytuacjach poniżej progu wojny i strącania pocisków nad Ukrainą. Podkreślają problemy z obroną terytorium Polski oraz ryzyko przerzucenia odpowiedzialności za obronę na Europę."
+      "description": "Podcasty wskazują na brak gotowości operacyjnej i woli politycznej NATO w kwestii strącania pocisków nad Ukrainą oraz obrony Polski przed zagrożeniami hybrydowymi. Zwracają uwagę na deficyty sił wysokiej gotowości i ryzyko przerzucenia odpowiedzialności za obronę na Europę."
     },
     {
       "name": "Obronność Polski",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 17,
+      "episodes": 18,
       "channels": 6,
       "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-15T09:54:24+00:00",
+      "last": "2026-12-16T07:00:10+00:00",
       "items": [
+        {
+          "id": "8xXzExl-AQ0",
+          "channel": "Kanał Otwarty",
+          "title": "Rosyjskie wojska przetrwałyby 2 tygodnie?Płk Piotr Lewandowski o możliwym ataku na państwa bałtyckie",
+          "published": "2026-12-16T07:00:10+00:00",
+          "claim": "Polska powinna zwiększyć liczbę par dyżurnych samolotów natowskich",
+          "t": "10:05",
+          "url": "https://podcast-digest.novvicki.pl/o/8xXzExl-AQ0?t=605&s=site&k=moment"
+        },
         {
           "id": "onUlhmVnh7E",
           "channel": "HISTORIA REALNA",
@@ -818,9 +836,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 59,
+      "hype": 62,
       "impact": 50,
-      "description": "Podcasty wskazują na zakupy pojazdów Goblin, ochronę fabryk amunicji oraz braki w systemach przeciwlotniczych i zdolnościach przechwytywania rakiet. Pojawiają się rozbieżności między deklaracjami władz a realnymi zdolnościami obronnymi oraz dyskusje o konieczności asertywności i potencjalnym wzroście wydatków na zbrojenia do 15% PKB."
+      "description": "Podcasty wskazują na zakupy pojazdów Goblin i rolę zakładu Nitrochem, ale krytykują zbyt późne decyzje o obronie przeciwlotniczej oraz brak zdolności przechwytywania rakiet H-101. Pojawiają się postulaty zwiększenia liczby samolotów natowskich i ochrony fabryk amunicji, podczas gdy inne opinie mówią o pustych deklaracjach władz."
     },
     {
       "name": "Relacje USA i Polski",
@@ -3050,6 +3068,38 @@
       "hype": 7,
       "impact": 17,
       "description": "Rosyjski sektor paliwowy mierzy się z ograniczeniami sprzedaży paliw przez Gazprom Neft i Rosneft oraz spadkiem przetwórstwa o 45 procent wskutek ataków na rafinerie."
+    },
+    {
+      "name": "Taktyka dronów",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-10T18:30:11+00:00",
+      "last": "2026-12-16T07:00:10+00:00",
+      "items": [
+        {
+          "id": "8xXzExl-AQ0",
+          "channel": "Kanał Otwarty",
+          "title": "Rosyjskie wojska przetrwałyby 2 tygodnie?Płk Piotr Lewandowski o możliwym ataku na państwa bałtyckie",
+          "published": "2026-12-16T07:00:10+00:00",
+          "claim": "Fabryka dronów w Ałabudze stanowi kluczowy i trudny do zniszczenia cel",
+          "t": "35:15",
+          "url": "https://podcast-digest.novvicki.pl/o/8xXzExl-AQ0?t=2115&s=site&k=moment"
+        },
+        {
+          "id": "tmMZnVwEAQo",
+          "channel": "Strategy&Future",
+          "title": "Przedpremierowa Prezentacja Trybu Multiplayer SYSTEMIC WAR by Play of Battle",
+          "published": "2026-12-10T18:30:11+00:00",
+          "claim": "Drony zmieniają geometrię pola walki i wymagają balansowania skuteczności",
+          "t": "21:22",
+          "url": "https://podcast-digest.novvicki.pl/o/tmMZnVwEAQo?t=1282&s=site&k=moment"
+        }
+      ],
+      "hype": 7,
+      "impact": 17,
+      "description": "Drony zmieniają geometrię pola walki i wymagają balansowania skuteczności, a fabryka w Ałabudze jest kluczowym i trudnym do zniszczenia celem."
     },
     {
       "name": "Terapia testosteronem",

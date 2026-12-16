@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-16T06:17:00+00:00",
+  "updated": "2026-12-16T08:40:40+00:00",
   "items": [
+    {
+      "id": "8xXzExl-AQ0",
+      "channel": "Kanał Otwarty",
+      "title": "Rosyjskie wojska przetrwałyby 2 tygodnie?Płk Piotr Lewandowski o możliwym ataku na państwa bałtyckie",
+      "duration": 2502,
+      "url": "https://podcast-digest.novvicki.pl/o/8xXzExl-AQ0?s=site&k=start",
+      "start": "1:00",
+      "start_s": 60,
+      "start_url": "https://podcast-digest.novvicki.pl/o/8xXzExl-AQ0?t=60&s=site&k=start",
+      "summary": "Płk Piotr Lewandowski analizuje ryzyko rosyjskiego ataku na państwa bałtyckie oraz skuteczność ukraińskich uderzeń w przemysł zbrojeniowy Rosji. Głównym wnioskiem jest teza, że zmasowane uderzenie powietrzne NATO mogłoby zniszczyć rosyjskie siły w dwa tygodnie.",
+      "title_answer": "Raczej tak: pod warunkiem wystąpienia woli politycznej, by przeprowadzić pełnoskalową operację powietrzną NATO wobec rosyjskich sił na ziemi.",
+      "title_answer_t": "4:17",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/8xXzExl-AQ0?t=257&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura zapowiadają konkretną prognozę czasu przetrwania wojsk rosyjskich, którą gość wprost podaje w rozmowie.",
+      "thumbnail_text": "ROSJANIE PRZETRWALIBY 2 TYGODNIE",
+      "thumbnail_answer": "Rosyjskie siły lądowe przetrwałyby dwa tygodnie w przypadku zmasowanego uderzenia powietrznego NATO i odpowiedniej woli politycznej.",
+      "thumbnail_t": "3:46",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/8xXzExl-AQ0?t=226&s=site&k=thumb",
+      "published": "2026-12-16T07:00:10+00:00",
+      "highlights": [
+        {
+          "t": "4:17",
+          "url": "https://podcast-digest.novvicki.pl/o/8xXzExl-AQ0?t=257&s=site&k=moment",
+          "topic": "Rosyjskie siły na ziemi przetrwałyby dwa tygodnie pod uderzeniem NATO.",
+          "replayed": false
+        },
+        {
+          "t": "10:05",
+          "url": "https://podcast-digest.novvicki.pl/o/8xXzExl-AQ0?t=605&s=site&k=moment",
+          "topic": "Polska powinna zwiększyć liczbę par dyżurnych samolotów natowskich.",
+          "replayed": false
+        },
+        {
+          "t": "13:42",
+          "url": "https://podcast-digest.novvicki.pl/o/8xXzExl-AQ0?t=822&s=site&k=moment",
+          "topic": "Wyciek listu generała Kukuły obnaża słabą ochronę informacji w NATO.",
+          "replayed": false
+        },
+        {
+          "t": "35:15",
+          "url": "https://podcast-digest.novvicki.pl/o/8xXzExl-AQ0?t=2115&s=site&k=moment",
+          "topic": "Fabryka dronów w Ałabudze jest kluczowym i trudnym celem.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "IM_LcXg2PPY",
       "channel": "Kanał Otwarty",
@@ -995,7 +1042,7 @@
     {
       "id": "ZujhLlpcfhg",
       "channel": "TERAZ WP",
-      "title": "Korzenie odwiecznej wojny o mieszkania | TERAZ Modzelewski #3",
+      "title": "Korzenie odwiecznej wojny o mieszkania | TERAZ Modzelewski #4",
       "duration": 1328,
       "url": "https://podcast-digest.novvicki.pl/o/ZujhLlpcfhg?s=site&k=start",
       "start": "0:30",
@@ -1012,6 +1059,8 @@
       "thumbnail_t": "0:31",
       "thumbnail_link": "https://podcast-digest.novvicki.pl/o/ZujhLlpcfhg?t=31&s=site&k=thumb",
       "published": "2026-12-13T13:00:25+00:00",
+      "original_title": "Korzenie odwiecznej wojny o mieszkania | TERAZ Modzelewski #3",
+      "title_changed": "2026-12-16T08:17:52+00:00",
       "highlights": [
         {
           "t": "4:08",
