@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:44:16+00:00",
+  "updated": "2026-12-16T19:04:15+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -48,9 +48,9 @@
         "trochę": 16,
         "tak": 5
       },
-      "tracked": 25,
+      "tracked": 26,
       "title_changed": 0,
-      "thumb_tracked": 25,
+      "thumb_tracked": 26,
       "thumb_changed": 0,
       "direct_starts": 1,
       "last_published": "2026-12-15T09:54:24+00:00",
@@ -60,10 +60,10 @@
     },
     {
       "channel": "Kanał Otwarty",
-      "episodes": 40,
-      "rated": 40,
+      "episodes": 41,
+      "rated": 41,
       "clickbait": {
-        "nie": 25,
+        "nie": 26,
         "trochę": 14,
         "tak": 1
       },
@@ -72,10 +72,10 @@
       "thumb_tracked": 41,
       "thumb_changed": 2,
       "direct_starts": 0,
-      "last_published": "2026-12-16T07:00:10+00:00",
+      "last_published": "2026-12-16T11:23:36+00:00",
       "clickbait_index": 20,
-      "avg_start_s": 87,
-      "avg_duration_s": 2395
+      "avg_start_s": 89,
+      "avg_duration_s": 2414
     },
     {
       "channel": "Marcin Iwuć",
@@ -193,22 +193,22 @@
     },
     {
       "channel": "TERAZ WP",
-      "episodes": 24,
-      "rated": 24,
+      "episodes": 25,
+      "rated": 25,
       "clickbait": {
         "nie": 9,
-        "trochę": 11,
+        "trochę": 12,
         "tak": 4
       },
       "tracked": 25,
       "title_changed": 8,
       "thumb_tracked": 24,
       "thumb_changed": 2,
-      "direct_starts": 6,
-      "last_published": "2026-12-15T13:06:42+00:00",
+      "direct_starts": 7,
+      "last_published": "2026-12-16T17:00:11+00:00",
       "clickbait_index": 40,
-      "avg_start_s": 68,
-      "avg_duration_s": 4576
+      "avg_start_s": 66,
+      "avg_duration_s": 4429
     },
     {
       "channel": "This is IT",

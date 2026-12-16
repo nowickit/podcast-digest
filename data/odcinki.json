@@ -1,6 +1,100 @@
 {
-  "updated": "2026-12-16T08:40:40+00:00",
+  "updated": "2026-12-16T19:04:15+00:00",
   "items": [
+    {
+      "id": "axCFsHQWjnU",
+      "channel": "TERAZ WP",
+      "title": "Sekrety miliardera, który nigdy nie pokazał się publicznie | Teraz WP",
+      "duration": 904,
+      "url": "https://podcast-digest.novvicki.pl/o/axCFsHQWjnU?s=site&k=start",
+      "start": "0:00",
+      "start_s": 0,
+      "start_url": "https://podcast-digest.novvicki.pl/o/axCFsHQWjnU?s=site&k=start",
+      "summary": "Odcinek opisuje historię Tomasza Biernackiego, właściciela sieci Dino, który konsekwentnie unika uwagi mediów. Materiał przedstawia proces budowy imperium handlowego oraz aktualne spory z pracownikami i problemy prawne spółki.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł sugeruje odkrywanie sekretów, podczas gdy odcinek jest biografią i raportem o działalności firmy.",
+      "thumbnail_text": "KIM JEST WŁAŚCICIEL DINO?",
+      "thumbnail_answer": "Właścicielem Dino jest Tomasz Biernacki, drugi najbogatszy Polak według Forbesa, pochodzący z Czeluścina. Bardzo dba o swoją prywatność i nie udziela wywiadów.",
+      "thumbnail_t": "0:30",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/axCFsHQWjnU?t=30&s=site&k=thumb",
+      "published": "2026-12-16T17:00:11+00:00",
+      "highlights": [
+        {
+          "t": "0:30",
+          "url": "https://podcast-digest.novvicki.pl/o/axCFsHQWjnU?t=30&s=site&k=moment",
+          "topic": "Tomasz Biernacki pochodzi z Czeluścina i budował firmę od gospodarstwa.",
+          "replayed": false
+        },
+        {
+          "t": "3:05",
+          "url": "https://podcast-digest.novvicki.pl/o/axCFsHQWjnU?t=185&s=site&k=moment",
+          "topic": "Sieć Dino przyspieszyła rozwój po inwestycji funduszu Enterprise Investors.",
+          "replayed": false
+        },
+        {
+          "t": "5:40",
+          "url": "https://podcast-digest.novvicki.pl/o/axCFsHQWjnU?t=340&s=site&k=moment",
+          "topic": "Właściciel nie używa smartfona i komunikuje się za pomocą listów.",
+          "replayed": false
+        },
+        {
+          "t": "10:19",
+          "url": "https://podcast-digest.novvicki.pl/o/axCFsHQWjnU?t=619&s=site&k=moment",
+          "topic": "Związkowcy protestują przeciwko niskim temperaturom w sklepach i niskim płacom.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "k7pn3oR9HKg",
+      "channel": "Kanał Otwarty",
+      "title": "Tusk wzmocnił się w 2026. To także zasługa Karola Nawrockiego, który mobilizował wyborców KO",
+      "duration": 3206,
+      "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?s=site&k=start",
+      "start": "2:39",
+      "start_s": 159,
+      "start_url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=159&s=site&k=start",
+      "summary": "Odcinek analizuje sytuację polityczną w Polsce przed wyborami 2027 roku. Łukasz Pawłowski wskazuje Donalda Tuska jako największego zwycięzcę roku, podkreślając jego zdolność do odzyskania kontroli nad elektoratem. Głównym wnioskiem jest utrzymanie się duopolu PO-PiS mimo pojawienia się nowych graczy.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura rzetelnie oddają tezy postawione przez gościa w rozmowie.",
+      "thumbnail_text": "ZWYCIĘZCY 2026",
+      "thumbnail_answer": "Są to Donald Tusk, Karol Nawrocki oraz Krzysztof Bosak.",
+      "thumbnail_t": "3:14",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=194&s=site&k=thumb",
+      "published": "2026-12-16T11:23:36+00:00",
+      "highlights": [
+        {
+          "t": "3:15",
+          "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=195&s=site&k=moment",
+          "topic": "Donald Tusk jest największym zwycięzcą roku dzięki odzyskaniu kontroli w koalicji.",
+          "replayed": false
+        },
+        {
+          "t": "13:08",
+          "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=788&s=site&k=moment",
+          "topic": "Karol Nawrocki paradoksalnie pomaga Tuskowi poprzez budowanie polaryzacji i mobilizację wyborców.",
+          "replayed": false
+        },
+        {
+          "t": "17:20",
+          "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=1040&s=site&k=moment",
+          "topic": "Krzysztof Bosak ma potencjał dzięki pozytywnemu odbiorowi wśród różnych grup wiekowych.",
+          "replayed": false
+        },
+        {
+          "t": "34:00",
+          "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=2040&s=site&k=moment",
+          "topic": "Mateusz Morawiecki ma niskie poparcie i jest postrzegany jako zdrajca patrona.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "8xXzExl-AQ0",
       "channel": "Kanał Otwarty",

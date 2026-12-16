@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T08:40:40+00:00",
+  "updated": "2026-12-16T19:04:15+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1425,6 +1425,56 @@
       "description": "Rosja jest przedstawiana jako agresor stosujący taktykę salami oraz agentów jednorazowych. Analizy wskazują na możliwość jej konwencjonalnego pokonania mimo przewagi w ataku."
     },
     {
+      "name": "Rynek pracy w Polsce",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 4,
+      "channels": 3,
+      "first": "2026-11-19T14:00:11+00:00",
+      "last": "2026-12-16T17:00:11+00:00",
+      "items": [
+        {
+          "id": "axCFsHQWjnU",
+          "channel": "TERAZ WP",
+          "title": "Sekrety miliardera, który nigdy nie pokazał się publicznie | Teraz WP",
+          "published": "2026-12-16T17:00:11+00:00",
+          "claim": "Związkowcy w sieci Dino protestują przeciwko niskim płacom i temperaturom w sklepach",
+          "t": "10:19",
+          "url": "https://podcast-digest.novvicki.pl/o/axCFsHQWjnU?t=619&s=site&k=moment"
+        },
+        {
+          "id": "u_Ou800KyOg",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Bogatsi niż Japonia? Ekonomia Polandmaxxingu",
+          "published": "2026-11-27T10:22:34+00:00",
+          "claim": "Produktywność godzinowa w Polsce jest wyższa niż w Japonii",
+          "t": "13:29",
+          "url": "https://podcast-digest.novvicki.pl/o/u_Ou800KyOg?t=809&s=site&k=moment"
+        },
+        {
+          "id": "GCydhE-A15g",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "POLKI NIE CHCĄ MIEĆ DZIECI BO SĄ ZBYT WYGODNE? Sprawdziłem to.",
+          "published": "2026-11-22T17:14:57+00:00",
+          "claim": "Kara za rodzicielstwo na rynku pracy ogranicza kariery kobiet",
+          "t": "17:33",
+          "url": "https://podcast-digest.novvicki.pl/o/GCydhE-A15g?t=1053&s=site&k=moment"
+        },
+        {
+          "id": "c0nGWITuobY",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "''Normalna praca'' TO DLA NICH SZCZYT MARZEŃ. Dlaczego studia stały się BEZUŻYTECZNE?",
+          "published": "2026-11-19T14:00:11+00:00",
+          "claim": "Osoby z wysokimi kwalifikacjami jak doktorzy w PAN mogą otrzymywać minimalne wynagrodzenie",
+          "t": "6:13",
+          "url": "https://podcast-digest.novvicki.pl/o/c0nGWITuobY?t=373&s=site&k=moment"
+        }
+      ],
+      "hype": 14,
+      "impact": 25,
+      "description": "Rynek pracy w Polsce charakteryzuje się wysoką produktywnością godzinową, ale występują problemy z niskimi płacami w handlu i nauce oraz ograniczeniami karier kobiet przez rodzicielstwo."
+    },
+    {
       "name": "Strategia inwestycyjna",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
@@ -1728,47 +1778,6 @@
       "hype": 10,
       "impact": 25,
       "description": "Wellness obejmuje dążenie do zdrowia w longevity, dyscyplinę treningową w odchudzaniu oraz komercjalizację nawyków na TikToku. Odcinki różnią się podejściem od zdrowia jako celu biologicznego po symbol statusu."
-    },
-    {
-      "name": "Rynek pracy w Polsce",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NOW",
-      "episodes": 3,
-      "channels": 2,
-      "first": "2026-11-19T14:00:11+00:00",
-      "last": "2026-11-27T10:22:34+00:00",
-      "items": [
-        {
-          "id": "u_Ou800KyOg",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Bogatsi niż Japonia? Ekonomia Polandmaxxingu",
-          "published": "2026-11-27T10:22:34+00:00",
-          "claim": "Produktywność godzinowa w Polsce jest wyższa niż w Japonii",
-          "t": "13:29",
-          "url": "https://podcast-digest.novvicki.pl/o/u_Ou800KyOg?t=809&s=site&k=moment"
-        },
-        {
-          "id": "GCydhE-A15g",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "POLKI NIE CHCĄ MIEĆ DZIECI BO SĄ ZBYT WYGODNE? Sprawdziłem to.",
-          "published": "2026-11-22T17:14:57+00:00",
-          "claim": "Kara za rodzicielstwo na rynku pracy ogranicza kariery kobiet",
-          "t": "17:33",
-          "url": "https://podcast-digest.novvicki.pl/o/GCydhE-A15g?t=1053&s=site&k=moment"
-        },
-        {
-          "id": "c0nGWITuobY",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "''Normalna praca'' TO DLA NICH SZCZYT MARZEŃ. Dlaczego studia stały się BEZUŻYTECZNE?",
-          "published": "2026-11-19T14:00:11+00:00",
-          "claim": "Osoby z wysokimi kwalifikacjami jak doktorzy w PAN mogą otrzymywać minimalne wynagrodzenie",
-          "t": "6:13",
-          "url": "https://podcast-digest.novvicki.pl/o/c0nGWITuobY?t=373&s=site&k=moment"
-        }
-      ],
-      "hype": 10,
-      "impact": 17,
-      "description": "W Polsce produktywność godzinowa przewyższa japońską, jednak rynek pracy cechuje się karą za rodzicielstwo dla kobiet oraz niskimi zarobkami osób z wysokimi kwalifikacjami."
     },
     {
       "name": "Strategie Donalda Tuska",
@@ -3134,6 +3143,38 @@
       "description": "Tłuszcz trzewny może blokować testosteron, prowadząc do chemicznej kastracji. Terapia zastępcza testosteronem jest stosowana pod ścisłą kontrolą lekarską."
     },
     {
+      "name": "Wybory 2027",
+      "world": "Polityka w Polsce",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-15T13:06:42+00:00",
+      "last": "2026-12-16T11:23:36+00:00",
+      "items": [
+        {
+          "id": "k7pn3oR9HKg",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk wzmocnił się w 2026. To także zasługa Karola Nawrockiego, który mobilizował wyborców KO",
+          "published": "2026-12-16T11:23:36+00:00",
+          "claim": "Utrzymuje się duopol PO i PiS mimo pojawienia się nowych graczy",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=159&s=site&k=start"
+        },
+        {
+          "id": "BUf9S7rJyxc",
+          "channel": "TERAZ WP",
+          "title": "Analiza wariantów roku wyborczego. Dlaczego PiS nie zyskuje? I prof. Antoni Dudek I TERAZ Wyżga #12",
+          "published": "2026-12-15T13:06:42+00:00",
+          "claim": "Donald Tusk i Jarosław Kaczyński mogą obaj zostać przegranymi wyborów w 2027 roku",
+          "t": "1:37",
+          "url": "https://podcast-digest.novvicki.pl/o/BUf9S7rJyxc?t=97&s=site&k=moment"
+        }
+      ],
+      "hype": 7,
+      "impact": 17,
+      "description": "Podcasty różnią się w ocenie przyszłości liderów, gdyż jeden wskazuje na utrzymanie duopolu PO i PiS, a drugi na możliwość przegranej Tuska i Kaczyńskiego."
+    },
+    {
       "name": "Niemiecka pamięć historyczna",
       "world": "Historia",
       "ring": "NEW",
@@ -3214,6 +3255,52 @@
           "claim": "Obserwatorium IceCube służy do badania neutrin i poszukiwania ciemnej materii",
           "t": "6:52",
           "url": "https://podcast-digest.novvicki.pl/o/-If2VgjiPyE?t=412&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Budowa imperium handlowego",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-16T17:00:11+00:00",
+      "last": "2026-12-16T17:00:11+00:00",
+      "items": [
+        {
+          "id": "axCFsHQWjnU",
+          "channel": "TERAZ WP",
+          "title": "Sekrety miliardera, który nigdy nie pokazał się publicznie | Teraz WP",
+          "published": "2026-12-16T17:00:11+00:00",
+          "claim": "Tomasz Biernacki stworzył sieć Dino od gospodarstwa a rozwój przyspieszył fundusz Enterprise Investors",
+          "t": "0:30",
+          "url": "https://podcast-digest.novvicki.pl/o/axCFsHQWjnU?t=30&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Donald Tusk",
+      "world": "Polityka w Polsce",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-16T11:23:36+00:00",
+      "last": "2026-12-16T11:23:36+00:00",
+      "items": [
+        {
+          "id": "k7pn3oR9HKg",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk wzmocnił się w 2026. To także zasługa Karola Nawrockiego, który mobilizował wyborców KO",
+          "published": "2026-12-16T11:23:36+00:00",
+          "claim": "Jest największym zwycięzcą roku dzięki odzyskaniu kontroli w koalicji",
+          "t": "3:15",
+          "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=195&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -3336,6 +3423,29 @@
       "description": ""
     },
     {
+      "name": "Karol Nawrocki",
+      "world": "Polityka w Polsce",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-16T11:23:36+00:00",
+      "last": "2026-12-16T11:23:36+00:00",
+      "items": [
+        {
+          "id": "k7pn3oR9HKg",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk wzmocnił się w 2026. To także zasługa Karola Nawrockiego, który mobilizował wyborców KO",
+          "published": "2026-12-16T11:23:36+00:00",
+          "claim": "Pomaga Tuskowi poprzez budowanie polaryzacji i mobilizację wyborców",
+          "t": "13:08",
+          "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=788&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Kryptografia postkwantowa",
       "world": "Nauka i technologia",
       "ring": "NEXT",
@@ -3352,29 +3462,6 @@
           "claim": "Rozwój technologii stwarza zagrożenia dla współczesnej kryptografii i wymusza wdrożenie nowych protokołów",
           "t": "1:07:34",
           "url": "https://podcast-digest.novvicki.pl/o/iJ14DiFgLUU?t=4054&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Macedońska falanga",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-13T16:00:10+00:00",
-      "last": "2026-12-13T16:00:10+00:00",
-      "items": [
-        {
-          "id": "gn8vJ3bhUUE",
-          "channel": "TERAZ WP",
-          "title": "Mroczne wieki Grecji i Macedonii. Aleksander i Filip najwięksi w historii? | TERAZ Giełzak #10",
-          "published": "2026-12-13T16:00:10+00:00",
-          "claim": "Falanga wykorzystywała sarissy o długości od czterech do sześciu metrów",
-          "t": "19:46",
-          "url": "https://podcast-digest.novvicki.pl/o/gn8vJ3bhUUE?t=1186&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -3497,29 +3584,6 @@
       "description": ""
     },
     {
-      "name": "Reformy Filipa II",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-13T16:00:10+00:00",
-      "last": "2026-12-13T16:00:10+00:00",
-      "items": [
-        {
-          "id": "gn8vJ3bhUUE",
-          "channel": "TERAZ WP",
-          "title": "Mroczne wieki Grecji i Macedonii. Aleksander i Filip najwięksi w historii? | TERAZ Giełzak #10",
-          "published": "2026-12-13T16:00:10+00:00",
-          "claim": "Filip II stworzył pierwszą w pełni zawodową armię w Europie",
-          "t": "42:02",
-          "url": "https://podcast-digest.novvicki.pl/o/gn8vJ3bhUUE?t=2522&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Roboty humanoidalne",
       "world": "Nauka i technologia",
       "ring": "NEXT",
@@ -3559,29 +3623,6 @@
           "claim": "Ponad 50% młodych mężczyzn w Polsce odczuwa wysoką samotność",
           "t": "12:58",
           "url": "https://podcast-digest.novvicki.pl/o/9KCqoow0y-c?t=778&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Wybory 2027",
-      "world": "Polityka w Polsce",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-15T13:06:42+00:00",
-      "last": "2026-12-15T13:06:42+00:00",
-      "items": [
-        {
-          "id": "BUf9S7rJyxc",
-          "channel": "TERAZ WP",
-          "title": "Analiza wariantów roku wyborczego. Dlaczego PiS nie zyskuje? I prof. Antoni Dudek I TERAZ Wyżga #12",
-          "published": "2026-12-15T13:06:42+00:00",
-          "claim": "Donald Tusk i Jarosław Kaczyński mogą obaj zostać przegranymi wyborów w 2027 roku",
-          "t": "1:37",
-          "url": "https://podcast-digest.novvicki.pl/o/BUf9S7rJyxc?t=97&s=site&k=moment"
         }
       ],
       "hype": 3,
