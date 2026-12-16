@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-16T13:42:46+00:00",
+  "updated": "2026-12-16T14:43:06+00:00",
   "items": [
+    {
+      "id": "iJ14DiFgLUU",
+      "url": "https://podcast-digest.novvicki.pl/o/iJ14DiFgLUU?s=site&k=video",
+      "channel": "TERAZ WP",
+      "published": "2026-12-14T12:11:03+00:00",
+      "titles": [
+        {
+          "title": "Czy rozwój AI ma granice? I dr Tomasz Miller, dr Bartosz Naskręcki I Teraz WP debata #11",
+          "first_seen": "2026-12-14T12:44:34+00:00",
+          "last_seen": "2026-12-16T14:42:59+00:00"
+        }
+      ],
+      "thumbs": [
+        {
+          "src": "media/miniatury/iJ14DiFgLUU_4d4d594fee7ad078.jpg",
+          "text": "PUNKT ZWROTNY W DZIEJACH LUDZKOŚCI",
+          "first_seen": "2026-12-14T12:44:34+00:00",
+          "last_seen": "2026-12-16T13:42:39+00:00"
+        },
+        {
+          "src": "media/miniatury/iJ14DiFgLUU_4d4d51694eb37b59.jpg",
+          "text": "AI ODKRYWA ŚWIAT, KTÓREGO NIE ROZUMIEMY",
+          "first_seen": "2026-12-16T14:42:59+00:00",
+          "last_seen": "2026-12-16T14:42:59+00:00"
+        }
+      ],
+      "clickbait": {
+        "title": "Czy rozwój AI ma granice? I dr Tomasz Miller, dr Bartosz Naskręcki I Teraz WP debata #11",
+        "rating": "trochę",
+        "note": "Tytuł i miniatura są sensacyjne, ale treść merytorycznie uzasadnia tezę o przełomie w nauce."
+      },
+      "changed": "2026-12-16T14:42:59+00:00"
+    },
     {
       "id": "ZujhLlpcfhg",
       "url": "https://podcast-digest.novvicki.pl/o/ZujhLlpcfhg?s=site&k=video",
@@ -15,7 +48,7 @@
         {
           "title": "Korzenie odwiecznej wojny o mieszkania | TERAZ Modzelewski #4",
           "first_seen": "2026-12-16T08:17:52+00:00",
-          "last_seen": "2026-12-16T13:42:39+00:00"
+          "last_seen": "2026-12-16T14:42:59+00:00"
         }
       ],
       "thumbs": [],
@@ -65,7 +98,7 @@
         {
           "title": "Dlaczego tak bardzo chcą, żebyś kupował na raty 0%?",
           "first_seen": "2026-12-14T20:13:56+00:00",
-          "last_seen": "2026-12-16T13:42:30+00:00"
+          "last_seen": "2026-12-16T14:42:50+00:00"
         }
       ],
       "thumbs": [
@@ -79,7 +112,7 @@
           "src": "media/miniatury/M3Jv38xfptY_2a3273737b2bcbcc.jpg",
           "text": "ZARABIĄJĄ NA TOBIE",
           "first_seen": "2026-12-14T20:13:57+00:00",
-          "last_seen": "2026-12-16T13:42:30+00:00"
+          "last_seen": "2026-12-16T14:42:50+00:00"
         }
       ],
       "clickbait": {
@@ -133,7 +166,7 @@
         {
           "title": "Jak wygląda życie w białoruskim łagrze? Dlaczego wrócił na Białoruś? Andrzej Poczobut i M. Lachowski",
           "first_seen": "2026-12-13T18:54:17+00:00",
-          "last_seen": "2026-12-16T13:42:39+00:00"
+          "last_seen": "2026-12-16T14:43:00+00:00"
         }
       ],
       "thumbs": [
@@ -153,7 +186,7 @@
           "src": "media/miniatury/9CyRdvIB_xc_c9497969ad324959.jpg",
           "text": "JAK WYGLĄDA ŻYCIE W BIAŁORUSKIM ŁAGRZE? DLACZEGO WRÓCIŁ NA BIAŁORUŚ?",
           "first_seen": "2026-12-13T21:21:54+00:00",
-          "last_seen": "2026-12-16T13:42:39+00:00"
+          "last_seen": "2026-12-16T14:43:00+00:00"
         }
       ],
       "clickbait": {
@@ -177,7 +210,7 @@
         {
           "title": "Podbił świat, wszystko zawdzięcza ojcu. Aleksander Wielki i Filip Macedoński | TERAZ Giełzak #10",
           "first_seen": "2026-12-13T18:54:15+00:00",
-          "last_seen": "2026-12-16T13:42:39+00:00"
+          "last_seen": "2026-12-16T14:42:59+00:00"
         }
       ],
       "thumbs": [],
@@ -227,7 +260,7 @@
         {
           "title": "Jak Polska dogoniła Japonię?",
           "first_seen": "2026-12-11T14:37:17+00:00",
-          "last_seen": "2026-12-16T13:42:32+00:00"
+          "last_seen": "2026-12-16T14:42:52+00:00"
         }
       ],
       "thumbs": [
@@ -241,7 +274,7 @@
           "src": "media/miniatury/u_Ou800KyOg_2f37331b1f17130d.jpg",
           "text": "$60.1k $59.7k",
           "first_seen": "2026-12-11T14:37:18+00:00",
-          "last_seen": "2026-12-16T13:42:32+00:00"
+          "last_seen": "2026-12-16T14:42:52+00:00"
         }
       ],
       "clickbait": {
@@ -265,7 +298,7 @@
         {
           "title": "Przedpremierowa Prezentacja Trybu Multiplayer SYSTEMIC WAR by Play of Battle | 9.12.2026 |",
           "first_seen": "2026-12-11T07:15:47+00:00",
-          "last_seen": "2026-12-16T13:42:36+00:00"
+          "last_seen": "2026-12-16T14:42:57+00:00"
         }
       ],
       "thumbs": [],
@@ -290,7 +323,7 @@
         {
           "title": "Nie kupuj mieszkania od dewelopera, zanim nie obejrzysz TEGO filmu!",
           "first_seen": "2026-12-10T23:03:48+00:00",
-          "last_seen": "2026-12-16T13:42:30+00:00"
+          "last_seen": "2026-12-16T14:42:51+00:00"
         }
       ],
       "thumbs": [
@@ -304,7 +337,7 @@
           "src": "media/miniatury/myo0-XcMdkY_72733373f3b3c0c2.jpg",
           "text": "NIE DAJ SIĘ WYROLOWAĆ",
           "first_seen": "2026-12-10T23:03:48+00:00",
-          "last_seen": "2026-12-16T13:42:30+00:00"
+          "last_seen": "2026-12-16T14:42:51+00:00"
         }
       ],
       "clickbait": {
@@ -328,7 +361,7 @@
         {
           "title": "„AI ma już pewien stopień doświadczania”. Incydent, który zmienił wszystko. | Nick Bostrom",
           "first_seen": "2026-12-10T19:47:06+00:00",
-          "last_seen": "2026-12-16T13:42:42+00:00"
+          "last_seen": "2026-12-16T14:43:02+00:00"
         }
       ],
       "thumbs": [
@@ -342,7 +375,7 @@
           "src": "media/miniatury/I9LhJAGeMNU_494ccc4cd596eaba.jpg",
           "text": "OSTATNI WYNALAZEK LUDZKOŚCI",
           "first_seen": "2026-12-10T19:47:06+00:00",
-          "last_seen": "2026-12-16T13:42:42+00:00"
+          "last_seen": "2026-12-16T14:43:02+00:00"
         }
       ],
       "clickbait": {
@@ -366,7 +399,7 @@
         {
           "title": "Najwięksi kłamcy polskiego show-biznesu | Wiktor Słojkowski | TERAZ Korościel #11",
           "first_seen": "2026-12-10T15:29:24+00:00",
-          "last_seen": "2026-12-16T13:42:39+00:00"
+          "last_seen": "2026-12-16T14:42:59+00:00"
         }
       ],
       "thumbs": [],
@@ -391,7 +424,7 @@
         {
           "title": "Pół świata pracuje na jeden telefon? Globalne Łańcuchy Wartości | prof. Aleksandra Parteka",
           "first_seen": "2026-12-10T09:32:05+00:00",
-          "last_seen": "2026-12-16T13:42:37+00:00"
+          "last_seen": "2026-12-16T14:42:58+00:00"
         }
       ],
       "thumbs": [],
@@ -476,7 +509,7 @@
         {
           "title": "''Normalne mieszkanie'' to dla zwykłego Polaka SZCZYT MARZEŃ.  Będziemy MIESZKAĆ W KURNIKACH",
           "first_seen": "2026-12-08T15:16:43+00:00",
-          "last_seen": "2026-12-16T13:42:34+00:00"
+          "last_seen": "2026-12-16T14:42:55+00:00"
         }
       ],
       "thumbs": [],
@@ -598,7 +631,7 @@
         {
           "title": "Rekordowe rosyjskie straty? Co Putin planuje tej zimy? Marek Budzisz i Mateusz Lachowski.",
           "first_seen": "2026-12-06T16:25:41+00:00",
-          "last_seen": "2026-12-16T13:42:40+00:00"
+          "last_seen": "2026-12-16T14:43:00+00:00"
         }
       ],
       "thumbs": [
@@ -612,7 +645,7 @@
           "src": "media/miniatury/RRvE698NIuw_8a596969b93b752d.jpg",
           "text": "REKORDOWE ROSYJSKIE STRATY. CZY PUTINOWI ZABRAKNIĘ ŻOŁNIERZY?",
           "first_seen": "2026-12-06T17:08:39+00:00",
-          "last_seen": "2026-12-16T13:42:40+00:00"
+          "last_seen": "2026-12-16T14:43:00+00:00"
         }
       ],
       "clickbait": {
@@ -674,7 +707,7 @@
         {
           "title": "Rosji kończą się żołnierze?",
           "first_seen": "2026-12-04T18:00:04+00:00",
-          "last_seen": "2026-12-16T13:42:32+00:00"
+          "last_seen": "2026-12-16T14:42:52+00:00"
         }
       ],
       "thumbs": [],
@@ -727,7 +760,7 @@
         {
           "title": "Jak Rosja prowadzi wojnę (hybrydową) przeciwko Europie.",
           "first_seen": "2026-11-24T15:27:24+00:00",
-          "last_seen": "2026-12-16T13:42:32+00:00"
+          "last_seen": "2026-12-16T14:42:53+00:00"
         },
         {
           "title": "Tak Rosja atakuje Europę. Kulisy tajnej wojny",
@@ -746,7 +779,7 @@
           "src": "media/miniatury/USQeWw2BTzI_eb6b631b1b4a4d9b.jpg",
           "text": "ROSYJSKA WOJNA W CIENIU",
           "first_seen": "2026-12-03T15:59:17+00:00",
-          "last_seen": "2026-12-16T13:42:32+00:00"
+          "last_seen": "2026-12-16T14:42:53+00:00"
         }
       ],
       "clickbait": {
@@ -775,7 +808,7 @@
         {
           "title": "Te zakupy po cichu DRENUJĄ Twój portfel. Jak się przed tym chronić?",
           "first_seen": "2026-12-03T09:59:24+00:00",
-          "last_seen": "2026-12-16T13:42:31+00:00"
+          "last_seen": "2026-12-16T14:42:51+00:00"
         }
       ],
       "thumbs": [
@@ -789,7 +822,7 @@
           "src": "media/miniatury/DdPoXVdCOj0_7070b3333333575d.jpg",
           "text": "TAK TRACISZ KASĘ",
           "first_seen": "2026-12-03T09:59:24+00:00",
-          "last_seen": "2026-12-16T13:42:31+00:00"
+          "last_seen": "2026-12-16T14:42:51+00:00"
         }
       ],
       "clickbait": {
@@ -906,7 +939,7 @@
         {
           "title": "Dlaczego kupujesz rzeczy, których NIE potrzebujesz?",
           "first_seen": "2026-11-30T18:21:49+00:00",
-          "last_seen": "2026-12-16T13:42:30+00:00"
+          "last_seen": "2026-12-16T14:42:51+00:00"
         }
       ],
       "thumbs": [],
@@ -956,7 +989,7 @@
         {
           "title": "Myślisz, że wytrzymasz krach? Odwaga znika po pierwszych 10% spadku",
           "first_seen": "2026-11-30T11:01:04+00:00",
-          "last_seen": "2026-12-16T13:42:31+00:00"
+          "last_seen": "2026-12-16T14:42:51+00:00"
         }
       ],
       "thumbs": [],
