@@ -1,15 +1,24 @@
 {
-  "updated": "2026-12-17T07:55:10+00:00",
+  "updated": "2026-12-17T16:54:52+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 31,
+      "episodes": 32,
       "channels": 6,
       "first": "2026-11-14T00:00:00+00:00",
-      "last": "2026-12-17T07:00:26+00:00",
+      "last": "2026-12-17T09:49:55+00:00",
       "items": [
+        {
+          "id": "uTBCgkoT8cU",
+          "channel": "HISTORIA REALNA",
+          "title": "Cena pokoju? Zeleński ustąpi w zamian za zakończenie wojny? — Piotr Zychowicz",
+          "published": "2026-12-17T09:49:55+00:00",
+          "claim": "Wołodymyr Zełenski zadeklarował gotowość do dymisji w zamian za zakończenie wojny",
+          "t": "6:20",
+          "url": "https://podcast-digest.novvicki.pl/o/uTBCgkoT8cU?t=380&s=site&k=moment"
+        },
         {
           "id": "UGRSRmF380w",
           "channel": "Kanał Otwarty",
@@ -292,7 +301,7 @@
       ],
       "hype": 100,
       "impact": 50,
-      "description": "Podcasty informują o atakach Ukrainy na rosyjskie zakłady, strategii niszczenia cywilów przez Rosję oraz zajęciu 10% Donbasu. Pojawiają się sprzeczne doniesienia o rozejmach świątecznych oraz kwestia ustąpienia prezydenta Ukrainy według Donalda Trumpa."
+      "description": "Podcasty informują o strategiach wojennych Rosji i Ukrainy oraz propozycjach rozejmów i dymisji Zełenskiego. Wskazują na drenaż wojsk w obwodzie królewieckim oraz brak wzmianek o Ukrainie w deklaracji G20."
     },
     {
       "name": "Sztuczna inteligencja",
@@ -484,7 +493,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 65,
+      "hype": 62,
       "impact": 50,
       "description": "Sztuczna inteligencja przyspiesza odkrycia naukowe, prototypowanie i tworzenie kodu, a także wpływa na zbrojenia i współpracę międzynarodową. Wskazano na ryzyko błędnego rozumienia intencji oraz możliwość posiadania przez AI doświadczeń psychicznych."
     },
@@ -678,7 +687,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 65,
+      "hype": 62,
       "impact": 33,
       "description": "Podcasty wskazują na brak gotowości operacyjnej i woli politycznej NATO w kwestii strącania pocisków nad Ukrainą oraz obrony Polski przed zagrożeniami hybrydowymi. Zwracają uwagę na deficyty sił wysokiej gotowości i ryzyko przerzucenia odpowiedzialności za obronę na Europę."
     },
@@ -854,7 +863,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 58,
+      "hype": 56,
       "impact": 50,
       "description": "Podcasty wskazują na zakupy pojazdów Goblin i rolę zakładu Nitrochem, ale krytykują zbyt późne decyzje o obronie przeciwlotniczej oraz brak zdolności przechwytywania rakiet H-101. Pojawiają się postulaty zwiększenia liczby samolotów natowskich i ochrony fabryk amunicji, podczas gdy inne opinie mówią o pustych deklaracjach władz."
     },
@@ -862,11 +871,20 @@
       "name": "Relacje USA i Polski",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 14,
+      "episodes": 15,
       "channels": 3,
       "first": "2026-11-20T18:00:10+00:00",
-      "last": "2026-12-16T18:07:09+00:00",
+      "last": "2026-12-17T12:00:26+00:00",
       "items": [
+        {
+          "id": "o8nAS8jqEPo",
+          "channel": "Kanał Otwarty",
+          "title": "Rosja blokuje Polskę w G20. Prof. Andrew Michta o wielkiej grze Trumpa - fragment live",
+          "published": "2026-12-17T12:00:26+00:00",
+          "claim": "Stała obecność wojskowych USA w Polsce stanowi jedyne realne odstraszanie Rosji",
+          "t": "29:44",
+          "url": "https://podcast-digest.novvicki.pl/o/o8nAS8jqEPo?t=1784&s=site&k=moment"
+        },
         {
           "id": "lZ7BDAO6le0",
           "channel": "HISTORIA REALNA",
@@ -994,9 +1012,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
         }
       ],
-      "hype": 45,
+      "hype": 47,
       "impact": 25,
-      "description": "Podcasty wskazują na dążenia do budowy stałej bazy USA w Polsce i negocjacje dotyczące żołnierzy, lecz różnią się w ocenie szans na jej realizację oraz skutków dla suwerenności Polski."
+      "description": "Podcasty skupiają się na obecności wojskowej USA w Polsce, różniąc się w ocenie jej wpływu na suwerenność i skuteczność odstraszania Rosji. Wspólnie wskazują na kwestie budowy stałej bazy oraz rolę relacji z Donaldem Trumpem."
     },
     {
       "name": "Relacje z Chinami",
@@ -1107,7 +1125,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=1864&s=site&k=moment"
         }
       ],
-      "hype": 35,
+      "hype": 34,
       "impact": 33,
       "description": "Podcasty wskazują na ogromny deficyt handlowy Polski z Chinami oraz uzależnienie Europy od chińskich pierwiastków ziem rzadkich. Zgadzają się co do dążenia do współpracy gospodarczej, lecz różnią się w ocenie efektów wizyty Donalda Tuska."
     },
@@ -1184,7 +1202,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=2737&s=site&k=moment"
         }
       ],
-      "hype": 23,
+      "hype": 22,
       "impact": 42,
       "description": "Podcasty wskazują na niski poziom przestępczości w Polsce i postrzeganie kraju jako bezpieczniejszego od Francji. Jednocześnie pojawiają się informacje o sabotażu torów kolejowych, braku pełnej odporności państwa na kryzysy oraz potrzebie poprawy bezpieczeństwa na drogach."
     },
@@ -1261,7 +1279,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
         }
       ],
-      "hype": 23,
+      "hype": 22,
       "impact": 33,
       "description": "Rosja prowadzi wojnę hybrydową poprzez sabotaż w Serbii, walkę radioelektroniczną przy obwodzie królewieckim oraz cyberataki i dywersje w Europie. Podcasty wskazują na konkretne działania rosyjskie oraz ukraińskie ataki dronami w Libii i na Bałtyku."
     },
@@ -1338,7 +1356,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
         }
       ],
-      "hype": 23,
+      "hype": 22,
       "impact": 25,
       "description": "Podkreślono wzrost polskiej gospodarki, jej 21. miejsce w świecie oraz dziesięciokrotny wzrost eksportu po integracji z UE. Zwrócono uwagę na deficyt budżetowy, deficyt handlowy z Chinami, rejestrację firm technologicznych w USA oraz brak realnych obniżek większości produktów w Black Friday."
     },
@@ -1456,7 +1474,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=910&s=site&k=moment"
         }
       ],
-      "hype": 13,
+      "hype": 12,
       "impact": 25,
       "description": "Rosja jest przedstawiana jako agresor stosujący taktykę salami oraz agentów jednorazowych. Analizy wskazują na możliwość jej konwencjonalnego pokonania mimo przewagi w ataku."
     },
@@ -1506,7 +1524,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/c0nGWITuobY?t=373&s=site&k=moment"
         }
       ],
-      "hype": 13,
+      "hype": 12,
       "impact": 25,
       "description": "Rynek pracy w Polsce charakteryzuje się wysoką produktywnością godzinową, ale występują problemy z niskimi płacami w handlu i nauce oraz ograniczeniami karier kobiet przez rodzicielstwo."
     },
@@ -1556,7 +1574,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?s=site&k=start"
         }
       ],
-      "hype": 13,
+      "hype": 12,
       "impact": 25,
       "description": "Strategia inwestycyjna opiera się na dywersyfikacji portfela poprzez akcje, obligacje i złoto, co ogranicza spadki w kryzysie do około 20 procent. Wskazano także na długoterminowe inwestycje Buffetta w spółki japońskie oraz wybór eMaklera na konto IKE lub IKZE w 2026 roku."
     },
@@ -1606,7 +1624,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/884tQHr1G9E?t=751&s=site&k=moment"
         }
       ],
-      "hype": 13,
+      "hype": 12,
       "impact": 17,
       "description": "Tworzenie treści wiąże się z monetyzacją kontrowersji i upokarzaniem osób z niepełnosprawnością lub negatywnym wpływem TikToka na poczucie jakości życia. W kwestii sukcesu wskazuje się na wyższość charyzmy nad strategią."
     },
@@ -1647,7 +1665,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/qIwuc4ZSCTo?t=255&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 25,
       "description": "Mężczyźni mają trudności z wyrażaniem emocji, są zagubieni przez zmiany ról społecznych oraz nie rozpoznają własnych potrzeb. Podcasty wskazują na różne aspekty problemów mężczyzn, od kwestii komunikacyjnych po społeczne i egzystencjalne."
     },
@@ -1688,7 +1706,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=818&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 25,
       "description": "Rosja przeznacza ogromne środki budżetowe na zbrojenia i przyszłe konflikty, choć wojna powoduje jednocześnie braki paliwa oraz konieczność sprzedaży złota."
     },
@@ -1729,7 +1747,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/GVDXAkTcIQs?t=3647&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 25,
       "description": "Podcasty wskazują na śmierć 1,5 miliona Polskich etnicznych, 10 tysięcy osób w katastrofie Wilhelma Gustloff oraz systemowe ludobójstwo jeńców Armii Czerwonej. Każdy odcinek skupia się na innej grupie ofiar i innym zdarzeniu."
     },
@@ -1770,7 +1788,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/0OHolS2Kcmg?t=1&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 25,
       "description": "Podcasty wskazują na ogromne straty Rosji, szacując liczbę zabitych i zaginionych żołnierzy na ponad 700 tysięcy osób. Pojawia się informacja o śmierci 65 procent mężczyzn w wieku od 18 do 24 lat."
     },
@@ -1811,7 +1829,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/884tQHr1G9E?t=1405&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 25,
       "description": "Wellness obejmuje dążenie do zdrowia w longevity, dyscyplinę treningową w odchudzaniu oraz komercjalizację nawyków na TikToku. Odcinki różnią się podejściem od zdrowia jako celu biologicznego po symbol statusu."
     },
@@ -1852,7 +1870,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/jEGoF2gxePM?t=184&s=site&k=start"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 17,
       "description": "Podcasty wskazują na dążenie Tuska do władzy, orientację europejską oraz polityczny deal z Kaczyńskim w 2020 roku. Pojawia się też informacja o jego problemach z płynnością języka angielskiego w Chinach."
     },
@@ -1893,7 +1911,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/jEGoF2gxePM?t=3162&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 17,
       "description": "Podcasty wskazują na trwający od 2015 roku kryzys Trybunału Konstytucyjnego oraz omawiają jego rozwiązanie. Pojawia się również bezpodstawna sugestia Daniela Olbrychskiego o spożyciu alkoholu przez Karola Nawrockiego przed wejściem do instytucji."
     },
@@ -1934,7 +1952,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/IIX7m6qceB0?t=1503&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 17,
       "description": "Wczesne chrześcijaństwo opierało się na przekazie ustnym, stosowało praktyki magiczne utożsamiane z modlitwą, a pierwsze wzmianki o obchodzeniu narodzin Chrystusa pochodzą z lat 330."
     },
@@ -1975,7 +1993,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?t=562&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 8,
       "description": "Oszczędzanie polega na nawyku płacenia sobie przed zakupami, wyborze produktów o niższym koszcie jednego użycia oraz transferze środków z TFI na tanie konto maklerskie."
     },
@@ -2042,6 +2060,38 @@
       "hype": 6,
       "impact": 17,
       "description": "Jedna publikacja informuje o zamrożeniu cen gazu w 2027 roku, a druga wskazuje na potrzebę współpracy międzynarodowej i norm jakościowych przy budowie elektrowni jądrowej."
+    },
+    {
+      "name": "Chińskie samochody",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-03T14:59:21+00:00",
+      "last": "2026-12-10T05:00:23+00:00",
+      "items": [
+        {
+          "id": "0al_w4gM1sA",
+          "channel": "Kanał Otwarty",
+          "title": "10.12: Zełenski krytykuje Trumpa, a prezydent Finlandii Ukrainę. Coraz więcej aut z Chin w Polsce",
+          "published": "2026-12-10T05:00:23+00:00",
+          "claim": "W Polsce zarejestrowano blisko 72 000 aut z Chin w dziesięciu miesiącach",
+          "t": "10:22",
+          "url": "https://podcast-digest.novvicki.pl/o/0al_w4gM1sA?t=622&s=site&k=moment"
+        },
+        {
+          "id": "jcC4i1EeBIg",
+          "channel": "TERAZ WP",
+          "title": "Czego Adam Kornacki nauczył się po latach w \"Zakupie Kontrolowanym\"? | TERAZ Korościel #10",
+          "published": "2026-12-03T14:59:21+00:00",
+          "claim": "Chińskie marki stają się konkurencją dla producentów europejskich",
+          "t": "33:06",
+          "url": "https://podcast-digest.novvicki.pl/o/jcC4i1EeBIg?t=1986&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 17,
+      "description": "W Polsce zarejestrowano blisko 72 000 aut z Chin w dziesięciu miesiącach. Chińskie marki stanowią konkurencję dla producentów europejskich."
     },
     {
       "name": "Geopolityka Ukrainy",
@@ -2204,6 +2254,38 @@
       "description": "Relacje polsko ukraińskie są analizowane przez pryzmat obecnego traktowania Polski jako przydatnego sojusznika oraz historycznych napięć z okresu przed II wojną światową."
     },
     {
+      "name": "Samochody elektryczne",
+      "world": "Nauka i technologia",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-03T14:59:21+00:00",
+      "last": "2026-12-17T05:00:08+00:00",
+      "items": [
+        {
+          "id": "NyymdiAuqCw",
+          "channel": "Kanał Otwarty",
+          "title": "17.12: Trump vs Zełenski, UE podpisała umowę z Indami,  prezydent podpisał Kartę Rodziny Mundurowej",
+          "published": "2026-12-17T05:00:08+00:00",
+          "claim": "Polska i Tajwan zbudują w Jaworznie centrum produkcji samochodów elektrycznych",
+          "t": "8:43",
+          "url": "https://podcast-digest.novvicki.pl/o/NyymdiAuqCw?t=523&s=site&k=moment"
+        },
+        {
+          "id": "jcC4i1EeBIg",
+          "channel": "TERAZ WP",
+          "title": "Czego Adam Kornacki nauczył się po latach w \"Zakupie Kontrolowanym\"? | TERAZ Korościel #10",
+          "published": "2026-12-03T14:59:21+00:00",
+          "claim": "Występuje niechęć do korzystania z aut elektrycznych na trasach",
+          "t": "28:59",
+          "url": "https://podcast-digest.novvicki.pl/o/jcC4i1EeBIg?t=1739&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 17,
+      "description": "W Jaworznie powstanie centrum produkcji samochodów elektrycznych, jednak pojawia się niechęć do ich użytkowania na trasach."
+    },
+    {
       "name": "Wpływ w mediach",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
@@ -2332,6 +2414,92 @@
       "description": "Teorie spiskowe wynikają z potrzeby kontroli i wyjaśnienia chaosu. W kontekście projektów ustaw pojawiają się zwolennicy niepotwierdzonej naukowo analizy bioenergetycznej."
     },
     {
+      "name": "Grupa G20",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 8,
+      "channels": 2,
+      "first": "2026-12-14T05:00:02+00:00",
+      "last": "2026-12-17T12:00:26+00:00",
+      "items": [
+        {
+          "id": "o8nAS8jqEPo",
+          "channel": "Kanał Otwarty",
+          "title": "Rosja blokuje Polskę w G20. Prof. Andrew Michta o wielkiej grze Trumpa - fragment live",
+          "published": "2026-12-17T12:00:26+00:00",
+          "claim": "Polska jest 21. gospodarką świata i przewyższa dwa kraje z G20",
+          "t": "2:41",
+          "url": "https://podcast-digest.novvicki.pl/o/o8nAS8jqEPo?t=161&s=site&k=moment"
+        },
+        {
+          "id": "UGRSRmF380w",
+          "channel": "Kanał Otwarty",
+          "title": "Cztery lata przy najważniejszym stole. Co Polska zyskała na G20? Igor Janke, Grzegorz Ślubowski",
+          "published": "2026-12-17T07:00:26+00:00",
+          "claim": "Obecność Polski na szczycie G20 pozwoliła na budowanie relacji z liderami takimi jak Donald Trump i Xi Jinping",
+          "t": "3:39",
+          "url": "https://podcast-digest.novvicki.pl/o/UGRSRmF380w?t=219&s=site&k=moment"
+        },
+        {
+          "id": "lZ7BDAO6le0",
+          "channel": "HISTORIA REALNA",
+          "title": "Spotkanie z Trumpem! Czy możemy ufać USA? Podsumowanie szczytu G20 - Krzysztof Rak i Piotr Zychowicz",
+          "published": "2026-12-16T18:07:09+00:00",
+          "claim": "Polska po raz pierwszy uczestniczyła w szczycie G20",
+          "t": "7:49",
+          "url": "https://podcast-digest.novvicki.pl/o/lZ7BDAO6le0?t=469&s=site&k=moment"
+        },
+        {
+          "id": "IM_LcXg2PPY",
+          "channel": "Kanał Otwarty",
+          "title": "16.12: Prezydent ostrzega, Ukraińcy ewakuują miejscowości,208 miliardów złotych deficytu budżetowego",
+          "published": "2026-12-16T05:00:30+00:00",
+          "claim": "Prezydent Nawrocki ostrzegł przed wykorzystywaniem energetyki jako broni",
+          "t": "1:20",
+          "url": "https://podcast-digest.novvicki.pl/o/IM_LcXg2PPY?t=80&s=site&k=moment"
+        },
+        {
+          "id": "onUlhmVnh7E",
+          "channel": "HISTORIA REALNA",
+          "title": "Nawrocki u Trumpa! Przemówienie Putina. Ławrow na bankiecie. Kulisy G20 — Piotr Zychowicz",
+          "published": "2026-12-15T09:54:24+00:00",
+          "claim": "Polska po raz pierwszy uczestniczyła w szczycie G20 dzięki przekroczeniu biliona dolarów PKB",
+          "t": "21:00",
+          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=1260&s=site&k=moment"
+        },
+        {
+          "id": "s8o_ODqQ6yk",
+          "channel": "Kanał Otwarty",
+          "title": "Andrew Michta: Polska na G20 dzięki USA. Co zyskamy na zaproszeniu Trumpa? LIVE",
+          "published": "2026-12-14T14:02:47+00:00",
+          "claim": "Polska uczestniczy w szczycie, podczas gdy Władimir Putin łączy się z nim tylko przez wideokonferencję",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=112&s=site&k=start"
+        },
+        {
+          "id": "-tkUOrVLWxs",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk wrócił z Chin. Co Polska naprawdę na tym zyska? Paweł Blajer, Grzegorz Ślubowski",
+          "published": "2026-12-14T12:00:07+00:00",
+          "claim": "Udział Polski w szczycie G20 stanowi nobilitację i wejście do wyższej ligi",
+          "t": "22:23",
+          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=1343&s=site&k=moment"
+        },
+        {
+          "id": "tr1QnwOxuLk",
+          "channel": "Kanał Otwarty",
+          "title": "14.12: Prezydent Nawrocki krytykuje Komisję Europejską, część państw grupy G-20 przeciwko Polsce",
+          "published": "2026-12-14T05:00:02+00:00",
+          "claim": "Państwa BRICS sprzeciwiają się przyjęciu Polski do grupy G20",
+          "t": "3:11",
+          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
+        }
+      ],
+      "hype": 25,
+      "impact": 17,
+      "description": "Podcasty wskazują na pierwszy udział Polski w szczycie G20 jako nobilitację wynikającą z przekroczenia biliona dolarów PKB. Zwracają uwagę na budowanie relacji z liderami oraz sprzeciw państw BRICS wobec przyjęcia Polski do grupy."
+    },
+    {
       "name": "Obwód królewiecki",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -2404,96 +2572,28 @@
           "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=910&s=site&k=moment"
         }
       ],
-      "hype": 23,
+      "hype": 22,
       "impact": 25,
       "description": "Obwód królewiecki służy Rosji do koncentracji wojsk, rakiet i potencjalnej broni jądrowej w celu testowania NATO oraz wywierania nacisku hybrydowego. Pojawiają się informacje o planach zwiększenia liczby żołnierzy do 40 000 oraz opinia, że w pełnej wojnie eksklawa będzie ciężarem logistycznym."
-    },
-    {
-      "name": "Grupa G20",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 7,
-      "channels": 2,
-      "first": "2026-12-14T05:00:02+00:00",
-      "last": "2026-12-17T07:00:26+00:00",
-      "items": [
-        {
-          "id": "UGRSRmF380w",
-          "channel": "Kanał Otwarty",
-          "title": "Cztery lata przy najważniejszym stole. Co Polska zyskała na G20? Igor Janke, Grzegorz Ślubowski",
-          "published": "2026-12-17T07:00:26+00:00",
-          "claim": "Obecność Polski na szczycie G20 pozwoliła na budowanie relacji z liderami takimi jak Donald Trump i Xi Jinping",
-          "t": "3:39",
-          "url": "https://podcast-digest.novvicki.pl/o/UGRSRmF380w?t=219&s=site&k=moment"
-        },
-        {
-          "id": "lZ7BDAO6le0",
-          "channel": "HISTORIA REALNA",
-          "title": "Spotkanie z Trumpem! Czy możemy ufać USA? Podsumowanie szczytu G20 - Krzysztof Rak i Piotr Zychowicz",
-          "published": "2026-12-16T18:07:09+00:00",
-          "claim": "Polska po raz pierwszy uczestniczyła w szczycie G20",
-          "t": "7:49",
-          "url": "https://podcast-digest.novvicki.pl/o/lZ7BDAO6le0?t=469&s=site&k=moment"
-        },
-        {
-          "id": "IM_LcXg2PPY",
-          "channel": "Kanał Otwarty",
-          "title": "16.12: Prezydent ostrzega, Ukraińcy ewakuują miejscowości,208 miliardów złotych deficytu budżetowego",
-          "published": "2026-12-16T05:00:30+00:00",
-          "claim": "Prezydent Nawrocki ostrzegł przed wykorzystywaniem energetyki jako broni",
-          "t": "1:20",
-          "url": "https://podcast-digest.novvicki.pl/o/IM_LcXg2PPY?t=80&s=site&k=moment"
-        },
-        {
-          "id": "onUlhmVnh7E",
-          "channel": "HISTORIA REALNA",
-          "title": "Nawrocki u Trumpa! Przemówienie Putina. Ławrow na bankiecie. Kulisy G20 — Piotr Zychowicz",
-          "published": "2026-12-15T09:54:24+00:00",
-          "claim": "Polska po raz pierwszy uczestniczyła w szczycie G20 dzięki przekroczeniu biliona dolarów PKB",
-          "t": "21:00",
-          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=1260&s=site&k=moment"
-        },
-        {
-          "id": "s8o_ODqQ6yk",
-          "channel": "Kanał Otwarty",
-          "title": "Andrew Michta: Polska na G20 dzięki USA. Co zyskamy na zaproszeniu Trumpa? LIVE",
-          "published": "2026-12-14T14:02:47+00:00",
-          "claim": "Polska uczestniczy w szczycie, podczas gdy Władimir Putin łączy się z nim tylko przez wideokonferencję",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=112&s=site&k=start"
-        },
-        {
-          "id": "-tkUOrVLWxs",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk wrócił z Chin. Co Polska naprawdę na tym zyska? Paweł Blajer, Grzegorz Ślubowski",
-          "published": "2026-12-14T12:00:07+00:00",
-          "claim": "Udział Polski w szczycie G20 stanowi nobilitację i wejście do wyższej ligi",
-          "t": "22:23",
-          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=1343&s=site&k=moment"
-        },
-        {
-          "id": "tr1QnwOxuLk",
-          "channel": "Kanał Otwarty",
-          "title": "14.12: Prezydent Nawrocki krytykuje Komisję Europejską, część państw grupy G-20 przeciwko Polsce",
-          "published": "2026-12-14T05:00:02+00:00",
-          "claim": "Państwa BRICS sprzeciwiają się przyjęciu Polski do grupy G20",
-          "t": "3:11",
-          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
-        }
-      ],
-      "hype": 23,
-      "impact": 17,
-      "description": "Podcasty wskazują na pierwszą obecność Polski na szczycie G20 dzięki przekroczeniu biliona dolarów PKB oraz nobilitację i budowanie relacji z liderami. Wspominają o sprzeciwie państw BRICS oraz ostrzeżeniu prezydenta Nawrockiego przed energetyką jako bronią."
     },
     {
       "name": "Relacje USA i Rosji",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
-      "episodes": 6,
+      "episodes": 7,
       "channels": 2,
       "first": "2026-12-07T09:48:52+00:00",
-      "last": "2026-12-16T18:07:09+00:00",
+      "last": "2026-12-17T09:49:55+00:00",
       "items": [
+        {
+          "id": "uTBCgkoT8cU",
+          "channel": "HISTORIA REALNA",
+          "title": "Cena pokoju? Zeleński ustąpi w zamian za zakończenie wojny? — Piotr Zychowicz",
+          "published": "2026-12-17T09:49:55+00:00",
+          "claim": "Istnieje ryzyko resetu relacji USA i Rosji kosztem Ukrainy oraz Polski",
+          "t": "15:49",
+          "url": "https://podcast-digest.novvicki.pl/o/uTBCgkoT8cU?t=949&s=site&k=moment"
+        },
         {
           "id": "lZ7BDAO6le0",
           "channel": "HISTORIA REALNA",
@@ -2549,9 +2649,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=947&s=site&k=moment"
         }
       ],
-      "hype": 19,
+      "hype": 22,
       "impact": 17,
-      "description": "Donald Trump dąży do osłabienia relacji Pekinu z Moskwą i negocjuje zawieszenia broni. Odnotowano również tajną wizytę szefa FBI w Moskwie dotyczącą cyberbezpieczeństwa i sygnałów do Chin."
+      "description": "Podcasty wskazują na działania Donalda Trumpa w celu wynegocjowania rozejmu oraz osłabienia relacji Rosji z Chinami. Wspominają o tajnej wizycie szefa FBI w Moskwie oraz ryzyku resetu relacji USA i Rosji kosztem Polski i Ukrainy."
     },
     {
       "name": "Polityka Izraela",
@@ -2658,7 +2758,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=503&s=site&k=moment"
         }
       ],
-      "hype": 13,
+      "hype": 12,
       "impact": 33,
       "description": "Męskość jest definiowana przez status społeczny, pieniądze, racjonalność lub toksyczne wzorce i lęk przed byciem ofiarą. Różnice pojawiają się w kwestii stabilności emocjonalnej oraz obaw dotyczących sprawności seksualnej i oceny partnerki."
     },
@@ -2708,7 +2808,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=597&s=site&k=moment"
         }
       ],
-      "hype": 13,
+      "hype": 12,
       "impact": 17,
       "description": "Relacje z Rosją są przedstawiane jako zagrożenie i obszar rywalizacji w ONZ, ale także jako cel odbudowy handlu przez AfD. Wpływ na sentyment do Rosji w Serbii ma pamięć o nalotach NATO."
     },
@@ -2758,7 +2858,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/C4VDqZKj8lM?t=203&s=site&k=moment"
         }
       ],
-      "hype": 13,
+      "hype": 12,
       "impact": 8,
       "description": "Dyskusje dotyczą krytyki Komisji Europejskiej, zniechęcenia mieszkańców Bałkanów oraz planów reformy UE przez Marine Le Pen i rozważań nad odwróceniem Brexitu. Odcinki różnią się perspektywą, skupiając się na różnych krajach i politykach."
     },
@@ -2799,7 +2899,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/gvvp3d1Sby8?t=1264&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 25,
       "description": "Kryzys mieszkaniowy wiąże się ze wzrostem cen przez program bezpieczny kredyt 2%, ryzykiem utraty środków przy zakupach od dewelopera oraz dominacją celów inwestycyjnych w transakcjach."
     },
@@ -2840,7 +2940,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Kdbn-79RC4o?t=2015&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 17,
       "description": "Chińczycy widzą w Polakach pracowitych ludzi, a niemieccy generałowie uznawali ich za mężnych przeciwników. Jednocześnie Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu."
     },
@@ -2881,7 +2981,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Cj79hBwCxUE?t=82&s=site&k=start"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 8,
       "description": "Omówiono zniesienie limitu kadencji dla włodarzy, porozumienie PSL z Konfederacją i Rozwojem Plus oraz propozycję wyboru sędziów TK przez włodarzy gmin."
     },
@@ -2922,41 +3022,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1917&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 8,
       "description": "Wpływy AfD objawiają się poprzez objęcie funkcji premiera landu Saksonia Anhalt przez Ulricha Sigmunda oraz dążenie do zamknięcia tematu zbrodni nazizmu. Pojawia się postulat nawiązywania kontaktów z tą partią dla ochrony interesów Polski."
-    },
-    {
-      "name": "Chińskie samochody",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-12-03T14:59:21+00:00",
-      "last": "2026-12-10T05:00:23+00:00",
-      "items": [
-        {
-          "id": "0al_w4gM1sA",
-          "channel": "Kanał Otwarty",
-          "title": "10.12: Zełenski krytykuje Trumpa, a prezydent Finlandii Ukrainę. Coraz więcej aut z Chin w Polsce",
-          "published": "2026-12-10T05:00:23+00:00",
-          "claim": "W Polsce zarejestrowano blisko 72 000 aut z Chin w dziesięciu miesiącach",
-          "t": "10:22",
-          "url": "https://podcast-digest.novvicki.pl/o/0al_w4gM1sA?t=622&s=site&k=moment"
-        },
-        {
-          "id": "jcC4i1EeBIg",
-          "channel": "TERAZ WP",
-          "title": "Czego Adam Kornacki nauczył się po latach w \"Zakupie Kontrolowanym\"? | TERAZ Korościel #10",
-          "published": "2026-12-03T14:59:21+00:00",
-          "claim": "Chińskie marki stają się konkurencją dla producentów europejskich",
-          "t": "33:06",
-          "url": "https://podcast-digest.novvicki.pl/o/jcC4i1EeBIg?t=1986&s=site&k=moment"
-        }
-      ],
-      "hype": 6,
-      "impact": 17,
-      "description": "W Polsce zarejestrowano blisko 72 000 aut z Chin w dziesięciu miesiącach. Chińskie marki stanowią konkurencję dla producentów europejskich."
     },
     {
       "name": "Dobór naturalny",
@@ -2989,6 +3057,38 @@
       "hype": 6,
       "impact": 17,
       "description": "Radio Naukowe wskazuje na dążenie gatunków do przetrwania w sieci współzależności, podczas gdy This is IT twierdzi, że medycyna i planowanie rodziny zatrzymały dobór naturalny."
+    },
+    {
+      "name": "Globalne łańcuchy wartości",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-10T07:00:28+00:00",
+      "last": "2026-12-17T14:54:53+00:00",
+      "items": [
+        {
+          "id": "b5QvcZQMYO4",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Indie niemal wyeliminowały ubóstwo (ale czy się wzbogacą?)",
+          "published": "2026-12-17T14:54:53+00:00",
+          "claim": "Indie odpowiadają obecnie za około połowę amerykańskiego importu smartfonów",
+          "t": "12:22",
+          "url": "https://podcast-digest.novvicki.pl/o/b5QvcZQMYO4?t=742&s=site&k=moment"
+        },
+        {
+          "id": "T9BKZuZd-nE",
+          "channel": "Radio Naukowe",
+          "title": "Kto zarabia na Twoich zakupach? Globalne Łańcuchy Wartości | prof. Aleksandra Parteka",
+          "published": "2026-12-10T07:00:28+00:00",
+          "claim": "Największe zyski generują etapy projektowania oraz marketingu i sprzedaży",
+          "t": "8:48",
+          "url": "https://podcast-digest.novvicki.pl/o/T9BKZuZd-nE?t=528&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 17,
+      "description": "Indie odpowiadają za około połowę amerykańskiego importu smartfonów, a największe zyski generują etapy projektowania oraz marketingu i sprzedaży."
     },
     {
       "name": "Kryzys zadłużenia",
@@ -3151,38 +3251,6 @@
       "description": "Rosyjski sektor paliwowy mierzy się z ograniczeniami sprzedaży paliw przez Gazprom Neft i Rosneft oraz spadkiem przetwórstwa o 45 procent wskutek ataków na rafinerie."
     },
     {
-      "name": "Samochody elektryczne",
-      "world": "Nauka i technologia",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-12-03T14:59:21+00:00",
-      "last": "2026-12-17T05:00:08+00:00",
-      "items": [
-        {
-          "id": "NyymdiAuqCw",
-          "channel": "Kanał Otwarty",
-          "title": "17.12: Trump vs Zełenski, UE podpisała umowę z Indami,  prezydent podpisał Kartę Rodziny Mundurowej",
-          "published": "2026-12-17T05:00:08+00:00",
-          "claim": "Polska i Tajwan zbudują w Jaworznie centrum produkcji samochodów elektrycznych",
-          "t": "8:43",
-          "url": "https://podcast-digest.novvicki.pl/o/NyymdiAuqCw?t=523&s=site&k=moment"
-        },
-        {
-          "id": "jcC4i1EeBIg",
-          "channel": "TERAZ WP",
-          "title": "Czego Adam Kornacki nauczył się po latach w \"Zakupie Kontrolowanym\"? | TERAZ Korościel #10",
-          "published": "2026-12-03T14:59:21+00:00",
-          "claim": "Występuje niechęć do korzystania z aut elektrycznych na trasach",
-          "t": "28:59",
-          "url": "https://podcast-digest.novvicki.pl/o/jcC4i1EeBIg?t=1739&s=site&k=moment"
-        }
-      ],
-      "hype": 6,
-      "impact": 17,
-      "description": "W Jaworznie powstanie centrum produkcji samochodów elektrycznych, jednak pojawia się niechęć do ich użytkowania na trasach."
-    },
-    {
       "name": "Taktyka dronów",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -3343,6 +3411,38 @@
       "description": "David Lisnard staje się istotnym graczem francuskiej prawicy i ma szansę pokonać Marine Le Pen w drugiej turze wyborów."
     },
     {
+      "name": "Wymiana jeńców",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-13T12:46:38+00:00",
+      "last": "2026-12-17T09:49:55+00:00",
+      "items": [
+        {
+          "id": "uTBCgkoT8cU",
+          "channel": "HISTORIA REALNA",
+          "title": "Cena pokoju? Zeleński ustąpi w zamian za zakończenie wojny? — Piotr Zychowicz",
+          "published": "2026-12-17T09:49:55+00:00",
+          "claim": "Na granicy białorusko ukraińskiej przeprowadzono wymianę 2004 jeńców",
+          "t": "55:58",
+          "url": "https://podcast-digest.novvicki.pl/o/uTBCgkoT8cU?t=3358&s=site&k=moment"
+        },
+        {
+          "id": "t7i0FygoKPM",
+          "channel": "HISTORIA REALNA",
+          "title": "Ukraina w szoku! Krwawy atak dronów na cywilów. Trump załatwił rozejm? - Lachowski i Zychowicz",
+          "published": "2026-12-13T12:46:38+00:00",
+          "claim": "Odbyła się największa w historii wojny wymiana obejmująca 3404 osoby z obu stron",
+          "t": "28:31",
+          "url": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?t=1711&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 8,
+      "description": "Podcasty informują o wymianach jeńców na granicy białorusko ukraińskiej obejmującej 2004 osoby oraz o największej w historii wojny wymianie 3404 osób."
+    },
+    {
       "name": "Badania neutrin",
       "world": "Nauka i technologia",
       "ring": "NEXT",
@@ -3359,6 +3459,29 @@
           "claim": "Obserwatorium IceCube służy do badania neutrin i poszukiwania ciemnej materii",
           "t": "6:52",
           "url": "https://podcast-digest.novvicki.pl/o/-If2VgjiPyE?t=412&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Bogactwo młodych ludzi",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-17T14:50:15+00:00",
+      "last": "2026-12-17T14:50:15+00:00",
+      "items": [
+        {
+          "id": "AzjB9phKE58",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "MILIONERZY z TikToka pokazują Ci CZYM JEST PRAWDZIWE ŻYCIE.",
+          "published": "2026-12-17T14:50:15+00:00",
+          "claim": "W USA mniej niż 1% osób poniżej 25 roku życia jest milionerem",
+          "t": "12:52",
+          "url": "https://podcast-digest.novvicki.pl/o/AzjB9phKE58?t=772&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -3504,22 +3627,22 @@
       "description": ""
     },
     {
-      "name": "Inwestycje luksusowe w Albanii",
+      "name": "Gospodarka Indii",
       "world": "Gospodarka i pieniądze",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-13T16:00:11+00:00",
-      "last": "2026-12-13T16:00:11+00:00",
+      "first": "2026-12-17T14:54:53+00:00",
+      "last": "2026-12-17T14:54:53+00:00",
       "items": [
         {
-          "id": "4bBMuy2yu48",
-          "channel": "Kanał Otwarty",
-          "title": "Flamingi kontra miliardy dolarów. Inwestycje rodziny Trumpa w Albanii - reportaż Kanału Otwartego",
-          "published": "2026-12-13T16:00:11+00:00",
-          "claim": "Luksusowe kurorty powstają na chronionych terenach i dawnych bazach wojskowych bez przejrzystości",
-          "t": "3:16",
-          "url": "https://podcast-digest.novvicki.pl/o/4bBMuy2yu48?t=196&s=site&k=moment"
+          "id": "b5QvcZQMYO4",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Indie niemal wyeliminowały ubóstwo (ale czy się wzbogacą?)",
+          "published": "2026-12-17T14:54:53+00:00",
+          "claim": "Indie mogą osiągnąć status państwa o wysokim dochodzie w latach 40. lub 50. XXI wieku",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/b5QvcZQMYO4?t=191&s=site&k=start"
         }
       ],
       "hype": 3,
@@ -3573,22 +3696,22 @@
       "description": ""
     },
     {
-      "name": "Kryptografia postkwantowa",
-      "world": "Nauka i technologia",
+      "name": "Oszustwa finansowe",
+      "world": "Gospodarka i pieniądze",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-14T12:11:03+00:00",
-      "last": "2026-12-14T12:11:03+00:00",
+      "first": "2026-12-17T14:50:15+00:00",
+      "last": "2026-12-17T14:50:15+00:00",
       "items": [
         {
-          "id": "iJ14DiFgLUU",
-          "channel": "TERAZ WP",
-          "title": "Czy rozwój AI ma granice? I dr Tomasz Miller, dr Bartosz Naskręcki I Teraz WP debata #11",
-          "published": "2026-12-14T12:11:03+00:00",
-          "claim": "Rozwój technologii stwarza zagrożenia dla współczesnej kryptografii i wymusza wdrożenie nowych protokołów",
-          "t": "1:07:34",
-          "url": "https://podcast-digest.novvicki.pl/o/iJ14DiFgLUU?t=4054&s=site&k=moment"
+          "id": "AzjB9phKE58",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "MILIONERZY z TikToka pokazują Ci CZYM JEST PRAWDZIWE ŻYCIE.",
+          "published": "2026-12-17T14:50:15+00:00",
+          "claim": "Metoda pump and dump polega na sztucznym zawyżaniu kursu niszowych aktywów",
+          "t": "32:32",
+          "url": "https://podcast-digest.novvicki.pl/o/AzjB9phKE58?t=1952&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -3596,45 +3719,22 @@
       "description": ""
     },
     {
-      "name": "Patriotyzm gospodarczy",
-      "world": "Gospodarka i pieniądze",
+      "name": "Psychologia sukcesu",
+      "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-14T05:00:02+00:00",
-      "last": "2026-12-14T05:00:02+00:00",
+      "first": "2026-12-17T14:50:15+00:00",
+      "last": "2026-12-17T14:50:15+00:00",
       "items": [
         {
-          "id": "tr1QnwOxuLk",
-          "channel": "Kanał Otwarty",
-          "title": "14.12: Prezydent Nawrocki krytykuje Komisję Europejską, część państw grupy G-20 przeciwko Polsce",
-          "published": "2026-12-14T05:00:02+00:00",
-          "claim": "JD Vance wzywa amerykańskie korporacje do przejścia na patriotyzm gospodarczy",
-          "t": "5:58",
-          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=358&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Raty 0%",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-14T16:50:28+00:00",
-      "last": "2026-12-14T16:50:28+00:00",
-      "items": [
-        {
-          "id": "M3Jv38xfptY",
-          "channel": "Marcin Iwuć",
-          "title": "Raty 0%. Myślisz, że robisz świetny interes? Właśnie na to liczą!",
-          "published": "2026-12-14T16:50:28+00:00",
-          "claim": "Klienci korzystający z rat 0% wydają w sklepach o 20 do 35% więcej pieniędzy",
-          "t": "5:39",
-          "url": "https://podcast-digest.novvicki.pl/o/M3Jv38xfptY?t=339&s=site&k=moment"
+          "id": "AzjB9phKE58",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "MILIONERZY z TikToka pokazują Ci CZYM JEST PRAWDZIWE ŻYCIE.",
+          "published": "2026-12-17T14:50:15+00:00",
+          "claim": "Heurystyka dostępności powoduje przecenianie częstotliwości szybkich sukcesów finansowych",
+          "t": "10:49",
+          "url": "https://podcast-digest.novvicki.pl/o/AzjB9phKE58?t=649&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -3665,22 +3765,22 @@
       "description": ""
     },
     {
-      "name": "Roboty humanoidalne",
-      "world": "Nauka i technologia",
+      "name": "Reindustrializacja USA",
+      "world": "Gospodarka i pieniądze",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-14T14:51:53+00:00",
-      "last": "2026-12-14T14:51:53+00:00",
+      "first": "2026-12-17T12:00:26+00:00",
+      "last": "2026-12-17T12:00:26+00:00",
       "items": [
         {
-          "id": "32TFIrTVOG8",
-          "channel": "HISTORIA REALNA",
-          "title": "Roboty nas zastąpią! Szansa czy zagrożenie dla świata? - dr Tomasz Rożek i Piotr Zychowicz",
-          "published": "2026-12-14T14:51:53+00:00",
-          "claim": "Masowe wprowadzenie robotów domowych ograniczają wysokie koszty oraz problemy z magazynowaniem energii",
-          "t": "36:08",
-          "url": "https://podcast-digest.novvicki.pl/o/32TFIrTVOG8?t=2168&s=site&k=moment"
+          "id": "o8nAS8jqEPo",
+          "channel": "Kanał Otwarty",
+          "title": "Rosja blokuje Polskę w G20. Prof. Andrew Michta o wielkiej grze Trumpa - fragment live",
+          "published": "2026-12-17T12:00:26+00:00",
+          "claim": "Trump planuje reindustrializację USA poprzez dominację energetyczną i produkcję dual use",
+          "t": "11:02",
+          "url": "https://podcast-digest.novvicki.pl/o/o8nAS8jqEPo?t=662&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -3734,22 +3834,22 @@
       "description": ""
     },
     {
-      "name": "Zdolność kredytowa",
-      "world": "Gospodarka i pieniądze",
+      "name": "Walka z ubóstwem",
+      "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-14T16:50:28+00:00",
-      "last": "2026-12-14T16:50:28+00:00",
+      "first": "2026-12-17T14:54:53+00:00",
+      "last": "2026-12-17T14:54:53+00:00",
       "items": [
         {
-          "id": "M3Jv38xfptY",
-          "channel": "Marcin Iwuć",
-          "title": "Raty 0%. Myślisz, że robisz świetny interes? Właśnie na to liczą!",
-          "published": "2026-12-14T16:50:28+00:00",
-          "claim": "Korzystanie z rat 0% jest widoczne dla banku i obniża zdolność kredytową",
-          "t": "9:51",
-          "url": "https://podcast-digest.novvicki.pl/o/M3Jv38xfptY?t=591&s=site&k=moment"
+          "id": "b5QvcZQMYO4",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Indie niemal wyeliminowały ubóstwo (ale czy się wzbogacą?)",
+          "published": "2026-12-17T14:54:53+00:00",
+          "claim": "Skrajne ubóstwo w Indiach spadło z 27% do 2,6% w 2023 roku",
+          "t": "3:05",
+          "url": "https://podcast-digest.novvicki.pl/o/b5QvcZQMYO4?t=185&s=site&k=moment"
         }
       ],
       "hype": 3,

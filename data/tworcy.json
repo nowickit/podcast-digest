@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:57:32+00:00",
+  "updated": "2026-12-17T16:54:52+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -22,29 +22,29 @@
     },
     {
       "channel": "Good Times Bad Times Polska",
-      "episodes": 7,
-      "rated": 7,
+      "episodes": 8,
+      "rated": 8,
       "clickbait": {
-        "nie": 4,
+        "nie": 5,
         "trochę": 1,
         "tak": 2
       },
-      "tracked": 19,
+      "tracked": 20,
       "title_changed": 3,
-      "thumb_tracked": 17,
+      "thumb_tracked": 18,
       "thumb_changed": 2,
       "direct_starts": 2,
-      "last_published": "2026-12-11T17:35:20+00:00",
-      "clickbait_index": 36,
-      "avg_start_s": 113,
-      "avg_duration_s": 2746
+      "last_published": "2026-12-17T14:54:53+00:00",
+      "clickbait_index": 31,
+      "avg_start_s": 123,
+      "avg_duration_s": 2626
     },
     {
       "channel": "HISTORIA REALNA",
-      "episodes": 23,
-      "rated": 23,
+      "episodes": 24,
+      "rated": 24,
       "clickbait": {
-        "nie": 2,
+        "nie": 3,
         "trochę": 16,
         "tak": 5
       },
@@ -53,17 +53,17 @@
       "thumb_tracked": 27,
       "thumb_changed": 0,
       "direct_starts": 1,
-      "last_published": "2026-12-16T18:07:09+00:00",
-      "clickbait_index": 57,
-      "avg_start_s": 152,
-      "avg_duration_s": 4729
+      "last_published": "2026-12-17T09:49:55+00:00",
+      "clickbait_index": 54,
+      "avg_start_s": 160,
+      "avg_duration_s": 4767
     },
     {
       "channel": "Kanał Otwarty",
-      "episodes": 43,
-      "rated": 43,
+      "episodes": 44,
+      "rated": 44,
       "clickbait": {
-        "nie": 28,
+        "nie": 29,
         "trochę": 14,
         "tak": 1
       },
@@ -72,10 +72,10 @@
       "thumb_tracked": 44,
       "thumb_changed": 2,
       "direct_starts": 0,
-      "last_published": "2026-12-17T07:00:26+00:00",
-      "clickbait_index": 19,
+      "last_published": "2026-12-17T12:00:26+00:00",
+      "clickbait_index": 18,
       "avg_start_s": 88,
-      "avg_duration_s": 2356
+      "avg_duration_s": 2374
     },
     {
       "channel": "Marcin Iwuć",
@@ -117,22 +117,22 @@
     },
     {
       "channel": "Nie wiem, ale się dowiem!",
-      "episodes": 12,
-      "rated": 12,
+      "episodes": 13,
+      "rated": 13,
       "clickbait": {
         "nie": 1,
-        "trochę": 8,
+        "trochę": 9,
         "tak": 3
       },
-      "tracked": 13,
+      "tracked": 14,
       "title_changed": 3,
-      "thumb_tracked": 12,
+      "thumb_tracked": 13,
       "thumb_changed": 0,
       "direct_starts": 0,
-      "last_published": "2026-12-14T18:29:43+00:00",
+      "last_published": "2026-12-17T14:50:15+00:00",
       "clickbait_index": 58,
-      "avg_start_s": 147,
-      "avg_duration_s": 2256
+      "avg_start_s": 137,
+      "avg_duration_s": 2252
     },
     {
       "channel": "Przemek Górczyk Podcast",
