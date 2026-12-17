@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:06:55+00:00",
+  "updated": "2026-12-17T21:45:14+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1438,6 +1438,65 @@
       "description": "Rosyjska propaganda służy kontroli społeczeństwa, budowaniu wizerunku prezydenta oraz destabilizacji Polski. Wykorzystuje dezinformację, fałszywe stenogramy i symbole historyczne, dopuszczając jednocześnie kontrolowaną krytykę armii."
     },
     {
+      "name": "Strategia inwestycyjna",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 5,
+      "channels": 3,
+      "first": "2026-11-16T17:01:39+00:00",
+      "last": "2026-12-16T12:41:27+00:00",
+      "items": [
+        {
+          "id": "StmS32MCyFU",
+          "channel": "Marcin Iwuć",
+          "title": "Masz strategię inwestycyjną? Sprawdź, czy nie jest najgorsza [NOWY KALKULATOR]",
+          "published": "2026-12-16T12:41:27+00:00",
+          "claim": "Najgorsza strategia to taka której inwestor nie jest w stanie utrzymać podczas spadków",
+          "t": "8:01",
+          "url": "https://podcast-digest.novvicki.pl/o/StmS32MCyFU?t=481&s=site&k=moment"
+        },
+        {
+          "id": "KSLVAWs-EHE",
+          "channel": "TERAZ WP",
+          "title": "Światowa gospodarka zmierza w niebezpiecznym kierunku I Kuczyński, Zalewski I Teraz WP debata #10",
+          "published": "2026-12-07T12:44:23+00:00",
+          "claim": "Dywersyfikacja portfela powinna obejmować akcje, obligacje oraz fizyczne złoto",
+          "t": "52:33",
+          "url": "https://podcast-digest.novvicki.pl/o/KSLVAWs-EHE?t=3153&s=site&k=moment"
+        },
+        {
+          "id": "G9PCoSPX4wU",
+          "channel": "Kanał Otwarty",
+          "title": "Europa w kryzysie, potęga Chin, powrót Wielkiej Brytanii do UE i fenomen Buffetta",
+          "published": "2026-12-07T07:00:09+00:00",
+          "claim": "Warren Buffett inwestował długoterminowo w niedoszacowane spółki japońskie",
+          "t": "36:11",
+          "url": "https://podcast-digest.novvicki.pl/o/G9PCoSPX4wU?t=2171&s=site&k=moment"
+        },
+        {
+          "id": "xCeWiYxyxZw",
+          "channel": "Marcin Iwuć",
+          "title": "Myślisz, że wytrzymasz krach? Odwaga znika po pierwszych 10% spadku",
+          "published": "2026-11-26T16:50:18+00:00",
+          "claim": "Zróżnicowany portfel z akcjami, obligacjami i złotem ogranicza spadki w kryzysie do około 20 procent",
+          "t": "8:00",
+          "url": "https://podcast-digest.novvicki.pl/o/xCeWiYxyxZw?t=480&s=site&k=moment"
+        },
+        {
+          "id": "Fu8P_wcaiM0",
+          "channel": "Marcin Iwuć",
+          "title": "Gdzie założyć IKE lub IKZE w 2026? ❌ TYCH kont unikaj jak ognia [Ranking IKE IKZE 2026]",
+          "published": "2026-11-16T17:01:39+00:00",
+          "claim": "eMakler jest najlepszym wyborem na konto IKE lub IKZE w 2026 roku ze względu na stałe niskie koszty",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?s=site&k=start"
+        }
+      ],
+      "hype": 16,
+      "impact": 25,
+      "description": "Strategia inwestycyjna powinna opierać się na dywersyfikacji portfela poprzez akcje, obligacje i złoto w celu ograniczenia spadków. Podkreślono znaczenie wytrwałości inwestora oraz długoterminowe podejście Warrena Buffetta do niedoszacowanych spółek."
+    },
+    {
       "name": "Postrzeganie Rosji",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
@@ -1536,56 +1595,6 @@
       "hype": 12,
       "impact": 25,
       "description": "Rynek pracy w Polsce charakteryzuje się wysoką produktywnością godzinową, ale występują problemy z niskimi płacami w handlu i nauce oraz ograniczeniami karier kobiet przez rodzicielstwo."
-    },
-    {
-      "name": "Strategia inwestycyjna",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NOW",
-      "episodes": 4,
-      "channels": 3,
-      "first": "2026-11-16T17:01:39+00:00",
-      "last": "2026-12-07T12:44:23+00:00",
-      "items": [
-        {
-          "id": "KSLVAWs-EHE",
-          "channel": "TERAZ WP",
-          "title": "Światowa gospodarka zmierza w niebezpiecznym kierunku I Kuczyński, Zalewski I Teraz WP debata #10",
-          "published": "2026-12-07T12:44:23+00:00",
-          "claim": "Dywersyfikacja portfela powinna obejmować akcje, obligacje oraz fizyczne złoto",
-          "t": "52:33",
-          "url": "https://podcast-digest.novvicki.pl/o/KSLVAWs-EHE?t=3153&s=site&k=moment"
-        },
-        {
-          "id": "G9PCoSPX4wU",
-          "channel": "Kanał Otwarty",
-          "title": "Europa w kryzysie, potęga Chin, powrót Wielkiej Brytanii do UE i fenomen Buffetta",
-          "published": "2026-12-07T07:00:09+00:00",
-          "claim": "Warren Buffett inwestował długoterminowo w niedoszacowane spółki japońskie",
-          "t": "36:11",
-          "url": "https://podcast-digest.novvicki.pl/o/G9PCoSPX4wU?t=2171&s=site&k=moment"
-        },
-        {
-          "id": "xCeWiYxyxZw",
-          "channel": "Marcin Iwuć",
-          "title": "Myślisz, że wytrzymasz krach? Odwaga znika po pierwszych 10% spadku",
-          "published": "2026-11-26T16:50:18+00:00",
-          "claim": "Zróżnicowany portfel z akcjami, obligacjami i złotem ogranicza spadki w kryzysie do około 20 procent",
-          "t": "8:00",
-          "url": "https://podcast-digest.novvicki.pl/o/xCeWiYxyxZw?t=480&s=site&k=moment"
-        },
-        {
-          "id": "Fu8P_wcaiM0",
-          "channel": "Marcin Iwuć",
-          "title": "Gdzie założyć IKE lub IKZE w 2026? ❌ TYCH kont unikaj jak ognia [Ranking IKE IKZE 2026]",
-          "published": "2026-11-16T17:01:39+00:00",
-          "claim": "eMakler jest najlepszym wyborem na konto IKE lub IKZE w 2026 roku ze względu na stałe niskie koszty",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?s=site&k=start"
-        }
-      ],
-      "hype": 12,
-      "impact": 25,
-      "description": "Strategia inwestycyjna opiera się na dywersyfikacji portfela poprzez akcje, obligacje i złoto, co ogranicza spadki w kryzysie do około 20 procent. Wskazano także na długoterminowe inwestycje Buffetta w spółki japońskie oraz wybór eMaklera na konto IKE lub IKZE w 2026 roku."
     },
     {
       "name": "Tworzenie treści",
@@ -3132,6 +3141,38 @@
       "description": "Radio Naukowe wskazuje na dążenie gatunków do przetrwania w sieci współzależności, podczas gdy This is IT twierdzi, że medycyna i planowanie rodziny zatrzymały dobór naturalny."
     },
     {
+      "name": "Edukacja ekologiczna",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-13T12:57:25+00:00",
+      "last": "2026-12-17T11:49:13+00:00",
+      "items": [
+        {
+          "id": "Pojv1jS_3II",
+          "channel": "TERAZ WP",
+          "title": "Wolę gruchota niż superbrykę | Motobieda | TERAZ Korościel #12",
+          "published": "2026-12-17T11:49:13+00:00",
+          "claim": "Używanie starych przedmiotów jest lepsze dla planety niż produkcja nowych",
+          "t": "1:08:58",
+          "url": "https://podcast-digest.novvicki.pl/o/Pojv1jS_3II?t=4138&s=site&k=moment"
+        },
+        {
+          "id": "oWtT3G0WPyc",
+          "channel": "Radio Naukowe",
+          "title": "Fenomeny polskiej przyrody | dr Piotr Bernatowicz, Staszek Łubieński | Spotkanie autorskie",
+          "published": "2026-12-13T12:57:25+00:00",
+          "claim": "Wzorce osób cenionych i edukacja ekologiczna są skuteczniejsze niż zakazy",
+          "t": "42:31",
+          "url": "https://podcast-digest.novvicki.pl/o/oWtT3G0WPyc?t=2551&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 17,
+      "description": "Edukacja ekologiczna i wzorce osób cenionych są skuteczniejsze niż zakazy, a używanie starych przedmiotów sprzyja planecie bardziej niż produkcja nowych."
+    },
+    {
       "name": "Globalne łańcuchy wartości",
       "world": "Gospodarka i pieniądze",
       "ring": "NEW",
@@ -3585,29 +3626,6 @@
       "description": ""
     },
     {
-      "name": "Donald Tusk",
-      "world": "Polityka w Polsce",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-16T11:23:36+00:00",
-      "last": "2026-12-16T11:23:36+00:00",
-      "items": [
-        {
-          "id": "k7pn3oR9HKg",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk wzmocnił się w 2026. To także zasługa Karola Nawrockiego, który mobilizował wyborców KO",
-          "published": "2026-12-16T11:23:36+00:00",
-          "claim": "Jest największym zwycięzcą roku dzięki odzyskaniu kontroli w koalicji",
-          "t": "3:15",
-          "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=195&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Geneza Bożego Narodzenia",
       "world": "Historia",
       "ring": "NEXT",
@@ -3624,29 +3642,6 @@
           "claim": "Data 25 grudnia wynika z astronomicznego przesilenia zimowego a nie z przejęcia świąt pogańskich",
           "t": "",
           "url": "https://podcast-digest.novvicki.pl/o/hkSYmn-7NS4?t=58&s=site&k=start"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Geopolityka Serbii",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-15T16:00:08+00:00",
-      "last": "2026-12-15T16:00:08+00:00",
-      "items": [
-        {
-          "id": "O1HzkAb8KrU",
-          "channel": "Kanał Otwarty",
-          "title": "Potężny wybuch w Serbii. Czy to rosyjski sabotaż?  Dominika Ćosić, Igor Janke",
-          "published": "2026-12-15T16:00:08+00:00",
-          "claim": "Kierunek geopolityczny kraju jest niepewny, a zmiana rządu nie musi oznaczać odejścia od Rosji",
-          "t": "4:12",
-          "url": "https://podcast-digest.novvicki.pl/o/O1HzkAb8KrU?t=252&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -3723,22 +3718,22 @@
       "description": ""
     },
     {
-      "name": "Karol Nawrocki",
-      "world": "Polityka w Polsce",
+      "name": "Kalkulator portfela inwestycyjnego",
+      "world": "Gospodarka i pieniądze",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-16T11:23:36+00:00",
-      "last": "2026-12-16T11:23:36+00:00",
+      "first": "2026-12-16T12:41:27+00:00",
+      "last": "2026-12-16T12:41:27+00:00",
       "items": [
         {
-          "id": "k7pn3oR9HKg",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk wzmocnił się w 2026. To także zasługa Karola Nawrockiego, który mobilizował wyborców KO",
-          "published": "2026-12-16T11:23:36+00:00",
-          "claim": "Pomaga Tuskowi poprzez budowanie polaryzacji i mobilizację wyborców",
-          "t": "13:08",
-          "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=788&s=site&k=moment"
+          "id": "StmS32MCyFU",
+          "channel": "Marcin Iwuć",
+          "title": "Masz strategię inwestycyjną? Sprawdź, czy nie jest najgorsza [NOWY KALKULATOR]",
+          "published": "2026-12-16T12:41:27+00:00",
+          "claim": "Narzędzie FBO pozwala symulować wyniki różnych składów aktywów",
+          "t": "9:38",
+          "url": "https://podcast-digest.novvicki.pl/o/StmS32MCyFU?t=578&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -3762,6 +3757,29 @@
           "claim": "Lugijowie stanowili konfederację plemion z wpływami celtyckimi i germańskimi",
           "t": "11:22",
           "url": "https://podcast-digest.novvicki.pl/o/us_qMswGbDw?t=682&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Motoryzacja bloku wschodniego",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-17T11:49:13+00:00",
+      "last": "2026-12-17T11:49:13+00:00",
+      "items": [
+        {
+          "id": "Pojv1jS_3II",
+          "channel": "TERAZ WP",
+          "title": "Wolę gruchota niż superbrykę | Motobieda | TERAZ Korościel #12",
+          "published": "2026-12-17T11:49:13+00:00",
+          "claim": "Motoryzacja Związku Radzieckiego była absurdalna przez specyficzne warunki polityczne i społeczne",
+          "t": "7:26",
+          "url": "https://podcast-digest.novvicki.pl/o/Pojv1jS_3II?t=446&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -3923,6 +3941,29 @@
           "claim": "Wyciekły dane osobowe około 6 milionów klientów firmy Tauron",
           "t": "35:30",
           "url": "https://podcast-digest.novvicki.pl/o/swgvFwFCTEU?t=2130&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Zarządzanie ryzykiem",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-16T12:41:27+00:00",
+      "last": "2026-12-16T12:41:27+00:00",
+      "items": [
+        {
+          "id": "StmS32MCyFU",
+          "channel": "Marcin Iwuć",
+          "title": "Masz strategię inwestycyjną? Sprawdź, czy nie jest najgorsza [NOWY KALKULATOR]",
+          "published": "2026-12-16T12:41:27+00:00",
+          "claim": "Analiza najgłębszych spadków pomaga określić realną granicę ryzyka inwestora",
+          "t": "19:55",
+          "url": "https://podcast-digest.novvicki.pl/o/StmS32MCyFU?t=1195&s=site&k=moment"
         }
       ],
       "hype": 3,

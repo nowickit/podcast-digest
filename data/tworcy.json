@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:06:55+00:00",
+  "updated": "2026-12-17T21:45:14+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -79,22 +79,22 @@
     },
     {
       "channel": "Marcin Iwuć",
-      "episodes": 6,
-      "rated": 6,
+      "episodes": 7,
+      "rated": 7,
       "clickbait": {
         "nie": 0,
-        "trochę": 5,
+        "trochę": 6,
         "tak": 1
       },
       "tracked": 13,
       "title_changed": 6,
       "thumb_tracked": 11,
       "thumb_changed": 4,
-      "direct_starts": 3,
-      "last_published": "2026-12-14T16:50:28+00:00",
-      "clickbait_index": 58,
-      "avg_start_s": 22,
-      "avg_duration_s": 1799
+      "direct_starts": 4,
+      "last_published": "2026-12-16T12:41:27+00:00",
+      "clickbait_index": 57,
+      "avg_start_s": 19,
+      "avg_duration_s": 2117
     },
     {
       "channel": "Mateusz Lachowski - Korespondent PL",
@@ -193,10 +193,10 @@
     },
     {
       "channel": "TERAZ WP",
-      "episodes": 25,
-      "rated": 25,
+      "episodes": 26,
+      "rated": 26,
       "clickbait": {
-        "nie": 9,
+        "nie": 10,
         "trochę": 12,
         "tak": 4
       },
@@ -205,10 +205,10 @@
       "thumb_tracked": 25,
       "thumb_changed": 2,
       "direct_starts": 7,
-      "last_published": "2026-12-16T17:00:11+00:00",
-      "clickbait_index": 40,
-      "avg_start_s": 66,
-      "avg_duration_s": 4429
+      "last_published": "2026-12-17T11:49:13+00:00",
+      "clickbait_index": 38,
+      "avg_start_s": 79,
+      "avg_duration_s": 4471
     },
     {
       "channel": "This is IT",
