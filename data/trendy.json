@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T16:54:52+00:00",
+  "updated": "2026-12-17T17:54:21+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -2190,6 +2190,38 @@
       "description": "Populizm językowy jest określany jako pojęcie nieprecyzyjne. Jednocześnie wskazuje się na zniszczenie pojęć politycznych w Polsce przez polityków."
     },
     {
+      "name": "Powstanie warszawskie",
+      "world": "Historia",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-11-29T17:00:10+00:00",
+      "last": "2026-12-17T15:57:52+00:00",
+      "items": [
+        {
+          "id": "Bouv2PLsZYk",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#619 Kim Jesteś, Gdy Nie Ma Czasu Się Bać? Powstanie Warszawskie - Janina Jankowska ps. „Jasia”",
+          "published": "2026-12-17T15:57:52+00:00",
+          "claim": "W sytuacjach ekstremalnych człowiek staje się osobą zadaniową działającą z poczucia obowiązku i patriotyzmu.",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/Bouv2PLsZYk?t=84&s=site&k=start"
+        },
+        {
+          "id": "RWjrBaByTWA",
+          "channel": "HISTORIA REALNA",
+          "title": "Niewygodne fakty? Prawdziwa skala zbrodni Hitlera, Stalina i UPA? – Norbert Bączyk i Piotr Zychowicz",
+          "published": "2026-11-29T17:00:10+00:00",
+          "claim": "Górna granica ofiar w powstaniu warszawskim to 100 tysięcy",
+          "t": "45:09",
+          "url": "https://podcast-digest.novvicki.pl/o/RWjrBaByTWA?t=2709&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 17,
+      "description": "Podcasty wskazują na patriotyzm i poczucie obowiązku w sytuacjach ekstremalnych oraz określają górną granicę ofiar powstania na 100 tysięcy."
+    },
+    {
       "name": "Psychologia ustalania cen",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
@@ -2380,6 +2412,38 @@
       "hype": 6,
       "impact": 8,
       "description": "Druga połowa życia wymaga przejścia od budowania tożsamości do skupienia na celu. Ciągłe osiąganie sukcesów może stać się pułapką udowadniania własnej wartości."
+    },
+    {
+      "name": "Okupacja Polski",
+      "world": "Historia",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-11-26T15:58:16+00:00",
+      "last": "2026-12-17T15:57:52+00:00",
+      "items": [
+        {
+          "id": "Bouv2PLsZYk",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#619 Kim Jesteś, Gdy Nie Ma Czasu Się Bać? Powstanie Warszawskie - Janina Jankowska ps. „Jasia”",
+          "published": "2026-12-17T15:57:52+00:00",
+          "claim": "Ojciec Janiny uniknął aresztowania podczas łapanki dzięki zblefowaniu Niemca.",
+          "t": "12:42",
+          "url": "https://podcast-digest.novvicki.pl/o/Bouv2PLsZYk?t=762&s=site&k=moment"
+        },
+        {
+          "id": "GVDXAkTcIQs",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#613 Czy USA Zainspirowały Hitlera Do Holocaustu? Jak Zmuszano Ludzi Do Zabijania? - Norbert Bączyk",
+          "published": "2026-11-26T15:58:16+00:00",
+          "claim": "Niemcy zmuszali Polaków do pracy w Rzeszy",
+          "t": "1:20:31",
+          "url": "https://podcast-digest.novvicki.pl/o/GVDXAkTcIQs?t=4831&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 8,
+      "description": "Podcasty wskazują na zmuszanie Polaków do pracy w Rzeszy oraz sytuację, w której ojciec Janiny uniknął aresztowania podczas łapanki dzięki blefowi."
     },
     {
       "name": "Teorie spiskowe",
@@ -3535,29 +3599,6 @@
       "description": ""
     },
     {
-      "name": "Epigenetyka i zdrowie",
-      "world": "Nauka i technologia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-14T17:00:38+00:00",
-      "last": "2026-12-14T17:00:38+00:00",
-      "items": [
-        {
-          "id": "Qd_PuhcplAQ",
-          "channel": "Czasem czuły, czasem barbarzyńca",
-          "title": "Co po cichu „kastruje” współczesnych mężczyzn? Dr Robert Jarema szokuje faktami",
-          "published": "2026-12-14T17:00:38+00:00",
-          "claim": "Aż 85 procent zdrowia zależy od epigenetyki i świadomych wyborów",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/Qd_PuhcplAQ?t=56&s=site&k=start"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Fizyka i matematyka",
       "world": "Nauka i technologia",
       "ring": "NEXT",
@@ -3620,6 +3661,29 @@
           "claim": "Kierunek geopolityczny kraju jest niepewny, a zmiana rządu nie musi oznaczać odejścia od Rosji",
           "t": "4:12",
           "url": "https://podcast-digest.novvicki.pl/o/O1HzkAb8KrU?t=252&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Goci w Polsce",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-17T16:00:10+00:00",
+      "last": "2026-12-17T16:00:10+00:00",
+      "items": [
+        {
+          "id": "us_qMswGbDw",
+          "channel": "Kanał Otwarty",
+          "title": "Prof. Gościwit Malinowski: Kto w starożytności żył na ziemiach polskich?",
+          "published": "2026-12-17T16:00:10+00:00",
+          "claim": "Goci przybyli ze Skandynawii i osiedlili się nad Dolną Wisłą, tworząc kulturę wielbarską",
+          "t": "1:44",
+          "url": "https://podcast-digest.novvicki.pl/o/us_qMswGbDw?t=104&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -3696,6 +3760,29 @@
       "description": ""
     },
     {
+      "name": "Lugijowie",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-17T16:00:10+00:00",
+      "last": "2026-12-17T16:00:10+00:00",
+      "items": [
+        {
+          "id": "us_qMswGbDw",
+          "channel": "Kanał Otwarty",
+          "title": "Prof. Gościwit Malinowski: Kto w starożytności żył na ziemiach polskich?",
+          "published": "2026-12-17T16:00:10+00:00",
+          "claim": "Lugijowie stanowili konfederację plemion z wpływami celtyckimi i germańskimi",
+          "t": "11:22",
+          "url": "https://podcast-digest.novvicki.pl/o/us_qMswGbDw?t=682&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Oszustwa finansowe",
       "world": "Gospodarka i pieniądze",
       "ring": "NEXT",
@@ -3712,6 +3799,29 @@
           "claim": "Metoda pump and dump polega na sztucznym zawyżaniu kursu niszowych aktywów",
           "t": "32:32",
           "url": "https://podcast-digest.novvicki.pl/o/AzjB9phKE58?t=1952&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Pochodzenie Słowian",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-17T16:00:10+00:00",
+      "last": "2026-12-17T16:00:10+00:00",
+      "items": [
+        {
+          "id": "us_qMswGbDw",
+          "channel": "Kanał Otwarty",
+          "title": "Prof. Gościwit Malinowski: Kto w starożytności żył na ziemiach polskich?",
+          "published": "2026-12-17T16:00:10+00:00",
+          "claim": "Badania genetyczne wskazują na obecność przodków Słowian na ziemiach polskich już w III wieku",
+          "t": "40:47",
+          "url": "https://podcast-digest.novvicki.pl/o/us_qMswGbDw?t=2447&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -3742,29 +3852,6 @@
       "description": ""
     },
     {
-      "name": "Red pill",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-14T18:29:43+00:00",
-      "last": "2026-12-14T18:29:43+00:00",
-      "items": [
-        {
-          "id": "9KCqoow0y-c",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "Rozwiązanie EPIDEMII SAMOTNOŚCI MĘŻCZYZN? Czym jest RED PILL?",
-          "published": "2026-12-14T18:29:43+00:00",
-          "claim": "Red pill to system rozumienia relacji oparty na psychologii ewolucyjnej oferujący mężczyznom narzędzia do poprawy życia",
-          "t": "2:38",
-          "url": "https://podcast-digest.novvicki.pl/o/9KCqoow0y-c?t=158&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Reindustrializacja USA",
       "world": "Gospodarka i pieniądze",
       "ring": "NEXT",
@@ -3781,29 +3868,6 @@
           "claim": "Trump planuje reindustrializację USA poprzez dominację energetyczną i produkcję dual use",
           "t": "11:02",
           "url": "https://podcast-digest.novvicki.pl/o/o8nAS8jqEPo?t=662&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Samotność mężczyzn",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-14T18:29:43+00:00",
-      "last": "2026-12-14T18:29:43+00:00",
-      "items": [
-        {
-          "id": "9KCqoow0y-c",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "Rozwiązanie EPIDEMII SAMOTNOŚCI MĘŻCZYZN? Czym jest RED PILL?",
-          "published": "2026-12-14T18:29:43+00:00",
-          "claim": "Ponad 50% młodych mężczyzn w Polsce odczuwa wysoką samotność",
-          "t": "12:58",
-          "url": "https://podcast-digest.novvicki.pl/o/9KCqoow0y-c?t=778&s=site&k=moment"
         }
       ],
       "hype": 3,
