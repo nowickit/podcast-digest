@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-17T17:54:21+00:00",
+  "updated": "2026-12-17T20:06:55+00:00",
   "items": [
+    {
+      "id": "swgvFwFCTEU",
+      "channel": "Kanał Otwarty",
+      "title": "Atak na Orlen. Wydanie specjalne",
+      "duration": 3240,
+      "url": "https://podcast-digest.novvicki.pl/o/swgvFwFCTEU?s=site&k=start",
+      "start": "0:42",
+      "start_s": 42,
+      "start_url": "https://podcast-digest.novvicki.pl/o/swgvFwFCTEU?t=42&s=site&k=start",
+      "summary": "Odcinek omawia cyberataki na Orlen i Tauron, które doprowadziły do wycieku danych milionów klientów oraz problemów z płatnościami na stacjach. Ekspert wyjaśnia, że atak pochodzi z Rosji i uderza w bazy danych, ale nie zagraża fizycznym dostawom paliw i energii.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie opisują zdarzenia dotyczące ataków na kluczową infrastrukturę państwową.",
+      "thumbnail_text": "CYBERATAK NA POLSKĘ",
+      "thumbnail_answer": "Doszło do prawdopodobnie przeprowadzonych przez Rosję ataków na systemy informatyczne Orlenu i Taurona, które spowodowały wyciek danych osobowych milionów klientów oraz przejściowe problemy z płatnościami kartami na stacjach paliw.",
+      "thumbnail_t": "0:31",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/swgvFwFCTEU?t=31&s=site&k=thumb",
+      "published": "2026-12-17T17:19:19+00:00",
+      "highlights": [
+        {
+          "t": "0:31",
+          "url": "https://podcast-digest.novvicki.pl/o/swgvFwFCTEU?t=31&s=site&k=moment",
+          "topic": "Ataki na Orlen i Tauron pochodzą z Rosji.",
+          "replayed": false
+        },
+        {
+          "t": "2:37",
+          "url": "https://podcast-digest.novvicki.pl/o/swgvFwFCTEU?t=157&s=site&k=moment",
+          "topic": "Hakerzy uderzyli w bazy danych klientów zamiast w instalacje.",
+          "replayed": false
+        },
+        {
+          "t": "15:01",
+          "url": "https://podcast-digest.novvicki.pl/o/swgvFwFCTEU?t=901&s=site&k=moment",
+          "topic": "Rafinerie i kluczowe instalacje nie zostały dotknięte przez atak.",
+          "replayed": false
+        },
+        {
+          "t": "35:30",
+          "url": "https://podcast-digest.novvicki.pl/o/swgvFwFCTEU?t=2130&s=site&k=moment",
+          "topic": "Wyciekły dane osobowe około 6 milionów klientów firmy Tauron.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "us_qMswGbDw",
       "channel": "Kanał Otwarty",

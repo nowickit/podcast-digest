@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T17:54:21+00:00",
+  "updated": "2026-12-17T20:06:55+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1130,6 +1130,92 @@
       "description": "Podcasty wskazują na ogromny deficyt handlowy Polski z Chinami oraz uzależnienie Europy od chińskich pierwiastków ziem rzadkich. Zgadzają się co do dążenia do współpracy gospodarczej, lecz różnią się w ocenie efektów wizyty Donalda Tuska."
     },
     {
+      "name": "Wojna hybrydowa Rosji",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 8,
+      "channels": 5,
+      "first": "2026-11-24T15:00:31+00:00",
+      "last": "2026-12-17T17:19:19+00:00",
+      "items": [
+        {
+          "id": "swgvFwFCTEU",
+          "channel": "Kanał Otwarty",
+          "title": "Atak na Orlen. Wydanie specjalne",
+          "published": "2026-12-17T17:19:19+00:00",
+          "claim": "Ataki na systemy informatyczne Orlenu i Taurona pochodzą z Rosji",
+          "t": "0:31",
+          "url": "https://podcast-digest.novvicki.pl/o/swgvFwFCTEU?t=31&s=site&k=moment"
+        },
+        {
+          "id": "K3bmtM_oWhs",
+          "channel": "HISTORIA REALNA",
+          "title": "1,800 rannych! Gigantyczna eksplozja fabryki amunicji. Trump broni Putina! - Piotr Zychowicz",
+          "published": "2026-12-14T09:58:18+00:00",
+          "claim": "Rosyjskie służby mogły dokonać sabotażu w serbskiej fabryce Prvda Iskra w ramach kary za dostawy amunicji na Ukrainę",
+          "t": "6:50",
+          "url": "https://podcast-digest.novvicki.pl/o/K3bmtM_oWhs?t=410&s=site&k=moment"
+        },
+        {
+          "id": "eWDPAELYq_0",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Trump ogłosił noworoczne zawieszenie broni. Nowy rząd w Izraelu. Raport Mateusza Lachowskiego.",
+          "published": "2026-12-12T12:48:51+00:00",
+          "claim": "W serbskiej fabryce materiałów wybuchowych doszło do serii potężnych eksplozji",
+          "t": "20:04",
+          "url": "https://podcast-digest.novvicki.pl/o/eWDPAELYq_0?t=1204&s=site&k=moment"
+        },
+        {
+          "id": "qAUwLf80f6E",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Królewiec – rosyjska twierdza czy rosyjski ciężar?",
+          "published": "2026-12-11T17:35:20+00:00",
+          "claim": "Rosja nęka sąsiadów obwodu królewieckiego walką radioelektroniczną",
+          "t": "6:19",
+          "url": "https://podcast-digest.novvicki.pl/o/qAUwLf80f6E?t=379&s=site&k=moment"
+        },
+        {
+          "id": "HP412D2wqCQ",
+          "channel": "HISTORIA REALNA",
+          "title": "Rakiety Putina! NATO boi się eskalacji: Polsko radź sobie sama - Zbigniew Parafianowicz i Zychowicz",
+          "published": "2026-12-09T17:45:03+00:00",
+          "claim": "Rosjanie stosują koncepcję grillowania szaszłyków, aby przeciwnik nie zauważył momentu przegranej",
+          "t": "12:17",
+          "url": "https://podcast-digest.novvicki.pl/o/HP412D2wqCQ?t=737&s=site&k=moment"
+        },
+        {
+          "id": "I-6eTeN3b6Y",
+          "channel": "TERAZ WP",
+          "title": "Armia Putina odtwarza siły, gdzie uderzy po przerwie? Analiza mapy frontu | TERAZ Lewandowski",
+          "published": "2026-12-08T15:00:29+00:00",
+          "claim": "Ukraińskie drony morskie i powietrzne atakowały rosyjskie jednostki w Libii oraz na Bałtyku",
+          "t": "44:28",
+          "url": "https://podcast-digest.novvicki.pl/o/I-6eTeN3b6Y?t=2668&s=site&k=moment"
+        },
+        {
+          "id": "_kiGwypygoM",
+          "channel": "HISTORIA REALNA",
+          "title": "Rosja szykuje atak? Komandosi i samoloty. Napięcie na Bałtyku wzrasta! - Marek Budzisz i Zychowicz",
+          "published": "2026-12-07T15:55:59+00:00",
+          "claim": "Możliwe są ataki na statki oraz dywersje analogiczne do działań na Morzu Czarnym",
+          "t": "34:55",
+          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=2095&s=site&k=moment"
+        },
+        {
+          "id": "USQeWw2BTzI",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Jak Rosja prowadzi wojnę (hybrydową) przeciwko Europie.",
+          "published": "2026-11-24T15:00:31+00:00",
+          "claim": "Rosja prowadzi wojnę w cieniu wykorzystując sabotaż, cyberataki i dywersje przeciwko Europie",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
+        }
+      ],
+      "hype": 25,
+      "impact": 42,
+      "description": "Rosja prowadzi wojnę hybrydową poprzez cyberataki na polskie firmy, sabotaż w Serbii oraz walkę radioelektroniczną. Działania te obejmują dywersje w Europie i na morzach, przy czym niektóre źródła wskazują na konkretną koncepcję grillowania szaszłyków."
+    },
+    {
       "name": "Bezpieczeństwo w Polsce",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
@@ -1205,83 +1291,6 @@
       "hype": 22,
       "impact": 42,
       "description": "Podcasty wskazują na niski poziom przestępczości w Polsce i postrzeganie kraju jako bezpieczniejszego od Francji. Jednocześnie pojawiają się informacje o sabotażu torów kolejowych, braku pełnej odporności państwa na kryzysy oraz potrzebie poprawy bezpieczeństwa na drogach."
-    },
-    {
-      "name": "Wojna hybrydowa Rosji",
-      "world": "Geopolityka i wojna",
-      "ring": "NOW",
-      "episodes": 7,
-      "channels": 4,
-      "first": "2026-11-24T15:00:31+00:00",
-      "last": "2026-12-14T09:58:18+00:00",
-      "items": [
-        {
-          "id": "K3bmtM_oWhs",
-          "channel": "HISTORIA REALNA",
-          "title": "1,800 rannych! Gigantyczna eksplozja fabryki amunicji. Trump broni Putina! - Piotr Zychowicz",
-          "published": "2026-12-14T09:58:18+00:00",
-          "claim": "Rosyjskie służby mogły dokonać sabotażu w serbskiej fabryce Prvda Iskra w ramach kary za dostawy amunicji na Ukrainę",
-          "t": "6:50",
-          "url": "https://podcast-digest.novvicki.pl/o/K3bmtM_oWhs?t=410&s=site&k=moment"
-        },
-        {
-          "id": "eWDPAELYq_0",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "Trump ogłosił noworoczne zawieszenie broni. Nowy rząd w Izraelu. Raport Mateusza Lachowskiego.",
-          "published": "2026-12-12T12:48:51+00:00",
-          "claim": "W serbskiej fabryce materiałów wybuchowych doszło do serii potężnych eksplozji",
-          "t": "20:04",
-          "url": "https://podcast-digest.novvicki.pl/o/eWDPAELYq_0?t=1204&s=site&k=moment"
-        },
-        {
-          "id": "qAUwLf80f6E",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Królewiec – rosyjska twierdza czy rosyjski ciężar?",
-          "published": "2026-12-11T17:35:20+00:00",
-          "claim": "Rosja nęka sąsiadów obwodu królewieckiego walką radioelektroniczną",
-          "t": "6:19",
-          "url": "https://podcast-digest.novvicki.pl/o/qAUwLf80f6E?t=379&s=site&k=moment"
-        },
-        {
-          "id": "HP412D2wqCQ",
-          "channel": "HISTORIA REALNA",
-          "title": "Rakiety Putina! NATO boi się eskalacji: Polsko radź sobie sama - Zbigniew Parafianowicz i Zychowicz",
-          "published": "2026-12-09T17:45:03+00:00",
-          "claim": "Rosjanie stosują koncepcję grillowania szaszłyków, aby przeciwnik nie zauważył momentu przegranej",
-          "t": "12:17",
-          "url": "https://podcast-digest.novvicki.pl/o/HP412D2wqCQ?t=737&s=site&k=moment"
-        },
-        {
-          "id": "I-6eTeN3b6Y",
-          "channel": "TERAZ WP",
-          "title": "Armia Putina odtwarza siły, gdzie uderzy po przerwie? Analiza mapy frontu | TERAZ Lewandowski",
-          "published": "2026-12-08T15:00:29+00:00",
-          "claim": "Ukraińskie drony morskie i powietrzne atakowały rosyjskie jednostki w Libii oraz na Bałtyku",
-          "t": "44:28",
-          "url": "https://podcast-digest.novvicki.pl/o/I-6eTeN3b6Y?t=2668&s=site&k=moment"
-        },
-        {
-          "id": "_kiGwypygoM",
-          "channel": "HISTORIA REALNA",
-          "title": "Rosja szykuje atak? Komandosi i samoloty. Napięcie na Bałtyku wzrasta! - Marek Budzisz i Zychowicz",
-          "published": "2026-12-07T15:55:59+00:00",
-          "claim": "Możliwe są ataki na statki oraz dywersje analogiczne do działań na Morzu Czarnym",
-          "t": "34:55",
-          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=2095&s=site&k=moment"
-        },
-        {
-          "id": "USQeWw2BTzI",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Jak Rosja prowadzi wojnę (hybrydową) przeciwko Europie.",
-          "published": "2026-11-24T15:00:31+00:00",
-          "claim": "Rosja prowadzi wojnę w cieniu wykorzystując sabotaż, cyberataki i dywersje przeciwko Europie",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
-        }
-      ],
-      "hype": 22,
-      "impact": 33,
-      "description": "Rosja prowadzi wojnę hybrydową poprzez sabotaż w Serbii, walkę radioelektroniczną przy obwodzie królewieckim oraz cyberataki i dywersje w Europie. Podcasty wskazują na konkretne działania rosyjskie oraz ukraińskie ataki dronami w Libii i na Bałtyku."
     },
     {
       "name": "Ekonomia Polski",
@@ -3507,29 +3516,6 @@
       "description": "Podcasty informują o wymianach jeńców na granicy białorusko ukraińskiej obejmującej 2004 osoby oraz o największej w historii wojny wymianie 3404 osób."
     },
     {
-      "name": "Badania neutrin",
-      "world": "Nauka i technologia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-15T07:30:05+00:00",
-      "last": "2026-12-15T07:30:05+00:00",
-      "items": [
-        {
-          "id": "-If2VgjiPyE",
-          "channel": "This is IT",
-          "title": "4 dni temu odebrał Nobla. Dziś mówi nam o AI i Teorii Wszystkiego | prof. Francis Halzen",
-          "published": "2026-12-15T07:30:05+00:00",
-          "claim": "Obserwatorium IceCube służy do badania neutrin i poszukiwania ciemnej materii",
-          "t": "6:52",
-          "url": "https://podcast-digest.novvicki.pl/o/-If2VgjiPyE?t=412&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Bogactwo młodych ludzi",
       "world": "Gospodarka i pieniądze",
       "ring": "NEXT",
@@ -3576,6 +3562,29 @@
       "description": ""
     },
     {
+      "name": "Cyberataki na infrastrukturę",
+      "world": "Nauka i technologia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-17T17:19:19+00:00",
+      "last": "2026-12-17T17:19:19+00:00",
+      "items": [
+        {
+          "id": "swgvFwFCTEU",
+          "channel": "Kanał Otwarty",
+          "title": "Atak na Orlen. Wydanie specjalne",
+          "published": "2026-12-17T17:19:19+00:00",
+          "claim": "Hakerzy uderzyli w bazy danych klientów zamiast w fizyczne instalacje",
+          "t": "2:37",
+          "url": "https://podcast-digest.novvicki.pl/o/swgvFwFCTEU?t=157&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Donald Tusk",
       "world": "Polityka w Polsce",
       "ring": "NEXT",
@@ -3592,29 +3601,6 @@
           "claim": "Jest największym zwycięzcą roku dzięki odzyskaniu kontroli w koalicji",
           "t": "3:15",
           "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=195&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Fizyka i matematyka",
-      "world": "Nauka i technologia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-15T07:30:05+00:00",
-      "last": "2026-12-15T07:30:05+00:00",
-      "items": [
-        {
-          "id": "-If2VgjiPyE",
-          "channel": "This is IT",
-          "title": "4 dni temu odebrał Nobla. Dziś mówi nam o AI i Teorii Wszystkiego | prof. Francis Halzen",
-          "published": "2026-12-15T07:30:05+00:00",
-          "claim": "Fizyka wymaga eksperymentów i aparatury, podczas gdy matematyka jest przedsięwzięciem intelektualnym",
-          "t": "2:10",
-          "url": "https://podcast-digest.novvicki.pl/o/-If2VgjiPyE?t=130&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -3914,6 +3900,29 @@
           "claim": "Skrajne ubóstwo w Indiach spadło z 27% do 2,6% w 2023 roku",
           "t": "3:05",
           "url": "https://podcast-digest.novvicki.pl/o/b5QvcZQMYO4?t=185&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Wyciek danych osobowych",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-17T17:19:19+00:00",
+      "last": "2026-12-17T17:19:19+00:00",
+      "items": [
+        {
+          "id": "swgvFwFCTEU",
+          "channel": "Kanał Otwarty",
+          "title": "Atak na Orlen. Wydanie specjalne",
+          "published": "2026-12-17T17:19:19+00:00",
+          "claim": "Wyciekły dane osobowe około 6 milionów klientów firmy Tauron",
+          "t": "35:30",
+          "url": "https://podcast-digest.novvicki.pl/o/swgvFwFCTEU?t=2130&s=site&k=moment"
         }
       ],
       "hype": 3,
