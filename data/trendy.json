@@ -1,15 +1,24 @@
 {
-  "updated": "2026-12-17T05:28:28+00:00",
+  "updated": "2026-12-17T07:55:10+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 30,
+      "episodes": 31,
       "channels": 6,
       "first": "2026-11-14T00:00:00+00:00",
-      "last": "2026-12-17T05:00:08+00:00",
+      "last": "2026-12-17T07:00:26+00:00",
       "items": [
+        {
+          "id": "UGRSRmF380w",
+          "channel": "Kanał Otwarty",
+          "title": "Cztery lata przy najważniejszym stole. Co Polska zyskała na G20? Igor Janke, Grzegorz Ślubowski",
+          "published": "2026-12-17T07:00:26+00:00",
+          "claim": "W końcowej deklaracji szczytu G20 nie znalazło się żadne słowo o Ukrainie",
+          "t": "13:02",
+          "url": "https://podcast-digest.novvicki.pl/o/UGRSRmF380w?t=782&s=site&k=moment"
+        },
         {
           "id": "NyymdiAuqCw",
           "channel": "Kanał Otwarty",
@@ -283,7 +292,7 @@
       ],
       "hype": 100,
       "impact": 50,
-      "description": "Podcasty wskazują na rosyjską strategię niszczenia Ukrainy i drenaż wojsk z obwodu królewieckiego oraz ukraińskie ataki na zakłady rakietowe. Pojawiają się informacje o rozejmach świątecznych i roli Donalda Trumpa, przy jednoczesnych twierdzeniach Putina o zajęciu 10% Donbasu."
+      "description": "Podcasty informują o atakach Ukrainy na rosyjskie zakłady, strategii niszczenia cywilów przez Rosję oraz zajęciu 10% Donbasu. Pojawiają się sprzeczne doniesienia o rozejmach świątecznych oraz kwestia ustąpienia prezydenta Ukrainy według Donalda Trumpa."
     },
     {
       "name": "Sztuczna inteligencja",
@@ -475,7 +484,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 67,
+      "hype": 65,
       "impact": 50,
       "description": "Sztuczna inteligencja przyspiesza odkrycia naukowe, prototypowanie i tworzenie kodu, a także wpływa na zbrojenia i współpracę międzynarodową. Wskazano na ryzyko błędnego rozumienia intencji oraz możliwość posiadania przez AI doświadczeń psychicznych."
     },
@@ -669,7 +678,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 67,
+      "hype": 65,
       "impact": 33,
       "description": "Podcasty wskazują na brak gotowości operacyjnej i woli politycznej NATO w kwestii strącania pocisków nad Ukrainą oraz obrony Polski przed zagrożeniami hybrydowymi. Zwracają uwagę na deficyty sił wysokiej gotowości i ryzyko przerzucenia odpowiedzialności za obronę na Europę."
     },
@@ -845,7 +854,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 60,
+      "hype": 58,
       "impact": 50,
       "description": "Podcasty wskazują na zakupy pojazdów Goblin i rolę zakładu Nitrochem, ale krytykują zbyt późne decyzje o obronie przeciwlotniczej oraz brak zdolności przechwytywania rakiet H-101. Pojawiają się postulaty zwiększenia liczby samolotów natowskich i ochrony fabryk amunicji, podczas gdy inne opinie mówią o pustych deklaracjach władz."
     },
@@ -985,7 +994,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
         }
       ],
-      "hype": 47,
+      "hype": 45,
       "impact": 25,
       "description": "Podcasty wskazują na dążenia do budowy stałej bazy USA w Polsce i negocjacje dotyczące żołnierzy, lecz różnią się w ocenie szans na jej realizację oraz skutków dla suwerenności Polski."
     },
@@ -1098,7 +1107,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=1864&s=site&k=moment"
         }
       ],
-      "hype": 37,
+      "hype": 35,
       "impact": 33,
       "description": "Podcasty wskazują na ogromny deficyt handlowy Polski z Chinami oraz uzależnienie Europy od chińskich pierwiastków ziem rzadkich. Zgadzają się co do dążenia do współpracy gospodarczej, lecz różnią się w ocenie efektów wizyty Donalda Tuska."
     },
@@ -1260,11 +1269,20 @@
       "name": "Ekonomia Polski",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
-      "episodes": 6,
+      "episodes": 7,
       "channels": 3,
       "first": "2026-11-26T18:00:29+00:00",
-      "last": "2026-12-16T05:00:30+00:00",
+      "last": "2026-12-17T07:00:26+00:00",
       "items": [
+        {
+          "id": "UGRSRmF380w",
+          "channel": "Kanał Otwarty",
+          "title": "Cztery lata przy najważniejszym stole. Co Polska zyskała na G20? Igor Janke, Grzegorz Ślubowski",
+          "published": "2026-12-17T07:00:26+00:00",
+          "claim": "Wzrost polskiej gospodarki został podkreślony podczas wystąpienia Karola Nawrockiego",
+          "t": "2:08",
+          "url": "https://podcast-digest.novvicki.pl/o/UGRSRmF380w?t=128&s=site&k=moment"
+        },
         {
           "id": "IM_LcXg2PPY",
           "channel": "Kanał Otwarty",
@@ -1320,9 +1338,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
         }
       ],
-      "hype": 20,
+      "hype": 23,
       "impact": 25,
-      "description": "Ekonomia Polski charakteryzuje się wzrostem eksportu dzięki UE oraz wysoką pozycją 21. gospodarki świata, przy jednoczesnym deficycie budżetowym i handlowym z Chinami. Odnotowano również migrację firm technologicznych do USA oraz niską realną liczbę obniżek w e-commerce podczas Black Friday."
+      "description": "Podkreślono wzrost polskiej gospodarki, jej 21. miejsce w świecie oraz dziesięciokrotny wzrost eksportu po integracji z UE. Zwrócono uwagę na deficyt budżetowy, deficyt handlowy z Chinami, rejestrację firm technologicznych w USA oraz brak realnych obniżek większości produktów w Black Friday."
     },
     {
       "name": "Rosyjska propaganda",
@@ -1388,7 +1406,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/u9IWJdiJErw?t=2173&s=site&k=moment"
         }
       ],
-      "hype": 20,
+      "hype": 19,
       "impact": 25,
       "description": "Rosyjska propaganda służy kontroli społeczeństwa, budowaniu wizerunku prezydenta oraz destabilizacji Polski. Wykorzystuje dezinformację, fałszywe stenogramy i symbole historyczne, dopuszczając jednocześnie kontrolowaną krytykę armii."
     },
@@ -1880,6 +1898,47 @@
       "description": "Podcasty wskazują na trwający od 2015 roku kryzys Trybunału Konstytucyjnego oraz omawiają jego rozwiązanie. Pojawia się również bezpodstawna sugestia Daniela Olbrychskiego o spożyciu alkoholu przez Karola Nawrockiego przed wejściem do instytucji."
     },
     {
+      "name": "Wczesne chrześcijaństwo",
+      "world": "Historia",
+      "ring": "NOW",
+      "episodes": 3,
+      "channels": 2,
+      "first": "2026-11-28T09:32:04+00:00",
+      "last": "2026-12-17T07:00:10+00:00",
+      "items": [
+        {
+          "id": "hkSYmn-7NS4",
+          "channel": "Radio Naukowe",
+          "title": "Czy chrześcijanie ukradli święta poganom? | prof. Robert Wiśniewski",
+          "published": "2026-12-17T07:00:10+00:00",
+          "claim": "Pierwsze potwierdzone wzmianki o obchodzeniu narodzin Chrystusa pochodzą z lat 330",
+          "t": "2:37",
+          "url": "https://podcast-digest.novvicki.pl/o/hkSYmn-7NS4?t=157&s=site&k=moment"
+        },
+        {
+          "id": "DlTV-UhRU0w",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#615 Czego Nie Wiesz o Egzorcyzmach? Co Demon Robił z Opętanym? - prof. Robert Wiśniewski",
+          "published": "2026-12-03T15:58:11+00:00",
+          "claim": "Chrześcijanie pierwszych wieków stosowali praktyki magiczne i nie odróżniali ich od modlitw",
+          "t": "30:23",
+          "url": "https://podcast-digest.novvicki.pl/o/DlTV-UhRU0w?t=1823&s=site&k=moment"
+        },
+        {
+          "id": "IIX7m6qceB0",
+          "channel": "Radio Naukowe",
+          "title": "Kiedy chrześcijaństwo stało się „porządną religią\"? | Robert Wiśniewski, Łukasz Niesiołowski-Spanò",
+          "published": "2026-11-28T09:32:04+00:00",
+          "claim": "Wczesne chrześcijaństwo opierało się na przekazie ustnym zamiast na tekstach",
+          "t": "25:03",
+          "url": "https://podcast-digest.novvicki.pl/o/IIX7m6qceB0?t=1503&s=site&k=moment"
+        }
+      ],
+      "hype": 10,
+      "impact": 17,
+      "description": "Wczesne chrześcijaństwo opierało się na przekazie ustnym, stosowało praktyki magiczne utożsamiane z modlitwą, a pierwsze wzmianki o obchodzeniu narodzin Chrystusa pochodzą z lat 330."
+    },
+    {
       "name": "Oszczędzanie pieniędzy",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
@@ -1948,7 +2007,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/kstqg03zoMw?t=1375&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 17,
       "description": "Modele językowe generują odpowiedzi w oparciu o rachunek prawdopodobieństwa, natomiast algorytmy internetowe promują teorie spiskowe."
     },
@@ -1980,7 +2039,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=132&s=site&k=start"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 17,
       "description": "Jedna publikacja informuje o zamrożeniu cen gazu w 2027 roku, a druga wskazuje na potrzebę współpracy międzynarodowej i norm jakościowych przy budowie elektrowni jądrowej."
     },
@@ -2012,7 +2071,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/4rZwGmuGtvg?t=1790&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 17,
       "description": "Analizowane są perspektywy Ukrainy w NATO i Unii Europejskiej oraz rola gospodarki w kształtowaniu polityki powojennej."
     },
@@ -2044,7 +2103,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/GCydhE-A15g?t=140&s=site&k=start"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 17,
       "description": "Kryzys dzietności wynika z problemów systemowych, a szansą na uzupełnienie braków demograficznych jest automatyzacja."
     },
@@ -2076,7 +2135,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/jEGoF2gxePM?t=532&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 17,
       "description": "Populizm językowy jest określany jako pojęcie nieprecyzyjne. Jednocześnie wskazuje się na zniszczenie pojęć politycznych w Polsce przez polityków."
     },
@@ -2108,7 +2167,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/DdPoXVdCOj0?t=595&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 17,
       "description": "Firmy opierają ceny na psychologii konsumenta i percepcji wartości. Historia cen w serwisie Ceneo pomaga wykryć sztuczne podwyżki przed Black Friday."
     },
@@ -2140,41 +2199,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/lmjLBDDTOR0?t=1935&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 17,
       "description": "Relacje polsko ukraińskie są analizowane przez pryzmat obecnego traktowania Polski jako przydatnego sojusznika oraz historycznych napięć z okresu przed II wojną światową."
-    },
-    {
-      "name": "Wczesne chrześcijaństwo",
-      "world": "Historia",
-      "ring": "NOW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-11-28T09:32:04+00:00",
-      "last": "2026-12-03T15:58:11+00:00",
-      "items": [
-        {
-          "id": "DlTV-UhRU0w",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#615 Czego Nie Wiesz o Egzorcyzmach? Co Demon Robił z Opętanym? - prof. Robert Wiśniewski",
-          "published": "2026-12-03T15:58:11+00:00",
-          "claim": "Chrześcijanie pierwszych wieków stosowali praktyki magiczne i nie odróżniali ich od modlitw",
-          "t": "30:23",
-          "url": "https://podcast-digest.novvicki.pl/o/DlTV-UhRU0w?t=1823&s=site&k=moment"
-        },
-        {
-          "id": "IIX7m6qceB0",
-          "channel": "Radio Naukowe",
-          "title": "Kiedy chrześcijaństwo stało się „porządną religią\"? | Robert Wiśniewski, Łukasz Niesiołowski-Spanò",
-          "published": "2026-11-28T09:32:04+00:00",
-          "claim": "Wczesne chrześcijaństwo opierało się na przekazie ustnym zamiast na tekstach",
-          "t": "25:03",
-          "url": "https://podcast-digest.novvicki.pl/o/IIX7m6qceB0?t=1503&s=site&k=moment"
-        }
-      ],
-      "hype": 7,
-      "impact": 17,
-      "description": "Wczesne chrześcijaństwo opierało się na przekazie ustnym oraz stosowaniu praktyk magicznych utożsamianych z modlitwą. Podcasty nie wskazują punktów wspólnych ani różnic w tych stwierdzeniach."
     },
     {
       "name": "Wpływ w mediach",
@@ -2204,7 +2231,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/iKE6ytdQIds?t=1339&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 17,
       "description": "Media analizują rozbieżność między wizerunkiem a rzeczywistością, wskazując na kreowanie fałszywej zamożności przez gwiazdy oraz brak realnego wpływu na debatę publiczną mimo popularności."
     },
@@ -2236,7 +2263,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/g2MG0I02oSM?t=433&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": "Impulsywne zakupy wynikają z mechanizmów dopaminy i strategii marketingowych. Darmowy kredyt zwiększa wydatki konsumenta oraz buduje przyzwyczajenie do długu."
     },
@@ -2268,7 +2295,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/qIwuc4ZSCTo?t=3534&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": "Druga połowa życia wymaga przejścia od budowania tożsamości do skupienia na celu. Ciągłe osiąganie sukcesów może stać się pułapką udowadniania własnej wartości."
     },
@@ -2300,7 +2327,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/kstqg03zoMw?t=362&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": "Teorie spiskowe wynikają z potrzeby kontroli i wyjaśnienia chaosu. W kontekście projektów ustaw pojawiają się zwolennicy niepotwierdzonej naukowo analizy bioenergetycznej."
     },
@@ -2385,11 +2412,20 @@
       "name": "Grupa G20",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
-      "episodes": 6,
+      "episodes": 7,
       "channels": 2,
       "first": "2026-12-14T05:00:02+00:00",
-      "last": "2026-12-16T18:07:09+00:00",
+      "last": "2026-12-17T07:00:26+00:00",
       "items": [
+        {
+          "id": "UGRSRmF380w",
+          "channel": "Kanał Otwarty",
+          "title": "Cztery lata przy najważniejszym stole. Co Polska zyskała na G20? Igor Janke, Grzegorz Ślubowski",
+          "published": "2026-12-17T07:00:26+00:00",
+          "claim": "Obecność Polski na szczycie G20 pozwoliła na budowanie relacji z liderami takimi jak Donald Trump i Xi Jinping",
+          "t": "3:39",
+          "url": "https://podcast-digest.novvicki.pl/o/UGRSRmF380w?t=219&s=site&k=moment"
+        },
         {
           "id": "lZ7BDAO6le0",
           "channel": "HISTORIA REALNA",
@@ -2445,9 +2481,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
         }
       ],
-      "hype": 20,
+      "hype": 23,
       "impact": 17,
-      "description": "Podcasty wskazują na udział Polski w szczycie G20 jako nobilitację wynikającą z przekroczenia biliona dolarów PKB. Zauważają sprzeciw państw BRICS wobec przyjęcia Polski do grupy oraz fakt wideokonferencyjnego połączenia Władimira Putina."
+      "description": "Podcasty wskazują na pierwszą obecność Polski na szczycie G20 dzięki przekroczeniu biliona dolarów PKB oraz nobilitację i budowanie relacji z liderami. Wspominają o sprzeciwie państw BRICS oraz ostrzeżeniu prezydenta Nawrockiego przed energetyką jako bronią."
     },
     {
       "name": "Relacje USA i Rosji",
@@ -2513,7 +2549,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=947&s=site&k=moment"
         }
       ],
-      "hype": 20,
+      "hype": 19,
       "impact": 17,
       "description": "Donald Trump dąży do osłabienia relacji Pekinu z Moskwą i negocjuje zawieszenia broni. Odnotowano również tajną wizytę szefa FBI w Moskwie dotyczącą cyberbezpieczeństwa i sygnałów do Chin."
     },
@@ -2572,7 +2608,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=1629&s=site&k=moment"
         }
       ],
-      "hype": 17,
+      "hype": 16,
       "impact": 25,
       "description": "Benjamin Netanjahu stracił władzę a nowym premierem Izraela został Gadi Eisenkot. Nowy rząd może dążyć do wygaszenia wojny z Iranem, a powołano komisję śledczą w sprawie ataku Hamasu z 2023 roku."
     },
@@ -2918,7 +2954,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/jcC4i1EeBIg?t=1986&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 17,
       "description": "W Polsce zarejestrowano blisko 72 000 aut z Chin w dziesięciu miesiącach. Chińskie marki stanowią konkurencję dla producentów europejskich."
     },
@@ -2950,7 +2986,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/FjJbOManUGI?t=255&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 17,
       "description": "Radio Naukowe wskazuje na dążenie gatunków do przetrwania w sieci współzależności, podczas gdy This is IT twierdzi, że medycyna i planowanie rodziny zatrzymały dobór naturalny."
     },
@@ -2982,7 +3018,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/KSLVAWs-EHE?t=2187&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 17,
       "description": "Podcasty wskazują na problem zadłużenia, przy czym jeden skupia się na poziomie 119 procent PKB we Francji, a drugi na obawie przed globalnym kryzysem państw."
     },
@@ -3014,7 +3050,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/gvvp3d1Sby8?t=190&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 17,
       "description": "Deweloperzy omijają ustawę deweloperską sprzedając lokale użytkowe zamiast mieszkań. Powstają również mikro kawalerki o powierzchni od 10 do 16 metrów kwadratowych."
     },
@@ -3046,7 +3082,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/m5MQw5Oghps?t=50&s=site&k=start"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 17,
       "description": "Polska prawica jest przedstawiana jako środowisko rozbite i zdominowane przez konflikty personalne. Jednocześnie Konfederacja staje się realną alternatywą ze względu na starzenie się Jarosława Kaczyńskiego."
     },
@@ -3078,7 +3114,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=123&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 17,
       "description": "Podcasty wskazują na otwartość i zabawę w sferze intymnej oraz na anomię w relacjach wynikającą z braku zasad. Nie wykazują wspólnych punktów zgody ani bezpośrednich różnic."
     },
@@ -3110,7 +3146,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/aBv37GvtgsY?t=1028&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 17,
       "description": "Rosyjski sektor paliwowy mierzy się z ograniczeniami sprzedaży paliw przez Gazprom Neft i Rosneft oraz spadkiem przetwórstwa o 45 procent wskutek ataków na rafinerie."
     },
@@ -3142,7 +3178,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/jcC4i1EeBIg?t=1739&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 17,
       "description": "W Jaworznie powstanie centrum produkcji samochodów elektrycznych, jednak pojawia się niechęć do ich użytkowania na trasach."
     },
@@ -3174,7 +3210,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/tmMZnVwEAQo?t=1282&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 17,
       "description": "Drony zmieniają geometrię pola walki i wymagają balansowania skuteczności, a fabryka w Ałabudze jest kluczowym i trudnym do zniszczenia celem."
     },
@@ -3206,7 +3242,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/hfBIi2dnPG8?t=807&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 17,
       "description": "Tłuszcz trzewny może blokować testosteron, prowadząc do chemicznej kastracji. Terapia zastępcza testosteronem jest stosowana pod ścisłą kontrolą lekarską."
     },
@@ -3238,7 +3274,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/BUf9S7rJyxc?t=97&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 17,
       "description": "Podcasty różnią się w ocenie przyszłości liderów, gdyż jeden wskazuje na utrzymanie duopolu PO i PiS, a drugi na możliwość przegranej Tuska i Kaczyńskiego."
     },
@@ -3270,7 +3306,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=417&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": "AfD dąży do zwiększenia roli Bismarcka w edukacji, a 69% Niemców uważa, że ich przodkowie nie byli sprawcami zbrodni."
     },
@@ -3302,7 +3338,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/-C6Oysa6ZiU?t=124&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": "David Lisnard staje się istotnym graczem francuskiej prawicy i ma szansę pokonać Marine Le Pen w drugiej turze wyborów."
     },
@@ -3376,29 +3412,6 @@
       "description": ""
     },
     {
-      "name": "Emigracja z Albanii",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-13T16:00:11+00:00",
-      "last": "2026-12-13T16:00:11+00:00",
-      "items": [
-        {
-          "id": "4bBMuy2yu48",
-          "channel": "Kanał Otwarty",
-          "title": "Flamingi kontra miliardy dolarów. Inwestycje rodziny Trumpa w Albanii - reportaż Kanału Otwartego",
-          "published": "2026-12-13T16:00:11+00:00",
-          "claim": "Ponad jedna trzecia albańskich gospodarstw domowych ma członka rodziny na emigracji",
-          "t": "25:18",
-          "url": "https://podcast-digest.novvicki.pl/o/4bBMuy2yu48?t=1518&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Epigenetyka i zdrowie",
       "world": "Nauka i technologia",
       "ring": "NEXT",
@@ -3445,6 +3458,29 @@
       "description": ""
     },
     {
+      "name": "Geneza Bożego Narodzenia",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-17T07:00:10+00:00",
+      "last": "2026-12-17T07:00:10+00:00",
+      "items": [
+        {
+          "id": "hkSYmn-7NS4",
+          "channel": "Radio Naukowe",
+          "title": "Czy chrześcijanie ukradli święta poganom? | prof. Robert Wiśniewski",
+          "published": "2026-12-17T07:00:10+00:00",
+          "claim": "Data 25 grudnia wynika z astronomicznego przesilenia zimowego a nie z przejęcia świąt pogańskich",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/hkSYmn-7NS4?t=58&s=site&k=start"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Geopolityka Serbii",
       "world": "Geopolityka i wojna",
       "ring": "NEXT",
@@ -3484,6 +3520,29 @@
           "claim": "Luksusowe kurorty powstają na chronionych terenach i dawnych bazach wojskowych bez przejrzystości",
           "t": "3:16",
           "url": "https://podcast-digest.novvicki.pl/o/4bBMuy2yu48?t=196&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Kalendarz chrześcijański",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-17T07:00:10+00:00",
+      "last": "2026-12-17T07:00:10+00:00",
+      "items": [
+        {
+          "id": "hkSYmn-7NS4",
+          "channel": "Radio Naukowe",
+          "title": "Czy chrześcijanie ukradli święta poganom? | prof. Robert Wiśniewski",
+          "published": "2026-12-17T07:00:10+00:00",
+          "claim": "Mnich Dionizy Mały wprowadził w VI wieku liczenie lat od narodzin Chrystusa",
+          "t": "1:01:59",
+          "url": "https://podcast-digest.novvicki.pl/o/hkSYmn-7NS4?t=3719&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -3553,29 +3612,6 @@
           "claim": "JD Vance wzywa amerykańskie korporacje do przejścia na patriotyzm gospodarczy",
           "t": "5:58",
           "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=358&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Polityka Ediego Ramy",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-13T16:00:11+00:00",
-      "last": "2026-12-13T16:00:11+00:00",
-      "items": [
-        {
-          "id": "4bBMuy2yu48",
-          "channel": "Kanał Otwarty",
-          "title": "Flamingi kontra miliardy dolarów. Inwestycje rodziny Trumpa w Albanii - reportaż Kanału Otwartego",
-          "published": "2026-12-13T16:00:11+00:00",
-          "claim": "Premier Edi Rama rządzi od 2013 roku i stawia na rozwój turystyki kosztem środowiska",
-          "t": "12:10",
-          "url": "https://podcast-digest.novvicki.pl/o/4bBMuy2yu48?t=730&s=site&k=moment"
         }
       ],
       "hype": 3,

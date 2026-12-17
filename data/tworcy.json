@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T05:28:28+00:00",
+  "updated": "2026-12-17T07:55:10+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -60,22 +60,22 @@
     },
     {
       "channel": "Kanał Otwarty",
-      "episodes": 42,
-      "rated": 42,
+      "episodes": 43,
+      "rated": 43,
       "clickbait": {
-        "nie": 27,
+        "nie": 28,
         "trochę": 14,
         "tak": 1
       },
-      "tracked": 42,
+      "tracked": 43,
       "title_changed": 4,
-      "thumb_tracked": 42,
+      "thumb_tracked": 43,
       "thumb_changed": 2,
       "direct_starts": 0,
-      "last_published": "2026-12-17T05:00:08+00:00",
+      "last_published": "2026-12-17T07:00:26+00:00",
       "clickbait_index": 19,
       "avg_start_s": 88,
-      "avg_duration_s": 2374
+      "avg_duration_s": 2356
     },
     {
       "channel": "Marcin Iwuć",
@@ -155,22 +155,22 @@
     },
     {
       "channel": "Radio Naukowe",
-      "episodes": 5,
-      "rated": 5,
+      "episodes": 6,
+      "rated": 6,
       "clickbait": {
         "nie": 3,
-        "trochę": 1,
+        "trochę": 2,
         "tak": 1
       },
-      "tracked": 10,
+      "tracked": 11,
       "title_changed": 1,
-      "thumb_tracked": 10,
+      "thumb_tracked": 11,
       "thumb_changed": 0,
       "direct_starts": 0,
-      "last_published": "2026-12-13T12:57:25+00:00",
-      "clickbait_index": 30,
-      "avg_start_s": 98,
-      "avg_duration_s": 4469
+      "last_published": "2026-12-17T07:00:10+00:00",
+      "clickbait_index": 33,
+      "avg_start_s": 92,
+      "avg_duration_s": 4372
     },
     {
       "channel": "Strategy&Future",

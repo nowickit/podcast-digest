@@ -1,6 +1,100 @@
 {
-  "updated": "2026-12-17T05:28:28+00:00",
+  "updated": "2026-12-17T07:55:10+00:00",
   "items": [
+    {
+      "id": "UGRSRmF380w",
+      "channel": "Kanał Otwarty",
+      "title": "Cztery lata przy najważniejszym stole. Co Polska zyskała na G20? Igor Janke, Grzegorz Ślubowski",
+      "duration": 1604,
+      "url": "https://podcast-digest.novvicki.pl/o/UGRSRmF380w?s=site&k=start",
+      "start": "1:02",
+      "start_s": 62,
+      "start_url": "https://podcast-digest.novvicki.pl/o/UGRSRmF380w?t=62&s=site&k=start",
+      "summary": "Odcinek analizuje obecność Polski na szczycie G20 i znaczenie zaproszenia od Donalda Trumpa. Rozmówcy wskazują na rosnące znaczenie gospodarcze kraju oraz konieczność prowadzenia proaktywnej dyplomacji. Najważniejszym wnioskiem jest to, że sama obecność przy stole to sukces, ale kluczowe jest realne wykorzystanie tej pozycji do budowania relacji.",
+      "title_answer": "Polska zyskała uznanie dla swojej rosnącej gospodarki, możliwość przekazania światu silnego komunikatu wizerunkowego oraz okazję do bezpośrednich spotkań z najważniejszymi przywódcami, takimi jak Donald Trump i Xi Jinping.",
+      "title_answer_t": "4:11",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/UGRSRmF380w?t=251&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł uczciwie opisuje tematykę rozmowy.",
+      "thumbnail_text": "",
+      "thumbnail_answer": "",
+      "thumbnail_t": "",
+      "thumbnail_link": "",
+      "published": "2026-12-17T07:00:26+00:00",
+      "highlights": [
+        {
+          "t": "2:08",
+          "url": "https://podcast-digest.novvicki.pl/o/UGRSRmF380w?t=128&s=site&k=moment",
+          "topic": "Karol Nawrocki podkreślił podczas wystąpienia wzrost polskiej gospodarki i gotowość do dzielenia się doświadczeniem",
+          "replayed": false
+        },
+        {
+          "t": "3:39",
+          "url": "https://podcast-digest.novvicki.pl/o/UGRSRmF380w?t=219&s=site&k=moment",
+          "topic": "Polska została zaproszona do G20 dzięki politycznej woli Donalda Trumpa",
+          "replayed": false
+        },
+        {
+          "t": "12:31",
+          "url": "https://podcast-digest.novvicki.pl/o/UGRSRmF380w?t=751&s=site&k=moment",
+          "topic": "Rosja wraca do gry politycznej i uczestniczy w najważniejszych spotkaniach światowych",
+          "replayed": false
+        },
+        {
+          "t": "13:02",
+          "url": "https://podcast-digest.novvicki.pl/o/UGRSRmF380w?t=782&s=site&k=moment",
+          "topic": "W końcowej deklaracji szczytu G20 nie znalazło się ani jedno słowo o Ukrainie",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "hkSYmn-7NS4",
+      "channel": "Radio Naukowe",
+      "title": "Czy chrześcijanie ukradli święta poganom? | prof. Robert Wiśniewski",
+      "duration": 3888,
+      "url": "https://podcast-digest.novvicki.pl/o/hkSYmn-7NS4?s=site&k=start",
+      "start": "0:58",
+      "start_s": 58,
+      "start_url": "https://podcast-digest.novvicki.pl/o/hkSYmn-7NS4?t=58&s=site&k=start",
+      "summary": "Odcinek analizuje genezę obchodów Bożego Narodzenia oraz proces tworzenia kalendarza chrześcijańskiego. Głównym wnioskiem jest stwierdzenie, że data 25 grudnia wynika z astronomicznego przesilenia zimowego, a nie z celowego przejęcia świąt pogańskich.",
+      "title_answer": "Nie. Data 25 grudnia wynika z chęci zapełnienia w kalendarzu miejsca, które ze względu na przesilenie zimowe wymagało ustanowienia święta.",
+      "title_answer_t": "42:15",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/hkSYmn-7NS4?t=2535&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura mają sensacyjną formę, ale treść merytorycznie odpowiada na zawarte w nich pytania.",
+      "thumbnail_text": "OD KIEDY ŚWIĘTUJE SIĘ NARODZINY JEZUSA?",
+      "thumbnail_answer": "Pierwsze potwierdzone wzmianki o obchodzeniu narodzin Chrystusa pochodzą z lat 330, kiedy biskup Makary Jerozolimski wymienił to święto w swoim liście.",
+      "thumbnail_t": "2:06",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/hkSYmn-7NS4?t=126&s=site&k=thumb",
+      "published": "2026-12-17T07:00:10+00:00",
+      "highlights": [
+        {
+          "t": "2:37",
+          "url": "https://podcast-digest.novvicki.pl/o/hkSYmn-7NS4?t=157&s=site&k=moment",
+          "topic": "Biskup Makary Jerozolimski po raz pierwszy wspomina o Bożym Narodzeniu w latach 330",
+          "replayed": false
+        },
+        {
+          "t": "14:34",
+          "url": "https://podcast-digest.novvicki.pl/o/hkSYmn-7NS4?t=874&s=site&k=moment",
+          "topic": "Historycy uważają, że Jezus nie narodził się w Betlejem, lecz w Nazarecie",
+          "replayed": false
+        },
+        {
+          "t": "36:32",
+          "url": "https://podcast-digest.novvicki.pl/o/hkSYmn-7NS4?t=2192&s=site&k=moment",
+          "topic": "Imiona trzech królów pojawiły się w tekstach dopiero między VI a VIII wiekiem",
+          "replayed": false
+        },
+        {
+          "t": "1:01:59",
+          "url": "https://podcast-digest.novvicki.pl/o/hkSYmn-7NS4?t=3719&s=site&k=moment",
+          "topic": "Mnich Dionizy Mały wprowadził w VI wieku liczenie lat od narodzin Chrystusa",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "NyymdiAuqCw",
       "channel": "Kanał Otwarty",
