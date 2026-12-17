@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-16T20:18:33+00:00",
+  "updated": "2026-12-17T05:28:28+00:00",
   "items": [
+    {
+      "id": "NyymdiAuqCw",
+      "channel": "Kanał Otwarty",
+      "title": "17.12: Trump vs Zełenski, UE podpisała umowę z Indami,  prezydent podpisał Kartę Rodziny Mundurowej",
+      "duration": 735,
+      "url": "https://podcast-digest.novvicki.pl/o/NyymdiAuqCw?s=site&k=start",
+      "start": "1:01",
+      "start_s": 61,
+      "start_url": "https://podcast-digest.novvicki.pl/o/NyymdiAuqCw?t=61&s=site&k=start",
+      "summary": "Odcinek przedstawia przegląd aktualnych wydarzeń politycznych i gospodarczych, w tym umowę handlową UE z Indiami oraz plany budowy centrum aut elektrycznych z Tajwanem. Najważniejszym wnioskiem jest analiza napięć wokół legalności władz na Ukrainie oraz obaw prezydenta Nawrockiego o bezpieczeństwo przyszłych wyborów w Polsce.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura rzetelnie opisują poruszane w odcinku tematy.",
+      "thumbnail_text": "TRUMP: ZEŁENSKI POWINIEN USTĄPIĆ",
+      "thumbnail_answer": "Donald Trump stwierdził, że Wołodymyr Zełenski powinien ustąpić ze stanowiska. Ukraiński prezydent dopuszcza taką możliwość pod warunkiem zakończenia wojny i otrzymania gwarancji bezpieczeństwa od sojuszników.",
+      "thumbnail_t": "2:39",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/NyymdiAuqCw?t=159&s=site&k=thumb",
+      "published": "2026-12-17T05:00:08+00:00",
+      "highlights": [
+        {
+          "t": "1:06",
+          "url": "https://podcast-digest.novvicki.pl/o/NyymdiAuqCw?t=66&s=site&k=moment",
+          "topic": "Unia Europejska podpisała umowę handlową z Indiami w celu liberalizacji importu.",
+          "replayed": false
+        },
+        {
+          "t": "2:40",
+          "url": "https://podcast-digest.novvicki.pl/o/NyymdiAuqCw?t=160&s=site&k=moment",
+          "topic": "Donald Trump uważa, że prezydent Ukrainy powinien ustąpić ze stanowiska.",
+          "replayed": false
+        },
+        {
+          "t": "4:17",
+          "url": "https://podcast-digest.novvicki.pl/o/NyymdiAuqCw?t=257&s=site&k=moment",
+          "topic": "Prezydent Karol Nawrocki wprowadził nowe przywileje dla służb w Karcie Rodziny Mundurowej.",
+          "replayed": false
+        },
+        {
+          "t": "8:43",
+          "url": "https://podcast-digest.novvicki.pl/o/NyymdiAuqCw?t=523&s=site&k=moment",
+          "topic": "Polska i Tajwan zbudują w Jaworznie centrum produkcji samochodów elektrycznych.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "lZ7BDAO6le0",
       "channel": "HISTORIA REALNA",

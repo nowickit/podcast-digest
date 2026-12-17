@@ -1,15 +1,24 @@
 {
-  "updated": "2026-12-16T20:18:33+00:00",
+  "updated": "2026-12-17T05:28:28+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 29,
+      "episodes": 30,
       "channels": 6,
       "first": "2026-11-14T00:00:00+00:00",
-      "last": "2026-12-15T05:00:39+00:00",
+      "last": "2026-12-17T05:00:08+00:00",
       "items": [
+        {
+          "id": "NyymdiAuqCw",
+          "channel": "Kanał Otwarty",
+          "title": "17.12: Trump vs Zełenski, UE podpisała umowę z Indami,  prezydent podpisał Kartę Rodziny Mundurowej",
+          "published": "2026-12-17T05:00:08+00:00",
+          "claim": "Donald Trump uważa że prezydent Ukrainy powinien ustąpić ze stanowiska",
+          "t": "2:40",
+          "url": "https://podcast-digest.novvicki.pl/o/NyymdiAuqCw?t=160&s=site&k=moment"
+        },
         {
           "id": "8i8X1JZ_-nI",
           "channel": "Kanał Otwarty",
@@ -274,7 +283,7 @@
       ],
       "hype": 100,
       "impact": 50,
-      "description": "Podcasty informują o rosyjskiej strategii niszczenia Ukrainy, atakach na zakłady rakietowe oraz drenażu wojsk z obwodu królewieckiego. Pojawiają się sprzeczne doniesienia o rozejmach zapowiadanych przez Rosję i Donalda Trumpa oraz twierdzenia Putina o zajęciu 10% Donbasu."
+      "description": "Podcasty wskazują na rosyjską strategię niszczenia Ukrainy i drenaż wojsk z obwodu królewieckiego oraz ukraińskie ataki na zakłady rakietowe. Pojawiają się informacje o rozejmach świątecznych i roli Donalda Trumpa, przy jednoczesnych twierdzeniach Putina o zajęciu 10% Donbasu."
     },
     {
       "name": "Sztuczna inteligencja",
@@ -466,7 +475,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 69,
+      "hype": 67,
       "impact": 50,
       "description": "Sztuczna inteligencja przyspiesza odkrycia naukowe, prototypowanie i tworzenie kodu, a także wpływa na zbrojenia i współpracę międzynarodową. Wskazano na ryzyko błędnego rozumienia intencji oraz możliwość posiadania przez AI doświadczeń psychicznych."
     },
@@ -660,7 +669,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 69,
+      "hype": 67,
       "impact": 33,
       "description": "Podcasty wskazują na brak gotowości operacyjnej i woli politycznej NATO w kwestii strącania pocisków nad Ukrainą oraz obrony Polski przed zagrożeniami hybrydowymi. Zwracają uwagę na deficyty sił wysokiej gotowości i ryzyko przerzucenia odpowiedzialności za obronę na Europę."
     },
@@ -836,7 +845,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 62,
+      "hype": 60,
       "impact": 50,
       "description": "Podcasty wskazują na zakupy pojazdów Goblin i rolę zakładu Nitrochem, ale krytykują zbyt późne decyzje o obronie przeciwlotniczej oraz brak zdolności przechwytywania rakiet H-101. Pojawiają się postulaty zwiększenia liczby samolotów natowskich i ochrony fabryk amunicji, podczas gdy inne opinie mówią o pustych deklaracjach władz."
     },
@@ -976,7 +985,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
         }
       ],
-      "hype": 48,
+      "hype": 47,
       "impact": 25,
       "description": "Podcasty wskazują na dążenia do budowy stałej bazy USA w Polsce i negocjacje dotyczące żołnierzy, lecz różnią się w ocenie szans na jej realizację oraz skutków dla suwerenności Polski."
     },
@@ -1089,7 +1098,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=1864&s=site&k=moment"
         }
       ],
-      "hype": 38,
+      "hype": 37,
       "impact": 33,
       "description": "Podcasty wskazują na ogromny deficyt handlowy Polski z Chinami oraz uzależnienie Europy od chińskich pierwiastków ziem rzadkich. Zgadzają się co do dążenia do współpracy gospodarczej, lecz różnią się w ocenie efektów wizyty Donalda Tuska."
     },
@@ -1166,7 +1175,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=2737&s=site&k=moment"
         }
       ],
-      "hype": 24,
+      "hype": 23,
       "impact": 42,
       "description": "Podcasty wskazują na niski poziom przestępczości w Polsce i postrzeganie kraju jako bezpieczniejszego od Francji. Jednocześnie pojawiają się informacje o sabotażu torów kolejowych, braku pełnej odporności państwa na kryzysy oraz potrzebie poprawy bezpieczeństwa na drogach."
     },
@@ -1243,7 +1252,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
         }
       ],
-      "hype": 24,
+      "hype": 23,
       "impact": 33,
       "description": "Rosja prowadzi wojnę hybrydową poprzez sabotaż w Serbii, walkę radioelektroniczną przy obwodzie królewieckim oraz cyberataki i dywersje w Europie. Podcasty wskazują na konkretne działania rosyjskie oraz ukraińskie ataki dronami w Libii i na Bałtyku."
     },
@@ -1311,7 +1320,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
         }
       ],
-      "hype": 21,
+      "hype": 20,
       "impact": 25,
       "description": "Ekonomia Polski charakteryzuje się wzrostem eksportu dzięki UE oraz wysoką pozycją 21. gospodarki świata, przy jednoczesnym deficycie budżetowym i handlowym z Chinami. Odnotowano również migrację firm technologicznych do USA oraz niską realną liczbę obniżek w e-commerce podczas Black Friday."
     },
@@ -1379,7 +1388,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/u9IWJdiJErw?t=2173&s=site&k=moment"
         }
       ],
-      "hype": 21,
+      "hype": 20,
       "impact": 25,
       "description": "Rosyjska propaganda służy kontroli społeczeństwa, budowaniu wizerunku prezydenta oraz destabilizacji Polski. Wykorzystuje dezinformację, fałszywe stenogramy i symbole historyczne, dopuszczając jednocześnie kontrolowaną krytykę armii."
     },
@@ -1429,7 +1438,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=910&s=site&k=moment"
         }
       ],
-      "hype": 14,
+      "hype": 13,
       "impact": 25,
       "description": "Rosja jest przedstawiana jako agresor stosujący taktykę salami oraz agentów jednorazowych. Analizy wskazują na możliwość jej konwencjonalnego pokonania mimo przewagi w ataku."
     },
@@ -1479,7 +1488,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/c0nGWITuobY?t=373&s=site&k=moment"
         }
       ],
-      "hype": 14,
+      "hype": 13,
       "impact": 25,
       "description": "Rynek pracy w Polsce charakteryzuje się wysoką produktywnością godzinową, ale występują problemy z niskimi płacami w handlu i nauce oraz ograniczeniami karier kobiet przez rodzicielstwo."
     },
@@ -1529,7 +1538,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?s=site&k=start"
         }
       ],
-      "hype": 14,
+      "hype": 13,
       "impact": 25,
       "description": "Strategia inwestycyjna opiera się na dywersyfikacji portfela poprzez akcje, obligacje i złoto, co ogranicza spadki w kryzysie do około 20 procent. Wskazano także na długoterminowe inwestycje Buffetta w spółki japońskie oraz wybór eMaklera na konto IKE lub IKZE w 2026 roku."
     },
@@ -1579,7 +1588,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/884tQHr1G9E?t=751&s=site&k=moment"
         }
       ],
-      "hype": 14,
+      "hype": 13,
       "impact": 17,
       "description": "Tworzenie treści wiąże się z monetyzacją kontrowersji i upokarzaniem osób z niepełnosprawnością lub negatywnym wpływem TikToka na poczucie jakości życia. W kwestii sukcesu wskazuje się na wyższość charyzmy nad strategią."
     },
@@ -2368,7 +2377,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=910&s=site&k=moment"
         }
       ],
-      "hype": 24,
+      "hype": 23,
       "impact": 25,
       "description": "Obwód królewiecki służy Rosji do koncentracji wojsk, rakiet i potencjalnej broni jądrowej w celu testowania NATO oraz wywierania nacisku hybrydowego. Pojawiają się informacje o planach zwiększenia liczby żołnierzy do 40 000 oraz opinia, że w pełnej wojnie eksklawa będzie ciężarem logistycznym."
     },
@@ -2436,7 +2445,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
         }
       ],
-      "hype": 21,
+      "hype": 20,
       "impact": 17,
       "description": "Podcasty wskazują na udział Polski w szczycie G20 jako nobilitację wynikającą z przekroczenia biliona dolarów PKB. Zauważają sprzeciw państw BRICS wobec przyjęcia Polski do grupy oraz fakt wideokonferencyjnego połączenia Władimira Putina."
     },
@@ -2504,7 +2513,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=947&s=site&k=moment"
         }
       ],
-      "hype": 21,
+      "hype": 20,
       "impact": 17,
       "description": "Donald Trump dąży do osłabienia relacji Pekinu z Moskwą i negocjuje zawieszenia broni. Odnotowano również tajną wizytę szefa FBI w Moskwie dotyczącą cyberbezpieczeństwa i sygnałów do Chin."
     },
@@ -2613,7 +2622,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=503&s=site&k=moment"
         }
       ],
-      "hype": 14,
+      "hype": 13,
       "impact": 33,
       "description": "Męskość jest definiowana przez status społeczny, pieniądze, racjonalność lub toksyczne wzorce i lęk przed byciem ofiarą. Różnice pojawiają się w kwestii stabilności emocjonalnej oraz obaw dotyczących sprawności seksualnej i oceny partnerki."
     },
@@ -2663,7 +2672,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=597&s=site&k=moment"
         }
       ],
-      "hype": 14,
+      "hype": 13,
       "impact": 17,
       "description": "Relacje z Rosją są przedstawiane jako zagrożenie i obszar rywalizacji w ONZ, ale także jako cel odbudowy handlu przez AfD. Wpływ na sentyment do Rosji w Serbii ma pamięć o nalotach NATO."
     },
@@ -2713,7 +2722,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/C4VDqZKj8lM?t=203&s=site&k=moment"
         }
       ],
-      "hype": 14,
+      "hype": 13,
       "impact": 8,
       "description": "Dyskusje dotyczą krytyki Komisji Europejskiej, zniechęcenia mieszkańców Bałkanów oraz planów reformy UE przez Marine Le Pen i rozważań nad odwróceniem Brexitu. Odcinki różnią się perspektywą, skupiając się na różnych krajach i politykach."
     },
@@ -3104,6 +3113,38 @@
       "hype": 7,
       "impact": 17,
       "description": "Rosyjski sektor paliwowy mierzy się z ograniczeniami sprzedaży paliw przez Gazprom Neft i Rosneft oraz spadkiem przetwórstwa o 45 procent wskutek ataków na rafinerie."
+    },
+    {
+      "name": "Samochody elektryczne",
+      "world": "Nauka i technologia",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-03T14:59:21+00:00",
+      "last": "2026-12-17T05:00:08+00:00",
+      "items": [
+        {
+          "id": "NyymdiAuqCw",
+          "channel": "Kanał Otwarty",
+          "title": "17.12: Trump vs Zełenski, UE podpisała umowę z Indami,  prezydent podpisał Kartę Rodziny Mundurowej",
+          "published": "2026-12-17T05:00:08+00:00",
+          "claim": "Polska i Tajwan zbudują w Jaworznie centrum produkcji samochodów elektrycznych",
+          "t": "8:43",
+          "url": "https://podcast-digest.novvicki.pl/o/NyymdiAuqCw?t=523&s=site&k=moment"
+        },
+        {
+          "id": "jcC4i1EeBIg",
+          "channel": "TERAZ WP",
+          "title": "Czego Adam Kornacki nauczył się po latach w \"Zakupie Kontrolowanym\"? | TERAZ Korościel #10",
+          "published": "2026-12-03T14:59:21+00:00",
+          "claim": "Występuje niechęć do korzystania z aut elektrycznych na trasach",
+          "t": "28:59",
+          "url": "https://podcast-digest.novvicki.pl/o/jcC4i1EeBIg?t=1739&s=site&k=moment"
+        }
+      ],
+      "hype": 7,
+      "impact": 17,
+      "description": "W Jaworznie powstanie centrum produkcji samochodów elektrycznych, jednak pojawia się niechęć do ich użytkowania na trasach."
     },
     {
       "name": "Taktyka dronów",
@@ -3519,29 +3560,6 @@
       "description": ""
     },
     {
-      "name": "Podboje Aleksandra Wielkiego",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-13T16:00:10+00:00",
-      "last": "2026-12-13T16:00:10+00:00",
-      "items": [
-        {
-          "id": "gn8vJ3bhUUE",
-          "channel": "TERAZ WP",
-          "title": "Mroczne wieki Grecji i Macedonii. Aleksander i Filip najwięksi w historii? | TERAZ Giełzak #10",
-          "published": "2026-12-13T16:00:10+00:00",
-          "claim": "Aleksander zbudował imperium dzięki zawodowej armii i taktyce broni połączonych",
-          "t": "1:24:44",
-          "url": "https://podcast-digest.novvicki.pl/o/gn8vJ3bhUUE?t=5084&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Polityka Ediego Ramy",
       "world": "Geopolityka i wojna",
       "ring": "NEXT",
@@ -3650,6 +3668,29 @@
           "claim": "Ponad 50% młodych mężczyzn w Polsce odczuwa wysoką samotność",
           "t": "12:58",
           "url": "https://podcast-digest.novvicki.pl/o/9KCqoow0y-c?t=778&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Umowy handlowe UE",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-17T05:00:08+00:00",
+      "last": "2026-12-17T05:00:08+00:00",
+      "items": [
+        {
+          "id": "NyymdiAuqCw",
+          "channel": "Kanał Otwarty",
+          "title": "17.12: Trump vs Zełenski, UE podpisała umowę z Indami,  prezydent podpisał Kartę Rodziny Mundurowej",
+          "published": "2026-12-17T05:00:08+00:00",
+          "claim": "Unia Europejska podpisała umowę handlową z Indiami w celu liberalizacji importu",
+          "t": "1:06",
+          "url": "https://podcast-digest.novvicki.pl/o/NyymdiAuqCw?t=66&s=site&k=moment"
         }
       ],
       "hype": 3,
