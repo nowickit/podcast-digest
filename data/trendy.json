@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-18T19:45:39+00:00",
+  "updated": "2026-12-18T21:18:25+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 35,
+      "episodes": 36,
       "channels": 6,
       "first": "2026-11-14T00:00:00+00:00",
       "last": "2026-12-18T15:07:07+00:00",
@@ -27,6 +27,15 @@
           "claim": "Ukraińskie pociski Neptun uderzyły w nitkę kolejową Mostu Kerczeńskiego",
           "t": "17:14",
           "url": "https://podcast-digest.novvicki.pl/o/_IDJ68FtmXo?t=1034&s=site&k=moment"
+        },
+        {
+          "id": "KWEjHWu5WeI",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Raport z Kijowa. Jak wygląda życie w ostrzeliwanym mieście? Mateusz Lachowski",
+          "published": "2026-12-17T17:49:39+00:00",
+          "claim": "Potwierdzone straty rosyjskie wynoszą ponad 700 000 zabitych żołnierzy",
+          "t": "40:12",
+          "url": "https://podcast-digest.novvicki.pl/o/KWEjHWu5WeI?t=2412&s=site&k=moment"
         },
         {
           "id": "eLdeLf8coFg",
@@ -328,7 +337,7 @@
       ],
       "hype": 100,
       "impact": 50,
-      "description": "Podcasty wskazują na rosyjską strategię niszczenia Ukrainy, postępy terytorialne Rosji oraz kwestie dymisji Zełenskiego. Pojawiają się informacje o atakach na Most Kerczeński, braku Ukrainy w deklaracji G20 i zapowiedziach rozejmów."
+      "description": "Podcasty informują o stratach rosyjskich, postępach terytorialnych oraz atakach na Most Kerczeński. Pojawiają się rozbieżne opinie o roli Zełenskiego i wpływie konfliktu na państwa zachodnie."
     },
     {
       "name": "Sztuczna inteligencja",
@@ -520,7 +529,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 57,
+      "hype": 56,
       "impact": 50,
       "description": "Sztuczna inteligencja przyspiesza odkrycia naukowe, prototypowanie i tworzenie kodu, a także wpływa na zbrojenia i współpracę międzynarodową. Wskazano na ryzyko błędnego rozumienia intencji oraz możliwość posiadania przez AI doświadczeń psychicznych."
     },
@@ -714,7 +723,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 57,
+      "hype": 56,
       "impact": 33,
       "description": "Podcasty wskazują na brak gotowości operacyjnej i woli politycznej NATO w kwestii strącania pocisków nad Ukrainą oraz obrony Polski przed zagrożeniami hybrydowymi. Zwracają uwagę na deficyty sił wysokiej gotowości i ryzyko przerzucenia odpowiedzialności za obronę na Europę."
     },
@@ -890,7 +899,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 51,
+      "hype": 50,
       "impact": 50,
       "description": "Podcasty wskazują na zakupy pojazdów Goblin i rolę zakładu Nitrochem, ale krytykują zbyt późne decyzje o obronie przeciwlotniczej oraz brak zdolności przechwytywania rakiet H-101. Pojawiają się postulaty zwiększenia liczby samolotów natowskich i ochrony fabryk amunicji, podczas gdy inne opinie mówią o pustych deklaracjach władz."
     },
@@ -1039,7 +1048,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
         }
       ],
-      "hype": 43,
+      "hype": 42,
       "impact": 25,
       "description": "Podcasty skupiają się na obecności wojskowej USA w Polsce, różniąc się w ocenie jej wpływu na suwerenność i skuteczność odstraszania Rosji. Wspólnie wskazują na kwestie budowy stałej bazy oraz rolę relacji z Donaldem Trumpem."
     },
@@ -1238,7 +1247,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
         }
       ],
-      "hype": 23,
+      "hype": 22,
       "impact": 42,
       "description": "Rosja prowadzi wojnę hybrydową poprzez cyberataki na polskie firmy, sabotaż w Serbii oraz walkę radioelektroniczną. Działania te obejmują dywersje w Europie i na morzach, przy czym niektóre źródła wskazują na konkretną koncepcję grillowania szaszłyków."
     },
@@ -1315,7 +1324,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=2737&s=site&k=moment"
         }
       ],
-      "hype": 20,
+      "hype": 19,
       "impact": 42,
       "description": "Podcasty wskazują na niski poziom przestępczości w Polsce i postrzeganie kraju jako bezpieczniejszego od Francji. Jednocześnie pojawiają się informacje o sabotażu torów kolejowych, braku pełnej odporności państwa na kryzysy oraz potrzebie poprawy bezpieczeństwa na drogach."
     },
@@ -1392,7 +1401,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
         }
       ],
-      "hype": 20,
+      "hype": 19,
       "impact": 25,
       "description": "Podkreślono wzrost polskiej gospodarki, jej 21. miejsce w świecie oraz dziesięciokrotny wzrost eksportu po integracji z UE. Zwrócono uwagę na deficyt budżetowy, deficyt handlowy z Chinami, rejestrację firm technologicznych w USA oraz brak realnych obniżek większości produktów w Black Friday."
     },
@@ -1469,7 +1478,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/u9IWJdiJErw?t=2173&s=site&k=moment"
         }
       ],
-      "hype": 20,
+      "hype": 19,
       "impact": 25,
       "description": "Rosyjska propaganda służy kontroli społeczeństwa, budowaniu wizerunku prezydenta oraz destabilizacji Polski poprzez dezinformację i fałszywe stenogramy. Wykorzystuje przekłamane mapy, symbole historyczne oraz kontrolowaną krytykę armii."
     },
@@ -1531,6 +1540,106 @@
       "hype": 14,
       "impact": 25,
       "description": "Strategia inwestycyjna powinna opierać się na dywersyfikacji portfela poprzez akcje, obligacje i złoto w celu ograniczenia spadków. Podkreślono znaczenie wytrwałości inwestora oraz długoterminowe podejście Warrena Buffetta do niedoszacowanych spółek."
+    },
+    {
+      "name": "Gospodarka wojenna Rosji",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 4,
+      "channels": 4,
+      "first": "2026-11-27T07:00:07+00:00",
+      "last": "2026-12-18T16:31:22+00:00",
+      "items": [
+        {
+          "id": "LfKEECWV0-A",
+          "channel": "HISTORIA REALNA",
+          "title": "Bankructwo Rosji? Koszta wojny rosną! Brakuje ludzi i benzyny — Paweł Jeżowski i Piotr Zychowicz",
+          "published": "2026-12-18T16:31:22+00:00",
+          "claim": "Wojna generuje ogromne koszty i braki paliw, co może doprowadzić do bankructwa Rosji",
+          "t": "7:18",
+          "url": "https://podcast-digest.novvicki.pl/o/LfKEECWV0-A?t=438&s=site&k=moment"
+        },
+        {
+          "id": "RRvE698NIuw",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Rekordowe rosyjskie straty? Co Putin planuje tej zimy? Marek Budzisz i Mateusz Lachowski.",
+          "published": "2026-12-06T13:51:59+00:00",
+          "claim": "Rosja przeznaczyła 44% budżetu na sektor zbrojeniowy w najbliższych latach",
+          "t": "47:11",
+          "url": "https://podcast-digest.novvicki.pl/o/RRvE698NIuw?t=2831&s=site&k=moment"
+        },
+        {
+          "id": "dktuNdDMrzw",
+          "channel": "Kanał Otwarty",
+          "title": "Putin nie zatrzyma się na Ukrainie? Rosja szykuje się do kolejnych wojen - Grzegorz Kuczyński",
+          "published": "2026-12-04T12:00:08+00:00",
+          "claim": "Rosja przygotowała budżet na lata 2027 2029 pod przyszłe konflikty zbrojne",
+          "t": "8:57",
+          "url": "https://podcast-digest.novvicki.pl/o/dktuNdDMrzw?t=537&s=site&k=moment"
+        },
+        {
+          "id": "uWqHHtTzKO8",
+          "channel": "TERAZ WP",
+          "title": "Czy Polska jest w stanie zbudować własną strefę wpływów? I Radosław Sikorski I TERAZ Wyżga #10",
+          "published": "2026-11-27T07:00:07+00:00",
+          "claim": "Wojna wykańcza Rosję poprzez brak benzyny oraz sprzedaż złota",
+          "t": "13:38",
+          "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=818&s=site&k=moment"
+        }
+      ],
+      "hype": 11,
+      "impact": 33,
+      "description": "Rosja przeznacza ogromne środki na zbrojenia i planuje budżety pod przyszłe konflikty, jednak wojna generuje braki paliw oraz koszty mogące doprowadzić do bankructwa."
+    },
+    {
+      "name": "Straty demograficzne Rosji",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NOW",
+      "episodes": 4,
+      "channels": 4,
+      "first": "2026-11-26T20:55:02+00:00",
+      "last": "2026-12-18T16:31:22+00:00",
+      "items": [
+        {
+          "id": "LfKEECWV0-A",
+          "channel": "HISTORIA REALNA",
+          "title": "Bankructwo Rosji? Koszta wojny rosną! Brakuje ludzi i benzyny — Paweł Jeżowski i Piotr Zychowicz",
+          "published": "2026-12-18T16:31:22+00:00",
+          "claim": "Naturalny ubytek ludności w Rosji od początku inwazji szacuje się na 3,2 miliona",
+          "t": "1:03:28",
+          "url": "https://podcast-digest.novvicki.pl/o/LfKEECWV0-A?t=3808&s=site&k=moment"
+        },
+        {
+          "id": "IeTA9x9esVc",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "Rosja to UPADŁE MOCARSTWO żuli.",
+          "published": "2026-12-10T16:30:11+00:00",
+          "claim": "Liczba zabitych rosyjskich żołnierzy może przekraczać 700 tysięcy osób",
+          "t": "31:10",
+          "url": "https://podcast-digest.novvicki.pl/o/IeTA9x9esVc?t=1870&s=site&k=moment"
+        },
+        {
+          "id": "aBv37GvtgsY",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Rosja straciła 700 000 żołnierzy",
+          "published": "2026-12-04T15:51:03+00:00",
+          "claim": "Z powodu wojny zmarło 65 procent mężczyzn w wieku od 18 do 24 lat",
+          "t": "5:44",
+          "url": "https://podcast-digest.novvicki.pl/o/aBv37GvtgsY?t=344&s=site&k=moment"
+        },
+        {
+          "id": "0OHolS2Kcmg",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "700 tysięcy poległych? Ilu jeszcze żołnierzy Rosja może stracić? Raport live Mateusza Lachowskiego.",
+          "published": "2026-11-26T20:55:02+00:00",
+          "claim": "Liczba poległych i zaginionych żołnierzy Rosji wyniosła 720 000 do września 2026 roku",
+          "t": "0:01",
+          "url": "https://podcast-digest.novvicki.pl/o/0OHolS2Kcmg?t=1&s=site&k=moment"
+        }
+      ],
+      "hype": 11,
+      "impact": 33,
+      "description": "Podcasty wskazują na ogromne straty Rosji, wymieniając ubytek 3,2 miliona ludności oraz śmierć 65 procent mężczyzn w wieku 18 do 24 lat. Zgadzają się co do wysokiej liczby poległych żołnierzy, szacując ją na ponad 700 tysięcy lub dokładnie 720 000 do września 2026 roku."
     },
     {
       "name": "Postrzeganie Rosji",
@@ -1719,50 +1828,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/qIwuc4ZSCTo?t=255&s=site&k=moment"
         }
       ],
-      "hype": 9,
+      "hype": 8,
       "impact": 25,
       "description": "Mężczyźni mają trudności z wyrażaniem emocji, są zagubieni przez zmiany ról społecznych oraz nie rozpoznają własnych potrzeb. Podcasty wskazują na różne aspekty problemów mężczyzn, od kwestii komunikacyjnych po społeczne i egzystencjalne."
-    },
-    {
-      "name": "Gospodarka wojenna Rosji",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NOW",
-      "episodes": 3,
-      "channels": 3,
-      "first": "2026-11-27T07:00:07+00:00",
-      "last": "2026-12-06T13:51:59+00:00",
-      "items": [
-        {
-          "id": "RRvE698NIuw",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "Rekordowe rosyjskie straty? Co Putin planuje tej zimy? Marek Budzisz i Mateusz Lachowski.",
-          "published": "2026-12-06T13:51:59+00:00",
-          "claim": "Rosja przeznaczyła 44% budżetu na sektor zbrojeniowy w najbliższych latach",
-          "t": "47:11",
-          "url": "https://podcast-digest.novvicki.pl/o/RRvE698NIuw?t=2831&s=site&k=moment"
-        },
-        {
-          "id": "dktuNdDMrzw",
-          "channel": "Kanał Otwarty",
-          "title": "Putin nie zatrzyma się na Ukrainie? Rosja szykuje się do kolejnych wojen - Grzegorz Kuczyński",
-          "published": "2026-12-04T12:00:08+00:00",
-          "claim": "Rosja przygotowała budżet na lata 2027 2029 pod przyszłe konflikty zbrojne",
-          "t": "8:57",
-          "url": "https://podcast-digest.novvicki.pl/o/dktuNdDMrzw?t=537&s=site&k=moment"
-        },
-        {
-          "id": "uWqHHtTzKO8",
-          "channel": "TERAZ WP",
-          "title": "Czy Polska jest w stanie zbudować własną strefę wpływów? I Radosław Sikorski I TERAZ Wyżga #10",
-          "published": "2026-11-27T07:00:07+00:00",
-          "claim": "Wojna wykańcza Rosję poprzez brak benzyny oraz sprzedaż złota",
-          "t": "13:38",
-          "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=818&s=site&k=moment"
-        }
-      ],
-      "hype": 9,
-      "impact": 25,
-      "description": "Rosja przeznacza ogromne środki budżetowe na zbrojenia i przyszłe konflikty, choć wojna powoduje jednocześnie braki paliwa oraz konieczność sprzedaży złota."
     },
     {
       "name": "Ofiary II wojny światowej",
@@ -1801,50 +1869,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/GVDXAkTcIQs?t=3647&s=site&k=moment"
         }
       ],
-      "hype": 9,
+      "hype": 8,
       "impact": 25,
       "description": "Podcasty wskazują na śmierć 1,5 miliona Polskich etnicznych, 10 tysięcy osób w katastrofie Wilhelma Gustloff oraz systemowe ludobójstwo jeńców Armii Czerwonej. Każdy odcinek skupia się na innej grupie ofiar i innym zdarzeniu."
-    },
-    {
-      "name": "Straty demograficzne Rosji",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NOW",
-      "episodes": 3,
-      "channels": 3,
-      "first": "2026-11-26T20:55:02+00:00",
-      "last": "2026-12-10T16:30:11+00:00",
-      "items": [
-        {
-          "id": "IeTA9x9esVc",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "Rosja to UPADŁE MOCARSTWO żuli.",
-          "published": "2026-12-10T16:30:11+00:00",
-          "claim": "Liczba zabitych rosyjskich żołnierzy może przekraczać 700 tysięcy osób",
-          "t": "31:10",
-          "url": "https://podcast-digest.novvicki.pl/o/IeTA9x9esVc?t=1870&s=site&k=moment"
-        },
-        {
-          "id": "aBv37GvtgsY",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Rosja straciła 700 000 żołnierzy",
-          "published": "2026-12-04T15:51:03+00:00",
-          "claim": "Z powodu wojny zmarło 65 procent mężczyzn w wieku od 18 do 24 lat",
-          "t": "5:44",
-          "url": "https://podcast-digest.novvicki.pl/o/aBv37GvtgsY?t=344&s=site&k=moment"
-        },
-        {
-          "id": "0OHolS2Kcmg",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "700 tysięcy poległych? Ilu jeszcze żołnierzy Rosja może stracić? Raport live Mateusza Lachowskiego.",
-          "published": "2026-11-26T20:55:02+00:00",
-          "claim": "Liczba poległych i zaginionych żołnierzy Rosji wyniosła 720 000 do września 2026 roku",
-          "t": "0:01",
-          "url": "https://podcast-digest.novvicki.pl/o/0OHolS2Kcmg?t=1&s=site&k=moment"
-        }
-      ],
-      "hype": 9,
-      "impact": 25,
-      "description": "Podcasty wskazują na ogromne straty Rosji, szacując liczbę zabitych i zaginionych żołnierzy na ponad 700 tysięcy osób. Pojawia się informacja o śmierci 65 procent mężczyzn w wieku od 18 do 24 lat."
     },
     {
       "name": "Trendy wellness",
@@ -1883,7 +1910,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/884tQHr1G9E?t=1405&s=site&k=moment"
         }
       ],
-      "hype": 9,
+      "hype": 8,
       "impact": 25,
       "description": "Wellness obejmuje dążenie do zdrowia w longevity, dyscyplinę treningową w odchudzaniu oraz komercjalizację nawyków na TikToku. Odcinki różnią się podejściem od zdrowia jako celu biologicznego po symbol statusu."
     },
@@ -1924,7 +1951,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/jEGoF2gxePM?t=184&s=site&k=start"
         }
       ],
-      "hype": 9,
+      "hype": 8,
       "impact": 17,
       "description": "Podcasty wskazują na dążenie Tuska do władzy, orientację europejską oraz polityczny deal z Kaczyńskim w 2020 roku. Pojawia się też informacja o jego problemach z płynnością języka angielskiego w Chinach."
     },
@@ -1965,7 +1992,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/jEGoF2gxePM?t=3162&s=site&k=moment"
         }
       ],
-      "hype": 9,
+      "hype": 8,
       "impact": 17,
       "description": "Podcasty wskazują na trwający od 2015 roku kryzys Trybunału Konstytucyjnego oraz omawiają jego rozwiązanie. Pojawia się również bezpodstawna sugestia Daniela Olbrychskiego o spożyciu alkoholu przez Karola Nawrockiego przed wejściem do instytucji."
     },
@@ -2006,7 +2033,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/IIX7m6qceB0?t=1503&s=site&k=moment"
         }
       ],
-      "hype": 9,
+      "hype": 8,
       "impact": 17,
       "description": "Wczesne chrześcijaństwo opierało się na przekazie ustnym, stosowało praktyki magiczne utożsamiane z modlitwą, a pierwsze wzmianki o obchodzeniu narodzin Chrystusa pochodzą z lat 330."
     },
@@ -2047,7 +2074,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?t=562&s=site&k=moment"
         }
       ],
-      "hype": 9,
+      "hype": 8,
       "impact": 8,
       "description": "Oszczędzanie polega na nawyku płacenia sobie przed zakupami, wyborze produktów o niższym koszcie jednego użycia oraz transferze środków z TFI na tanie konto maklerskie."
     },
@@ -2088,7 +2115,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Cj79hBwCxUE?t=82&s=site&k=start"
         }
       ],
-      "hype": 9,
+      "hype": 8,
       "impact": 8,
       "description": "Omówiono zniesienie limitu kadencji dla włodarzy, porozumienie PSL z Konfederacją i Rozwojem Plus oraz propozycję wyboru sędziów TK przez włodarzy gmin."
     },
@@ -2727,7 +2754,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
         }
       ],
-      "hype": 26,
+      "hype": 25,
       "impact": 25,
       "description": "Podcasty wskazują na pierwszą obecność Polski na szczycie G20 jako nobilitację wynikającą z przekroczenia biliona dolarów PKB. Zwracają uwagę na budowanie relacji z liderami oraz brak wpływu Europy na komunikaty końcowe."
     },
@@ -2813,7 +2840,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=947&s=site&k=moment"
         }
       ],
-      "hype": 23,
+      "hype": 22,
       "impact": 25,
       "description": "Podcasty wskazują na dążenia USA do osłabienia relacji Rosji z Chinami oraz tajne działania dyplomatyczne, w tym wizytę szefa FBI w Moskwie. Pojawiają się rozbieżności między strategią równoważenia sił a ryzykiem resetu relacji kosztem Polski i Ukrainy."
     },
@@ -2890,7 +2917,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=910&s=site&k=moment"
         }
       ],
-      "hype": 20,
+      "hype": 19,
       "impact": 25,
       "description": "Obwód królewiecki służy Rosji do koncentracji wojsk, rakiet i potencjalnej broni jądrowej w celu testowania NATO oraz wywierania nacisku hybrydowego. Pojawiają się informacje o planach zwiększenia liczby żołnierzy do 40 000 oraz opinia, że w pełnej wojnie eksklawa będzie ciężarem logistycznym."
     },
@@ -3190,7 +3217,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/gvvp3d1Sby8?t=1264&s=site&k=moment"
         }
       ],
-      "hype": 9,
+      "hype": 8,
       "impact": 25,
       "description": "Kryzys mieszkaniowy wiąże się ze wzrostem cen przez program bezpieczny kredyt 2%, ryzykiem utraty środków przy zakupach od dewelopera oraz dominacją celów inwestycyjnych w transakcjach."
     },
@@ -3231,7 +3258,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Kdbn-79RC4o?t=2015&s=site&k=moment"
         }
       ],
-      "hype": 9,
+      "hype": 8,
       "impact": 17,
       "description": "Chińczycy widzą w Polakach pracowitych ludzi, a niemieccy generałowie uznawali ich za mężnych przeciwników. Jednocześnie Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu."
     },
@@ -3272,7 +3299,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1917&s=site&k=moment"
         }
       ],
-      "hype": 9,
+      "hype": 8,
       "impact": 8,
       "description": "Wpływy AfD objawiają się poprzez objęcie funkcji premiera landu Saksonia Anhalt przez Ulricha Sigmunda oraz dążenie do zamknięcia tematu zbrodni nazizmu. Pojawia się postulat nawiązywania kontaktów z tą partią dla ochrony interesów Polski."
     },
@@ -3627,6 +3654,38 @@
       "hype": 6,
       "impact": 8,
       "description": "Fundacja zebrała ponad 3 miliardy złotych. Wszystkie odcinki podają tę samą informację."
+    },
+    {
+      "name": "Ekonomia Ukrainy",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-06T13:51:59+00:00",
+      "last": "2026-12-17T17:49:39+00:00",
+      "items": [
+        {
+          "id": "KWEjHWu5WeI",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Raport z Kijowa. Jak wygląda życie w ostrzeliwanym mieście? Mateusz Lachowski",
+          "published": "2026-12-17T17:49:39+00:00",
+          "claim": "Finanse publiczne Ukrainy zależą od pomocy ekonomicznej Unii Europejskiej",
+          "t": "53:19",
+          "url": "https://podcast-digest.novvicki.pl/o/KWEjHWu5WeI?t=3199&s=site&k=moment"
+        },
+        {
+          "id": "RRvE698NIuw",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Rekordowe rosyjskie straty? Co Putin planuje tej zimy? Marek Budzisz i Mateusz Lachowski.",
+          "published": "2026-12-06T13:51:59+00:00",
+          "claim": "Ukraina mierzy się z kryzysem ekonomicznym i ryzykiem destabilizacji walutowej",
+          "t": "52:25",
+          "url": "https://podcast-digest.novvicki.pl/o/RRvE698NIuw?t=3145&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 8,
+      "description": "Ukraina mierzy się z kryzysem ekonomicznym oraz ryzykiem destabilizacji walutowej. Finanse publiczne kraju zależą od pomocy ekonomicznej Unii Europejskiej."
     },
     {
       "name": "Niemiecka pamięć historyczna",
