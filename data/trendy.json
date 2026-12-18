@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:55:07+00:00",
+  "updated": "2026-12-18T07:55:34+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -2153,6 +2153,38 @@
       "description": "W Polsce zarejestrowano blisko 72 000 aut z Chin w dziesięciu miesiącach. Chińskie marki stanowią konkurencję dla producentów europejskich."
     },
     {
+      "name": "Dobór naturalny",
+      "world": "Nauka i technologia",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-04T07:30:00+00:00",
+      "last": "2026-12-13T12:57:25+00:00",
+      "items": [
+        {
+          "id": "oWtT3G0WPyc",
+          "channel": "Radio Naukowe",
+          "title": "Fenomeny polskiej przyrody | dr Piotr Bernatowicz, Staszek Łubieński | Spotkanie autorskie",
+          "published": "2026-12-13T12:57:25+00:00",
+          "claim": "Gatunki tworzą dynamiczną sieć współzależności dążąc do własnego przetrwania",
+          "t": "25:13",
+          "url": "https://podcast-digest.novvicki.pl/o/oWtT3G0WPyc?t=1513&s=site&k=moment"
+        },
+        {
+          "id": "FjJbOManUGI",
+          "channel": "This is IT",
+          "title": "„Nasza inteligencja spada”. Kres biologicznej ewolucji człowieka",
+          "published": "2026-12-04T07:30:00+00:00",
+          "claim": "Medycyna i planowanie rodziny zatrzymały działanie doboru naturalnego",
+          "t": "4:15",
+          "url": "https://podcast-digest.novvicki.pl/o/FjJbOManUGI?t=255&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 17,
+      "description": "Radio Naukowe wskazuje na dążenie gatunków do przetrwania w sieci współzależności, podczas gdy This is IT twierdzi, że medycyna i planowanie rodziny zatrzymały dobór naturalny."
+    },
+    {
       "name": "Geopolityka Ukrainy",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
@@ -3107,38 +3139,6 @@
       "hype": 9,
       "impact": 8,
       "description": "Wpływy AfD objawiają się poprzez objęcie funkcji premiera landu Saksonia Anhalt przez Ulricha Sigmunda oraz dążenie do zamknięcia tematu zbrodni nazizmu. Pojawia się postulat nawiązywania kontaktów z tą partią dla ochrony interesów Polski."
-    },
-    {
-      "name": "Dobór naturalny",
-      "world": "Nauka i technologia",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-12-04T07:30:00+00:00",
-      "last": "2026-12-13T12:57:25+00:00",
-      "items": [
-        {
-          "id": "oWtT3G0WPyc",
-          "channel": "Radio Naukowe",
-          "title": "Fenomeny polskiej przyrody | dr Piotr Bernatowicz, Staszek Łubieński | Spotkanie autorskie",
-          "published": "2026-12-13T12:57:25+00:00",
-          "claim": "Gatunki tworzą dynamiczną sieć współzależności dążąc do własnego przetrwania",
-          "t": "25:13",
-          "url": "https://podcast-digest.novvicki.pl/o/oWtT3G0WPyc?t=1513&s=site&k=moment"
-        },
-        {
-          "id": "FjJbOManUGI",
-          "channel": "This is IT",
-          "title": "„Nasza inteligencja spada”. Kres biologicznej ewolucji człowieka",
-          "published": "2026-12-04T07:30:00+00:00",
-          "claim": "Medycyna i planowanie rodziny zatrzymały działanie doboru naturalnego",
-          "t": "4:15",
-          "url": "https://podcast-digest.novvicki.pl/o/FjJbOManUGI?t=255&s=site&k=moment"
-        }
-      ],
-      "hype": 6,
-      "impact": 17,
-      "description": "Radio Naukowe wskazuje na dążenie gatunków do przetrwania w sieci współzależności, podczas gdy This is IT twierdzi, że medycyna i planowanie rodziny zatrzymały dobór naturalny."
     },
     {
       "name": "Edukacja ekologiczna",
