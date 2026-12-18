@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:55:07+00:00",
+  "updated": "2026-12-18T10:21:11+00:00",
   "items": [
     {
       "id": "bT1V576eLCY",
@@ -44,6 +44,100 @@
           "t": "9:57",
           "url": "https://podcast-digest.novvicki.pl/o/bT1V576eLCY?t=597&s=site&k=moment",
           "topic": "Jerzy Owsiak rezygnuje z kierowania WOŚP z powodu internetowego hejtu.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "vAXLIvPcfhI",
+      "channel": "Kanał Otwarty",
+      "title": "Fenomen Owsiaka. Spięcie: Łukasz Warzecha-Bogusław Chrabota 📱",
+      "duration": 4086,
+      "url": "https://podcast-digest.novvicki.pl/o/vAXLIvPcfhI?s=site&k=start",
+      "start": "1:26",
+      "start_s": 86,
+      "start_url": "https://podcast-digest.novvicki.pl/o/vAXLIvPcfhI?t=86&s=site&k=start",
+      "summary": "Odcinek stanowi debatę Łukasza Warzechy i Bogusława Chraboty na temat działalności Jerzego Owsiaka oraz WOŚP. Rozmówcy spierają się o polityczne wpływy fundatora i jego wpływ na polskie społeczeństwo. Głównym wnioskiem jest stwierdzenie, że Owsiak zbudował potężny system filantropijny, lecz jego postać pozostaje głęboko polaryzująca.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Napis na miniaturze sugeruje ekstremalny wybór, podczas gdy odcinek jest merytoryczną dyskusją o wadach i zaletach Owsiaka.",
+      "thumbnail_text": "OWSIAK ANIOŁ CZY DIABEŁ?",
+      "thumbnail_answer": "Rozmówcy mają przeciwstawne opinie: Bogusław Chrabota uważa go za bohatera filantropii, a Łukasz Warzecha za polityka manipulującego wizerunkiem.",
+      "thumbnail_t": "0:08",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/vAXLIvPcfhI?t=8&s=site&k=thumb",
+      "published": "2026-12-17T21:58:52+00:00",
+      "highlights": [
+        {
+          "t": "3:50",
+          "url": "https://podcast-digest.novvicki.pl/o/vAXLIvPcfhI?t=230&s=site&k=moment",
+          "topic": "Łukasz Warzecha twierdzi, że Owsiak jest politykiem udającym człowieka dobroczynnego",
+          "replayed": false
+        },
+        {
+          "t": "8:02",
+          "url": "https://podcast-digest.novvicki.pl/o/vAXLIvPcfhI?t=482&s=site&k=moment",
+          "topic": "Bogusław Chrabota uważa, że wielkie akcje filantropijne wymagają ekspozycji lidera",
+          "replayed": false
+        },
+        {
+          "t": "29:19",
+          "url": "https://podcast-digest.novvicki.pl/o/vAXLIvPcfhI?t=1759&s=site&k=moment",
+          "topic": "Goście spierają się o etykę procesu sądowego przeciwko hejterce Owsiaka",
+          "replayed": false
+        },
+        {
+          "t": "50:05",
+          "url": "https://podcast-digest.novvicki.pl/o/vAXLIvPcfhI?t=3005&s=site&k=moment",
+          "topic": "Bogusław Chrabota opowiada o konieczności zakończenia anonimowości w sieci",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "FqvrouWPgK8",
+      "channel": "Kanał Otwarty",
+      "title": "Fenomen Owsiaka. Spięcie: Łukasz Warzecha-Bogusław Chrabota - LIVE",
+      "duration": 4086,
+      "url": "https://podcast-digest.novvicki.pl/o/FqvrouWPgK8?s=site&k=start",
+      "start": "1:27",
+      "start_s": 87,
+      "start_url": "https://podcast-digest.novvicki.pl/o/FqvrouWPgK8?t=87&s=site&k=start",
+      "summary": "Łukasz Warzecha i Bogusław Chrabota dyskutują o roli Jerzego Owsiaka oraz działalności WOŚP w Polsce. Najważniejszym wnioskiem jest fakt, że postać ta budzi skrajne emocje: od uznania za bohatera filantropii po oskarżenia o polityczną manipulację.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Miniatura stosuje sensacyjne przeciwstawienie anioła i diabła, lecz odcinek faktycznie analizuje te dwie skrajne oceny.",
+      "thumbnail_text": "OWSIAK ANIOŁ CZY DIABEŁ?",
+      "thumbnail_answer": "Rozmówcy nie zgadzają się w ocenie: Bogusław Chrabota widzi w nim bohatera, który uruchomił gen pomocy wśród Polaków, a Łukasz Warzecha polityka wykorzystującego działalność charytatywną do budowania wpływów.",
+      "thumbnail_t": "0:10",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/FqvrouWPgK8?t=10&s=site&k=thumb",
+      "published": "2026-12-17T21:20:33+00:00",
+      "highlights": [
+        {
+          "t": "4:15",
+          "url": "https://podcast-digest.novvicki.pl/o/FqvrouWPgK8?t=255&s=site&k=moment",
+          "topic": "Łukasz Warzecha nazywa Owsiaka politykiem udającym człowieka prowadzącego akcję dobroczynną",
+          "replayed": false
+        },
+        {
+          "t": "8:54",
+          "url": "https://podcast-digest.novvicki.pl/o/FqvrouWPgK8?t=534&s=site&k=moment",
+          "topic": "Bogusław Chrabota wskazuje na zebranie ponad 3 miliardów złotych przez WOŚP",
+          "replayed": false
+        },
+        {
+          "t": "16:07",
+          "url": "https://podcast-digest.novvicki.pl/o/FqvrouWPgK8?t=967&s=site&k=moment",
+          "topic": "Warzecha twierdzi, że Owsiak był wentylem systemu w czasach PRL",
+          "replayed": false
+        },
+        {
+          "t": "34:54",
+          "url": "https://podcast-digest.novvicki.pl/o/FqvrouWPgK8?t=2094&s=site&k=moment",
+          "topic": "Goście analizują kontrowersyjny proces sądowy emerytki z Torunia przeciw Owsiakowi",
           "replayed": false
         }
       ]
