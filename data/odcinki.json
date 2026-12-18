@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-18T17:21:18+00:00",
+  "updated": "2026-12-18T19:45:39+00:00",
   "items": [
+    {
+      "id": "FJg5wzXcSw4",
+      "channel": "Kanał Otwarty",
+      "title": "Warzecha kontra Chrabota. Jerzy Owsiak: polityk czy dobroczyńca? Zapis LIVE",
+      "duration": 4122,
+      "url": "https://podcast-digest.novvicki.pl/o/FJg5wzXcSw4?s=site&k=start",
+      "start": "1:19",
+      "start_s": 79,
+      "start_url": "https://podcast-digest.novvicki.pl/o/FJg5wzXcSw4?t=79&s=site&k=start",
+      "summary": "Łukasz Warzecha i Bogusław Chrabota dyskutują o roli Jerzego Owsiaka i działalności WOŚP. Rozmówcy spierają się o to, czy Owsiak jest przede wszystkim politykiem, czy filantropą. Najważniejszym wnioskiem jest istnienie dwóch skrajnie różnych ocen jego wpływu na polskie społeczeństwo.",
+      "title_answer": "Zdania są podzielone: Łukasz Warzecha uważa go za polityka udającego dobroczyńcę, natomiast Bogusław Chrabota widzi w nim bohatera i filantropę.",
+      "title_answer_t": "3:50",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/FJg5wzXcSw4?t=230&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł uczciwie zapowiada debatę dwóch osób o przeciwstawnych opiniach na temat Jerzego Owsiaka.",
+      "thumbnail_text": "SPÓR O OWSIAKA",
+      "thumbnail_answer": "Spór dotyczy tego, czy egocentryzm Owsiaka i jego zaangażowanie w politykę dyskredytują jego osiągnięcia filantropijne, polegające na zebraniu ponad 3 miliardów złotych.",
+      "thumbnail_t": "1:13",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/FJg5wzXcSw4?t=73&s=site&k=thumb",
+      "published": "2026-12-18T19:00:23+00:00",
+      "highlights": [
+        {
+          "t": "3:50",
+          "url": "https://podcast-digest.novvicki.pl/o/FJg5wzXcSw4?t=230&s=site&k=moment",
+          "topic": "Łukasz Warzecha twierdzi, że Jerzy Owsiak jest politykiem udającym filantropa",
+          "replayed": false
+        },
+        {
+          "t": "7:58",
+          "url": "https://podcast-digest.novvicki.pl/o/FJg5wzXcSw4?t=478&s=site&k=moment",
+          "topic": "Bogusław Chrabota uznaje Owsiaka za bohatera i skutecznego filantropę",
+          "replayed": false
+        },
+        {
+          "t": "34:37",
+          "url": "https://podcast-digest.novvicki.pl/o/FJg5wzXcSw4?t=2077&s=site&k=moment",
+          "topic": "Rozmówcy spierają się o etykę procesu sądowego przeciwko hejterce",
+          "replayed": false
+        },
+        {
+          "t": "50:17",
+          "url": "https://podcast-digest.novvicki.pl/o/FJg5wzXcSw4?t=3017&s=site&k=moment",
+          "topic": "Bogusław Chrabota opowiada się za całkowitym końcem anonimowości w sieci",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "9MUKc45mplQ",
       "channel": "TERAZ WP",
@@ -91,6 +138,53 @@
           "t": "16:10",
           "url": "https://podcast-digest.novvicki.pl/o/vvi0m0vjQno?t=970&s=site&k=moment",
           "topic": "Ślubowski uważa, że działalność pierwszych dam powinna być finansowana z budżetu.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "t7Ife4qD4VM",
+      "channel": "Strategy&Future",
+      "title": "Jacek Bartosiak & Albert Świdziński o przebiegu G20 | Strategy&Future",
+      "duration": 2360,
+      "url": "https://podcast-digest.novvicki.pl/o/t7Ife4qD4VM?s=site&k=start",
+      "start": "0:15",
+      "start_s": 15,
+      "start_url": "https://podcast-digest.novvicki.pl/o/t7Ife4qD4VM?t=15&s=site&k=start",
+      "summary": "Odcinek analizuje przebieg szczytu G20 i dowodzi, że Europa oraz Polska nie stanowią centrum światowych decyzji. Głównym wnioskiem jest utrata prymatu przez Stany Zjednoczone, co wymusza na nich politykę równoważenia sił, w tym współpracę z Rosją przeciwko Chinom.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł uczciwie opisuje treść rozmowy.",
+      "thumbnail_text": "",
+      "thumbnail_answer": "",
+      "thumbnail_t": "",
+      "thumbnail_link": "",
+      "published": "2026-12-18T15:07:07+00:00",
+      "highlights": [
+        {
+          "t": "2:43",
+          "url": "https://podcast-digest.novvicki.pl/o/t7Ife4qD4VM?t=163&s=site&k=moment",
+          "topic": "Europa nie jest centrum świata i nie ma wpływu na komunikaty końcowe.",
+          "replayed": false
+        },
+        {
+          "t": "7:25",
+          "url": "https://podcast-digest.novvicki.pl/o/t7Ife4qD4VM?t=445&s=site&k=moment",
+          "topic": "Stany Zjednoczone utraciły prymat i obecnie prowadzą politykę równoważenia sił.",
+          "replayed": false
+        },
+        {
+          "t": "12:08",
+          "url": "https://podcast-digest.novvicki.pl/o/t7Ife4qD4VM?t=728&s=site&k=moment",
+          "topic": "Interesy miliardów ludzi w Azji są sprzeczne z polską ideologią przedmurza.",
+          "replayed": false
+        },
+        {
+          "t": "31:19",
+          "url": "https://podcast-digest.novvicki.pl/o/t7Ife4qD4VM?t=1879&s=site&k=moment",
+          "topic": "Wojna na Ukrainie jest problemem jedynie dla państw zachodnich.",
           "replayed": false
         }
       ]

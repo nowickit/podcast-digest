@@ -1,15 +1,24 @@
 {
-  "updated": "2026-12-18T17:21:18+00:00",
+  "updated": "2026-12-18T19:45:39+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 34,
+      "episodes": 35,
       "channels": 6,
       "first": "2026-11-14T00:00:00+00:00",
-      "last": "2026-12-18T09:46:30+00:00",
+      "last": "2026-12-18T15:07:07+00:00",
       "items": [
+        {
+          "id": "t7Ife4qD4VM",
+          "channel": "Strategy&Future",
+          "title": "Jacek Bartosiak & Albert Świdziński o przebiegu G20 | Strategy&Future",
+          "published": "2026-12-18T15:07:07+00:00",
+          "claim": "Konflikt ten jest problemem jedynie dla państw zachodnich",
+          "t": "31:19",
+          "url": "https://podcast-digest.novvicki.pl/o/t7Ife4qD4VM?t=1879&s=site&k=moment"
+        },
         {
           "id": "_IDJ68FtmXo",
           "channel": "HISTORIA REALNA",
@@ -319,7 +328,7 @@
       ],
       "hype": 100,
       "impact": 50,
-      "description": "Podcasty informują o atakach Ukrainy na most Kerczeńskie i zakłady rakietowe oraz o strategii niszczenia cywilów przez Rosję. Pojawiają się kwestie dymisji Zełenskiego, postępach Rosji, braku Ukrainy w deklaracji G20 i zapowiedziach rozejmów."
+      "description": "Podcasty wskazują na rosyjską strategię niszczenia Ukrainy, postępy terytorialne Rosji oraz kwestie dymisji Zełenskiego. Pojawiają się informacje o atakach na Most Kerczeński, braku Ukrainy w deklaracji G20 i zapowiedziach rozejmów."
     },
     {
       "name": "Sztuczna inteligencja",
@@ -511,7 +520,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 59,
+      "hype": 57,
       "impact": 50,
       "description": "Sztuczna inteligencja przyspiesza odkrycia naukowe, prototypowanie i tworzenie kodu, a także wpływa na zbrojenia i współpracę międzynarodową. Wskazano na ryzyko błędnego rozumienia intencji oraz możliwość posiadania przez AI doświadczeń psychicznych."
     },
@@ -705,7 +714,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 59,
+      "hype": 57,
       "impact": 33,
       "description": "Podcasty wskazują na brak gotowości operacyjnej i woli politycznej NATO w kwestii strącania pocisków nad Ukrainą oraz obrony Polski przed zagrożeniami hybrydowymi. Zwracają uwagę na deficyty sił wysokiej gotowości i ryzyko przerzucenia odpowiedzialności za obronę na Europę."
     },
@@ -881,7 +890,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 53,
+      "hype": 51,
       "impact": 50,
       "description": "Podcasty wskazują na zakupy pojazdów Goblin i rolę zakładu Nitrochem, ale krytykują zbyt późne decyzje o obronie przeciwlotniczej oraz brak zdolności przechwytywania rakiet H-101. Pojawiają się postulaty zwiększenia liczby samolotów natowskich i ochrony fabryk amunicji, podczas gdy inne opinie mówią o pustych deklaracjach władz."
     },
@@ -1030,7 +1039,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
         }
       ],
-      "hype": 44,
+      "hype": 43,
       "impact": 25,
       "description": "Podcasty skupiają się na obecności wojskowej USA w Polsce, różniąc się w ocenie jej wpływu na suwerenność i skuteczność odstraszania Rosji. Wspólnie wskazują na kwestie budowy stałej bazy oraz rolę relacji z Donaldem Trumpem."
     },
@@ -1143,7 +1152,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=1864&s=site&k=moment"
         }
       ],
-      "hype": 32,
+      "hype": 31,
       "impact": 33,
       "description": "Podcasty wskazują na ogromny deficyt handlowy Polski z Chinami oraz uzależnienie Europy od chińskich pierwiastków ziem rzadkich. Zgadzają się co do dążenia do współpracy gospodarczej, lecz różnią się w ocenie efektów wizyty Donalda Tuska."
     },
@@ -1229,7 +1238,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
         }
       ],
-      "hype": 24,
+      "hype": 23,
       "impact": 42,
       "description": "Rosja prowadzi wojnę hybrydową poprzez cyberataki na polskie firmy, sabotaż w Serbii oraz walkę radioelektroniczną. Działania te obejmują dywersje w Europie i na morzach, przy czym niektóre źródła wskazują na konkretną koncepcję grillowania szaszłyków."
     },
@@ -1306,7 +1315,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=2737&s=site&k=moment"
         }
       ],
-      "hype": 21,
+      "hype": 20,
       "impact": 42,
       "description": "Podcasty wskazują na niski poziom przestępczości w Polsce i postrzeganie kraju jako bezpieczniejszego od Francji. Jednocześnie pojawiają się informacje o sabotażu torów kolejowych, braku pełnej odporności państwa na kryzysy oraz potrzebie poprawy bezpieczeństwa na drogach."
     },
@@ -1383,7 +1392,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
         }
       ],
-      "hype": 21,
+      "hype": 20,
       "impact": 25,
       "description": "Podkreślono wzrost polskiej gospodarki, jej 21. miejsce w świecie oraz dziesięciokrotny wzrost eksportu po integracji z UE. Zwrócono uwagę na deficyt budżetowy, deficyt handlowy z Chinami, rejestrację firm technologicznych w USA oraz brak realnych obniżek większości produktów w Black Friday."
     },
@@ -1460,7 +1469,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/u9IWJdiJErw?t=2173&s=site&k=moment"
         }
       ],
-      "hype": 21,
+      "hype": 20,
       "impact": 25,
       "description": "Rosyjska propaganda służy kontroli społeczeństwa, budowaniu wizerunku prezydenta oraz destabilizacji Polski poprzez dezinformację i fałszywe stenogramy. Wykorzystuje przekłamane mapy, symbole historyczne oraz kontrolowaną krytykę armii."
     },
@@ -1519,7 +1528,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?s=site&k=start"
         }
       ],
-      "hype": 15,
+      "hype": 14,
       "impact": 25,
       "description": "Strategia inwestycyjna powinna opierać się na dywersyfikacji portfela poprzez akcje, obligacje i złoto w celu ograniczenia spadków. Podkreślono znaczenie wytrwałości inwestora oraz długoterminowe podejście Warrena Buffetta do niedoszacowanych spółek."
     },
@@ -1569,7 +1578,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=910&s=site&k=moment"
         }
       ],
-      "hype": 12,
+      "hype": 11,
       "impact": 25,
       "description": "Rosja jest przedstawiana jako agresor stosujący taktykę salami oraz agentów jednorazowych. Analizy wskazują na możliwość jej konwencjonalnego pokonania mimo przewagi w ataku."
     },
@@ -1619,7 +1628,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/c0nGWITuobY?t=373&s=site&k=moment"
         }
       ],
-      "hype": 12,
+      "hype": 11,
       "impact": 25,
       "description": "Rynek pracy w Polsce charakteryzuje się wysoką produktywnością godzinową, ale występują problemy z niskimi płacami w handlu i nauce oraz ograniczeniami karier kobiet przez rodzicielstwo."
     },
@@ -1669,7 +1678,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/884tQHr1G9E?t=751&s=site&k=moment"
         }
       ],
-      "hype": 12,
+      "hype": 11,
       "impact": 17,
       "description": "Tworzenie treści wiąże się z monetyzacją kontrowersji i upokarzaniem osób z niepełnosprawnością lub negatywnym wpływem TikToka na poczucie jakości życia. W kwestii sukcesu wskazuje się na wyższość charyzmy nad strategią."
     },
@@ -2631,11 +2640,20 @@
       "name": "Grupa G20",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
-      "episodes": 8,
-      "channels": 2,
+      "episodes": 9,
+      "channels": 3,
       "first": "2026-12-14T05:00:02+00:00",
-      "last": "2026-12-17T12:00:26+00:00",
+      "last": "2026-12-18T15:07:07+00:00",
       "items": [
+        {
+          "id": "t7Ife4qD4VM",
+          "channel": "Strategy&Future",
+          "title": "Jacek Bartosiak & Albert Świdziński o przebiegu G20 | Strategy&Future",
+          "published": "2026-12-18T15:07:07+00:00",
+          "claim": "Europa nie jest centrum świata i nie ma wpływu na komunikaty końcowe szczytu",
+          "t": "2:43",
+          "url": "https://podcast-digest.novvicki.pl/o/t7Ife4qD4VM?t=163&s=site&k=moment"
+        },
         {
           "id": "o8nAS8jqEPo",
           "channel": "Kanał Otwarty",
@@ -2709,9 +2727,95 @@
           "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
         }
       ],
-      "hype": 24,
-      "impact": 17,
-      "description": "Podcasty wskazują na pierwszy udział Polski w szczycie G20 jako nobilitację wynikającą z przekroczenia biliona dolarów PKB. Zwracają uwagę na budowanie relacji z liderami oraz sprzeciw państw BRICS wobec przyjęcia Polski do grupy."
+      "hype": 26,
+      "impact": 25,
+      "description": "Podcasty wskazują na pierwszą obecność Polski na szczycie G20 jako nobilitację wynikającą z przekroczenia biliona dolarów PKB. Zwracają uwagę na budowanie relacji z liderami oraz brak wpływu Europy na komunikaty końcowe."
+    },
+    {
+      "name": "Relacje USA i Rosji",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 8,
+      "channels": 3,
+      "first": "2026-12-07T09:48:52+00:00",
+      "last": "2026-12-18T15:07:07+00:00",
+      "items": [
+        {
+          "id": "t7Ife4qD4VM",
+          "channel": "Strategy&Future",
+          "title": "Jacek Bartosiak & Albert Świdziński o przebiegu G20 | Strategy&Future",
+          "published": "2026-12-18T15:07:07+00:00",
+          "claim": "Stany Zjednoczone prowadzą politykę równoważenia sił i współpracują z Rosją przeciwko Chinom",
+          "t": "7:25",
+          "url": "https://podcast-digest.novvicki.pl/o/t7Ife4qD4VM?t=445&s=site&k=moment"
+        },
+        {
+          "id": "uTBCgkoT8cU",
+          "channel": "HISTORIA REALNA",
+          "title": "Cena pokoju? Zeleński ustąpi w zamian za zakończenie wojny? — Piotr Zychowicz",
+          "published": "2026-12-17T09:49:55+00:00",
+          "claim": "Istnieje ryzyko resetu relacji USA i Rosji kosztem Ukrainy oraz Polski",
+          "t": "15:49",
+          "url": "https://podcast-digest.novvicki.pl/o/uTBCgkoT8cU?t=949&s=site&k=moment"
+        },
+        {
+          "id": "lZ7BDAO6le0",
+          "channel": "HISTORIA REALNA",
+          "title": "Spotkanie z Trumpem! Czy możemy ufać USA? Podsumowanie szczytu G20 - Krzysztof Rak i Piotr Zychowicz",
+          "published": "2026-12-16T18:07:09+00:00",
+          "claim": "Donald Trump dąży do osłabienia związków łączących Pekin z Moskwą",
+          "t": "18:10",
+          "url": "https://podcast-digest.novvicki.pl/o/lZ7BDAO6le0?t=1090&s=site&k=moment"
+        },
+        {
+          "id": "onUlhmVnh7E",
+          "channel": "HISTORIA REALNA",
+          "title": "Nawrocki u Trumpa! Przemówienie Putina. Ławrow na bankiecie. Kulisy G20 — Piotr Zychowicz",
+          "published": "2026-12-15T09:54:24+00:00",
+          "claim": "Trump poinformował o zgodzie Putina na rozejm między 24 a 26 grudnia",
+          "t": "14:09",
+          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=849&s=site&k=moment"
+        },
+        {
+          "id": "t7i0FygoKPM",
+          "channel": "HISTORIA REALNA",
+          "title": "Ukraina w szoku! Krwawy atak dronów na cywilów. Trump załatwił rozejm? - Lachowski i Zychowicz",
+          "published": "2026-12-13T12:46:38+00:00",
+          "claim": "Donald Trump wynegocjował częściowe zawieszenie broni na Nowy Rok i święta prawosławne",
+          "t": "18:41",
+          "url": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?t=1121&s=site&k=moment"
+        },
+        {
+          "id": "U6YEqUROqB0",
+          "channel": "Kanał Otwarty",
+          "title": "Szef FBI w Moskwie. Co Amerykanie potajemnie ustalają z Rosją? ppłk rez. Maciej Korowaj",
+          "published": "2026-12-10T10:58:05+00:00",
+          "claim": "Wizyta szefa FBI w Moskwie mogła dotyczyć cyberbezpieczeństwa i wysłania sygnału do Chin",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/U6YEqUROqB0?t=68&s=site&k=start"
+        },
+        {
+          "id": "XtMrxqaQoQA",
+          "channel": "HISTORIA REALNA",
+          "title": "Wojna mocarstw? NATO porzuca Polskę? Tusk w Chinach. Gra Bartosiaka - Jacek Bartosiak i Zychowicz",
+          "published": "2026-12-10T08:45:22+00:00",
+          "claim": "Szef FBI odbył tajną wizytę w Moskwie",
+          "t": "6:47",
+          "url": "https://podcast-digest.novvicki.pl/o/XtMrxqaQoQA?t=407&s=site&k=moment"
+        },
+        {
+          "id": "1pqwbBRYAm4",
+          "channel": "HISTORIA REALNA",
+          "title": "Kolosalne straty! Co 4 minuty ginie Rosjanin! Tajemniczy lot z USA do Moskwy - Piotr Zychowicz",
+          "published": "2026-12-07T09:48:52+00:00",
+          "claim": "Amerykański rządowy samolot Boeing 757 wylądował w Moskwie na godzinę",
+          "t": "15:47",
+          "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=947&s=site&k=moment"
+        }
+      ],
+      "hype": 23,
+      "impact": 25,
+      "description": "Podcasty wskazują na dążenia USA do osłabienia relacji Rosji z Chinami oraz tajne działania dyplomatyczne, w tym wizytę szefa FBI w Moskwie. Pojawiają się rozbieżności między strategią równoważenia sił a ryzykiem resetu relacji kosztem Polski i Ukrainy."
     },
     {
       "name": "Obwód królewiecki",
@@ -2786,86 +2890,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=910&s=site&k=moment"
         }
       ],
-      "hype": 21,
+      "hype": 20,
       "impact": 25,
       "description": "Obwód królewiecki służy Rosji do koncentracji wojsk, rakiet i potencjalnej broni jądrowej w celu testowania NATO oraz wywierania nacisku hybrydowego. Pojawiają się informacje o planach zwiększenia liczby żołnierzy do 40 000 oraz opinia, że w pełnej wojnie eksklawa będzie ciężarem logistycznym."
-    },
-    {
-      "name": "Relacje USA i Rosji",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 7,
-      "channels": 2,
-      "first": "2026-12-07T09:48:52+00:00",
-      "last": "2026-12-17T09:49:55+00:00",
-      "items": [
-        {
-          "id": "uTBCgkoT8cU",
-          "channel": "HISTORIA REALNA",
-          "title": "Cena pokoju? Zeleński ustąpi w zamian za zakończenie wojny? — Piotr Zychowicz",
-          "published": "2026-12-17T09:49:55+00:00",
-          "claim": "Istnieje ryzyko resetu relacji USA i Rosji kosztem Ukrainy oraz Polski",
-          "t": "15:49",
-          "url": "https://podcast-digest.novvicki.pl/o/uTBCgkoT8cU?t=949&s=site&k=moment"
-        },
-        {
-          "id": "lZ7BDAO6le0",
-          "channel": "HISTORIA REALNA",
-          "title": "Spotkanie z Trumpem! Czy możemy ufać USA? Podsumowanie szczytu G20 - Krzysztof Rak i Piotr Zychowicz",
-          "published": "2026-12-16T18:07:09+00:00",
-          "claim": "Donald Trump dąży do osłabienia związków łączących Pekin z Moskwą",
-          "t": "18:10",
-          "url": "https://podcast-digest.novvicki.pl/o/lZ7BDAO6le0?t=1090&s=site&k=moment"
-        },
-        {
-          "id": "onUlhmVnh7E",
-          "channel": "HISTORIA REALNA",
-          "title": "Nawrocki u Trumpa! Przemówienie Putina. Ławrow na bankiecie. Kulisy G20 — Piotr Zychowicz",
-          "published": "2026-12-15T09:54:24+00:00",
-          "claim": "Trump poinformował o zgodzie Putina na rozejm między 24 a 26 grudnia",
-          "t": "14:09",
-          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=849&s=site&k=moment"
-        },
-        {
-          "id": "t7i0FygoKPM",
-          "channel": "HISTORIA REALNA",
-          "title": "Ukraina w szoku! Krwawy atak dronów na cywilów. Trump załatwił rozejm? - Lachowski i Zychowicz",
-          "published": "2026-12-13T12:46:38+00:00",
-          "claim": "Donald Trump wynegocjował częściowe zawieszenie broni na Nowy Rok i święta prawosławne",
-          "t": "18:41",
-          "url": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?t=1121&s=site&k=moment"
-        },
-        {
-          "id": "U6YEqUROqB0",
-          "channel": "Kanał Otwarty",
-          "title": "Szef FBI w Moskwie. Co Amerykanie potajemnie ustalają z Rosją? ppłk rez. Maciej Korowaj",
-          "published": "2026-12-10T10:58:05+00:00",
-          "claim": "Wizyta szefa FBI w Moskwie mogła dotyczyć cyberbezpieczeństwa i wysłania sygnału do Chin",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/U6YEqUROqB0?t=68&s=site&k=start"
-        },
-        {
-          "id": "XtMrxqaQoQA",
-          "channel": "HISTORIA REALNA",
-          "title": "Wojna mocarstw? NATO porzuca Polskę? Tusk w Chinach. Gra Bartosiaka - Jacek Bartosiak i Zychowicz",
-          "published": "2026-12-10T08:45:22+00:00",
-          "claim": "Szef FBI odbył tajną wizytę w Moskwie",
-          "t": "6:47",
-          "url": "https://podcast-digest.novvicki.pl/o/XtMrxqaQoQA?t=407&s=site&k=moment"
-        },
-        {
-          "id": "1pqwbBRYAm4",
-          "channel": "HISTORIA REALNA",
-          "title": "Kolosalne straty! Co 4 minuty ginie Rosjanin! Tajemniczy lot z USA do Moskwy - Piotr Zychowicz",
-          "published": "2026-12-07T09:48:52+00:00",
-          "claim": "Amerykański rządowy samolot Boeing 757 wylądował w Moskwie na godzinę",
-          "t": "15:47",
-          "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=947&s=site&k=moment"
-        }
-      ],
-      "hype": 21,
-      "impact": 17,
-      "description": "Podcasty wskazują na działania Donalda Trumpa w celu wynegocjowania rozejmu oraz osłabienia relacji Rosji z Chinami. Wspominają o tajnej wizycie szefa FBI w Moskwie oraz ryzyku resetu relacji USA i Rosji kosztem Polski i Ukrainy."
     },
     {
       "name": "Polityka Izraela",
@@ -2922,7 +2949,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=1629&s=site&k=moment"
         }
       ],
-      "hype": 15,
+      "hype": 14,
       "impact": 25,
       "description": "Benjamin Netanjahu stracił władzę a nowym premierem Izraela został Gadi Eisenkot. Nowy rząd może dążyć do wygaszenia wojny z Iranem, a powołano komisję śledczą w sprawie ataku Hamasu z 2023 roku."
     },
@@ -2972,7 +2999,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=503&s=site&k=moment"
         }
       ],
-      "hype": 12,
+      "hype": 11,
       "impact": 33,
       "description": "Męskość jest definiowana przez status społeczny, pieniądze, racjonalność lub toksyczne wzorce i lęk przed byciem ofiarą. Różnice pojawiają się w kwestii stabilności emocjonalnej oraz obaw dotyczących sprawności seksualnej i oceny partnerki."
     },
@@ -3022,9 +3049,59 @@
           "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=597&s=site&k=moment"
         }
       ],
-      "hype": 12,
+      "hype": 11,
       "impact": 17,
       "description": "Relacje z Rosją są przedstawiane jako zagrożenie i obszar rywalizacji w ONZ, ale także jako cel odbudowy handlu przez AfD. Wpływ na sentyment do Rosji w Serbii ma pamięć o nalotach NATO."
+    },
+    {
+      "name": "Jerzy Owsiak",
+      "world": "Polityka w Polsce",
+      "ring": "NEW",
+      "episodes": 4,
+      "channels": 1,
+      "first": "2026-12-17T21:20:33+00:00",
+      "last": "2026-12-18T19:00:23+00:00",
+      "items": [
+        {
+          "id": "FJg5wzXcSw4",
+          "channel": "Kanał Otwarty",
+          "title": "Warzecha kontra Chrabota. Jerzy Owsiak: polityk czy dobroczyńca? Zapis LIVE",
+          "published": "2026-12-18T19:00:23+00:00",
+          "claim": "Łukasz Warzecha uważa go za polityka udającego filantropa, podczas gdy Bogusław Chrabota widzi w nim bohatera",
+          "t": "3:50",
+          "url": "https://podcast-digest.novvicki.pl/o/FJg5wzXcSw4?t=230&s=site&k=moment"
+        },
+        {
+          "id": "bT1V576eLCY",
+          "channel": "Kanał Otwarty",
+          "title": "18.12: Owsiak odchodzi, hiszpańska policja przeszukała biuro Vox-u, Rosja rozmieśc nowe jednostki",
+          "published": "2026-12-18T05:00:19+00:00",
+          "claim": "Jerzy Owsiak rezygnuje z kierowania WOŚP z powodu internetowego hejtu",
+          "t": "9:57",
+          "url": "https://podcast-digest.novvicki.pl/o/bT1V576eLCY?t=597&s=site&k=moment"
+        },
+        {
+          "id": "vAXLIvPcfhI",
+          "channel": "Kanał Otwarty",
+          "title": "Fenomen Owsiaka. Spięcie: Łukasz Warzecha-Bogusław Chrabota 📱",
+          "published": "2026-12-17T21:58:52+00:00",
+          "claim": "Łukasz Warzecha uważa go za polityka manipulującego wizerunkiem, podczas gdy Bogusław Chrabota widzi w nim bohatera filantropii",
+          "t": "3:50",
+          "url": "https://podcast-digest.novvicki.pl/o/vAXLIvPcfhI?t=230&s=site&k=moment"
+        },
+        {
+          "id": "FqvrouWPgK8",
+          "channel": "Kanał Otwarty",
+          "title": "Fenomen Owsiaka. Spięcie: Łukasz Warzecha-Bogusław Chrabota - LIVE",
+          "published": "2026-12-17T21:20:33+00:00",
+          "claim": "Postać budzi skrajne emocje od uznania za bohatera filantropii po oskarżenia o polityczną manipulację",
+          "t": "4:15",
+          "url": "https://podcast-digest.novvicki.pl/o/FqvrouWPgK8?t=255&s=site&k=moment"
+        }
+      ],
+      "hype": 11,
+      "impact": 8,
+      "description": "Postać Jerzego Owsiaka budzi skrajne emocje, od uznania go za bohatera filantropii po oskarżenia o bycie politykiem manipulującym wizerunkiem. Pojawia się informacja o jego rezygnacji z kierowania WOŚP z powodu hejtu w internecie."
     },
     {
       "name": "Reforma Unii Europejskiej",
@@ -3072,7 +3149,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/C4VDqZKj8lM?t=203&s=site&k=moment"
         }
       ],
-      "hype": 12,
+      "hype": 11,
       "impact": 8,
       "description": "Dyskusje dotyczą krytyki Komisji Europejskiej, zniechęcenia mieszkańców Bałkanów oraz planów reformy UE przez Marine Le Pen i rozważań nad odwróceniem Brexitu. Odcinki różnią się perspektywą, skupiając się na różnych krajach i politykach."
     },
@@ -3157,47 +3234,6 @@
       "hype": 9,
       "impact": 17,
       "description": "Chińczycy widzą w Polakach pracowitych ludzi, a niemieccy generałowie uznawali ich za mężnych przeciwników. Jednocześnie Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu."
-    },
-    {
-      "name": "Jerzy Owsiak",
-      "world": "Polityka w Polsce",
-      "ring": "NEW",
-      "episodes": 3,
-      "channels": 1,
-      "first": "2026-12-17T21:20:33+00:00",
-      "last": "2026-12-18T05:00:19+00:00",
-      "items": [
-        {
-          "id": "bT1V576eLCY",
-          "channel": "Kanał Otwarty",
-          "title": "18.12: Owsiak odchodzi, hiszpańska policja przeszukała biuro Vox-u, Rosja rozmieśc nowe jednostki",
-          "published": "2026-12-18T05:00:19+00:00",
-          "claim": "Jerzy Owsiak rezygnuje z kierowania WOŚP z powodu internetowego hejtu",
-          "t": "9:57",
-          "url": "https://podcast-digest.novvicki.pl/o/bT1V576eLCY?t=597&s=site&k=moment"
-        },
-        {
-          "id": "vAXLIvPcfhI",
-          "channel": "Kanał Otwarty",
-          "title": "Fenomen Owsiaka. Spięcie: Łukasz Warzecha-Bogusław Chrabota 📱",
-          "published": "2026-12-17T21:58:52+00:00",
-          "claim": "Łukasz Warzecha uważa go za polityka manipulującego wizerunkiem, podczas gdy Bogusław Chrabota widzi w nim bohatera filantropii",
-          "t": "3:50",
-          "url": "https://podcast-digest.novvicki.pl/o/vAXLIvPcfhI?t=230&s=site&k=moment"
-        },
-        {
-          "id": "FqvrouWPgK8",
-          "channel": "Kanał Otwarty",
-          "title": "Fenomen Owsiaka. Spięcie: Łukasz Warzecha-Bogusław Chrabota - LIVE",
-          "published": "2026-12-17T21:20:33+00:00",
-          "claim": "Postać budzi skrajne emocje od uznania za bohatera filantropii po oskarżenia o polityczną manipulację",
-          "t": "4:15",
-          "url": "https://podcast-digest.novvicki.pl/o/FqvrouWPgK8?t=255&s=site&k=moment"
-        }
-      ],
-      "hype": 9,
-      "impact": 8,
-      "description": "Jerzy Owsiak budzi skrajne emocje, będąc postrzegany zarówno jako bohater filantropii, jak i polityk manipulujący wizerunkiem. Pojawia się informacja o jego rezygnacji z kierowania WOŚP z powodu hejtu w internecie."
     },
     {
       "name": "Wpływy AfD",
@@ -3529,6 +3565,70 @@
       "description": "Podcasty różnią się w ocenie przyszłości liderów, gdyż jeden wskazuje na utrzymanie duopolu PO i PiS, a drugi na możliwość przegranej Tuska i Kaczyńskiego."
     },
     {
+      "name": "Anonimowość w sieci",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-17T21:58:52+00:00",
+      "last": "2026-12-18T19:00:23+00:00",
+      "items": [
+        {
+          "id": "FJg5wzXcSw4",
+          "channel": "Kanał Otwarty",
+          "title": "Warzecha kontra Chrabota. Jerzy Owsiak: polityk czy dobroczyńca? Zapis LIVE",
+          "published": "2026-12-18T19:00:23+00:00",
+          "claim": "Bogusław Chrabota opowiada się za całkowitym końcem anonimowości w sieci",
+          "t": "50:17",
+          "url": "https://podcast-digest.novvicki.pl/o/FJg5wzXcSw4?t=3017&s=site&k=moment"
+        },
+        {
+          "id": "vAXLIvPcfhI",
+          "channel": "Kanał Otwarty",
+          "title": "Fenomen Owsiaka. Spięcie: Łukasz Warzecha-Bogusław Chrabota 📱",
+          "published": "2026-12-17T21:58:52+00:00",
+          "claim": "Bogusław Chrabota wskazuje na konieczność zakończenia anonimowości w internecie",
+          "t": "50:05",
+          "url": "https://podcast-digest.novvicki.pl/o/vAXLIvPcfhI?t=3005&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 8,
+      "description": "Bogusław Chrabota w Kanale Otwartym opowiada się za całkowitym końcem anonimowości w sieci i wskazuje na konieczność jej zakończenia."
+    },
+    {
+      "name": "Działalność WOŚP",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-17T21:20:33+00:00",
+      "last": "2026-12-18T19:00:23+00:00",
+      "items": [
+        {
+          "id": "FJg5wzXcSw4",
+          "channel": "Kanał Otwarty",
+          "title": "Warzecha kontra Chrabota. Jerzy Owsiak: polityk czy dobroczyńca? Zapis LIVE",
+          "published": "2026-12-18T19:00:23+00:00",
+          "claim": "Fundacja zebrała ponad 3 miliardy złotych",
+          "t": "7:58",
+          "url": "https://podcast-digest.novvicki.pl/o/FJg5wzXcSw4?t=478&s=site&k=moment"
+        },
+        {
+          "id": "FqvrouWPgK8",
+          "channel": "Kanał Otwarty",
+          "title": "Fenomen Owsiaka. Spięcie: Łukasz Warzecha-Bogusław Chrabota - LIVE",
+          "published": "2026-12-17T21:20:33+00:00",
+          "claim": "Fundacja zebrała ponad 3 miliardy złotych",
+          "t": "8:54",
+          "url": "https://podcast-digest.novvicki.pl/o/FqvrouWPgK8?t=534&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 8,
+      "description": "Fundacja zebrała ponad 3 miliardy złotych. Wszystkie odcinki podają tę samą informację."
+    },
+    {
       "name": "Niemiecka pamięć historyczna",
       "world": "Historia",
       "ring": "NEW",
@@ -3648,22 +3748,22 @@
       "description": ""
     },
     {
-      "name": "Anonimowość w sieci",
-      "world": "Społeczeństwo i zdrowie",
+      "name": "Bogactwo młodych ludzi",
+      "world": "Gospodarka i pieniądze",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-17T21:58:52+00:00",
-      "last": "2026-12-17T21:58:52+00:00",
+      "first": "2026-12-17T14:50:15+00:00",
+      "last": "2026-12-17T14:50:15+00:00",
       "items": [
         {
-          "id": "vAXLIvPcfhI",
-          "channel": "Kanał Otwarty",
-          "title": "Fenomen Owsiaka. Spięcie: Łukasz Warzecha-Bogusław Chrabota 📱",
-          "published": "2026-12-17T21:58:52+00:00",
-          "claim": "Bogusław Chrabota wskazuje na konieczność zakończenia anonimowości w internecie",
-          "t": "50:05",
-          "url": "https://podcast-digest.novvicki.pl/o/vAXLIvPcfhI?t=3005&s=site&k=moment"
+          "id": "AzjB9phKE58",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "MILIONERZY z TikToka pokazują Ci CZYM JEST PRAWDZIWE ŻYCIE.",
+          "published": "2026-12-17T14:50:15+00:00",
+          "claim": "W USA mniej niż 1% osób poniżej 25 roku życia jest milionerem",
+          "t": "12:52",
+          "url": "https://podcast-digest.novvicki.pl/o/AzjB9phKE58?t=772&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -3687,29 +3787,6 @@
           "claim": "Hakerzy uderzyli w bazy danych klientów zamiast w fizyczne instalacje",
           "t": "2:37",
           "url": "https://podcast-digest.novvicki.pl/o/swgvFwFCTEU?t=157&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Działalność WOŚP",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-17T21:20:33+00:00",
-      "last": "2026-12-17T21:20:33+00:00",
-      "items": [
-        {
-          "id": "FqvrouWPgK8",
-          "channel": "Kanał Otwarty",
-          "title": "Fenomen Owsiaka. Spięcie: Łukasz Warzecha-Bogusław Chrabota - LIVE",
-          "published": "2026-12-17T21:20:33+00:00",
-          "claim": "Fundacja zebrała ponad 3 miliardy złotych",
-          "t": "8:54",
-          "url": "https://podcast-digest.novvicki.pl/o/FqvrouWPgK8?t=534&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -3940,6 +4017,29 @@
           "claim": "Policja przeszukała biura partii Vox w związku z defraudacją środków unijnych",
           "t": "3:56",
           "url": "https://podcast-digest.novvicki.pl/o/bT1V576eLCY?t=236&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Psychologia sukcesu",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-17T14:50:15+00:00",
+      "last": "2026-12-17T14:50:15+00:00",
+      "items": [
+        {
+          "id": "AzjB9phKE58",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "MILIONERZY z TikToka pokazują Ci CZYM JEST PRAWDZIWE ŻYCIE.",
+          "published": "2026-12-17T14:50:15+00:00",
+          "claim": "Heurystyka dostępności powoduje przecenianie częstotliwości szybkich sukcesów finansowych",
+          "t": "10:49",
+          "url": "https://podcast-digest.novvicki.pl/o/AzjB9phKE58?t=649&s=site&k=moment"
         }
       ],
       "hype": 3,
