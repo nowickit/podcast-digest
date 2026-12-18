@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:45:14+00:00",
+  "updated": "2026-12-18T05:55:07+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -2016,6 +2016,47 @@
       "description": "Oszczędzanie polega na nawyku płacenia sobie przed zakupami, wyborze produktów o niższym koszcie jednego użycia oraz transferze środków z TFI na tanie konto maklerskie."
     },
     {
+      "name": "Polityka samorządowa",
+      "world": "Polityka w Polsce",
+      "ring": "NOW",
+      "episodes": 3,
+      "channels": 1,
+      "first": "2026-12-04T05:00:36+00:00",
+      "last": "2026-12-08T14:09:07+00:00",
+      "items": [
+        {
+          "id": "K9h8TvhkSYI",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk i Kaczyński coraz częściej się zgadzają. Czy ich wojna to teatr? Prof. Wojciuk, Trudnowski",
+          "published": "2026-12-08T14:09:07+00:00",
+          "claim": "Sędziów Trybunału Konstytucyjnego powinni wybierać włodarze gmin w głosowaniu ważonym",
+          "t": "49:09",
+          "url": "https://podcast-digest.novvicki.pl/o/K9h8TvhkSYI?t=2949&s=site&k=moment"
+        },
+        {
+          "id": "VRS2V9Yuu8c",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk kontra TVN,  Mentzen z PSL, a artyści boją się biedy -  Odloty tygodnia",
+          "published": "2026-12-04T15:28:44+00:00",
+          "claim": "PSL zawarło porozumienie z Konfederacją i Rozwojem Plus w kwestii samorządów",
+          "t": "0:40",
+          "url": "https://podcast-digest.novvicki.pl/o/VRS2V9Yuu8c?t=40&s=site&k=moment"
+        },
+        {
+          "id": "Cj79hBwCxUE",
+          "channel": "Kanał Otwarty",
+          "title": "4.12: Dwukadencyjność zniesiona, zamrożenie cen gazu, kopalnie węgla na nowo, Litwa i podatki",
+          "published": "2026-12-04T05:00:36+00:00",
+          "claim": "Sejm znosi limit dwóch kadencji dla wójtów, burmistrzów i prezydentów miast",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/Cj79hBwCxUE?t=82&s=site&k=start"
+        }
+      ],
+      "hype": 9,
+      "impact": 8,
+      "description": "Omówiono zniesienie limitu kadencji dla włodarzy, porozumienie PSL z Konfederacją i Rozwojem Plus oraz propozycję wyboru sędziów TK przez włodarzy gmin."
+    },
+    {
       "name": "Algorytmy internetowe",
       "world": "Nauka i technologia",
       "ring": "NOW",
@@ -3027,47 +3068,6 @@
       "description": "Chińczycy widzą w Polakach pracowitych ludzi, a niemieccy generałowie uznawali ich za mężnych przeciwników. Jednocześnie Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu."
     },
     {
-      "name": "Polityka samorządowa",
-      "world": "Polityka w Polsce",
-      "ring": "NEW",
-      "episodes": 3,
-      "channels": 1,
-      "first": "2026-12-04T05:00:36+00:00",
-      "last": "2026-12-08T14:09:07+00:00",
-      "items": [
-        {
-          "id": "K9h8TvhkSYI",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk i Kaczyński coraz częściej się zgadzają. Czy ich wojna to teatr? Prof. Wojciuk, Trudnowski",
-          "published": "2026-12-08T14:09:07+00:00",
-          "claim": "Sędziów Trybunału Konstytucyjnego powinni wybierać włodarze gmin w głosowaniu ważonym",
-          "t": "49:09",
-          "url": "https://podcast-digest.novvicki.pl/o/K9h8TvhkSYI?t=2949&s=site&k=moment"
-        },
-        {
-          "id": "VRS2V9Yuu8c",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk kontra TVN,  Mentzen z PSL, a artyści boją się biedy -  Odloty tygodnia",
-          "published": "2026-12-04T15:28:44+00:00",
-          "claim": "PSL zawarło porozumienie z Konfederacją i Rozwojem Plus w kwestii samorządów",
-          "t": "0:40",
-          "url": "https://podcast-digest.novvicki.pl/o/VRS2V9Yuu8c?t=40&s=site&k=moment"
-        },
-        {
-          "id": "Cj79hBwCxUE",
-          "channel": "Kanał Otwarty",
-          "title": "4.12: Dwukadencyjność zniesiona, zamrożenie cen gazu, kopalnie węgla na nowo, Litwa i podatki",
-          "published": "2026-12-04T05:00:36+00:00",
-          "claim": "Sejm znosi limit dwóch kadencji dla wójtów, burmistrzów i prezydentów miast",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/Cj79hBwCxUE?t=82&s=site&k=start"
-        }
-      ],
-      "hype": 9,
-      "impact": 8,
-      "description": "Omówiono zniesienie limitu kadencji dla włodarzy, porozumienie PSL z Konfederacją i Rozwojem Plus oraz propozycję wyboru sędziów TK przez włodarzy gmin."
-    },
-    {
       "name": "Wpływy AfD",
       "world": "Polityka w Polsce",
       "ring": "NEW",
@@ -3580,29 +3580,6 @@
       "description": ""
     },
     {
-      "name": "Budowa imperium handlowego",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-16T17:00:11+00:00",
-      "last": "2026-12-16T17:00:11+00:00",
-      "items": [
-        {
-          "id": "axCFsHQWjnU",
-          "channel": "TERAZ WP",
-          "title": "Sekrety miliardera, który nigdy nie pokazał się publicznie | Teraz WP",
-          "published": "2026-12-16T17:00:11+00:00",
-          "claim": "Tomasz Biernacki stworzył sieć Dino od gospodarstwa a rozwój przyspieszył fundusz Enterprise Investors",
-          "t": "0:30",
-          "url": "https://podcast-digest.novvicki.pl/o/axCFsHQWjnU?t=30&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Cyberataki na infrastrukturę",
       "world": "Nauka i technologia",
       "ring": "NEXT",
@@ -3695,6 +3672,52 @@
       "description": ""
     },
     {
+      "name": "Infrastruktura wojskowa Rosji",
+      "world": "Geopolityka i wojna",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-18T05:00:19+00:00",
+      "last": "2026-12-18T05:00:19+00:00",
+      "items": [
+        {
+          "id": "bT1V576eLCY",
+          "channel": "Kanał Otwarty",
+          "title": "18.12: Owsiak odchodzi, hiszpańska policja przeszukała biuro Vox-u, Rosja rozmieśc nowe jednostki",
+          "published": "2026-12-18T05:00:19+00:00",
+          "claim": "Putin nakazał budowę nowej infrastruktury wojskowej przy granicach z NATO",
+          "t": "1:06",
+          "url": "https://podcast-digest.novvicki.pl/o/bT1V576eLCY?t=66&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Jerzy Owsiak",
+      "world": "Polityka w Polsce",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-18T05:00:19+00:00",
+      "last": "2026-12-18T05:00:19+00:00",
+      "items": [
+        {
+          "id": "bT1V576eLCY",
+          "channel": "Kanał Otwarty",
+          "title": "18.12: Owsiak odchodzi, hiszpańska policja przeszukała biuro Vox-u, Rosja rozmieśc nowe jednostki",
+          "published": "2026-12-18T05:00:19+00:00",
+          "claim": "Jerzy Owsiak rezygnuje z kierowania WOŚP z powodu internetowego hejtu",
+          "t": "9:57",
+          "url": "https://podcast-digest.novvicki.pl/o/bT1V576eLCY?t=597&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Kalendarz chrześcijański",
       "world": "Historia",
       "ring": "NEXT",
@@ -3711,29 +3734,6 @@
           "claim": "Mnich Dionizy Mały wprowadził w VI wieku liczenie lat od narodzin Chrystusa",
           "t": "1:01:59",
           "url": "https://podcast-digest.novvicki.pl/o/hkSYmn-7NS4?t=3719&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Kalkulator portfela inwestycyjnego",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-16T12:41:27+00:00",
-      "last": "2026-12-16T12:41:27+00:00",
-      "items": [
-        {
-          "id": "StmS32MCyFU",
-          "channel": "Marcin Iwuć",
-          "title": "Masz strategię inwestycyjną? Sprawdź, czy nie jest najgorsza [NOWY KALKULATOR]",
-          "published": "2026-12-16T12:41:27+00:00",
-          "claim": "Narzędzie FBO pozwala symulować wyniki różnych składów aktywów",
-          "t": "9:38",
-          "url": "https://podcast-digest.novvicki.pl/o/StmS32MCyFU?t=578&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -3826,6 +3826,29 @@
           "claim": "Badania genetyczne wskazują na obecność przodków Słowian na ziemiach polskich już w III wieku",
           "t": "40:47",
           "url": "https://podcast-digest.novvicki.pl/o/us_qMswGbDw?t=2447&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Polityka w Hiszpanii",
+      "world": "Geopolityka i wojna",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-18T05:00:19+00:00",
+      "last": "2026-12-18T05:00:19+00:00",
+      "items": [
+        {
+          "id": "bT1V576eLCY",
+          "channel": "Kanał Otwarty",
+          "title": "18.12: Owsiak odchodzi, hiszpańska policja przeszukała biuro Vox-u, Rosja rozmieśc nowe jednostki",
+          "published": "2026-12-18T05:00:19+00:00",
+          "claim": "Policja przeszukała biura partii Vox w związku z defraudacją środków unijnych",
+          "t": "3:56",
+          "url": "https://podcast-digest.novvicki.pl/o/bT1V576eLCY?t=236&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -3941,29 +3964,6 @@
           "claim": "Wyciekły dane osobowe około 6 milionów klientów firmy Tauron",
           "t": "35:30",
           "url": "https://podcast-digest.novvicki.pl/o/swgvFwFCTEU?t=2130&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Zarządzanie ryzykiem",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-16T12:41:27+00:00",
-      "last": "2026-12-16T12:41:27+00:00",
-      "items": [
-        {
-          "id": "StmS32MCyFU",
-          "channel": "Marcin Iwuć",
-          "title": "Masz strategię inwestycyjną? Sprawdź, czy nie jest najgorsza [NOWY KALKULATOR]",
-          "published": "2026-12-16T12:41:27+00:00",
-          "claim": "Analiza najgłębszych spadków pomaga określić realną granicę ryzyka inwestora",
-          "t": "19:55",
-          "url": "https://podcast-digest.novvicki.pl/o/StmS32MCyFU?t=1195&s=site&k=moment"
         }
       ],
       "hype": 3,
