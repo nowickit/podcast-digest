@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-18T10:21:11+00:00",
+  "updated": "2026-12-18T13:49:44+00:00",
   "items": [
+    {
+      "id": "_IDJ68FtmXo",
+      "channel": "HISTORIA REALNA",
+      "title": "USA szykują atak! Kuba nowym celem agresji? Most Krymski znowu w ogniu! - Piotr Zychowicz",
+      "duration": 5158,
+      "url": "https://podcast-digest.novvicki.pl/o/_IDJ68FtmXo?s=site&k=start",
+      "start": "5:52",
+      "start_s": 352,
+      "start_url": "https://podcast-digest.novvicki.pl/o/_IDJ68FtmXo?t=352&s=site&k=start",
+      "summary": "Piotr Zychowicz omawia doniesienia o przygotowaniach USA do operacji na Kubie oraz nowe uderzenia Ukrainy w Most Kerczeński. Analizuje również odrzucenie weta Trumpa w sprawie akt afery Epsteina i wzrost napięcia na granicy Rosji z NATO.",
+      "title_answer": "Raczej tak: Amerykanie przerzucają jednostki komandosów do bazy Guantanamo i przeprowadzili w Pentagonie tajną naradę dotyczącą ataku.",
+      "title_answer_t": "6:12",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/_IDJ68FtmXo?t=372&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł kategorycznie stwierdza, że USA szykują atak, podczas gdy w treści są to doniesienia i analizy prawdopodobieństwa.",
+      "thumbnail_text": "KOLEJNA WOJNA? TRUMP ZAATAKUJE KUBĘ?",
+      "thumbnail_answer": "Raczej tak: Trump chce zmienić reżim na Kubie, a doniesienia mówią o przygotowaniach do operacji sił specjalnych.",
+      "thumbnail_t": "6:12",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/_IDJ68FtmXo?t=372&s=site&k=thumb",
+      "published": "2026-12-18T09:46:30+00:00",
+      "highlights": [
+        {
+          "t": "6:12",
+          "url": "https://podcast-digest.novvicki.pl/o/_IDJ68FtmXo?t=372&s=site&k=moment",
+          "topic": "Członkowie rządu Kuby mieli prosić USA o pomoc w ucieczce do Turcji",
+          "replayed": false
+        },
+        {
+          "t": "17:14",
+          "url": "https://podcast-digest.novvicki.pl/o/_IDJ68FtmXo?t=1034&s=site&k=moment",
+          "topic": "Ukraińskie pociski Neptun uderzyły w nitkę kolejową Mostu Kerczeńskiego",
+          "replayed": false
+        },
+        {
+          "t": "23:57",
+          "url": "https://podcast-digest.novvicki.pl/o/_IDJ68FtmXo?t=1437&s=site&k=moment",
+          "topic": "Kongres USA odrzucił weto Trumpa w sprawie ujawnienia akt afery Epsteina",
+          "replayed": false
+        },
+        {
+          "t": "56:43",
+          "url": "https://podcast-digest.novvicki.pl/o/_IDJ68FtmXo?t=3403&s=site&k=moment",
+          "topic": "Iran zaatakował osiem tankowców na wodach Bliskiego Wschodu w ciągu doby",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "bT1V576eLCY",
       "channel": "Kanał Otwarty",
@@ -284,9 +331,56 @@
       ]
     },
     {
+      "id": "eLdeLf8coFg",
+      "channel": "Kanał Otwarty",
+      "title": "Płk. Piotr Lewandowski: Rosja ogłosiła zdobycie 8000 km². Rzeczywisty bilans to tylko 83 km²",
+      "duration": 3257,
+      "url": "https://podcast-digest.novvicki.pl/o/eLdeLf8coFg?s=site&k=start",
+      "start": "1:03",
+      "start_s": 63,
+      "start_url": "https://podcast-digest.novvicki.pl/o/eLdeLf8coFg?t=63&s=site&k=start",
+      "summary": "Płk Piotr Lewandowski analizuje sytuację na froncie i konfrontuje rosyjską propagandę z rzeczywistymi zdobyczami terytorialnymi. Najważniejszym wnioskiem jest to, że rok 2026 okazał się dla Rosji najgorszy pod względem realizacji planów strategicznych i operacyjnych.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie opisują tezy postawione w odcinku.",
+      "thumbnail_text": "NAJGORSZY ROK ROSJAN",
+      "thumbnail_answer": "To najgorszy rok dla armii rosyjskiej pod względem realizacji planów strategicznych i operacyjnych w ciągu ostatnich trzech lat.",
+      "thumbnail_t": "46:20",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/eLdeLf8coFg?t=2780&s=site&k=thumb",
+      "published": "2026-12-17T15:49:31+00:00",
+      "highlights": [
+        {
+          "t": "3:10",
+          "url": "https://podcast-digest.novvicki.pl/o/eLdeLf8coFg?t=190&s=site&k=moment",
+          "topic": "Rosyjskie mapy przekłamują postępy o 15 do 20 kilometrów.",
+          "replayed": false
+        },
+        {
+          "t": "32:36",
+          "url": "https://podcast-digest.novvicki.pl/o/eLdeLf8coFg?t=1956&s=site&k=moment",
+          "topic": "Operacja Wieloryb pozwoliła Ukraińcom wyzwolić około 800 kilometrów kwadratowych.",
+          "replayed": false
+        },
+        {
+          "t": "46:53",
+          "url": "https://podcast-digest.novvicki.pl/o/eLdeLf8coFg?t=2813&s=site&k=moment",
+          "topic": "Rzeczywiste postępy netto Rosji w 2026 roku wyniosły 83 kilometry kwadratowe.",
+          "replayed": false
+        },
+        {
+          "t": "51:04",
+          "url": "https://podcast-digest.novvicki.pl/o/eLdeLf8coFg?t=3064&s=site&k=moment",
+          "topic": "Rosjanie koncentrują ataki powietrzne na niszczeniu mostów na Dnieprze.",
+          "replayed": false
+        }
+      ]
+    },
+    {
       "id": "b5QvcZQMYO4",
       "channel": "Good Times Bad Times Polska",
-      "title": "Indie niemal wyeliminowały ubóstwo (ale czy się wzbogacą?)",
+      "title": "Indie niemal wyeliminowały skrajne ubóstwo (ale czy się wzbogacą?)",
       "duration": 1782,
       "url": "https://podcast-digest.novvicki.pl/o/b5QvcZQMYO4?s=site&k=start",
       "start": "3:11",
@@ -303,6 +397,8 @@
       "thumbnail_t": "8:15",
       "thumbnail_link": "https://podcast-digest.novvicki.pl/o/b5QvcZQMYO4?t=495&s=site&k=thumb",
       "published": "2026-12-17T14:54:53+00:00",
+      "original_title": "Indie niemal wyeliminowały ubóstwo (ale czy się wzbogacą?)",
+      "title_changed": "2026-12-18T13:22:39+00:00",
       "highlights": [
         {
           "t": "3:05",
