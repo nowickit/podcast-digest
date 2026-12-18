@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T13:49:44+00:00",
+  "updated": "2026-12-18T15:51:05+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -2404,6 +2404,38 @@
       "description": "Relacje polsko ukraińskie są analizowane przez pryzmat obecnego traktowania Polski jako przydatnego sojusznika oraz historycznych napięć z okresu przed II wojną światową."
     },
     {
+      "name": "Rosyjski sektor paliwowy",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-04T15:51:03+00:00",
+      "last": "2026-12-14T07:00:09+00:00",
+      "items": [
+        {
+          "id": "eAgA_h01VR0",
+          "channel": "Kanał Otwarty",
+          "title": "Cztery godziny Putina. Co naprawdę powiedział Rosjanom? Denis Salnikow, Igor Janke",
+          "published": "2026-12-14T07:00:09+00:00",
+          "claim": "Firmy Gazprom Neft i Rosneft wprowadziły ograniczenia sprzedaży paliw",
+          "t": "33:04",
+          "url": "https://podcast-digest.novvicki.pl/o/eAgA_h01VR0?t=1984&s=site&k=moment"
+        },
+        {
+          "id": "aBv37GvtgsY",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Rosja straciła 700 000 żołnierzy",
+          "published": "2026-12-04T15:51:03+00:00",
+          "claim": "Ataki na rafinerie doprowadziły do spadku przetwórstwa o 45 procent",
+          "t": "17:08",
+          "url": "https://podcast-digest.novvicki.pl/o/aBv37GvtgsY?t=1028&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 17,
+      "description": "Rosyjski sektor paliwowy mierzy się z ograniczeniami sprzedaży paliw przez Gazprom Neft i Rosneft oraz spadkiem przetwórstwa o 45 procent wskutek ataków na rafinerie."
+    },
+    {
       "name": "Samochody elektryczne",
       "world": "Nauka i technologia",
       "ring": "NOW",
@@ -3399,38 +3431,6 @@
       "hype": 6,
       "impact": 17,
       "description": "Podcasty wskazują na otwartość i zabawę w sferze intymnej oraz na anomię w relacjach wynikającą z braku zasad. Nie wykazują wspólnych punktów zgody ani bezpośrednich różnic."
-    },
-    {
-      "name": "Rosyjski sektor paliwowy",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-12-04T15:51:03+00:00",
-      "last": "2026-12-14T07:00:09+00:00",
-      "items": [
-        {
-          "id": "eAgA_h01VR0",
-          "channel": "Kanał Otwarty",
-          "title": "Cztery godziny Putina. Co naprawdę powiedział Rosjanom? Denis Salnikow, Igor Janke",
-          "published": "2026-12-14T07:00:09+00:00",
-          "claim": "Firmy Gazprom Neft i Rosneft wprowadziły ograniczenia sprzedaży paliw",
-          "t": "33:04",
-          "url": "https://podcast-digest.novvicki.pl/o/eAgA_h01VR0?t=1984&s=site&k=moment"
-        },
-        {
-          "id": "aBv37GvtgsY",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Rosja straciła 700 000 żołnierzy",
-          "published": "2026-12-04T15:51:03+00:00",
-          "claim": "Ataki na rafinerie doprowadziły do spadku przetwórstwa o 45 procent",
-          "t": "17:08",
-          "url": "https://podcast-digest.novvicki.pl/o/aBv37GvtgsY?t=1028&s=site&k=moment"
-        }
-      ],
-      "hype": 6,
-      "impact": 17,
-      "description": "Rosyjski sektor paliwowy mierzy się z ograniczeniami sprzedaży paliw przez Gazprom Neft i Rosneft oraz spadkiem przetwórstwa o 45 procent wskutek ataków na rafinerie."
     },
     {
       "name": "Taktyka dronów",
