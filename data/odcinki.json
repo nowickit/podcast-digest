@@ -1,6 +1,100 @@
 {
-  "updated": "2026-12-18T14:50:45+00:00",
+  "updated": "2026-12-18T17:21:18+00:00",
   "items": [
+    {
+      "id": "9MUKc45mplQ",
+      "channel": "TERAZ WP",
+      "title": "Simlat po „Wśród nocnej ciszy” o rolach, których nigdy nie przyjmie | TERAZ Ratajczak #4",
+      "duration": 6327,
+      "url": "https://podcast-digest.novvicki.pl/o/9MUKc45mplQ?s=site&k=start",
+      "start": "0:00",
+      "start_s": 0,
+      "start_url": "https://podcast-digest.novvicki.pl/o/9MUKc45mplQ?s=site&k=start",
+      "summary": "Łukasz Simlat opowiada o kulisach pracy nad rolą Lecha Wojdy oraz o wyzwaniach i kosztach zawodu aktora w Polsce. Rozmowa dotyka tematów osobistych, politycznych oraz trudnych warunków pracy w branży filmowej i teatralnej. Najważniejszym wnioskiem jest to, że aktorstwo wymaga ogromnej odwagi i odporności psychofizycznej.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie zapowiadają tematy poruszane w rozmowie.",
+      "thumbnail_text": "BYŁEM W ZRĘBINIE POCZUŁEM STRACH",
+      "thumbnail_answer": "Łukasz Simlat odwiedził Zrębinę pod Połańcem, aby poczuć energię miejsca, w którym doświadczył strachu związanego z obecnością obcego i śmiercią człowieka.",
+      "thumbnail_t": "33:46",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/9MUKc45mplQ?t=2026&s=site&k=thumb",
+      "published": "2026-12-18T16:00:37+00:00",
+      "highlights": [
+        {
+          "t": "6:46",
+          "url": "https://podcast-digest.novvicki.pl/o/9MUKc45mplQ?t=406&s=site&k=moment",
+          "topic": "Simlat odmawia ról związanych z pedofilią ze względu na udział dzieci",
+          "replayed": false
+        },
+        {
+          "t": "18:10",
+          "url": "https://podcast-digest.novvicki.pl/o/9MUKc45mplQ?t=1090&s=site&k=moment",
+          "topic": "Aktor wspomina aktorów w kostiumach zwierząt pijących wódkę w bufecie",
+          "replayed": false
+        },
+        {
+          "t": "27:02",
+          "url": "https://podcast-digest.novvicki.pl/o/9MUKc45mplQ?t=1622&s=site&k=moment",
+          "topic": "Łukasz opowiada o decyzji o nieotwieraniu listu od ojca",
+          "replayed": false
+        },
+        {
+          "t": "36:23",
+          "url": "https://podcast-digest.novvicki.pl/o/9MUKc45mplQ?t=2183&s=site&k=moment",
+          "topic": "Przygotowania do roli Wojdy opierał na obserwacjach swojego dziadka",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "vvi0m0vjQno",
+      "channel": "Kanał Otwarty",
+      "title": "Fundacja Marty Nawrockiej pod ostrzałem. Igor Janke chce jawności darczyńców",
+      "duration": 1438,
+      "url": "https://podcast-digest.novvicki.pl/o/vvi0m0vjQno?s=site&k=start",
+      "start": "0:57",
+      "start_s": 57,
+      "start_url": "https://podcast-digest.novvicki.pl/o/vvi0m0vjQno?t=57&s=site&k=start",
+      "summary": "Odcinek dotyczy kontrowersji wokół fundacji Marty Nawrockiej i zarzutów o próbę handlu ułaskawieniami. Igor Janke ocenia dowody jako słabe, ale postuluje pełną jawność darczyńców w celu budowania zaufania publicznego.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura używają sensacyjnych sformułowań, jednak treść faktycznie dotyczy zarzutów wobec fundacji i żądania jawności wpłat.",
+      "thumbnail_text": "PIERWSZA DAMA POD OSTRZAŁEM",
+      "thumbnail_answer": "Zarzuty dotyczą wpłaty na fundację Marty Nawrockiej, która miała być warunkiem uzyskania ułaskawienia. Igor Janke ocenia te dowody jako bardzo słabe, gdyż opierają się na słowie jednej osoby.",
+      "thumbnail_t": "0:36",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/vvi0m0vjQno?t=36&s=site&k=thumb",
+      "published": "2026-12-18T16:00:08+00:00",
+      "highlights": [
+        {
+          "t": "0:57",
+          "url": "https://podcast-digest.novvicki.pl/o/vvi0m0vjQno?t=57&s=site&k=moment",
+          "topic": "Zarzuty opierają się na relacji świadka o obiecanym ułaskawieniu za wpłatę.",
+          "replayed": false
+        },
+        {
+          "t": "3:33",
+          "url": "https://podcast-digest.novvicki.pl/o/vvi0m0vjQno?t=213&s=site&k=moment",
+          "topic": "Janke krytykuje media za publikowanie niezweryfikowanych przecieków z prokuratury.",
+          "replayed": false
+        },
+        {
+          "t": "10:25",
+          "url": "https://podcast-digest.novvicki.pl/o/vvi0m0vjQno?t=625&s=site&k=moment",
+          "topic": "Fundacje pierwszych dam powinny ujawniać darczyńców dla budowania zaufania publicznego.",
+          "replayed": false
+        },
+        {
+          "t": "16:10",
+          "url": "https://podcast-digest.novvicki.pl/o/vvi0m0vjQno?t=970&s=site&k=moment",
+          "topic": "Ślubowski uważa, że działalność pierwszych dam powinna być finansowana z budżetu.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "_IDJ68FtmXo",
       "channel": "HISTORIA REALNA",
@@ -286,7 +380,7 @@
     {
       "id": "Bouv2PLsZYk",
       "channel": "Przemek Górczyk Podcast",
-      "title": "#619 Kim Jesteś, Gdy Nie Ma Czasu Się Bać? Powstanie Warszawskie - Janina Jankowska ps. „Jasia”",
+      "title": "#619 Co Zrobić, Gdy Już Wszystko Straciłeś? Powstanie Warszawskie - Janina Jankowska ps. „Jasia”",
       "duration": 7793,
       "url": "https://podcast-digest.novvicki.pl/o/Bouv2PLsZYk?s=site&k=start",
       "start": "1:24",
@@ -303,6 +397,8 @@
       "thumbnail_t": "2:01:29",
       "thumbnail_link": "https://podcast-digest.novvicki.pl/o/Bouv2PLsZYk?t=7289&s=site&k=thumb",
       "published": "2026-12-17T15:57:52+00:00",
+      "original_title": "#619 Kim Jesteś, Gdy Nie Ma Czasu Się Bać? Powstanie Warszawskie - Janina Jankowska ps. „Jasia”",
+      "title_changed": "2026-12-18T16:51:11+00:00",
       "highlights": [
         {
           "t": "12:42",

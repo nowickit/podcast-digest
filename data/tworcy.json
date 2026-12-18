@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T14:50:45+00:00",
+  "updated": "2026-12-18T17:21:18+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -60,22 +60,22 @@
     },
     {
       "channel": "Kanał Otwarty",
-      "episodes": 50,
-      "rated": 50,
+      "episodes": 51,
+      "rated": 51,
       "clickbait": {
         "nie": 33,
-        "trochę": 16,
+        "trochę": 17,
         "tak": 1
       },
-      "tracked": 50,
+      "tracked": 51,
       "title_changed": 4,
-      "thumb_tracked": 50,
+      "thumb_tracked": 51,
       "thumb_changed": 2,
       "direct_starts": 0,
-      "last_published": "2026-12-18T05:00:19+00:00",
-      "clickbait_index": 18,
+      "last_published": "2026-12-18T16:00:08+00:00",
+      "clickbait_index": 19,
       "avg_start_s": 85,
-      "avg_duration_s": 2456
+      "avg_duration_s": 2436
     },
     {
       "channel": "Marcin Iwuć",
@@ -144,7 +144,7 @@
         "tak": 2
       },
       "tracked": 8,
-      "title_changed": 2,
+      "title_changed": 3,
       "thumb_tracked": 6,
       "thumb_changed": 2,
       "direct_starts": 0,
@@ -181,9 +181,9 @@
         "trochę": 1,
         "tak": 0
       },
-      "tracked": 22,
+      "tracked": 23,
       "title_changed": 2,
-      "thumb_tracked": 21,
+      "thumb_tracked": 22,
       "thumb_changed": 0,
       "direct_starts": 0,
       "last_published": "2026-12-10T18:30:11+00:00",
@@ -193,22 +193,22 @@
     },
     {
       "channel": "TERAZ WP",
-      "episodes": 26,
-      "rated": 26,
+      "episodes": 27,
+      "rated": 27,
       "clickbait": {
-        "nie": 10,
+        "nie": 11,
         "trochę": 12,
         "tak": 4
       },
-      "tracked": 26,
+      "tracked": 27,
       "title_changed": 9,
-      "thumb_tracked": 25,
+      "thumb_tracked": 26,
       "thumb_changed": 3,
-      "direct_starts": 7,
-      "last_published": "2026-12-17T11:49:13+00:00",
-      "clickbait_index": 38,
-      "avg_start_s": 79,
-      "avg_duration_s": 4471
+      "direct_starts": 8,
+      "last_published": "2026-12-18T16:00:37+00:00",
+      "clickbait_index": 37,
+      "avg_start_s": 76,
+      "avg_duration_s": 4540
     },
     {
       "channel": "This is IT",
