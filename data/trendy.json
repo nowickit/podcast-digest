@@ -1,15 +1,24 @@
 {
-  "updated": "2026-12-18T21:18:25+00:00",
+  "updated": "2026-12-19T07:32:13+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 36,
+      "episodes": 37,
       "channels": 6,
       "first": "2026-11-14T00:00:00+00:00",
-      "last": "2026-12-18T15:07:07+00:00",
+      "last": "2026-12-19T07:00:28+00:00",
       "items": [
+        {
+          "id": "1C4KRvH8xR8",
+          "channel": "Kanał Otwarty",
+          "title": "Jeśli pozwolisz bandycie wybijać okna, wywali ci drzwi. Prof. Andrew Michta ostrzega przed Rosją",
+          "published": "2026-12-19T07:00:28+00:00",
+          "claim": "Polska powinna zestrzeliwać rosyjskie rakiety nad Ukrainą dla bezpieczeństwa obywateli",
+          "t": "2:06",
+          "url": "https://podcast-digest.novvicki.pl/o/1C4KRvH8xR8?t=126&s=site&k=moment"
+        },
         {
           "id": "t7Ife4qD4VM",
           "channel": "Strategy&Future",
@@ -337,7 +346,7 @@
       ],
       "hype": 100,
       "impact": 50,
-      "description": "Podcasty informują o stratach rosyjskich, postępach terytorialnych oraz atakach na Most Kerczeński. Pojawiają się rozbieżne opinie o roli Zełenskiego i wpływie konfliktu na państwa zachodnie."
+      "description": "Podcasty wskazują na straty Rosji, postępy terytorialne oraz kwestie dymisji Zełenskiego. Pojawiają się rozbieżne opinie o roli Polski w zestrzeliwaniu rakiet oraz zasięgu problemu konfliktu."
     },
     {
       "name": "Sztuczna inteligencja",
@@ -529,7 +538,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 56,
+      "hype": 54,
       "impact": 50,
       "description": "Sztuczna inteligencja przyspiesza odkrycia naukowe, prototypowanie i tworzenie kodu, a także wpływa na zbrojenia i współpracę międzynarodową. Wskazano na ryzyko błędnego rozumienia intencji oraz możliwość posiadania przez AI doświadczeń psychicznych."
     },
@@ -723,7 +732,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 56,
+      "hype": 54,
       "impact": 33,
       "description": "Podcasty wskazują na brak gotowości operacyjnej i woli politycznej NATO w kwestii strącania pocisków nad Ukrainą oraz obrony Polski przed zagrożeniami hybrydowymi. Zwracają uwagę na deficyty sił wysokiej gotowości i ryzyko przerzucenia odpowiedzialności za obronę na Europę."
     },
@@ -731,11 +740,20 @@
       "name": "Obronność Polski",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 18,
+      "episodes": 19,
       "channels": 6,
       "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-16T07:00:10+00:00",
+      "last": "2026-12-19T07:00:28+00:00",
       "items": [
+        {
+          "id": "1C4KRvH8xR8",
+          "channel": "Kanał Otwarty",
+          "title": "Jeśli pozwolisz bandycie wybijać okna, wywali ci drzwi. Prof. Andrew Michta ostrzega przed Rosją",
+          "published": "2026-12-19T07:00:28+00:00",
+          "claim": "Polska musi budować regionalne struktury współpracy wojskowej w korytarzu północno-wschodnim",
+          "t": "12:59",
+          "url": "https://podcast-digest.novvicki.pl/o/1C4KRvH8xR8?t=779&s=site&k=moment"
+        },
         {
           "id": "8xXzExl-AQ0",
           "channel": "Kanał Otwarty",
@@ -899,9 +917,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 50,
+      "hype": 51,
       "impact": 50,
-      "description": "Podcasty wskazują na zakupy pojazdów Goblin i rolę zakładu Nitrochem, ale krytykują zbyt późne decyzje o obronie przeciwlotniczej oraz brak zdolności przechwytywania rakiet H-101. Pojawiają się postulaty zwiększenia liczby samolotów natowskich i ochrony fabryk amunicji, podczas gdy inne opinie mówią o pustych deklaracjach władz."
+      "description": "Podcasty wskazują na zakupy dronów Goblin, ochronę fabryk amunicji oraz budowę obrony przeciwlotniczej przy jednoczesnych brakach w przechwytywaniu rakiet H 101. Podkreślają potrzebę regionalnej współpracy wojskowej, zwiększenia liczby samolotów natowskich i asertywności w obronie terytorium."
     },
     {
       "name": "Relacje USA i Polski",
@@ -1048,7 +1066,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
         }
       ],
-      "hype": 42,
+      "hype": 41,
       "impact": 25,
       "description": "Podcasty skupiają się na obecności wojskowej USA w Polsce, różniąc się w ocenie jej wpływu na suwerenność i skuteczność odstraszania Rosji. Wspólnie wskazują na kwestie budowy stałej bazy oraz rolę relacji z Donaldem Trumpem."
     },
@@ -1056,11 +1074,20 @@
       "name": "Relacje z Chinami",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
-      "episodes": 11,
+      "episodes": 12,
       "channels": 4,
       "first": "2026-11-27T07:00:07+00:00",
-      "last": "2026-12-14T12:00:07+00:00",
+      "last": "2026-12-19T07:00:28+00:00",
       "items": [
+        {
+          "id": "1C4KRvH8xR8",
+          "channel": "Kanał Otwarty",
+          "title": "Jeśli pozwolisz bandycie wybijać okna, wywali ci drzwi. Prof. Andrew Michta ostrzega przed Rosją",
+          "published": "2026-12-19T07:00:28+00:00",
+          "claim": "Konieczne jest twarde odcięcie technologiczne od Chin dla bezpieczeństwa narodowego",
+          "t": "29:07",
+          "url": "https://podcast-digest.novvicki.pl/o/1C4KRvH8xR8?t=1747&s=site&k=moment"
+        },
         {
           "id": "-tkUOrVLWxs",
           "channel": "Kanał Otwarty",
@@ -1161,9 +1188,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=1864&s=site&k=moment"
         }
       ],
-      "hype": 31,
+      "hype": 32,
       "impact": 33,
-      "description": "Podcasty wskazują na ogromny deficyt handlowy Polski z Chinami oraz uzależnienie Europy od chińskich pierwiastków ziem rzadkich. Zgadzają się co do dążenia do współpracy gospodarczej, lecz różnią się w ocenie efektów wizyty Donalda Tuska."
+      "description": "Podcasty wskazują na ogromny deficyt handlowy Polski z Chinami oraz uzależnienie Europy od chińskich surowców i technologii. Pojawiają się rozbieżne oceny wizyty Donalda Tuska, która z jednej strony przywróciła połączenie lotnicze, a z drugiej nie przyniosła przełomów gospodarczych."
     },
     {
       "name": "Wojna hybrydowa Rosji",
@@ -2147,7 +2174,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/kstqg03zoMw?t=1375&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 17,
       "description": "Modele językowe generują odpowiedzi w oparciu o rachunek prawdopodobieństwa, natomiast algorytmy internetowe promują teorie spiskowe."
     },
@@ -2179,7 +2206,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=132&s=site&k=start"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 17,
       "description": "Jedna publikacja informuje o zamrożeniu cen gazu w 2027 roku, a druga wskazuje na potrzebę współpracy międzynarodowej i norm jakościowych przy budowie elektrowni jądrowej."
     },
@@ -2211,7 +2238,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/jcC4i1EeBIg?t=1986&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 17,
       "description": "W Polsce zarejestrowano blisko 72 000 aut z Chin w dziesięciu miesiącach. Chińskie marki stanowią konkurencję dla producentów europejskich."
     },
@@ -2243,7 +2270,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/FjJbOManUGI?t=255&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 17,
       "description": "Radio Naukowe wskazuje na dążenie gatunków do przetrwania w sieci współzależności, podczas gdy This is IT twierdzi, że medycyna i planowanie rodziny zatrzymały dobór naturalny."
     },
@@ -2275,7 +2302,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/4rZwGmuGtvg?t=1790&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 17,
       "description": "Analizowane są perspektywy Ukrainy w NATO i Unii Europejskiej oraz rola gospodarki w kształtowaniu polityki powojennej."
     },
@@ -2307,7 +2334,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/GCydhE-A15g?t=140&s=site&k=start"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 17,
       "description": "Kryzys dzietności wynika z problemów systemowych, a szansą na uzupełnienie braków demograficznych jest automatyzacja."
     },
@@ -2339,7 +2366,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/jEGoF2gxePM?t=532&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 17,
       "description": "Populizm językowy jest określany jako pojęcie nieprecyzyjne. Jednocześnie wskazuje się na zniszczenie pojęć politycznych w Polsce przez polityków."
     },
@@ -2371,7 +2398,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/RWjrBaByTWA?t=2709&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 17,
       "description": "Podcasty wskazują na patriotyzm i poczucie obowiązku w sytuacjach ekstremalnych oraz określają górną granicę ofiar powstania na 100 tysięcy."
     },
@@ -2403,7 +2430,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/DdPoXVdCOj0?t=595&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 17,
       "description": "Firmy opierają ceny na psychologii konsumenta i percepcji wartości. Historia cen w serwisie Ceneo pomaga wykryć sztuczne podwyżki przed Black Friday."
     },
@@ -2435,7 +2462,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/lmjLBDDTOR0?t=1935&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 17,
       "description": "Relacje polsko ukraińskie są analizowane przez pryzmat obecnego traktowania Polski jako przydatnego sojusznika oraz historycznych napięć z okresu przed II wojną światową."
     },
@@ -2467,7 +2494,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/aBv37GvtgsY?t=1028&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 17,
       "description": "Rosyjski sektor paliwowy mierzy się z ograniczeniami sprzedaży paliw przez Gazprom Neft i Rosneft oraz spadkiem przetwórstwa o 45 procent wskutek ataków na rafinerie."
     },
@@ -2499,7 +2526,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/jcC4i1EeBIg?t=1739&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 17,
       "description": "W Jaworznie powstanie centrum produkcji samochodów elektrycznych, jednak pojawia się niechęć do ich użytkowania na trasach."
     },
@@ -2531,7 +2558,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/iKE6ytdQIds?t=1339&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 17,
       "description": "Media analizują rozbieżność między wizerunkiem a rzeczywistością, wskazując na kreowanie fałszywej zamożności przez gwiazdy oraz brak realnego wpływu na debatę publiczną mimo popularności."
     },
@@ -2563,7 +2590,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/g2MG0I02oSM?t=433&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 8,
       "description": "Impulsywne zakupy wynikają z mechanizmów dopaminy i strategii marketingowych. Darmowy kredyt zwiększa wydatki konsumenta oraz buduje przyzwyczajenie do długu."
     },
@@ -2595,7 +2622,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/qIwuc4ZSCTo?t=3534&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 8,
       "description": "Druga połowa życia wymaga przejścia od budowania tożsamości do skupienia na celu. Ciągłe osiąganie sukcesów może stać się pułapką udowadniania własnej wartości."
     },
@@ -2627,7 +2654,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/GVDXAkTcIQs?t=4831&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 8,
       "description": "Podcasty wskazują na zmuszanie Polaków do pracy w Rzeszy oraz sytuację, w której ojciec Janiny uniknął aresztowania podczas łapanki dzięki blefowi."
     },
@@ -2659,7 +2686,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/kstqg03zoMw?t=362&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 8,
       "description": "Teorie spiskowe wynikają z potrzeby kontroli i wyjaśnienia chaosu. W kontekście projektów ustaw pojawiają się zwolennicy niepotwierdzonej naukowo analizy bioenergetycznej."
     },
@@ -2754,7 +2781,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
         }
       ],
-      "hype": 25,
+      "hype": 24,
       "impact": 25,
       "description": "Podcasty wskazują na pierwszą obecność Polski na szczycie G20 jako nobilitację wynikającą z przekroczenia biliona dolarów PKB. Zwracają uwagę na budowanie relacji z liderami oraz brak wpływu Europy na komunikaty końcowe."
     },
@@ -3331,7 +3358,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/oWtT3G0WPyc?t=2551&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 17,
       "description": "Edukacja ekologiczna i wzorce osób cenionych są skuteczniejsze niż zakazy, a używanie starych przedmiotów sprzyja planecie bardziej niż produkcja nowych."
     },
@@ -3363,7 +3390,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/T9BKZuZd-nE?t=528&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 17,
       "description": "Indie odpowiadają za około połowę amerykańskiego importu smartfonów, a największe zyski generują etapy projektowania oraz marketingu i sprzedaży."
     },
@@ -3395,7 +3422,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/KSLVAWs-EHE?t=2187&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 17,
       "description": "Podcasty wskazują na problem zadłużenia, przy czym jeden skupia się na poziomie 119 procent PKB we Francji, a drugi na obawie przed globalnym kryzysem państw."
     },
@@ -3427,7 +3454,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/gvvp3d1Sby8?t=190&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 17,
       "description": "Deweloperzy omijają ustawę deweloperską sprzedając lokale użytkowe zamiast mieszkań. Powstają również mikro kawalerki o powierzchni od 10 do 16 metrów kwadratowych."
     },
@@ -3459,7 +3486,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/m5MQw5Oghps?t=50&s=site&k=start"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 17,
       "description": "Polska prawica jest przedstawiana jako środowisko rozbite i zdominowane przez konflikty personalne. Jednocześnie Konfederacja staje się realną alternatywą ze względu na starzenie się Jarosława Kaczyńskiego."
     },
@@ -3491,7 +3518,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=123&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 17,
       "description": "Podcasty wskazują na otwartość i zabawę w sferze intymnej oraz na anomię w relacjach wynikającą z braku zasad. Nie wykazują wspólnych punktów zgody ani bezpośrednich różnic."
     },
@@ -3523,7 +3550,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/tmMZnVwEAQo?t=1282&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 17,
       "description": "Drony zmieniają geometrię pola walki i wymagają balansowania skuteczności, a fabryka w Ałabudze jest kluczowym i trudnym do zniszczenia celem."
     },
@@ -3555,7 +3582,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/hfBIi2dnPG8?t=807&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 17,
       "description": "Tłuszcz trzewny może blokować testosteron, prowadząc do chemicznej kastracji. Terapia zastępcza testosteronem jest stosowana pod ścisłą kontrolą lekarską."
     },
@@ -3587,7 +3614,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/BUf9S7rJyxc?t=97&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 17,
       "description": "Podcasty różnią się w ocenie przyszłości liderów, gdyż jeden wskazuje na utrzymanie duopolu PO i PiS, a drugi na możliwość przegranej Tuska i Kaczyńskiego."
     },
@@ -3619,7 +3646,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/vAXLIvPcfhI?t=3005&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 8,
       "description": "Bogusław Chrabota w Kanale Otwartym opowiada się za całkowitym końcem anonimowości w sieci i wskazuje na konieczność jej zakończenia."
     },
@@ -3651,7 +3678,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/FqvrouWPgK8?t=534&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 8,
       "description": "Fundacja zebrała ponad 3 miliardy złotych. Wszystkie odcinki podają tę samą informację."
     },
@@ -3683,7 +3710,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/RRvE698NIuw?t=3145&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 8,
       "description": "Ukraina mierzy się z kryzysem ekonomicznym oraz ryzykiem destabilizacji walutowej. Finanse publiczne kraju zależą od pomocy ekonomicznej Unii Europejskiej."
     },
@@ -3715,7 +3742,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=417&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 8,
       "description": "AfD dąży do zwiększenia roli Bismarcka w edukacji, a 69% Niemców uważa, że ich przodkowie nie byli sprawcami zbrodni."
     },
@@ -3747,7 +3774,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/-C6Oysa6ZiU?t=124&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 8,
       "description": "David Lisnard staje się istotnym graczem francuskiej prawicy i ma szansę pokonać Marine Le Pen w drugiej turze wyborów."
     },
@@ -3779,7 +3806,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?t=1711&s=site&k=moment"
         }
       ],
-      "hype": 6,
+      "hype": 5,
       "impact": 8,
       "description": "Podcasty informują o wymianach jeńców na granicy białorusko ukraińskiej obejmującej 2004 osoby oraz o największej w historii wojny wymianie 3404 osób."
     },
