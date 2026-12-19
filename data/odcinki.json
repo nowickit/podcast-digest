@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-19T14:49:00+00:00",
+  "updated": "2026-12-19T18:03:38+00:00",
   "items": [
+    {
+      "id": "XCf20mFcybk",
+      "channel": "Kanał Otwarty",
+      "title": "Powstanie dekabrystów. Czy naprawdę byli przyjaciółmi Polski? Prof. Hieronim Grala",
+      "duration": 4339,
+      "url": "https://podcast-digest.novvicki.pl/o/XCf20mFcybk?s=site&k=start",
+      "start": "1:35",
+      "start_s": 95,
+      "start_url": "https://podcast-digest.novvicki.pl/o/XCf20mFcybk?t=95&s=site&k=start",
+      "summary": "Odcinek analizuje powstanie dekabrystów z 1825 roku oraz motywacje rosyjskich elit dążących do reform. Głównym wnioskiem jest stwierdzenie, że rosyjski przeciwnik caratu nie zawsze był sojusznikiem polskich dążeń niepodległościowych.",
+      "title_answer": "Raczej nie: liderzy tacy jak Paweł Pestel twardo stali na gruncie integralności terytorialnej Imperium Rosyjskiego. Niektórzy, na przykład Bestużew, określili powstanie listopadowe mianem warszawskiej zdrady.",
+      "title_answer_t": "1:10:07",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/XCf20mFcybk?t=4207&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie zapowiadają analizę powstania oraz weryfikację mitu o przyjaźni z Polską.",
+      "thumbnail_text": "MIT DOBRYCH ROSJAN",
+      "thumbnail_answer": "Wizja dobrych Rosjan jest mitem, ponieważ rosyjscy przeciwnicy samodzierżawia często pozostawali imperialistami. Przykładem jest Bestużew, który w liście do rodziców nazwał powstanie listopadowe zdradą.",
+      "thumbnail_t": "1:02:48",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/XCf20mFcybk?t=3768&s=site&k=thumb",
+      "published": "2026-12-19T16:00:09+00:00",
+      "highlights": [
+        {
+          "t": "13:08",
+          "url": "https://podcast-digest.novvicki.pl/o/XCf20mFcybk?t=788&s=site&k=moment",
+          "topic": "Większość spiskowców stanowiła elita: synowie generałów, senatorów i gubernatorów.",
+          "replayed": false
+        },
+        {
+          "t": "23:37",
+          "url": "https://podcast-digest.novvicki.pl/o/XCf20mFcybk?t=1417&s=site&k=moment",
+          "topic": "Paweł Pestel postulował obalenie caratu poprzez egzekucję cara i jego rodziny.",
+          "replayed": false
+        },
+        {
+          "t": "45:55",
+          "url": "https://podcast-digest.novvicki.pl/o/XCf20mFcybk?t=2755&s=site&k=moment",
+          "topic": "Car Mikołaj I stłumił bunt na placu Senackim ogniem artylerii.",
+          "replayed": false
+        },
+        {
+          "t": "1:00:13",
+          "url": "https://podcast-digest.novvicki.pl/o/XCf20mFcybk?t=3613&s=site&k=moment",
+          "topic": "Pięciu głównych przywódców, w tym Pestel i Rylejew, stracono przez powieszenie.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "-F_oeEVNf2U",
       "channel": "Radio Naukowe",

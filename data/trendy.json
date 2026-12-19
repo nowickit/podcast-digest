@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T09:47:22+00:00",
+  "updated": "2026-12-19T18:03:38+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1510,6 +1510,65 @@
       "description": "Rosyjska propaganda służy kontroli społeczeństwa, budowaniu wizerunku prezydenta oraz destabilizacji Polski poprzez dezinformację i fałszywe stenogramy. Wykorzystuje przekłamane mapy, symbole historyczne oraz kontrolowaną krytykę armii."
     },
     {
+      "name": "Postrzeganie Rosji",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 5,
+      "channels": 3,
+      "first": "2026-11-24T15:00:31+00:00",
+      "last": "2026-12-19T16:00:09+00:00",
+      "items": [
+        {
+          "id": "XCf20mFcybk",
+          "channel": "Kanał Otwarty",
+          "title": "Powstanie dekabrystów. Czy naprawdę byli przyjaciółmi Polski? Prof. Hieronim Grala",
+          "published": "2026-12-19T16:00:09+00:00",
+          "claim": "Wizja dobrych Rosjan jest mitem ponieważ przeciwnicy caratu często pozostawali imperialistami",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/XCf20mFcybk?t=95&s=site&k=start"
+        },
+        {
+          "id": "VRS2V9Yuu8c",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk kontra TVN,  Mentzen z PSL, a artyści boją się biedy -  Odloty tygodnia",
+          "published": "2026-12-04T15:28:44+00:00",
+          "claim": "Zoi Skubis kontrowersyjnie wypowiada się o Rosji jako agresorze",
+          "t": "18:28",
+          "url": "https://podcast-digest.novvicki.pl/o/VRS2V9Yuu8c?t=1108&s=site&k=moment"
+        },
+        {
+          "id": "EPcqlEtQKFM",
+          "channel": "HISTORIA REALNA",
+          "title": "Zatrzymać i zniszczyć! Generał Kukuła ujawnia plan wojny z Rosją! — gen. Bogusław Samol i Zychowicz",
+          "published": "2026-12-02T14:30:53+00:00",
+          "claim": "Rosja może zostać pokonana konwencjonalnie mimo stosowania przewagi od 2 do 5 razy w ataku",
+          "t": "10:36",
+          "url": "https://podcast-digest.novvicki.pl/o/EPcqlEtQKFM?t=636&s=site&k=moment"
+        },
+        {
+          "id": "vFna-LhU1zU",
+          "channel": "HISTORIA REALNA",
+          "title": "Palantir w Polsce! Rewolucja AI w armii czy zagrożenie? — Albert Świdziński i Zychowicz",
+          "published": "2026-11-30T19:00:09+00:00",
+          "claim": "Rosja stosuje taktykę salami w eskalacji konfliktu",
+          "t": "20:20",
+          "url": "https://podcast-digest.novvicki.pl/o/vFna-LhU1zU?t=1220&s=site&k=moment"
+        },
+        {
+          "id": "USQeWw2BTzI",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Jak Rosja prowadzi wojnę (hybrydową) przeciwko Europie.",
+          "published": "2026-11-24T15:00:31+00:00",
+          "claim": "Rosja wykorzystuje agentów jednorazowych do dostarczania ładunków wybuchowych",
+          "t": "15:10",
+          "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=910&s=site&k=moment"
+        }
+      ],
+      "hype": 14,
+      "impact": 25,
+      "description": "Podcasty przedstawiają Rosję jako agresora stosującego taktykę salami oraz agentów jednorazowych, przy czym wskazują na możliwość jej konwencjonalnej porażki. Pojawiają się analizy krytyczne wobec mitu dobrych Rosjan oraz kontrowersyjne opinie o państwie jako agresorze."
+    },
+    {
       "name": "Strategia inwestycyjna",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
@@ -1667,56 +1726,6 @@
       "hype": 11,
       "impact": 33,
       "description": "Podcasty wskazują na ogromne straty Rosji, wymieniając ubytek 3,2 miliona ludności oraz śmierć 65 procent mężczyzn w wieku 18 do 24 lat. Zgadzają się co do wysokiej liczby poległych żołnierzy, szacując ją na ponad 700 tysięcy lub dokładnie 720 000 do września 2026 roku."
-    },
-    {
-      "name": "Postrzeganie Rosji",
-      "world": "Geopolityka i wojna",
-      "ring": "NOW",
-      "episodes": 4,
-      "channels": 3,
-      "first": "2026-11-24T15:00:31+00:00",
-      "last": "2026-12-04T15:28:44+00:00",
-      "items": [
-        {
-          "id": "VRS2V9Yuu8c",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk kontra TVN,  Mentzen z PSL, a artyści boją się biedy -  Odloty tygodnia",
-          "published": "2026-12-04T15:28:44+00:00",
-          "claim": "Zoi Skubis kontrowersyjnie wypowiada się o Rosji jako agresorze",
-          "t": "18:28",
-          "url": "https://podcast-digest.novvicki.pl/o/VRS2V9Yuu8c?t=1108&s=site&k=moment"
-        },
-        {
-          "id": "EPcqlEtQKFM",
-          "channel": "HISTORIA REALNA",
-          "title": "Zatrzymać i zniszczyć! Generał Kukuła ujawnia plan wojny z Rosją! — gen. Bogusław Samol i Zychowicz",
-          "published": "2026-12-02T14:30:53+00:00",
-          "claim": "Rosja może zostać pokonana konwencjonalnie mimo stosowania przewagi od 2 do 5 razy w ataku",
-          "t": "10:36",
-          "url": "https://podcast-digest.novvicki.pl/o/EPcqlEtQKFM?t=636&s=site&k=moment"
-        },
-        {
-          "id": "vFna-LhU1zU",
-          "channel": "HISTORIA REALNA",
-          "title": "Palantir w Polsce! Rewolucja AI w armii czy zagrożenie? — Albert Świdziński i Zychowicz",
-          "published": "2026-11-30T19:00:09+00:00",
-          "claim": "Rosja stosuje taktykę salami w eskalacji konfliktu",
-          "t": "20:20",
-          "url": "https://podcast-digest.novvicki.pl/o/vFna-LhU1zU?t=1220&s=site&k=moment"
-        },
-        {
-          "id": "USQeWw2BTzI",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Jak Rosja prowadzi wojnę (hybrydową) przeciwko Europie.",
-          "published": "2026-11-24T15:00:31+00:00",
-          "claim": "Rosja wykorzystuje agentów jednorazowych do dostarczania ładunków wybuchowych",
-          "t": "15:10",
-          "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=910&s=site&k=moment"
-        }
-      ],
-      "hype": 11,
-      "impact": 25,
-      "description": "Rosja jest przedstawiana jako agresor stosujący taktykę salami oraz agentów jednorazowych. Analizy wskazują na możliwość jej konwencjonalnego pokonania mimo przewagi w ataku."
     },
     {
       "name": "Rynek pracy w Polsce",
@@ -4041,29 +4050,6 @@
       "description": ""
     },
     {
-      "name": "Oszustwa finansowe",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-17T14:50:15+00:00",
-      "last": "2026-12-17T14:50:15+00:00",
-      "items": [
-        {
-          "id": "AzjB9phKE58",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "MILIONERZY z TikToka pokazują Ci CZYM JEST PRAWDZIWE ŻYCIE.",
-          "published": "2026-12-17T14:50:15+00:00",
-          "claim": "Metoda pump and dump polega na sztucznym zawyżaniu kursu niszowych aktywów",
-          "t": "32:32",
-          "url": "https://podcast-digest.novvicki.pl/o/AzjB9phKE58?t=1952&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Pochodzenie Słowian",
       "world": "Historia",
       "ring": "NEXT",
@@ -4103,6 +4089,29 @@
           "claim": "Policja przeszukała biura partii Vox w związku z defraudacją środków unijnych",
           "t": "3:56",
           "url": "https://podcast-digest.novvicki.pl/o/bT1V576eLCY?t=236&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Powstanie dekabrystów",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-19T16:00:09+00:00",
+      "last": "2026-12-19T16:00:09+00:00",
+      "items": [
+        {
+          "id": "XCf20mFcybk",
+          "channel": "Kanał Otwarty",
+          "title": "Powstanie dekabrystów. Czy naprawdę byli przyjaciółmi Polski? Prof. Hieronim Grala",
+          "published": "2026-12-19T16:00:09+00:00",
+          "claim": "Bunt elit rosyjskich w 1825 roku został stłumiony przez Mikołaja I ogniem artylerii",
+          "t": "45:55",
+          "url": "https://podcast-digest.novvicki.pl/o/XCf20mFcybk?t=2755&s=site&k=moment"
         }
       ],
       "hype": 3,
