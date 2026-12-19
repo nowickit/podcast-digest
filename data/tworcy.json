@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T07:32:13+00:00",
+  "updated": "2026-12-19T09:47:22+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -155,22 +155,22 @@
     },
     {
       "channel": "Radio Naukowe",
-      "episodes": 6,
-      "rated": 6,
+      "episodes": 7,
+      "rated": 7,
       "clickbait": {
-        "nie": 3,
+        "nie": 4,
         "trochę": 2,
         "tak": 1
       },
-      "tracked": 11,
+      "tracked": 12,
       "title_changed": 1,
-      "thumb_tracked": 11,
+      "thumb_tracked": 12,
       "thumb_changed": 0,
       "direct_starts": 0,
-      "last_published": "2026-12-17T07:00:10+00:00",
-      "clickbait_index": 33,
-      "avg_start_s": 92,
-      "avg_duration_s": 4372
+      "last_published": "2026-12-19T09:00:28+00:00",
+      "clickbait_index": 29,
+      "avg_start_s": 82,
+      "avg_duration_s": 4198
     },
     {
       "channel": "Strategy&Future",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T07:32:13+00:00",
+  "updated": "2026-12-19T09:47:22+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -3834,29 +3834,6 @@
       "description": ""
     },
     {
-      "name": "Bogactwo młodych ludzi",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-17T14:50:15+00:00",
-      "last": "2026-12-17T14:50:15+00:00",
-      "items": [
-        {
-          "id": "AzjB9phKE58",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "MILIONERZY z TikToka pokazują Ci CZYM JEST PRAWDZIWE ŻYCIE.",
-          "published": "2026-12-17T14:50:15+00:00",
-          "claim": "W USA mniej niż 1% osób poniżej 25 roku życia jest milionerem",
-          "t": "12:52",
-          "url": "https://podcast-digest.novvicki.pl/o/AzjB9phKE58?t=772&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Cyberataki na infrastrukturę",
       "world": "Nauka i technologia",
       "ring": "NEXT",
@@ -4018,6 +3995,29 @@
       "description": ""
     },
     {
+      "name": "Karp w kuchni",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-19T09:00:28+00:00",
+      "last": "2026-12-19T09:00:28+00:00",
+      "items": [
+        {
+          "id": "-F_oeEVNf2U",
+          "channel": "Radio Naukowe",
+          "title": "Dlaczego podczas wigilii jemy to, co jemy? | prof. Jarosław Dumanowski",
+          "published": "2026-12-19T09:00:28+00:00",
+          "claim": "Karp był ceniony przez wieki ze względu na wysoką zawartość tłuszczu.",
+          "t": "19:10",
+          "url": "https://podcast-digest.novvicki.pl/o/-F_oeEVNf2U?t=1150&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Lugijowie",
       "world": "Historia",
       "ring": "NEXT",
@@ -4110,29 +4110,6 @@
       "description": ""
     },
     {
-      "name": "Psychologia sukcesu",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-17T14:50:15+00:00",
-      "last": "2026-12-17T14:50:15+00:00",
-      "items": [
-        {
-          "id": "AzjB9phKE58",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "MILIONERZY z TikToka pokazują Ci CZYM JEST PRAWDZIWE ŻYCIE.",
-          "published": "2026-12-17T14:50:15+00:00",
-          "claim": "Heurystyka dostępności powoduje przecenianie częstotliwości szybkich sukcesów finansowych",
-          "t": "10:49",
-          "url": "https://podcast-digest.novvicki.pl/o/AzjB9phKE58?t=649&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Relacje z rodzicami",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
@@ -4149,6 +4126,29 @@
           "claim": "Łukasz Simlat podjął decyzję o nieotwieraniu listu otrzymanego od ojca",
           "t": "27:02",
           "url": "https://podcast-digest.novvicki.pl/o/9MUKc45mplQ?t=1622&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Tradycje wigilijne",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-19T09:00:28+00:00",
+      "last": "2026-12-19T09:00:28+00:00",
+      "items": [
+        {
+          "id": "-F_oeEVNf2U",
+          "channel": "Radio Naukowe",
+          "title": "Dlaczego podczas wigilii jemy to, co jemy? | prof. Jarosław Dumanowski",
+          "published": "2026-12-19T09:00:28+00:00",
+          "claim": "Menu wigilijne ukształtowały zasady postu, lokalna dostępność produktów oraz dawne metody konserwacji żywności.",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/-F_oeEVNf2U?t=22&s=site&k=start"
         }
       ],
       "hype": 3,

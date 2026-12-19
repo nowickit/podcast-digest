@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-19T07:32:13+00:00",
+  "updated": "2026-12-19T09:47:22+00:00",
   "items": [
+    {
+      "id": "-F_oeEVNf2U",
+      "channel": "Radio Naukowe",
+      "title": "Dlaczego podczas wigilii jemy to, co jemy? | prof. Jarosław Dumanowski",
+      "duration": 3154,
+      "url": "https://podcast-digest.novvicki.pl/o/-F_oeEVNf2U?s=site&k=start",
+      "start": "0:22",
+      "start_s": 22,
+      "start_url": "https://podcast-digest.novvicki.pl/o/-F_oeEVNf2U?t=22&s=site&k=start",
+      "summary": "Odcinek analizuje genezę i ewolucję tradycji kulinarnych wigilijnych w Polsce, Litwie i Ukrainie. Najważniejszym wnioskiem jest to, że menu wigilijne ukształtowały zasady postu, lokalna dostępność produktów oraz dawne metody konserwacji żywności.",
+      "title_answer": "Wybór potraw wynika z zasad postu, dostępności lokalnych produktów zimą oraz metod przechowywania żywności przed erą lodówek. Ceniono produkty kiszone, suszone oraz tłuste ryby, które zapewniały niezbędne kalorie.",
+      "title_answer_t": "13:25",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/-F_oeEVNf2U?t=805&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie zapowiadają treść rozmowy.",
+      "thumbnail_text": "CO JEDZONO NA WIGILIE PRZED WIEKAMI?",
+      "thumbnail_answer": "Jedzono między innymi zupy z konopi, jarmuż z kasztanami, ryby w sosach z krwi lub piernika oraz potrawy z repy i pasternaku. W kuchni elitarnej stosowano mleko migdałowe jako zamiennik nabiału.",
+      "thumbnail_t": "39:22",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/-F_oeEVNf2U?t=2362&s=site&k=thumb",
+      "published": "2026-12-19T09:00:28+00:00",
+      "highlights": [
+        {
+          "t": "1:01",
+          "url": "https://podcast-digest.novvicki.pl/o/-F_oeEVNf2U?t=61&s=site&k=moment",
+          "topic": "Tradycje wigilijne Polski, Litwy i Ukrainy trafiły na listę UNESCO.",
+          "replayed": false
+        },
+        {
+          "t": "19:10",
+          "url": "https://podcast-digest.novvicki.pl/o/-F_oeEVNf2U?t=1150&s=site&k=moment",
+          "topic": "Karp był ceniony przez wieki ze względu na wysoką zawartość tłuszczu.",
+          "replayed": false
+        },
+        {
+          "t": "28:57",
+          "url": "https://podcast-digest.novvicki.pl/o/-F_oeEVNf2U?t=1737&s=site&k=moment",
+          "topic": "Karp po żydowsku to tradycyjna potrawa z ryby w galarecie.",
+          "replayed": false
+        },
+        {
+          "t": "39:22",
+          "url": "https://podcast-digest.novvicki.pl/o/-F_oeEVNf2U?t=2362&s=site&k=moment",
+          "topic": "Zapomniane potrawy to m.in. zupy konopne oraz jarmuż z kasztanami.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "1C4KRvH8xR8",
       "channel": "Kanał Otwarty",
