@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-20T08:37:55+00:00",
+  "updated": "2026-12-20T17:08:25+00:00",
   "items": [
+    {
+      "id": "MYZTyTFmEMQ",
+      "channel": "Nie wiem, ale się dowiem!",
+      "title": "Wykuć, zdać - zmarnować 10 lat życia. Jak współczesna szkoła ograbiła nas z marzeń?",
+      "duration": 2357,
+      "url": "https://podcast-digest.novvicki.pl/o/MYZTyTFmEMQ?s=site&k=start",
+      "start": "0:00",
+      "start_s": 0,
+      "start_url": "https://podcast-digest.novvicki.pl/o/MYZTyTFmEMQ?s=site&k=start",
+      "summary": "Odcinek analizuje wady polskiego systemu edukacji opartego na przestarzałym modelu pruskim. Autor wskazuje na brak indywidualnego podejścia i niedostosowanie szkoły do współczesnego rynku pracy. Głównym wnioskiem jest potrzeba przejścia od nauki pod oceny do rozwijania konkretnych kompetencji.",
+      "title_answer": "Szkoła przedkłada hierarchię nad indywidualizm i skupia się na ocenach zamiast na rozwijaniu pasji oraz konkretnych umiejętności zawodowych.",
+      "title_answer_t": "25:23",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/MYZTyTFmEMQ?t=1523&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł stosuje sensacyjne sformułowania, ale treść odnosi się do krytyki systemu.",
+      "thumbnail_text": "Matura",
+      "thumbnail_answer": "Matura to obecnie jedynie przepustka na studia, która nie jest testem inteligencji i nie przygotowuje do dorosłego życia.",
+      "thumbnail_t": "14:29",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/MYZTyTFmEMQ?t=869&s=site&k=thumb",
+      "published": "2026-12-20T15:35:57+00:00",
+      "highlights": [
+        {
+          "t": "5:06",
+          "url": "https://podcast-digest.novvicki.pl/o/MYZTyTFmEMQ?t=306&s=site&k=moment",
+          "topic": "Polski system edukacji opiera się na pruskim modelu kształtowania posłusznych obywateli",
+          "replayed": false
+        },
+        {
+          "t": "10:47",
+          "url": "https://podcast-digest.novvicki.pl/o/MYZTyTFmEMQ?t=647&s=site&k=moment",
+          "topic": "Wyniki testów PISA z 2022 roku wykazują spadek umiejętności polskich uczniów",
+          "replayed": false
+        },
+        {
+          "t": "17:36",
+          "url": "https://podcast-digest.novvicki.pl/o/MYZTyTFmEMQ?t=1056&s=site&k=moment",
+          "topic": "Nadmierne korzystanie z AI pogarsza wyniki egzaminacyjne w porównaniu do samodzielności",
+          "replayed": false
+        },
+        {
+          "t": "32:05",
+          "url": "https://podcast-digest.novvicki.pl/o/MYZTyTFmEMQ?t=1925&s=site&k=moment",
+          "topic": "Edukacja domowa zapewnia indywidualne tempo nauki i większą elastyczność planu",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "KkzEZ_crAAU",
       "channel": "This is IT",

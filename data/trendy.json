@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T13:57:34+00:00",
+  "updated": "2026-12-20T17:08:25+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -352,11 +352,20 @@
       "name": "Sztuczna inteligencja",
       "world": "Nauka i technologia",
       "ring": "NOW",
-      "episodes": 20,
-      "channels": 6,
+      "episodes": 21,
+      "channels": 7,
       "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-15T07:30:05+00:00",
+      "last": "2026-12-20T15:35:57+00:00",
       "items": [
+        {
+          "id": "MYZTyTFmEMQ",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "Wykuć, zdać - zmarnować 10 lat życia. Jak współczesna szkoła ograbiła nas z marzeń?",
+          "published": "2026-12-20T15:35:57+00:00",
+          "claim": "Nadmierne korzystanie z AI pogarsza wyniki egzaminacyjne uczniów w porównaniu do samodzielności",
+          "t": "17:36",
+          "url": "https://podcast-digest.novvicki.pl/o/MYZTyTFmEMQ?t=1056&s=site&k=moment"
+        },
         {
           "id": "-If2VgjiPyE",
           "channel": "This is IT",
@@ -538,9 +547,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 54,
-      "impact": 50,
-      "description": "Sztuczna inteligencja przyspiesza odkrycia naukowe, prototypowanie i tworzenie kodu, a także wpływa na zbrojenia i współpracę międzynarodową. Wskazano na ryzyko błędnego rozumienia intencji oraz możliwość posiadania przez AI doświadczeń psychicznych."
+      "hype": 57,
+      "impact": 58,
+      "description": "Sztuczna inteligencja przyspiesza odkrycia naukowe, matematyczne i procesy tworzenia gier, ale budzi obawy o wyniki uczniów oraz błędne rozumienie intencji. Wskazano na jej zastosowania w wojsku, dyplomacji oraz analizie danych neutrinowych."
     },
     {
       "name": "Obronność NATO",
@@ -3916,6 +3925,29 @@
       "description": ""
     },
     {
+      "name": "Edukacja domowa",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-20T15:35:57+00:00",
+      "last": "2026-12-20T15:35:57+00:00",
+      "items": [
+        {
+          "id": "MYZTyTFmEMQ",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "Wykuć, zdać - zmarnować 10 lat życia. Jak współczesna szkoła ograbiła nas z marzeń?",
+          "published": "2026-12-20T15:35:57+00:00",
+          "claim": "Edukacja domowa zapewnia większą elastyczność planu oraz indywidualne tempo nauki",
+          "t": "32:05",
+          "url": "https://podcast-digest.novvicki.pl/o/MYZTyTFmEMQ?t=1925&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Fundacja Marty Nawrockiej",
       "world": "Polityka w Polsce",
       "ring": "NEXT",
@@ -4054,52 +4086,6 @@
       "description": ""
     },
     {
-      "name": "Lugijowie",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-17T16:00:10+00:00",
-      "last": "2026-12-17T16:00:10+00:00",
-      "items": [
-        {
-          "id": "us_qMswGbDw",
-          "channel": "Kanał Otwarty",
-          "title": "Prof. Gościwit Malinowski: Kto w starożytności żył na ziemiach polskich?",
-          "published": "2026-12-17T16:00:10+00:00",
-          "claim": "Lugijowie stanowili konfederację plemion z wpływami celtyckimi i germańskimi",
-          "t": "11:22",
-          "url": "https://podcast-digest.novvicki.pl/o/us_qMswGbDw?t=682&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Pochodzenie Słowian",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-17T16:00:10+00:00",
-      "last": "2026-12-17T16:00:10+00:00",
-      "items": [
-        {
-          "id": "us_qMswGbDw",
-          "channel": "Kanał Otwarty",
-          "title": "Prof. Gościwit Malinowski: Kto w starożytności żył na ziemiach polskich?",
-          "published": "2026-12-17T16:00:10+00:00",
-          "claim": "Badania genetyczne wskazują na obecność przodków Słowian na ziemiach polskich już w III wieku",
-          "t": "40:47",
-          "url": "https://podcast-digest.novvicki.pl/o/us_qMswGbDw?t=2447&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Polityka w Hiszpanii",
       "world": "Geopolityka i wojna",
       "ring": "NEXT",
@@ -4116,6 +4102,29 @@
           "claim": "Policja przeszukała biura partii Vox w związku z defraudacją środków unijnych",
           "t": "3:56",
           "url": "https://podcast-digest.novvicki.pl/o/bT1V576eLCY?t=236&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Polski system edukacji",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-20T15:35:57+00:00",
+      "last": "2026-12-20T15:35:57+00:00",
+      "items": [
+        {
+          "id": "MYZTyTFmEMQ",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "Wykuć, zdać - zmarnować 10 lat życia. Jak współczesna szkoła ograbiła nas z marzeń?",
+          "published": "2026-12-20T15:35:57+00:00",
+          "claim": "System opiera się na pruskim modelu kształtowania posłusznych obywateli i przedkłada hierarchię nad indywidualizm",
+          "t": "5:06",
+          "url": "https://podcast-digest.novvicki.pl/o/MYZTyTFmEMQ?t=306&s=site&k=moment"
         }
       ],
       "hype": 3,
