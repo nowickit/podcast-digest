@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:08:25+00:00",
+  "updated": "2026-12-20T21:08:37+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -41,11 +41,11 @@
     },
     {
       "channel": "HISTORIA REALNA",
-      "episodes": 26,
-      "rated": 26,
+      "episodes": 27,
+      "rated": 27,
       "clickbait": {
         "nie": 3,
-        "trochę": 18,
+        "trochę": 19,
         "tak": 5
       },
       "tracked": 30,
@@ -53,18 +53,18 @@
       "thumb_tracked": 30,
       "thumb_changed": 0,
       "direct_starts": 1,
-      "last_published": "2026-12-18T16:31:22+00:00",
+      "last_published": "2026-12-20T11:10:27+00:00",
       "clickbait_index": 54,
-      "avg_start_s": 175,
-      "avg_duration_s": 4794
+      "avg_start_s": 176,
+      "avg_duration_s": 4833
     },
     {
       "channel": "Kanał Otwarty",
-      "episodes": 55,
-      "rated": 55,
+      "episodes": 56,
+      "rated": 56,
       "clickbait": {
         "nie": 36,
-        "trochę": 18,
+        "trochę": 19,
         "tak": 1
       },
       "tracked": 56,
@@ -73,9 +73,9 @@
       "thumb_changed": 2,
       "direct_starts": 0,
       "last_published": "2026-12-19T16:00:09+00:00",
-      "clickbait_index": 18,
-      "avg_start_s": 83,
-      "avg_duration_s": 2517
+      "clickbait_index": 19,
+      "avg_start_s": 84,
+      "avg_duration_s": 2525
     },
     {
       "channel": "Marcin Iwuć",
@@ -106,7 +106,7 @@
         "tak": 1
       },
       "tracked": 12,
-      "title_changed": 1,
+      "title_changed": 2,
       "thumb_tracked": 12,
       "thumb_changed": 3,
       "direct_starts": 2,
@@ -193,22 +193,22 @@
     },
     {
       "channel": "TERAZ WP",
-      "episodes": 27,
-      "rated": 27,
+      "episodes": 28,
+      "rated": 28,
       "clickbait": {
         "nie": 11,
-        "trochę": 12,
+        "trochę": 13,
         "tak": 4
       },
-      "tracked": 27,
+      "tracked": 28,
       "title_changed": 9,
-      "thumb_tracked": 26,
+      "thumb_tracked": 27,
       "thumb_changed": 3,
       "direct_starts": 8,
-      "last_published": "2026-12-18T16:00:37+00:00",
-      "clickbait_index": 37,
-      "avg_start_s": 76,
-      "avg_duration_s": 4540
+      "last_published": "2026-12-20T16:00:21+00:00",
+      "clickbait_index": 38,
+      "avg_start_s": 80,
+      "avg_duration_s": 4597
     },
     {
       "channel": "This is IT",

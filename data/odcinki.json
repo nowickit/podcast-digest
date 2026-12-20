@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-20T17:08:25+00:00",
+  "updated": "2026-12-20T21:08:37+00:00",
   "items": [
+    {
+      "id": "eNcRmg4fpN0",
+      "channel": "TERAZ WP",
+      "title": "Na Marsie wszystko nas zabije. I właśnie dlatego musimy tam polecieć. Tomasz Rożek TERAZ Giełzak #11",
+      "duration": 6151,
+      "url": "https://podcast-digest.novvicki.pl/o/eNcRmg4fpN0?s=site&k=start",
+      "start": "2:57",
+      "start_s": 177,
+      "start_url": "https://podcast-digest.novvicki.pl/o/eNcRmg4fpN0?t=177&s=site&k=start",
+      "summary": "Odcinek omawia historię wyścigu kosmicznego oraz polityczne i militarne motywacje eksploracji wszechświata. Najważniejszym wnioskiem jest teza, że dążenie do przetrwania w ekstremalnych warunkach, takich jak na Marsie, wymusza rozwój technologii niezbędnych do poprawy życia na Ziemi.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura stosują sensacyjne sformułowania, jednak treść rozmowy potwierdza zawarte w nich tezy.",
+      "thumbnail_text": "JAK SOWIECI UPOKORZYLI AMERYKĘ W KOSMOSIE?",
+      "thumbnail_answer": "Raczej tak: Związek Radziecki wywołał szok w USA, wysyłając w kosmos pierwszego satelitę, Sputnika 1, oraz pierwszego człowieka, Jurija Gagarina.",
+      "thumbnail_t": "15:42",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/eNcRmg4fpN0?t=942&s=site&k=thumb",
+      "published": "2026-12-20T16:00:21+00:00",
+      "highlights": [
+        {
+          "t": "15:42",
+          "url": "https://podcast-digest.novvicki.pl/o/eNcRmg4fpN0?t=942&s=site&k=moment",
+          "topic": "Sputnik 1 wywołał w USA szok, ponieważ uznawano ZSRR za kraj zacofany.",
+          "replayed": false
+        },
+        {
+          "t": "28:11",
+          "url": "https://podcast-digest.novvicki.pl/o/eNcRmg4fpN0?t=1691&s=site&k=moment",
+          "topic": "Do testów kosmicznych wyłapywano zwierzęta z ulic, gdyż były najbardziej odporne.",
+          "replayed": false
+        },
+        {
+          "t": "58:30",
+          "url": "https://podcast-digest.novvicki.pl/o/eNcRmg4fpN0?t=3510&s=site&k=moment",
+          "topic": "Potrzeba smarów odpornych na ekstremalne temperatury w kosmosie doprowadziła do powstania teflonu.",
+          "replayed": false
+        },
+        {
+          "t": "1:21:22",
+          "url": "https://podcast-digest.novvicki.pl/o/eNcRmg4fpN0?t=4882&s=site&k=moment",
+          "topic": "Projekt centrum technologii kosmicznych w kopalni Wujek ma tworzyć analogowe bazy.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "MYZTyTFmEMQ",
       "channel": "Nie wiem, ale się dowiem!",
@@ -44,6 +91,53 @@
           "t": "32:05",
           "url": "https://podcast-digest.novvicki.pl/o/MYZTyTFmEMQ?t=1925&s=site&k=moment",
           "topic": "Edukacja domowa zapewnia indywidualne tempo nauki i większą elastyczność planu",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "gf_PobR-9Xw",
+      "channel": "HISTORIA REALNA",
+      "title": "Geneza Zagłady. Jaką rolę odegrał Hitler? Czy wydał rozkaz o dokonaniu Holokaustu? - Piotr Zychowicz",
+      "duration": 5839,
+      "url": "https://podcast-digest.novvicki.pl/o/gf_PobR-9Xw?s=site&k=start",
+      "start": "3:14",
+      "start_s": 194,
+      "start_url": "https://podcast-digest.novvicki.pl/o/gf_PobR-9Xw?t=194&s=site&k=start",
+      "summary": "Odcinek analizuje genezę Holokaustu oraz rolę Adolfa Hitlera w procesie ludobójstwa. Najważniejszym wnioskiem jest to, że choć nie istniał jeden pisemny rozkaz zagłady, Hitler był kluczowym podżegaczem i aprobował masowe morderstwa.",
+      "title_answer": "Hitler był podżegaczem i ideologicznym liderem, który aprobował masowe morderstwa. Nie wydał jednak jednego, centralnego pisemnego rozkazu o dokonaniu Holokaustu.",
+      "title_answer_t": "1:31:08",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/gf_PobR-9Xw?t=5468&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Miniatura stosuje sensacyjne sformułowania i wielkie litery, ale treść merytorycznie odpowiada na postawione pytania.",
+      "thumbnail_text": "SZOKUJĄCE DOKUMENTY! CZY HITLER WIEDZIAŁ O HOLOKAUŚCIE?",
+      "thumbnail_answer": "Tak. Hitler wiedział o mordowaniu Żydów i aprobował te działania, co potwierdzają jego wypowiedzi oraz zapisy w dziennikach Goebbelsa.",
+      "thumbnail_t": "3:09",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/gf_PobR-9Xw?t=189&s=site&k=thumb",
+      "published": "2026-12-20T11:10:27+00:00",
+      "highlights": [
+        {
+          "t": "11:00",
+          "url": "https://podcast-digest.novvicki.pl/o/gf_PobR-9Xw?t=660&s=site&k=moment",
+          "topic": "Spór między intencjonalistami a strukturalistami o genezę Holokaustu",
+          "replayed": false
+        },
+        {
+          "t": "16:44",
+          "url": "https://podcast-digest.novvicki.pl/o/gf_PobR-9Xw?t=1004&s=site&k=moment",
+          "topic": "Przejście od polityki masowej emigracji do przymusowych deportacji",
+          "replayed": false
+        },
+        {
+          "t": "41:51",
+          "url": "https://podcast-digest.novvicki.pl/o/gf_PobR-9Xw?t=2511&s=site&k=moment",
+          "topic": "Konferencja w Wannsee służyła koordynacji a nie zapoczątkowaniu zagłady",
+          "replayed": false
+        },
+        {
+          "t": "1:31:08",
+          "url": "https://podcast-digest.novvicki.pl/o/gf_PobR-9Xw?t=5468&s=site&k=moment",
+          "topic": "Brak jednego pisemnego rozkazu przy decydującej roli Hitlera",
           "replayed": false
         }
       ]
@@ -467,6 +561,53 @@
           "t": "31:19",
           "url": "https://podcast-digest.novvicki.pl/o/t7Ife4qD4VM?t=1879&s=site&k=moment",
           "topic": "Wojna na Ukrainie jest problemem jedynie dla państw zachodnich.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "XD0LerYqkCs",
+      "channel": "Kanał Otwarty",
+      "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
+      "duration": 2973,
+      "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?s=site&k=start",
+      "start": "1:26",
+      "start_s": 86,
+      "start_url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=86&s=site&k=start",
+      "summary": "Odcinek analizuje sytuację w Izraelu po odsunięciu Benjamina Netanjahu od władzy oraz wewnętrzne konflikty nowej koalicji. Paweł Rakowski omawia również dynamikę regionalną w Libanie i Iraku. Najważniejszym wnioskiem jest teza, że rozwój Bliskiego Wschodu zależy od porozumienia USA z Iranem.",
+      "title_answer": "Raczej tak: Bliski Wschód może znacząco pójść naprzód, jeśli Amerykanie osiągną porozumienie z Iranem.",
+      "title_answer_t": "47:36",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=2856&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Miniatura i tytuł stosują sensacyjne sformułowania, jednak treść odnosi się do faktycznych wydarzeń i analiz politycznych.",
+      "thumbnail_text": "BRUTALNE ZAMIESZKI W IZRAELU",
+      "thumbnail_answer": "W Izraelu trwają gwałtowne protesty pod wodzą Ben Gwira, który prowadzi ludzi na barykady i wywołuje starcia z policją.",
+      "thumbnail_t": "7:28",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=448&s=site&k=thumb",
+      "published": "2026-12-18T14:48:49+00:00",
+      "highlights": [
+        {
+          "t": "1:26",
+          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=86&s=site&k=moment",
+          "topic": "Debibizacja to próba zmiany wizerunku Izraela i odejścia od koncepcji samotnej wyspy.",
+          "replayed": false
+        },
+        {
+          "t": "11:07",
+          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=667&s=site&k=moment",
+          "topic": "Nowy rząd Izraela to koalicja sprzeczności obejmująca Arabów oraz ortodoksów.",
+          "replayed": false
+        },
+        {
+          "t": "21:01",
+          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=1261&s=site&k=moment",
+          "topic": "Liberman chce wprowadzić w Izraelu poważne arsenały rakiet na wzór irański.",
+          "replayed": false
+        },
+        {
+          "t": "44:54",
+          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=2694&s=site&k=moment",
+          "topic": "W Iraku trwa proces rozbrajania trzech brygad katajeb Hezbollah.",
           "replayed": false
         }
       ]

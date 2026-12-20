@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:08:25+00:00",
+  "updated": "2026-12-20T21:08:37+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1737,6 +1737,56 @@
       "description": "Podcasty wskazują na ogromne straty Rosji, wymieniając ubytek 3,2 miliona ludności oraz śmierć 65 procent mężczyzn w wieku 18 do 24 lat. Zgadzają się co do wysokiej liczby poległych żołnierzy, szacując ją na ponad 700 tysięcy lub dokładnie 720 000 do września 2026 roku."
     },
     {
+      "name": "Ofiary II wojny światowej",
+      "world": "Historia",
+      "ring": "NOW",
+      "episodes": 4,
+      "channels": 3,
+      "first": "2026-11-26T15:58:16+00:00",
+      "last": "2026-12-20T11:10:27+00:00",
+      "items": [
+        {
+          "id": "gf_PobR-9Xw",
+          "channel": "HISTORIA REALNA",
+          "title": "Geneza Zagłady. Jaką rolę odegrał Hitler? Czy wydał rozkaz o dokonaniu Holokaustu? - Piotr Zychowicz",
+          "published": "2026-12-20T11:10:27+00:00",
+          "claim": "Hitler był ideologicznym liderem i podżegaczem aprobującym masowe morderstwa Żydów",
+          "t": "1:31:08",
+          "url": "https://podcast-digest.novvicki.pl/o/gf_PobR-9Xw?t=5468&s=site&k=moment"
+        },
+        {
+          "id": "RWjrBaByTWA",
+          "channel": "HISTORIA REALNA",
+          "title": "Niewygodne fakty? Prawdziwa skala zbrodni Hitlera, Stalina i UPA? – Norbert Bączyk i Piotr Zychowicz",
+          "published": "2026-11-29T17:00:10+00:00",
+          "claim": "Liczba ofiar polskich etnicznych zginących w wojnie wynosi około 1,5 miliona",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/RWjrBaByTWA?t=157&s=site&k=start"
+        },
+        {
+          "id": "Ht67Vf2xUj4",
+          "channel": "TERAZ WP",
+          "title": "36 km od Łeby wydarzyła się największa tragedia morska w historii | TERAZ Czejarek #2",
+          "published": "2026-11-27T18:00:20+00:00",
+          "claim": "Katastrofa statku Wilhelma Gustloff w 1945 roku spowodowała śmierć około 10 tysięcy osób",
+          "t": "4:00",
+          "url": "https://podcast-digest.novvicki.pl/o/Ht67Vf2xUj4?t=240&s=site&k=moment"
+        },
+        {
+          "id": "GVDXAkTcIQs",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#613 Czy USA Zainspirowały Hitlera Do Holocaustu? Jak Zmuszano Ludzi Do Zabijania? - Norbert Bączyk",
+          "published": "2026-11-26T15:58:16+00:00",
+          "claim": "Niemcy dopuścili się systemowego ludobójstwa jeńców Armii Czerwonej",
+          "t": "1:00:47",
+          "url": "https://podcast-digest.novvicki.pl/o/GVDXAkTcIQs?t=3647&s=site&k=moment"
+        }
+      ],
+      "hype": 11,
+      "impact": 25,
+      "description": "Podcasty wskazują na masowe morderstwa Żydów, ludobójstwo jeńców Armii Czerwonej oraz śmierć 1,5 miliona Polych etnicznych i 10 tysięcy osób w katastrofie Wilhelma Gustloffa. Wszystkie odcinki skupiają się na różnych grupach ofiar i konkretnych liczbach zgonów."
+    },
+    {
       "name": "Rynek pracy w Polsce",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
@@ -1917,47 +1967,6 @@
       "hype": 8,
       "impact": 25,
       "description": "Kryzys mieszkaniowy wiąże się ze wzrostem cen przez program bezpieczny kredyt 2%, ryzykiem utraty środków przy zakupach od dewelopera oraz dominacją celów inwestycyjnych w transakcjach."
-    },
-    {
-      "name": "Ofiary II wojny światowej",
-      "world": "Historia",
-      "ring": "NOW",
-      "episodes": 3,
-      "channels": 3,
-      "first": "2026-11-26T15:58:16+00:00",
-      "last": "2026-11-29T17:00:10+00:00",
-      "items": [
-        {
-          "id": "RWjrBaByTWA",
-          "channel": "HISTORIA REALNA",
-          "title": "Niewygodne fakty? Prawdziwa skala zbrodni Hitlera, Stalina i UPA? – Norbert Bączyk i Piotr Zychowicz",
-          "published": "2026-11-29T17:00:10+00:00",
-          "claim": "Liczba ofiar polskich etnicznych zginących w wojnie wynosi około 1,5 miliona",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/RWjrBaByTWA?t=157&s=site&k=start"
-        },
-        {
-          "id": "Ht67Vf2xUj4",
-          "channel": "TERAZ WP",
-          "title": "36 km od Łeby wydarzyła się największa tragedia morska w historii | TERAZ Czejarek #2",
-          "published": "2026-11-27T18:00:20+00:00",
-          "claim": "Katastrofa statku Wilhelma Gustloff w 1945 roku spowodowała śmierć około 10 tysięcy osób",
-          "t": "4:00",
-          "url": "https://podcast-digest.novvicki.pl/o/Ht67Vf2xUj4?t=240&s=site&k=moment"
-        },
-        {
-          "id": "GVDXAkTcIQs",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#613 Czy USA Zainspirowały Hitlera Do Holocaustu? Jak Zmuszano Ludzi Do Zabijania? - Norbert Bączyk",
-          "published": "2026-11-26T15:58:16+00:00",
-          "claim": "Niemcy dopuścili się systemowego ludobójstwa jeńców Armii Czerwonej",
-          "t": "1:00:47",
-          "url": "https://podcast-digest.novvicki.pl/o/GVDXAkTcIQs?t=3647&s=site&k=moment"
-        }
-      ],
-      "hype": 8,
-      "impact": 25,
-      "description": "Podcasty wskazują na śmierć 1,5 miliona Polskich etnicznych, 10 tysięcy osób w katastrofie Wilhelma Gustloff oraz systemowe ludobójstwo jeńców Armii Czerwonej. Każdy odcinek skupia się na innej grupie ofiar i innym zdarzeniu."
     },
     {
       "name": "Trendy wellness",
@@ -3148,11 +3157,20 @@
       "name": "Polityka Izraela",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
-      "episodes": 5,
+      "episodes": 6,
       "channels": 3,
       "first": "2026-12-11T08:56:09+00:00",
-      "last": "2026-12-15T05:00:39+00:00",
+      "last": "2026-12-18T14:48:49+00:00",
       "items": [
+        {
+          "id": "XD0LerYqkCs",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
+          "published": "2026-12-18T14:48:49+00:00",
+          "claim": "Nowy rząd Izraela to koalicja sprzeczności obejmująca Arabów oraz ortodoksów",
+          "t": "11:07",
+          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=667&s=site&k=moment"
+        },
         {
           "id": "8i8X1JZ_-nI",
           "channel": "Kanał Otwarty",
@@ -3199,9 +3217,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=1629&s=site&k=moment"
         }
       ],
-      "hype": 14,
+      "hype": 16,
       "impact": 25,
-      "description": "Benjamin Netanjahu stracił władzę a nowym premierem Izraela został Gadi Eisenkot. Nowy rząd może dążyć do wygaszenia wojny z Iranem, a powołano komisję śledczą w sprawie ataku Hamasu z 2023 roku."
+      "description": "Gadi Eisenkot został nowym premierem Izraela po utracie władzy przez Benjamina Netanjahu. Nowy rząd to koalicja Arabów i ortodoksów, która może dążyć do wygaszenia wojny z Iranem oraz powołała komisję śledczą w sprawie ataku Hamasu z 2023 roku."
     },
     {
       "name": "Męskość",
@@ -3902,29 +3920,6 @@
       "description": ""
     },
     {
-      "name": "Cyberataki na infrastrukturę",
-      "world": "Nauka i technologia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-17T17:19:19+00:00",
-      "last": "2026-12-17T17:19:19+00:00",
-      "items": [
-        {
-          "id": "swgvFwFCTEU",
-          "channel": "Kanał Otwarty",
-          "title": "Atak na Orlen. Wydanie specjalne",
-          "published": "2026-12-17T17:19:19+00:00",
-          "claim": "Hakerzy uderzyli w bazy danych klientów zamiast w fizyczne instalacje",
-          "t": "2:37",
-          "url": "https://podcast-digest.novvicki.pl/o/swgvFwFCTEU?t=157&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Edukacja domowa",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
@@ -3971,45 +3966,22 @@
       "description": ""
     },
     {
-      "name": "Goci w Polsce",
+      "name": "Geneza Holokaustu",
       "world": "Historia",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-17T16:00:10+00:00",
-      "last": "2026-12-17T16:00:10+00:00",
+      "first": "2026-12-20T11:10:27+00:00",
+      "last": "2026-12-20T11:10:27+00:00",
       "items": [
         {
-          "id": "us_qMswGbDw",
-          "channel": "Kanał Otwarty",
-          "title": "Prof. Gościwit Malinowski: Kto w starożytności żył na ziemiach polskich?",
-          "published": "2026-12-17T16:00:10+00:00",
-          "claim": "Goci przybyli ze Skandynawii i osiedlili się nad Dolną Wisłą, tworząc kulturę wielbarską",
-          "t": "1:44",
-          "url": "https://podcast-digest.novvicki.pl/o/us_qMswGbDw?t=104&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Infrastruktura wojskowa Rosji",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-18T05:00:19+00:00",
-      "last": "2026-12-18T05:00:19+00:00",
-      "items": [
-        {
-          "id": "bT1V576eLCY",
-          "channel": "Kanał Otwarty",
-          "title": "18.12: Owsiak odchodzi, hiszpańska policja przeszukała biuro Vox-u, Rosja rozmieśc nowe jednostki",
-          "published": "2026-12-18T05:00:19+00:00",
-          "claim": "Putin nakazał budowę nowej infrastruktury wojskowej przy granicach z NATO",
-          "t": "1:06",
-          "url": "https://podcast-digest.novvicki.pl/o/bT1V576eLCY?t=66&s=site&k=moment"
+          "id": "gf_PobR-9Xw",
+          "channel": "HISTORIA REALNA",
+          "title": "Geneza Zagłady. Jaką rolę odegrał Hitler? Czy wydał rozkaz o dokonaniu Holokaustu? - Piotr Zychowicz",
+          "published": "2026-12-20T11:10:27+00:00",
+          "claim": "Istnieje spór między intencjonalistami a strukturalistami o początki ludobójstwa",
+          "t": "11:00",
+          "url": "https://podcast-digest.novvicki.pl/o/gf_PobR-9Xw?t=660&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -4086,22 +4058,22 @@
       "description": ""
     },
     {
-      "name": "Polityka w Hiszpanii",
-      "world": "Geopolityka i wojna",
+      "name": "Konferencja w Wannsee",
+      "world": "Historia",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-18T05:00:19+00:00",
-      "last": "2026-12-18T05:00:19+00:00",
+      "first": "2026-12-20T11:10:27+00:00",
+      "last": "2026-12-20T11:10:27+00:00",
       "items": [
         {
-          "id": "bT1V576eLCY",
-          "channel": "Kanał Otwarty",
-          "title": "18.12: Owsiak odchodzi, hiszpańska policja przeszukała biuro Vox-u, Rosja rozmieśc nowe jednostki",
-          "published": "2026-12-18T05:00:19+00:00",
-          "claim": "Policja przeszukała biura partii Vox w związku z defraudacją środków unijnych",
-          "t": "3:56",
-          "url": "https://podcast-digest.novvicki.pl/o/bT1V576eLCY?t=236&s=site&k=moment"
+          "id": "gf_PobR-9Xw",
+          "channel": "HISTORIA REALNA",
+          "title": "Geneza Zagłady. Jaką rolę odegrał Hitler? Czy wydał rozkaz o dokonaniu Holokaustu? - Piotr Zychowicz",
+          "published": "2026-12-20T11:10:27+00:00",
+          "claim": "Spotkanie to służyło koordynacji działań a nie zapoczątkowaniu zagłady",
+          "t": "41:51",
+          "url": "https://podcast-digest.novvicki.pl/o/gf_PobR-9Xw?t=2511&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -4155,6 +4127,29 @@
       "description": ""
     },
     {
+      "name": "Relacje USA i Iranu",
+      "world": "Geopolityka i wojna",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-18T14:48:49+00:00",
+      "last": "2026-12-18T14:48:49+00:00",
+      "items": [
+        {
+          "id": "XD0LerYqkCs",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
+          "published": "2026-12-18T14:48:49+00:00",
+          "claim": "Rozwój Bliskiego Wschodu zależy od osiągnięcia porozumienia między USA a Iranem",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=86&s=site&k=start"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Relacje z rodzicami",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
@@ -4194,6 +4189,29 @@
           "claim": "Jolanta Kwaśniewska budowała urząd pierwszej damy od podstaw bez żadnych wzorców",
           "t": "7:49",
           "url": "https://podcast-digest.novvicki.pl/o/KkzEZ_crAAU?t=469&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Sytuacja w Iraku",
+      "world": "Geopolityka i wojna",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-18T14:48:49+00:00",
+      "last": "2026-12-18T14:48:49+00:00",
+      "items": [
+        {
+          "id": "XD0LerYqkCs",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
+          "published": "2026-12-18T14:48:49+00:00",
+          "claim": "W Iraku trwa proces rozbrajania trzech brygad katajeb Hezbollah",
+          "t": "44:54",
+          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=2694&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -4247,22 +4265,22 @@
       "description": ""
     },
     {
-      "name": "Wyciek danych osobowych",
-      "world": "Społeczeństwo i zdrowie",
+      "name": "Wyścig kosmiczny",
+      "world": "Historia",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-17T17:19:19+00:00",
-      "last": "2026-12-17T17:19:19+00:00",
+      "first": "2026-12-20T16:00:21+00:00",
+      "last": "2026-12-20T16:00:21+00:00",
       "items": [
         {
-          "id": "swgvFwFCTEU",
-          "channel": "Kanał Otwarty",
-          "title": "Atak na Orlen. Wydanie specjalne",
-          "published": "2026-12-17T17:19:19+00:00",
-          "claim": "Wyciekły dane osobowe około 6 milionów klientów firmy Tauron",
-          "t": "35:30",
-          "url": "https://podcast-digest.novvicki.pl/o/swgvFwFCTEU?t=2130&s=site&k=moment"
+          "id": "eNcRmg4fpN0",
+          "channel": "TERAZ WP",
+          "title": "Na Marsie wszystko nas zabije. I właśnie dlatego musimy tam polecieć. Tomasz Rożek TERAZ Giełzak #11",
+          "published": "2026-12-20T16:00:21+00:00",
+          "claim": "Sputnik 1 oraz lot Jurija Gagarina wywołały szok w USA z powodu niedoceniania poziomu technicznego ZSRR",
+          "t": "15:42",
+          "url": "https://podcast-digest.novvicki.pl/o/eNcRmg4fpN0?t=942&s=site&k=moment"
         }
       ],
       "hype": 3,
