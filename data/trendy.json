@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T08:37:55+00:00",
+  "updated": "2026-12-20T11:39:14+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1951,6 +1951,47 @@
       "description": "Wellness obejmuje dążenie do zdrowia w longevity, dyscyplinę treningową w odchudzaniu oraz komercjalizację nawyków na TikToku. Odcinki różnią się podejściem od zdrowia jako celu biologicznego po symbol statusu."
     },
     {
+      "name": "Postrzeganie Polaków",
+      "world": "Historia",
+      "ring": "NOW",
+      "episodes": 3,
+      "channels": 2,
+      "first": "2026-12-06T11:21:43+00:00",
+      "last": "2026-12-09T10:29:58+00:00",
+      "items": [
+        {
+          "id": "2fwvlP3oyxo",
+          "channel": "Kanał Otwarty",
+          "title": "Wielkie deklaracje, mało konkretów? Radosław Pyffel o wizycie Tuska w Pekinie",
+          "published": "2026-12-09T10:29:58+00:00",
+          "claim": "Chińczycy postrzegają Polaków jako ludzi pracowitych o wysokiej kulturze pracy",
+          "t": "26:34",
+          "url": "https://podcast-digest.novvicki.pl/o/2fwvlP3oyxo?t=1594&s=site&k=moment"
+        },
+        {
+          "id": "op4vKjzX2mI",
+          "channel": "Kanał Otwarty",
+          "title": "Alice Weidel i historia jej rodziny. Jak Niemcy opowiadają o II wojnie światowej? Dr Krzysztof Rak",
+          "published": "2026-12-07T14:53:01+00:00",
+          "claim": "Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu",
+          "t": "22:03",
+          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1323&s=site&k=moment"
+        },
+        {
+          "id": "Kdbn-79RC4o",
+          "channel": "HISTORIA REALNA",
+          "title": "Jak walczyli Polacy? Niemieccy żołnierze i generałowie o kampanii 1939 roku — Piotr Zychowicz",
+          "published": "2026-12-06T11:21:43+00:00",
+          "claim": "Niemieccy generałowie tacy jak Guderian uznawali Polaków za mężnych i uporczywych przeciwników",
+          "t": "33:35",
+          "url": "https://podcast-digest.novvicki.pl/o/Kdbn-79RC4o?t=2015&s=site&k=moment"
+        }
+      ],
+      "hype": 8,
+      "impact": 17,
+      "description": "Chińczycy widzą w Polakach pracowitych ludzi, a niemieccy generałowie uznawali ich za mężnych przeciwników. Jednocześnie Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu."
+    },
+    {
       "name": "Strategie Donalda Tuska",
       "world": "Polityka w Polsce",
       "ring": "NOW",
@@ -3338,47 +3379,6 @@
       "hype": 8,
       "impact": 25,
       "description": "Kryzys mieszkaniowy wiąże się ze wzrostem cen przez program bezpieczny kredyt 2%, ryzykiem utraty środków przy zakupach od dewelopera oraz dominacją celów inwestycyjnych w transakcjach."
-    },
-    {
-      "name": "Postrzeganie Polaków",
-      "world": "Historia",
-      "ring": "NEW",
-      "episodes": 3,
-      "channels": 2,
-      "first": "2026-12-06T11:21:43+00:00",
-      "last": "2026-12-09T10:29:58+00:00",
-      "items": [
-        {
-          "id": "2fwvlP3oyxo",
-          "channel": "Kanał Otwarty",
-          "title": "Wielkie deklaracje, mało konkretów? Radosław Pyffel o wizycie Tuska w Pekinie",
-          "published": "2026-12-09T10:29:58+00:00",
-          "claim": "Chińczycy postrzegają Polaków jako ludzi pracowitych o wysokiej kulturze pracy",
-          "t": "26:34",
-          "url": "https://podcast-digest.novvicki.pl/o/2fwvlP3oyxo?t=1594&s=site&k=moment"
-        },
-        {
-          "id": "op4vKjzX2mI",
-          "channel": "Kanał Otwarty",
-          "title": "Alice Weidel i historia jej rodziny. Jak Niemcy opowiadają o II wojnie światowej? Dr Krzysztof Rak",
-          "published": "2026-12-07T14:53:01+00:00",
-          "claim": "Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu",
-          "t": "22:03",
-          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1323&s=site&k=moment"
-        },
-        {
-          "id": "Kdbn-79RC4o",
-          "channel": "HISTORIA REALNA",
-          "title": "Jak walczyli Polacy? Niemieccy żołnierze i generałowie o kampanii 1939 roku — Piotr Zychowicz",
-          "published": "2026-12-06T11:21:43+00:00",
-          "claim": "Niemieccy generałowie tacy jak Guderian uznawali Polaków za mężnych i uporczywych przeciwników",
-          "t": "33:35",
-          "url": "https://podcast-digest.novvicki.pl/o/Kdbn-79RC4o?t=2015&s=site&k=moment"
-        }
-      ],
-      "hype": 8,
-      "impact": 17,
-      "description": "Chińczycy widzą w Polakach pracowitych ludzi, a niemieccy generałowie uznawali ich za mężnych przeciwników. Jednocześnie Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu."
     },
     {
       "name": "Niemiecka pamięć historyczna",
