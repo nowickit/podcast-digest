@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T11:39:14+00:00",
+  "updated": "2026-12-20T13:57:34+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1869,6 +1869,47 @@
       "description": "Mężczyźni mają trudności z wyrażaniem emocji, są zagubieni przez zmiany ról społecznych oraz nie rozpoznają własnych potrzeb. Podcasty wskazują na różne aspekty problemów mężczyzn, od kwestii komunikacyjnych po społeczne i egzystencjalne."
     },
     {
+      "name": "Kryzys mieszkaniowy w Polsce",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 3,
+      "channels": 3,
+      "first": "2026-12-06T13:47:44+00:00",
+      "last": "2026-12-13T13:00:25+00:00",
+      "items": [
+        {
+          "id": "ZujhLlpcfhg",
+          "channel": "TERAZ WP",
+          "title": "Korzenie odwiecznej wojny o mieszkania | TERAZ Modzelewski #3",
+          "published": "2026-12-13T13:00:25+00:00",
+          "claim": "Program bezpieczny kredyt 2% doprowadził do wzrostu cen mieszkań",
+          "t": "9:21",
+          "url": "https://podcast-digest.novvicki.pl/o/ZujhLlpcfhg?t=561&s=site&k=moment"
+        },
+        {
+          "id": "myo0-XcMdkY",
+          "channel": "Marcin Iwuć",
+          "title": "Kupujesz mieszkanie od dewelopera? Możesz stracić oszczędności życia!",
+          "published": "2026-12-10T16:50:30+00:00",
+          "claim": "Kupno mieszkania od dewelopera wiąże się z ryzykiem utraty środków przez niedoskonałe mechanizmy ochronne",
+          "t": "1:46",
+          "url": "https://podcast-digest.novvicki.pl/o/myo0-XcMdkY?t=106&s=site&k=moment"
+        },
+        {
+          "id": "gvvp3d1Sby8",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "''Normalne mieszkanie'' to dla nich SZCZYT MARZEŃ. Młodzi ludzie BĘDĄ MIESZKAĆ W KURNIKACH",
+          "published": "2026-12-06T13:47:44+00:00",
+          "claim": "Blisko dwie trzecie transakcji mieszkaniowych odbywa się z celów inwestycyjnych",
+          "t": "21:04",
+          "url": "https://podcast-digest.novvicki.pl/o/gvvp3d1Sby8?t=1264&s=site&k=moment"
+        }
+      ],
+      "hype": 8,
+      "impact": 25,
+      "description": "Kryzys mieszkaniowy wiąże się ze wzrostem cen przez program bezpieczny kredyt 2%, ryzykiem utraty środków przy zakupach od dewelopera oraz dominacją celów inwestycyjnych w transakcjach."
+    },
+    {
       "name": "Ofiary II wojny światowej",
       "world": "Historia",
       "ring": "NOW",
@@ -2389,6 +2430,38 @@
       "description": "Kryzys dzietności wynika z problemów systemowych, a szansą na uzupełnienie braków demograficznych jest automatyzacja."
     },
     {
+      "name": "Patologie deweloperskie",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-06T13:47:44+00:00",
+      "last": "2026-12-10T16:50:30+00:00",
+      "items": [
+        {
+          "id": "myo0-XcMdkY",
+          "channel": "Marcin Iwuć",
+          "title": "Kupujesz mieszkanie od dewelopera? Możesz stracić oszczędności życia!",
+          "published": "2026-12-10T16:50:30+00:00",
+          "claim": "Deweloperzy omijają ustawę deweloperską poprzez sprzedaż lokali użytkowych zamiast mieszkań",
+          "t": "10:32",
+          "url": "https://podcast-digest.novvicki.pl/o/myo0-XcMdkY?t=632&s=site&k=moment"
+        },
+        {
+          "id": "gvvp3d1Sby8",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "''Normalne mieszkanie'' to dla nich SZCZYT MARZEŃ. Młodzi ludzie BĘDĄ MIESZKAĆ W KURNIKACH",
+          "published": "2026-12-06T13:47:44+00:00",
+          "claim": "Powstają mikro kawalerki o powierzchni od 10 do 16 metrów kwadratowych",
+          "t": "3:10",
+          "url": "https://podcast-digest.novvicki.pl/o/gvvp3d1Sby8?t=190&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 17,
+      "description": "Deweloperzy omijają ustawę deweloperską sprzedając lokale użytkowe zamiast mieszkań. Powstają również mikro kawalerki o powierzchni od 10 do 16 metrów kwadratowych."
+    },
+    {
       "name": "Pomoc humanitarna",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
@@ -2643,6 +2716,38 @@
       "hype": 5,
       "impact": 17,
       "description": "Media analizują rozbieżność między wizerunkiem a rzeczywistością, wskazując na kreowanie fałszywej zamożności przez gwiazdy oraz brak realnego wpływu na debatę publiczną mimo popularności."
+    },
+    {
+      "name": "Ekonomia Ukrainy",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-06T13:51:59+00:00",
+      "last": "2026-12-17T17:49:39+00:00",
+      "items": [
+        {
+          "id": "KWEjHWu5WeI",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Raport z Kijowa. Jak wygląda życie w ostrzeliwanym mieście? Mateusz Lachowski",
+          "published": "2026-12-17T17:49:39+00:00",
+          "claim": "Finanse publiczne Ukrainy zależą od pomocy ekonomicznej Unii Europejskiej",
+          "t": "53:19",
+          "url": "https://podcast-digest.novvicki.pl/o/KWEjHWu5WeI?t=3199&s=site&k=moment"
+        },
+        {
+          "id": "RRvE698NIuw",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Rekordowe rosyjskie straty? Co Putin planuje tej zimy? Marek Budzisz i Mateusz Lachowski.",
+          "published": "2026-12-06T13:51:59+00:00",
+          "claim": "Ukraina mierzy się z kryzysem ekonomicznym i ryzykiem destabilizacji walutowej",
+          "t": "52:25",
+          "url": "https://podcast-digest.novvicki.pl/o/RRvE698NIuw?t=3145&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 8,
+      "description": "Ukraina mierzy się z kryzysem ekonomicznym oraz ryzykiem destabilizacji walutowej. Finanse publiczne kraju zależą od pomocy ekonomicznej Unii Europejskiej."
     },
     {
       "name": "Impulsywne zakupy",
@@ -3340,47 +3445,6 @@
       "description": "AfD przejęła władzę w landzie Saksonia Anhalt, gdzie Ulrich Sigmund został premierem i planuje reformy edukacji oraz mediów. Wzrost wpływów partii sprzyja chęci zamknięcia tematu zbrodni nazizmu, a Polska powinna z nią współpracować dla ochrony własnych interesów."
     },
     {
-      "name": "Kryzys mieszkaniowy w Polsce",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEW",
-      "episodes": 3,
-      "channels": 3,
-      "first": "2026-12-06T13:47:44+00:00",
-      "last": "2026-12-13T13:00:25+00:00",
-      "items": [
-        {
-          "id": "ZujhLlpcfhg",
-          "channel": "TERAZ WP",
-          "title": "Korzenie odwiecznej wojny o mieszkania | TERAZ Modzelewski #3",
-          "published": "2026-12-13T13:00:25+00:00",
-          "claim": "Program bezpieczny kredyt 2% doprowadził do wzrostu cen mieszkań",
-          "t": "9:21",
-          "url": "https://podcast-digest.novvicki.pl/o/ZujhLlpcfhg?t=561&s=site&k=moment"
-        },
-        {
-          "id": "myo0-XcMdkY",
-          "channel": "Marcin Iwuć",
-          "title": "Kupujesz mieszkanie od dewelopera? Możesz stracić oszczędności życia!",
-          "published": "2026-12-10T16:50:30+00:00",
-          "claim": "Kupno mieszkania od dewelopera wiąże się z ryzykiem utraty środków przez niedoskonałe mechanizmy ochronne",
-          "t": "1:46",
-          "url": "https://podcast-digest.novvicki.pl/o/myo0-XcMdkY?t=106&s=site&k=moment"
-        },
-        {
-          "id": "gvvp3d1Sby8",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "''Normalne mieszkanie'' to dla nich SZCZYT MARZEŃ. Młodzi ludzie BĘDĄ MIESZKAĆ W KURNIKACH",
-          "published": "2026-12-06T13:47:44+00:00",
-          "claim": "Blisko dwie trzecie transakcji mieszkaniowych odbywa się z celów inwestycyjnych",
-          "t": "21:04",
-          "url": "https://podcast-digest.novvicki.pl/o/gvvp3d1Sby8?t=1264&s=site&k=moment"
-        }
-      ],
-      "hype": 8,
-      "impact": 25,
-      "description": "Kryzys mieszkaniowy wiąże się ze wzrostem cen przez program bezpieczny kredyt 2%, ryzykiem utraty środków przy zakupach od dewelopera oraz dominacją celów inwestycyjnych w transakcjach."
-    },
-    {
       "name": "Niemiecka pamięć historyczna",
       "world": "Historia",
       "ring": "NEW",
@@ -3516,38 +3580,6 @@
       "hype": 5,
       "impact": 17,
       "description": "Podcasty wskazują na problem zadłużenia, przy czym jeden skupia się na poziomie 119 procent PKB we Francji, a drugi na obawie przed globalnym kryzysem państw."
-    },
-    {
-      "name": "Patologie deweloperskie",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-12-06T13:47:44+00:00",
-      "last": "2026-12-10T16:50:30+00:00",
-      "items": [
-        {
-          "id": "myo0-XcMdkY",
-          "channel": "Marcin Iwuć",
-          "title": "Kupujesz mieszkanie od dewelopera? Możesz stracić oszczędności życia!",
-          "published": "2026-12-10T16:50:30+00:00",
-          "claim": "Deweloperzy omijają ustawę deweloperską poprzez sprzedaż lokali użytkowych zamiast mieszkań",
-          "t": "10:32",
-          "url": "https://podcast-digest.novvicki.pl/o/myo0-XcMdkY?t=632&s=site&k=moment"
-        },
-        {
-          "id": "gvvp3d1Sby8",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "''Normalne mieszkanie'' to dla nich SZCZYT MARZEŃ. Młodzi ludzie BĘDĄ MIESZKAĆ W KURNIKACH",
-          "published": "2026-12-06T13:47:44+00:00",
-          "claim": "Powstają mikro kawalerki o powierzchni od 10 do 16 metrów kwadratowych",
-          "t": "3:10",
-          "url": "https://podcast-digest.novvicki.pl/o/gvvp3d1Sby8?t=190&s=site&k=moment"
-        }
-      ],
-      "hype": 5,
-      "impact": 17,
-      "description": "Deweloperzy omijają ustawę deweloperską sprzedając lokale użytkowe zamiast mieszkań. Powstają również mikro kawalerki o powierzchni od 10 do 16 metrów kwadratowych."
     },
     {
       "name": "Polska prawica",
@@ -3772,38 +3804,6 @@
       "hype": 5,
       "impact": 8,
       "description": "Fundacja zebrała ponad 3 miliardy złotych. Wszystkie odcinki podają tę samą informację."
-    },
-    {
-      "name": "Ekonomia Ukrainy",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 1,
-      "first": "2026-12-06T13:51:59+00:00",
-      "last": "2026-12-17T17:49:39+00:00",
-      "items": [
-        {
-          "id": "KWEjHWu5WeI",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "Raport z Kijowa. Jak wygląda życie w ostrzeliwanym mieście? Mateusz Lachowski",
-          "published": "2026-12-17T17:49:39+00:00",
-          "claim": "Finanse publiczne Ukrainy zależą od pomocy ekonomicznej Unii Europejskiej",
-          "t": "53:19",
-          "url": "https://podcast-digest.novvicki.pl/o/KWEjHWu5WeI?t=3199&s=site&k=moment"
-        },
-        {
-          "id": "RRvE698NIuw",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "Rekordowe rosyjskie straty? Co Putin planuje tej zimy? Marek Budzisz i Mateusz Lachowski.",
-          "published": "2026-12-06T13:51:59+00:00",
-          "claim": "Ukraina mierzy się z kryzysem ekonomicznym i ryzykiem destabilizacji walutowej",
-          "t": "52:25",
-          "url": "https://podcast-digest.novvicki.pl/o/RRvE698NIuw?t=3145&s=site&k=moment"
-        }
-      ],
-      "hype": 5,
-      "impact": 8,
-      "description": "Ukraina mierzy się z kryzysem ekonomicznym oraz ryzykiem destabilizacji walutowej. Finanse publiczne kraju zależą od pomocy ekonomicznej Unii Europejskiej."
     },
     {
       "name": "Polityka we Francji",
