@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-19T18:03:38+00:00",
+  "updated": "2026-12-20T08:37:55+00:00",
   "items": [
+    {
+      "id": "KkzEZ_crAAU",
+      "channel": "This is IT",
+      "title": "Pierwsza rozmowa rzeka z okazji 30-lecia fundacji Jolanty Kwaśniewskiej Porozumienie Bez Barier",
+      "duration": 6321,
+      "url": "https://podcast-digest.novvicki.pl/o/KkzEZ_crAAU?s=site&k=start",
+      "start": "0:00",
+      "start_s": 0,
+      "start_url": "https://podcast-digest.novvicki.pl/o/KkzEZ_crAAU?s=site&k=start",
+      "summary": "Jolanta Kwaśniewska opowiada o swojej działalności jako pierwsza dama oraz o 30 latach pracy fundacji Porozumienie Bez Barier. Skupia się na pomocy dzieciom chorym na nowotwory, promowaniu tolerancji oraz wspieraniu seniorów i uchodźców z Ukrainy. Najważniejszym wnioskiem jest przekonanie, że poczucie godności i wzajemna pomoc są kluczowe w życiu każdego człowieka.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie opisują charakter rozmowy o życiu i działalności gościa.",
+      "thumbnail_text": "MOJA CAŁA HISTORIA",
+      "thumbnail_answer": "Jolanta Kwaśniewska opisuje swoją drogę od kształtowania roli pierwszej damy bez wzorców, przez walkę z hejtem w kampanii 1995 roku, aż po stworzenie fundacji pomagającej dzieciom i seniorom. Wspomina o budowie kliniki w Gdańsku, organizacji szkół tolerancji oraz przekazaniu 50 milionów dolarów pomocy dla Ukrainy.",
+      "thumbnail_t": "0:00",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/KkzEZ_crAAU?s=site&k=thumb",
+      "published": "2026-12-20T07:30:19+00:00",
+      "highlights": [
+        {
+          "t": "7:49",
+          "url": "https://podcast-digest.novvicki.pl/o/KkzEZ_crAAU?t=469&s=site&k=moment",
+          "topic": "Budowanie urzędu pierwszej damy od podstaw bez żadnych wzorców",
+          "replayed": false
+        },
+        {
+          "t": "25:34",
+          "url": "https://podcast-digest.novvicki.pl/o/KkzEZ_crAAU?t=1534&s=site&k=moment",
+          "topic": "Zaproszenie osób żyjących z HIV do Pałacu Prezydenckiego w celu walki z lękiem",
+          "replayed": false
+        },
+        {
+          "t": "1:08:52",
+          "url": "https://podcast-digest.novvicki.pl/o/KkzEZ_crAAU?t=4132&s=site&k=moment",
+          "topic": "Przekazanie 50 milionów dolarów pomocy dla Ukrainy przez fundację",
+          "replayed": false
+        },
+        {
+          "t": "1:18:46",
+          "url": "https://podcast-digest.novvicki.pl/o/KkzEZ_crAAU?t=4726&s=site&k=moment",
+          "topic": "Projekt oswajania starości i walka z samotnością osób starszych",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "XCf20mFcybk",
       "channel": "Kanał Otwarty",
@@ -373,6 +420,53 @@
           "t": "31:19",
           "url": "https://podcast-digest.novvicki.pl/o/t7Ife4qD4VM?t=1879&s=site&k=moment",
           "topic": "Wojna na Ukrainie jest problemem jedynie dla państw zachodnich.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "o1DytNFXXKE",
+      "channel": "Kanał Otwarty",
+      "title": "Aleksandra Rybińska: AfD chce oddzielnych klas dla migrantów. Co jeszcze zmieni w Niemczech?",
+      "duration": 2836,
+      "url": "https://podcast-digest.novvicki.pl/o/o1DytNFXXKE?s=site&k=start",
+      "start": "0:47",
+      "start_s": 47,
+      "start_url": "https://podcast-digest.novvicki.pl/o/o1DytNFXXKE?t=47&s=site&k=start",
+      "summary": "Odcinek analizuje pierwsze rządy AfD w landzie Saksonia-Anhalt oraz ich program reform w edukacji, mediach i migracji. Głównym wnioskiem jest uznanie tych działań za polityczny eksperyment, którego sukces zależy od możliwości obejścia przepisów federalnych.",
+      "title_answer": "Ulf Siegmund planuje wypowiedzenie umów mediom publicznym, wprowadzenie nauczania domowego oraz utworzenie urzędu koordynującego reemigrację. Zapowiada również ograniczenie inwestycji w OZE i zmianę nauczania historii na rzecz postaci Bismarcka.",
+      "title_answer_t": "1:37",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/o1DytNFXXKE?t=97&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł sugeruje zmiany w całych Niemczech, podczas gdy odcinek skupia się na planach AfD w jednym landzie.",
+      "thumbnail_text": "AFD ZMIENIA NIEMCY?",
+      "thumbnail_answer": "Raczej nie: AfD przejęła władzę jedynie w jednym landzie, czyli Saksonii-Anhalt, a wiele ich planów jest blokowanych przez przepisy federalne.",
+      "thumbnail_t": "1:06",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/o1DytNFXXKE?t=66&s=site&k=thumb",
+      "published": "2026-12-18T12:34:09+00:00",
+      "highlights": [
+        {
+          "t": "2:39",
+          "url": "https://podcast-digest.novvicki.pl/o/o1DytNFXXKE?t=159&s=site&k=moment",
+          "topic": "AfD chce znieść abonament na media publiczne w Saksonii-Anhalt",
+          "replayed": false
+        },
+        {
+          "t": "7:22",
+          "url": "https://podcast-digest.novvicki.pl/o/o1DytNFXXKE?t=442&s=site&k=moment",
+          "topic": "Ulf Siegmund planuje oddzielne klasy dla dzieci migrantów w szkołach",
+          "replayed": false
+        },
+        {
+          "t": "16:28",
+          "url": "https://podcast-digest.novvicki.pl/o/o1DytNFXXKE?t=988&s=site&k=moment",
+          "topic": "Alice Weidel buduje narrację o cierpieniu Niemców pomijając rolę dziadka",
+          "replayed": false
+        },
+        {
+          "t": "27:01",
+          "url": "https://podcast-digest.novvicki.pl/o/o1DytNFXXKE?t=1621&s=site&k=moment",
+          "topic": "David Lisnard jest potencjalnym konkurentem Marine Le Pen w wyborach prezydenckich",
           "replayed": false
         }
       ]

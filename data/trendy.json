@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:03:38+00:00",
+  "updated": "2026-12-20T08:37:55+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -2348,6 +2348,38 @@
       "description": "Kryzys dzietności wynika z problemów systemowych, a szansą na uzupełnienie braków demograficznych jest automatyzacja."
     },
     {
+      "name": "Pomoc humanitarna",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-04T10:37:03+00:00",
+      "last": "2026-12-20T07:30:19+00:00",
+      "items": [
+        {
+          "id": "KkzEZ_crAAU",
+          "channel": "This is IT",
+          "title": "Pierwsza rozmowa rzeka z okazji 30-lecia fundacji Jolanty Kwaśniewskiej Porozumienie Bez Barier",
+          "published": "2026-12-20T07:30:19+00:00",
+          "claim": "Fundacja przekazała 50 milionów dolarów pomocy dla Ukrainy",
+          "t": "1:08:52",
+          "url": "https://podcast-digest.novvicki.pl/o/KkzEZ_crAAU?t=4132&s=site&k=moment"
+        },
+        {
+          "id": "0UgCnQdf0Jc",
+          "channel": "Kanał Otwarty",
+          "title": "Kijów bez prądu, wody i ogrzewania. Czy Ukraińcy wytrzymają zimę? Helena Krajewska",
+          "published": "2026-12-04T10:37:03+00:00",
+          "claim": "Finansowanie pomocy humanitarnej dla Ukrainy i innych krajów sukcesywnie spada",
+          "t": "19:23",
+          "url": "https://podcast-digest.novvicki.pl/o/0UgCnQdf0Jc?t=1163&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 17,
+      "description": "Podcasty wskazują na przekazanie 50 milionów dolarów pomocy dla Ukrainy, lecz jednocześnie zauważają sukcesywny spadek finansowania pomocy humanitarnej dla Ukrainy i innych krajów."
+    },
+    {
       "name": "Populizm językowy",
       "world": "Polityka w Polsce",
       "ring": "NOW",
@@ -3217,6 +3249,56 @@
       "description": "Dyskusje dotyczą krytyki Komisji Europejskiej, zniechęcenia mieszkańców Bałkanów oraz planów reformy UE przez Marine Le Pen i rozważań nad odwróceniem Brexitu. Odcinki różnią się perspektywą, skupiając się na różnych krajach i politykach."
     },
     {
+      "name": "Wpływy AfD",
+      "world": "Polityka w Polsce",
+      "ring": "NEW",
+      "episodes": 4,
+      "channels": 1,
+      "first": "2026-12-07T14:53:01+00:00",
+      "last": "2026-12-18T12:34:09+00:00",
+      "items": [
+        {
+          "id": "o1DytNFXXKE",
+          "channel": "Kanał Otwarty",
+          "title": "Aleksandra Rybińska: AfD chce oddzielnych klas dla migrantów. Co jeszcze zmieni w Niemczech?",
+          "published": "2026-12-18T12:34:09+00:00",
+          "claim": "AfD przejęła władzę w landzie Saksonia Anhalt i planuje reformy w edukacji oraz mediach",
+          "t": "2:39",
+          "url": "https://podcast-digest.novvicki.pl/o/o1DytNFXXKE?t=159&s=site&k=moment"
+        },
+        {
+          "id": "ZJuXt7WG-Dw",
+          "channel": "Kanał Otwarty",
+          "title": "AfD po raz pierwszy u władzy. Czy Polska powinna obawiać się nowych Niemiec? Janke, Ślubowski",
+          "published": "2026-12-10T12:00:30+00:00",
+          "claim": "Polska powinna nawiązywać kontakty z AfD w celu ochrony interesów państwa",
+          "t": "17:16",
+          "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=1036&s=site&k=moment"
+        },
+        {
+          "id": "f9uhonz7hKs",
+          "channel": "Kanał Otwarty",
+          "title": "9.12: Tusk w Pekinie, AfD z premierem landu, prezydent Nawrocki i ambasadorowie, Ukraina i G-20",
+          "published": "2026-12-09T05:00:24+00:00",
+          "claim": "Ulrich Sigmund z AfD został pierwszym w historii premierem landu Saksonia Anhalt.",
+          "t": "3:06",
+          "url": "https://podcast-digest.novvicki.pl/o/f9uhonz7hKs?t=186&s=site&k=moment"
+        },
+        {
+          "id": "op4vKjzX2mI",
+          "channel": "Kanał Otwarty",
+          "title": "Alice Weidel i historia jej rodziny. Jak Niemcy opowiadają o II wojnie światowej? Dr Krzysztof Rak",
+          "published": "2026-12-07T14:53:01+00:00",
+          "claim": "Wzrost wpływów AfD sprzyja chęci całkowitego zamknięcia tematu zbrodni nazizmu",
+          "t": "31:57",
+          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1917&s=site&k=moment"
+        }
+      ],
+      "hype": 11,
+      "impact": 8,
+      "description": "AfD przejęła władzę w landzie Saksonia Anhalt, gdzie Ulrich Sigmund został premierem i planuje reformy edukacji oraz mediów. Wzrost wpływów partii sprzyja chęci zamknięcia tematu zbrodni nazizmu, a Polska powinna z nią współpracować dla ochrony własnych interesów."
+    },
+    {
       "name": "Kryzys mieszkaniowy w Polsce",
       "world": "Gospodarka i pieniądze",
       "ring": "NEW",
@@ -3299,45 +3381,45 @@
       "description": "Chińczycy widzą w Polakach pracowitych ludzi, a niemieccy generałowie uznawali ich za mężnych przeciwników. Jednocześnie Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu."
     },
     {
-      "name": "Wpływy AfD",
-      "world": "Polityka w Polsce",
+      "name": "Niemiecka pamięć historyczna",
+      "world": "Historia",
       "ring": "NEW",
       "episodes": 3,
       "channels": 1,
       "first": "2026-12-07T14:53:01+00:00",
-      "last": "2026-12-10T12:00:30+00:00",
+      "last": "2026-12-18T12:34:09+00:00",
       "items": [
+        {
+          "id": "o1DytNFXXKE",
+          "channel": "Kanał Otwarty",
+          "title": "Aleksandra Rybińska: AfD chce oddzielnych klas dla migrantów. Co jeszcze zmieni w Niemczech?",
+          "published": "2026-12-18T12:34:09+00:00",
+          "claim": "AfD zapowiada zmianę nauczania historii na rzecz postaci Bismarcka",
+          "t": "16:28",
+          "url": "https://podcast-digest.novvicki.pl/o/o1DytNFXXKE?t=988&s=site&k=moment"
+        },
         {
           "id": "ZJuXt7WG-Dw",
           "channel": "Kanał Otwarty",
           "title": "AfD po raz pierwszy u władzy. Czy Polska powinna obawiać się nowych Niemiec? Janke, Ślubowski",
           "published": "2026-12-10T12:00:30+00:00",
-          "claim": "Polska powinna nawiązywać kontakty z AfD w celu ochrony interesów państwa",
-          "t": "17:16",
-          "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=1036&s=site&k=moment"
-        },
-        {
-          "id": "f9uhonz7hKs",
-          "channel": "Kanał Otwarty",
-          "title": "9.12: Tusk w Pekinie, AfD z premierem landu, prezydent Nawrocki i ambasadorowie, Ukraina i G-20",
-          "published": "2026-12-09T05:00:24+00:00",
-          "claim": "Ulrich Sigmund z AfD został pierwszym w historii premierem landu Saksonia Anhalt.",
-          "t": "3:06",
-          "url": "https://podcast-digest.novvicki.pl/o/f9uhonz7hKs?t=186&s=site&k=moment"
+          "claim": "AfD chce kłaść większy nacisk na postać Bismarcka w edukacji",
+          "t": "5:15",
+          "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=315&s=site&k=moment"
         },
         {
           "id": "op4vKjzX2mI",
           "channel": "Kanał Otwarty",
           "title": "Alice Weidel i historia jej rodziny. Jak Niemcy opowiadają o II wojnie światowej? Dr Krzysztof Rak",
           "published": "2026-12-07T14:53:01+00:00",
-          "claim": "Wzrost wpływów AfD sprzyja chęci całkowitego zamknięcia tematu zbrodni nazizmu",
-          "t": "31:57",
-          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1917&s=site&k=moment"
+          "claim": "69% Niemców uważa że ich przodkowie nie byli sprawcami zbrodni",
+          "t": "6:57",
+          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=417&s=site&k=moment"
         }
       ],
       "hype": 8,
       "impact": 8,
-      "description": "Wpływy AfD objawiają się poprzez objęcie funkcji premiera landu Saksonia Anhalt przez Ulricha Sigmunda oraz dążenie do zamknięcia tematu zbrodni nazizmu. Pojawia się postulat nawiązywania kontaktów z tą partią dla ochrony interesów Polski."
+      "description": "AfD dąży do zwiększenia roli Bismarcka w nauczaniu historii. Większość Niemców uważa że ich przodkowie nie byli sprawcami zbrodni."
     },
     {
       "name": "Edukacja ekologiczna",
@@ -3724,38 +3806,6 @@
       "description": "Ukraina mierzy się z kryzysem ekonomicznym oraz ryzykiem destabilizacji walutowej. Finanse publiczne kraju zależą od pomocy ekonomicznej Unii Europejskiej."
     },
     {
-      "name": "Niemiecka pamięć historyczna",
-      "world": "Historia",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 1,
-      "first": "2026-12-07T14:53:01+00:00",
-      "last": "2026-12-10T12:00:30+00:00",
-      "items": [
-        {
-          "id": "ZJuXt7WG-Dw",
-          "channel": "Kanał Otwarty",
-          "title": "AfD po raz pierwszy u władzy. Czy Polska powinna obawiać się nowych Niemiec? Janke, Ślubowski",
-          "published": "2026-12-10T12:00:30+00:00",
-          "claim": "AfD chce kłaść większy nacisk na postać Bismarcka w edukacji",
-          "t": "5:15",
-          "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=315&s=site&k=moment"
-        },
-        {
-          "id": "op4vKjzX2mI",
-          "channel": "Kanał Otwarty",
-          "title": "Alice Weidel i historia jej rodziny. Jak Niemcy opowiadają o II wojnie światowej? Dr Krzysztof Rak",
-          "published": "2026-12-07T14:53:01+00:00",
-          "claim": "69% Niemców uważa że ich przodkowie nie byli sprawcami zbrodni",
-          "t": "6:57",
-          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=417&s=site&k=moment"
-        }
-      ],
-      "hype": 5,
-      "impact": 8,
-      "description": "AfD dąży do zwiększenia roli Bismarcka w edukacji, a 69% Niemców uważa, że ich przodkowie nie byli sprawcami zbrodni."
-    },
-    {
       "name": "Polityka we Francji",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -3905,29 +3955,6 @@
           "claim": "Goci przybyli ze Skandynawii i osiedlili się nad Dolną Wisłą, tworząc kulturę wielbarską",
           "t": "1:44",
           "url": "https://podcast-digest.novvicki.pl/o/us_qMswGbDw?t=104&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Gospodarka Indii",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-17T14:54:53+00:00",
-      "last": "2026-12-17T14:54:53+00:00",
-      "items": [
-        {
-          "id": "b5QvcZQMYO4",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Indie niemal wyeliminowały ubóstwo (ale czy się wzbogacą?)",
-          "published": "2026-12-17T14:54:53+00:00",
-          "claim": "Indie mogą osiągnąć status państwa o wysokim dochodzie w latach 40. lub 50. XXI wieku",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/b5QvcZQMYO4?t=191&s=site&k=start"
         }
       ],
       "hype": 3,
@@ -4142,6 +4169,29 @@
       "description": ""
     },
     {
+      "name": "Rola pierwszej damy",
+      "world": "Polityka w Polsce",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-20T07:30:19+00:00",
+      "last": "2026-12-20T07:30:19+00:00",
+      "items": [
+        {
+          "id": "KkzEZ_crAAU",
+          "channel": "This is IT",
+          "title": "Pierwsza rozmowa rzeka z okazji 30-lecia fundacji Jolanty Kwaśniewskiej Porozumienie Bez Barier",
+          "published": "2026-12-20T07:30:19+00:00",
+          "claim": "Jolanta Kwaśniewska budowała urząd pierwszej damy od podstaw bez żadnych wzorców",
+          "t": "7:49",
+          "url": "https://podcast-digest.novvicki.pl/o/KkzEZ_crAAU?t=469&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Tradycje wigilijne",
       "world": "Historia",
       "ring": "NEXT",
@@ -4165,22 +4215,22 @@
       "description": ""
     },
     {
-      "name": "Walka z ubóstwem",
+      "name": "Walka z samotnością",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-17T14:54:53+00:00",
-      "last": "2026-12-17T14:54:53+00:00",
+      "first": "2026-12-20T07:30:19+00:00",
+      "last": "2026-12-20T07:30:19+00:00",
       "items": [
         {
-          "id": "b5QvcZQMYO4",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Indie niemal wyeliminowały ubóstwo (ale czy się wzbogacą?)",
-          "published": "2026-12-17T14:54:53+00:00",
-          "claim": "Skrajne ubóstwo w Indiach spadło z 27% do 2,6% w 2023 roku",
-          "t": "3:05",
-          "url": "https://podcast-digest.novvicki.pl/o/b5QvcZQMYO4?t=185&s=site&k=moment"
+          "id": "KkzEZ_crAAU",
+          "channel": "This is IT",
+          "title": "Pierwsza rozmowa rzeka z okazji 30-lecia fundacji Jolanty Kwaśniewskiej Porozumienie Bez Barier",
+          "published": "2026-12-20T07:30:19+00:00",
+          "claim": "Realizowany jest projekt oswajania starości i walki z samotnością osób starszych",
+          "t": "1:18:46",
+          "url": "https://podcast-digest.novvicki.pl/o/KkzEZ_crAAU?t=4726&s=site&k=moment"
         }
       ],
       "hype": 3,
