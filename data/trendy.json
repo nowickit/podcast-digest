@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T16:56:17+00:00",
+  "updated": "2026-12-21T18:15:27+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1886,6 +1886,56 @@
       "description": "Rosja przeznacza ogromne środki na zbrojenia i planuje budżety pod przyszłe konflikty, jednak wojna generuje braki paliw oraz koszty mogące doprowadzić do bankructwa."
     },
     {
+      "name": "Męskość",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NOW",
+      "episodes": 4,
+      "channels": 4,
+      "first": "2026-12-07T17:00:20+00:00",
+      "last": "2026-12-14T18:29:43+00:00",
+      "items": [
+        {
+          "id": "9KCqoow0y-c",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "Rozwiązanie EPIDEMII SAMOTNOŚCI MĘŻCZYZN? Czym jest RED PILL?",
+          "published": "2026-12-14T18:29:43+00:00",
+          "claim": "Prawdziwa męskość w kontekście red pillu wiąże się ze stabilnością emocjonalną, racjonalnością i dbaniem o status społeczny",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/9KCqoow0y-c?t=158&s=site&k=start"
+        },
+        {
+          "id": "iywHPoM16o4",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#618 Czego Mężczyzna Boi Się w Łóżku? Jak Mieć Lepszy Seks w Związku? - Patrycja Wonatowska",
+          "published": "2026-12-13T15:57:22+00:00",
+          "claim": "Mężczyźni obawiają się braku erekcji oraz oceny partnerki w łóżku",
+          "t": "17:11",
+          "url": "https://podcast-digest.novvicki.pl/o/iywHPoM16o4?t=1031&s=site&k=moment"
+        },
+        {
+          "id": "TmO72EAV1KE",
+          "channel": "TERAZ WP",
+          "title": "Grzegorz Braun autorytetem na nowe czasy? I prof. Marcin Matczak I TERAZ Wyżga #11",
+          "published": "2026-12-08T14:33:21+00:00",
+          "claim": "Andrew Tate buduje popularność na toksycznej męskości oraz lęku przed byciem ofiarą",
+          "t": "38:50",
+          "url": "https://podcast-digest.novvicki.pl/o/TmO72EAV1KE?t=2330&s=site&k=moment"
+        },
+        {
+          "id": "FCz1lCXJC3U",
+          "channel": "Czasem czuły, czasem barbarzyńca",
+          "title": "Czy kobiety naprawdę chcą wrażliwych mężczyzn? Socjolożka o relacjach damsko-męskich",
+          "published": "2026-12-07T17:00:20+00:00",
+          "claim": "Męskość jest statusem społecznym opartym na sile oraz zarabianiu pieniędzy",
+          "t": "8:23",
+          "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=503&s=site&k=moment"
+        }
+      ],
+      "hype": 10,
+      "impact": 33,
+      "description": "Męskość jest definiowana przez status społeczny, pieniądze, racjonalność lub toksyczne wzorce i lęk przed byciem ofiarą. Różnice pojawiają się w kwestii stabilności emocjonalnej oraz obaw dotyczących sprawności seksualnej i oceny partnerki."
+    },
+    {
       "name": "Straty demograficzne Rosji",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
@@ -2348,6 +2398,47 @@
       "hype": 8,
       "impact": 17,
       "description": "Chińczycy widzą w Polakach pracowitych ludzi, a niemieccy generałowie uznawali ich za mężnych przeciwników. Jednocześnie Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu."
+    },
+    {
+      "name": "Relacje damsko męskie",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NOW",
+      "episodes": 3,
+      "channels": 2,
+      "first": "2026-12-07T17:00:20+00:00",
+      "last": "2026-12-20T15:57:42+00:00",
+      "items": [
+        {
+          "id": "hZ38qCoHlq4",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#620 Jak Matka Robi z Syna Nieudacznika? Dlaczego Czekasz, Aż On Się Domyśli? - Agnieszka Kozak",
+          "published": "2026-12-20T15:57:42+00:00",
+          "claim": "Kobiety często nie komunikują potrzeb wprost, oczekując że partner się ich domyśli",
+          "t": "43:06",
+          "url": "https://podcast-digest.novvicki.pl/o/hZ38qCoHlq4?t=2586&s=site&k=moment"
+        },
+        {
+          "id": "iywHPoM16o4",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#618 Czego Mężczyzna Boi Się w Łóżku? Jak Mieć Lepszy Seks w Związku? - Patrycja Wonatowska",
+          "published": "2026-12-13T15:57:22+00:00",
+          "claim": "Satysfakcja z życia intymnego wynika z otwartości i traktowania seksu jako wspólnej zabawy",
+          "t": "46:26",
+          "url": "https://podcast-digest.novvicki.pl/o/iywHPoM16o4?t=2786&s=site&k=moment"
+        },
+        {
+          "id": "FCz1lCXJC3U",
+          "channel": "Czasem czuły, czasem barbarzyńca",
+          "title": "Czy kobiety naprawdę chcą wrażliwych mężczyzn? Socjolożka o relacjach damsko-męskich",
+          "published": "2026-12-07T17:00:20+00:00",
+          "claim": "Współczesne relacje są w stanie anomii z powodu braku jasnych zasad",
+          "t": "2:03",
+          "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=123&s=site&k=moment"
+        }
+      ],
+      "hype": 8,
+      "impact": 17,
+      "description": "Podcasty wskazują na problemy z komunikacją potrzeb oraz brak jasnych zasad w relacjach. Jednocześnie podkreślają rolę otwartości w sferze intymnej."
     },
     {
       "name": "Strategie Donalda Tuska",
@@ -3490,56 +3581,6 @@
       "description": "Gadi Eisenkot został nowym premierem Izraela po zakończeniu rządów Benjamina Netanjahu. Nowy rząd to koalicja Arabów i ortodoksów, która może dążyć do wygaszenia wojny z Iranem i obniżenia cen ropy."
     },
     {
-      "name": "Męskość",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEW",
-      "episodes": 4,
-      "channels": 4,
-      "first": "2026-12-07T17:00:20+00:00",
-      "last": "2026-12-14T18:29:43+00:00",
-      "items": [
-        {
-          "id": "9KCqoow0y-c",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "Rozwiązanie EPIDEMII SAMOTNOŚCI MĘŻCZYZN? Czym jest RED PILL?",
-          "published": "2026-12-14T18:29:43+00:00",
-          "claim": "Prawdziwa męskość w kontekście red pillu wiąże się ze stabilnością emocjonalną, racjonalnością i dbaniem o status społeczny",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/9KCqoow0y-c?t=158&s=site&k=start"
-        },
-        {
-          "id": "iywHPoM16o4",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#618 Czego Mężczyzna Boi Się w Łóżku? Jak Mieć Lepszy Seks w Związku? - Patrycja Wonatowska",
-          "published": "2026-12-13T15:57:22+00:00",
-          "claim": "Mężczyźni obawiają się braku erekcji oraz oceny partnerki w łóżku",
-          "t": "17:11",
-          "url": "https://podcast-digest.novvicki.pl/o/iywHPoM16o4?t=1031&s=site&k=moment"
-        },
-        {
-          "id": "TmO72EAV1KE",
-          "channel": "TERAZ WP",
-          "title": "Grzegorz Braun autorytetem na nowe czasy? I prof. Marcin Matczak I TERAZ Wyżga #11",
-          "published": "2026-12-08T14:33:21+00:00",
-          "claim": "Andrew Tate buduje popularność na toksycznej męskości oraz lęku przed byciem ofiarą",
-          "t": "38:50",
-          "url": "https://podcast-digest.novvicki.pl/o/TmO72EAV1KE?t=2330&s=site&k=moment"
-        },
-        {
-          "id": "FCz1lCXJC3U",
-          "channel": "Czasem czuły, czasem barbarzyńca",
-          "title": "Czy kobiety naprawdę chcą wrażliwych mężczyzn? Socjolożka o relacjach damsko-męskich",
-          "published": "2026-12-07T17:00:20+00:00",
-          "claim": "Męskość jest statusem społecznym opartym na sile oraz zarabianiu pieniędzy",
-          "t": "8:23",
-          "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=503&s=site&k=moment"
-        }
-      ],
-      "hype": 10,
-      "impact": 33,
-      "description": "Męskość jest definiowana przez status społeczny, pieniądze, racjonalność lub toksyczne wzorce i lęk przed byciem ofiarą. Różnice pojawiają się w kwestii stabilności emocjonalnej oraz obaw dotyczących sprawności seksualnej i oceny partnerki."
-    },
-    {
       "name": "Relacje z Rosją",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -3638,47 +3679,6 @@
       "hype": 10,
       "impact": 8,
       "description": "Postać Jerzego Owsiaka budzi skrajne emocje, od uznania go za bohatera filantropii po oskarżenia o bycie politykiem manipulującym wizerunkiem. Pojawia się informacja o jego rezygnacji z kierowania WOŚP z powodu hejtu w internecie."
-    },
-    {
-      "name": "Relacje damsko męskie",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEW",
-      "episodes": 3,
-      "channels": 2,
-      "first": "2026-12-07T17:00:20+00:00",
-      "last": "2026-12-20T15:57:42+00:00",
-      "items": [
-        {
-          "id": "hZ38qCoHlq4",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#620 Jak Matka Robi z Syna Nieudacznika? Dlaczego Czekasz, Aż On Się Domyśli? - Agnieszka Kozak",
-          "published": "2026-12-20T15:57:42+00:00",
-          "claim": "Kobiety często nie komunikują potrzeb wprost, oczekując że partner się ich domyśli",
-          "t": "43:06",
-          "url": "https://podcast-digest.novvicki.pl/o/hZ38qCoHlq4?t=2586&s=site&k=moment"
-        },
-        {
-          "id": "iywHPoM16o4",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#618 Czego Mężczyzna Boi Się w Łóżku? Jak Mieć Lepszy Seks w Związku? - Patrycja Wonatowska",
-          "published": "2026-12-13T15:57:22+00:00",
-          "claim": "Satysfakcja z życia intymnego wynika z otwartości i traktowania seksu jako wspólnej zabawy",
-          "t": "46:26",
-          "url": "https://podcast-digest.novvicki.pl/o/iywHPoM16o4?t=2786&s=site&k=moment"
-        },
-        {
-          "id": "FCz1lCXJC3U",
-          "channel": "Czasem czuły, czasem barbarzyńca",
-          "title": "Czy kobiety naprawdę chcą wrażliwych mężczyzn? Socjolożka o relacjach damsko-męskich",
-          "published": "2026-12-07T17:00:20+00:00",
-          "claim": "Współczesne relacje są w stanie anomii z powodu braku jasnych zasad",
-          "t": "2:03",
-          "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=123&s=site&k=moment"
-        }
-      ],
-      "hype": 8,
-      "impact": 17,
-      "description": "Podcasty wskazują na problemy z komunikacją potrzeb oraz brak jasnych zasad w relacjach. Jednocześnie podkreślają rolę otwartości w sferze intymnej."
     },
     {
       "name": "Edukacja ekologiczna",
