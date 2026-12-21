@@ -1,15 +1,24 @@
 {
-  "updated": "2026-12-21T10:25:01+00:00",
+  "updated": "2026-12-21T13:44:26+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 38,
+      "episodes": 39,
       "channels": 6,
       "first": "2026-11-14T00:00:00+00:00",
-      "last": "2026-12-20T00:14:38+00:00",
+      "last": "2026-12-21T08:31:33+00:00",
       "items": [
+        {
+          "id": "4U3CTleepCw",
+          "channel": "HISTORIA REALNA",
+          "title": "Krym odcięty od Rosji! Ukochany most Putina zniszczony. Miał być zamach w Gdańsku? — Piotr Zychowicz",
+          "published": "2026-12-21T08:31:33+00:00",
+          "claim": "Ukraińcy zniszczyli nitkę kolejową mostu krymskiego rakietami Flamingo i Neptun",
+          "t": "6:16",
+          "url": "https://podcast-digest.novvicki.pl/o/4U3CTleepCw?t=376&s=site&k=moment"
+        },
         {
           "id": "mp-1oAPCAY0",
           "channel": "Mateusz Lachowski - Korespondent PL",
@@ -355,7 +364,7 @@
       ],
       "hype": 100,
       "impact": 50,
-      "description": "Podcasty wskazują na wysokie straty Rosji, brak zakończenia wojny w przyszłym roku oraz konkretne działania militarne i polityczne. Pojawiają się rozbieżne opinie dotyczące roli Polski w zestrzeliwaniu rakiet oraz ocena konfliktu jako problemu wyłącznie państw zachodnich."
+      "description": "Podcasty informują o atakach na most krymski, stratach Rosji oraz roli Polski w zestrzeliwaniu rakiet. Pojawiają się rozbieżne opinie dotyczące czasu zakończenia wojny oraz oceny konfliktu jako problemu państw zachodnich."
     },
     {
       "name": "Sztuczna inteligencja",
@@ -565,7 +574,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 58,
+      "hype": 56,
       "impact": 58,
       "description": "Sztuczna inteligencja przyspiesza odkrycia naukowe i prototypowanie, ale budzi obawy o wyniki uczniów oraz błędne rozumienie intencji. Wskazano na jej zastosowania w wojsku, astronomii i matematyce oraz potencjał kwantowy."
     },
@@ -759,7 +768,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 53,
+      "hype": 51,
       "impact": 33,
       "description": "Podcasty wskazują na brak gotowości operacyjnej i woli politycznej NATO w kwestii strącania pocisków nad Ukrainą oraz obrony Polski przed zagrożeniami hybrydowymi. Zwracają uwagę na deficyty sił wysokiej gotowości i ryzyko przerzucenia odpowiedzialności za obronę na Europę."
     },
@@ -944,7 +953,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 50,
+      "hype": 49,
       "impact": 50,
       "description": "Podcasty wskazują na zakupy dronów Goblin, ochronę fabryk amunicji oraz budowę obrony przeciwlotniczej przy jednoczesnych brakach w przechwytywaniu rakiet H 101. Podkreślają potrzebę regionalnej współpracy wojskowej, zwiększenia liczby samolotów natowskich i asertywności w obronie terytorium."
     },
@@ -1093,7 +1102,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
         }
       ],
-      "hype": 39,
+      "hype": 38,
       "impact": 25,
       "description": "Podcasty skupiają się na obecności wojskowej USA w Polsce, różniąc się w ocenie jej wpływu na suwerenność i skuteczność odstraszania Rosji. Wspólnie wskazują na kwestie budowy stałej bazy oraz rolę relacji z Donaldem Trumpem."
     },
@@ -1215,7 +1224,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=1864&s=site&k=moment"
         }
       ],
-      "hype": 32,
+      "hype": 31,
       "impact": 33,
       "description": "Podcasty wskazują na ogromny deficyt handlowy Polski z Chinami oraz uzależnienie Europy od chińskich surowców i technologii. Pojawiają się rozbieżne oceny wizyty Donalda Tuska, która z jednej strony przywróciła połączenie lotnicze, a z drugiej nie przyniosła przełomów gospodarczych."
     },
@@ -1223,11 +1232,20 @@
       "name": "Wojna hybrydowa Rosji",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 8,
+      "episodes": 9,
       "channels": 5,
       "first": "2026-11-24T15:00:31+00:00",
-      "last": "2026-12-17T17:19:19+00:00",
+      "last": "2026-12-21T08:31:33+00:00",
       "items": [
+        {
+          "id": "4U3CTleepCw",
+          "channel": "HISTORIA REALNA",
+          "title": "Krym odcięty od Rosji! Ukochany most Putina zniszczony. Miał być zamach w Gdańsku? — Piotr Zychowicz",
+          "published": "2026-12-21T08:31:33+00:00",
+          "claim": "Rosyjskie GRU planowało podpalenie magazynu opon w Gdańsku",
+          "t": "21:59",
+          "url": "https://podcast-digest.novvicki.pl/o/4U3CTleepCw?t=1319&s=site&k=moment"
+        },
         {
           "id": "swgvFwFCTEU",
           "channel": "Kanał Otwarty",
@@ -1301,9 +1319,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
         }
       ],
-      "hype": 21,
+      "hype": 23,
       "impact": 42,
-      "description": "Rosja prowadzi wojnę hybrydową poprzez cyberataki na polskie firmy, sabotaż w Serbii oraz walkę radioelektroniczną. Działania te obejmują dywersje w Europie i na morzach, przy czym niektóre źródła wskazują na konkretną koncepcję grillowania szaszłyków."
+      "description": "Rosja prowadzi wojnę hybrydową poprzez cyberataki na Orlen i Tauron, sabotaże w Serbii oraz próby podpaleń w Gdańsku. Działania obejmują walkę radioelektroniczną przy obwodzie królewieckim oraz koncepcję grillowania szaszłyków."
     },
     {
       "name": "Relacje USA i Rosji",
@@ -1786,7 +1804,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=818&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 33,
       "description": "Rosja przeznacza ogromne środki na zbrojenia i planuje budżety pod przyszłe konflikty, jednak wojna generuje braki paliw oraz koszty mogące doprowadzić do bankructwa."
     },
@@ -1836,7 +1854,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/0OHolS2Kcmg?t=1&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 33,
       "description": "Podcasty wskazują na ogromne straty Rosji, wymieniając ubytek 3,2 miliona ludności oraz śmierć 65 procent mężczyzn w wieku 18 do 24 lat. Zgadzają się co do wysokiej liczby poległych żołnierzy, szacując ją na ponad 700 tysięcy lub dokładnie 720 000 do września 2026 roku."
     },
@@ -1886,7 +1904,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/GVDXAkTcIQs?t=3647&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 25,
       "description": "Podcasty wskazują na masowe morderstwa Żydów, ludobójstwo jeńców Armii Czerwonej oraz śmierć 1,5 miliona Polych etnicznych i 10 tysięcy osób w katastrofie Wilhelma Gustloffa. Wszystkie odcinki skupiają się na różnych grupach ofiar i konkretnych liczbach zgonów."
     },
@@ -1936,7 +1954,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/c0nGWITuobY?t=373&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 25,
       "description": "Rynek pracy w Polsce charakteryzuje się wysoką produktywnością godzinową, ale występują problemy z niskimi płacami w handlu i nauce oraz ograniczeniami karier kobiet przez rodzicielstwo."
     },
@@ -1986,7 +2004,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/884tQHr1G9E?t=751&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 17,
       "description": "Tworzenie treści wiąże się z monetyzacją kontrowersji i upokarzaniem osób z niepełnosprawnością lub negatywnym wpływem TikToka na poczucie jakości życia. W kwestii sukcesu wskazuje się na wyższość charyzmy nad strategią."
     },
@@ -2036,7 +2054,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/C4VDqZKj8lM?t=203&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 8,
       "description": "Dyskusje dotyczą krytyki Komisji Europejskiej, zniechęcenia mieszkańców Bałkanów oraz planów reformy UE przez Marine Le Pen i rozważań nad odwróceniem Brexitu. Odcinki różnią się perspektywą, skupiając się na różnych krajach i politykach."
     },
@@ -2600,6 +2618,38 @@
       "hype": 5,
       "impact": 17,
       "description": "Kryzys dzietności wynika z problemów systemowych, a szansą na uzupełnienie braków demograficznych jest automatyzacja."
+    },
+    {
+      "name": "Kryzys zadłużenia",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-07T12:44:23+00:00",
+      "last": "2026-12-11T07:00:10+00:00",
+      "items": [
+        {
+          "id": "-C6Oysa6ZiU",
+          "channel": "Kanał Otwarty",
+          "title": "Francuz, który od 30 lat mieszka w Polsce. Co go urzekło? Oliver Bault, Kamila Baranowska",
+          "published": "2026-12-11T07:00:10+00:00",
+          "claim": "Zadłużenie publiczne Francji osiągnęło poziom 119 procent PKB",
+          "t": "21:09",
+          "url": "https://podcast-digest.novvicki.pl/o/-C6Oysa6ZiU?t=1269&s=site&k=moment"
+        },
+        {
+          "id": "KSLVAWs-EHE",
+          "channel": "TERAZ WP",
+          "title": "Światowa gospodarka zmierza w niebezpiecznym kierunku I Kuczyński, Zalewski I Teraz WP debata #10",
+          "published": "2026-12-07T12:44:23+00:00",
+          "claim": "Istnieje obawa przed globalnym kryzysem zadłużenia państw",
+          "t": "36:27",
+          "url": "https://podcast-digest.novvicki.pl/o/KSLVAWs-EHE?t=2187&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 17,
+      "description": "Podcasty wskazują na problem zadłużenia, przy czym jeden skupia się na poziomie 119 procent PKB we Francji, a drugi na obawie przed globalnym kryzysem państw."
     },
     {
       "name": "Patologie deweloperskie",
@@ -3362,7 +3412,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=503&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 33,
       "description": "Męskość jest definiowana przez status społeczny, pieniądze, racjonalność lub toksyczne wzorce i lęk przed byciem ofiarą. Różnice pojawiają się w kwestii stabilności emocjonalnej oraz obaw dotyczących sprawności seksualnej i oceny partnerki."
     },
@@ -3412,7 +3462,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=597&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 17,
       "description": "Relacje z Rosją są przedstawiane jako zagrożenie i obszar rywalizacji w ONZ, ale także jako cel odbudowy handlu przez AfD. Wpływ na sentyment do Rosji w Serbii ma pamięć o nalotach NATO."
     },
@@ -3462,7 +3512,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/FqvrouWPgK8?t=255&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 8,
       "description": "Postać Jerzego Owsiaka budzi skrajne emocje, od uznania go za bohatera filantropii po oskarżenia o bycie politykiem manipulującym wizerunkiem. Pojawia się informacja o jego rezygnacji z kierowania WOŚP z powodu hejtu w internecie."
     },
@@ -3512,7 +3562,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1917&s=site&k=moment"
         }
       ],
-      "hype": 11,
+      "hype": 10,
       "impact": 8,
       "description": "AfD przejęła władzę w landzie Saksonia Anhalt, gdzie Ulrich Sigmund został premierem i planuje reformy edukacji oraz mediów. Wzrost wpływów partii sprzyja chęci zamknięcia tematu zbrodni nazizmu, a Polska powinna z nią współpracować dla ochrony własnych interesów."
     },
@@ -3661,38 +3711,6 @@
       "hype": 5,
       "impact": 17,
       "description": "Indie odpowiadają za około połowę amerykańskiego importu smartfonów, a największe zyski generują etapy projektowania oraz marketingu i sprzedaży."
-    },
-    {
-      "name": "Kryzys zadłużenia",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-12-07T12:44:23+00:00",
-      "last": "2026-12-11T07:00:10+00:00",
-      "items": [
-        {
-          "id": "-C6Oysa6ZiU",
-          "channel": "Kanał Otwarty",
-          "title": "Francuz, który od 30 lat mieszka w Polsce. Co go urzekło? Oliver Bault, Kamila Baranowska",
-          "published": "2026-12-11T07:00:10+00:00",
-          "claim": "Zadłużenie publiczne Francji osiągnęło poziom 119 procent PKB",
-          "t": "21:09",
-          "url": "https://podcast-digest.novvicki.pl/o/-C6Oysa6ZiU?t=1269&s=site&k=moment"
-        },
-        {
-          "id": "KSLVAWs-EHE",
-          "channel": "TERAZ WP",
-          "title": "Światowa gospodarka zmierza w niebezpiecznym kierunku I Kuczyński, Zalewski I Teraz WP debata #10",
-          "published": "2026-12-07T12:44:23+00:00",
-          "claim": "Istnieje obawa przed globalnym kryzysem zadłużenia państw",
-          "t": "36:27",
-          "url": "https://podcast-digest.novvicki.pl/o/KSLVAWs-EHE?t=2187&s=site&k=moment"
-        }
-      ],
-      "hype": 5,
-      "impact": 17,
-      "description": "Podcasty wskazują na problem zadłużenia, przy czym jeden skupia się na poziomie 119 procent PKB we Francji, a drugi na obawie przed globalnym kryzysem państw."
     },
     {
       "name": "Polska prawica",

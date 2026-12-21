@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-21T09:24:00+00:00",
+  "updated": "2026-12-21T13:44:26+00:00",
   "items": [
+    {
+      "id": "4U3CTleepCw",
+      "channel": "HISTORIA REALNA",
+      "title": "Krym odcięty od Rosji! Ukochany most Putina zniszczony. Miał być zamach w Gdańsku? — Piotr Zychowicz",
+      "duration": 6082,
+      "url": "https://podcast-digest.novvicki.pl/o/4U3CTleepCw?s=site&k=start",
+      "start": "0:04",
+      "start_s": 4,
+      "start_url": "https://podcast-digest.novvicki.pl/o/4U3CTleepCw?t=4&s=site&k=start",
+      "summary": "Piotr Zychowicz analizuje zniszczenie nitki kolejowej mostu krymskiego oraz udaremniony przez ABW zamach na magazyn opon w Gdańsku. Omówia również dymisję generała Załużnego, napięcia na linii USA: Kuba oraz problemy z serwisowaniem myśliwców F-16. Najważniejszym wnioskiem jest postępująca izolacja logistyczna Krymu i wzrost rosyjskiej aktywności dywersyjnej w Polsce.",
+      "title_answer": "Tak. ABW udaremniło plan podpalenia magazynu opon przeznaczonych dla ukraińskiej armii, za którym stało rosyjskie GRU.",
+      "title_answer_t": "21:59",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/4U3CTleepCw?t=1319&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł sugeruje całkowite odcięcie Krymu, podczas gdy w odcinku mowa o zniszczeniu linii kolejowej i utrudnieniach w transporcie lądowym.",
+      "thumbnail_text": "TORY ZNISZCZONE! UKRAIŃCY DOBILI MOST KRYMSKI!",
+      "thumbnail_answer": "Ukraińska operacja połączona z użyciem rakiet Flamingo i Neptun zniszczyła konstrukcję nośną oraz tory linii kolejowej Mostu Krymskiego.",
+      "thumbnail_t": "5:16",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/4U3CTleepCw?t=316&s=site&k=thumb",
+      "published": "2026-12-21T08:31:33+00:00",
+      "highlights": [
+        {
+          "t": "6:16",
+          "url": "https://podcast-digest.novvicki.pl/o/4U3CTleepCw?t=376&s=site&k=moment",
+          "topic": "Ukraińcy zniszczyli nitkę kolejową mostu krymskiego rakietami Flamingo i Neptun",
+          "replayed": false
+        },
+        {
+          "t": "21:59",
+          "url": "https://podcast-digest.novvicki.pl/o/4U3CTleepCw?t=1319&s=site&k=moment",
+          "topic": "ABW zatrzymało czterech Polaków planujących podpalenie magazynu opon w Gdańsku",
+          "replayed": false
+        },
+        {
+          "t": "31:52",
+          "url": "https://podcast-digest.novvicki.pl/o/4U3CTleepCw?t=1912&s=site&k=moment",
+          "topic": "Generał Załużny zrezygnował z funkcji ambasadora i może ubiegać się o prezydenturę",
+          "replayed": false
+        },
+        {
+          "t": "55:10",
+          "url": "https://podcast-digest.novvicki.pl/o/4U3CTleepCw?t=3310&s=site&k=moment",
+          "topic": "Ponad 30 z 46 ukraińskich myśliwców F-16 wymaga naprawy w Belgii",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "J5Qh1GHqwrY",
       "channel": "This is IT",
