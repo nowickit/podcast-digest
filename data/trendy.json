@@ -1,15 +1,24 @@
 {
-  "updated": "2026-12-20T21:08:37+00:00",
+  "updated": "2026-12-21T01:51:10+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 37,
+      "episodes": 38,
       "channels": 6,
       "first": "2026-11-14T00:00:00+00:00",
-      "last": "2026-12-19T07:00:28+00:00",
+      "last": "2026-12-20T00:14:38+00:00",
       "items": [
+        {
+          "id": "mp-1oAPCAY0",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Rośnie napięcie na linii Rosja–NATO. Państwa bałtyckie zagrożone? Maciej Korowaj i M. Lachowski.",
+          "published": "2026-12-20T00:14:38+00:00",
+          "claim": "Wojna nie zakończy się w przyszłym roku",
+          "t": "4:09",
+          "url": "https://podcast-digest.novvicki.pl/o/mp-1oAPCAY0?t=249&s=site&k=moment"
+        },
         {
           "id": "1C4KRvH8xR8",
           "channel": "Kanał Otwarty",
@@ -346,7 +355,7 @@
       ],
       "hype": 100,
       "impact": 50,
-      "description": "Podcasty wskazują na straty Rosji, postępy terytorialne oraz kwestie dymisji Zełenskiego. Pojawiają się rozbieżne opinie o roli Polski w zestrzeliwaniu rakiet oraz zasięgu problemu konfliktu."
+      "description": "Podcasty wskazują na wysokie straty Rosji, brak zakończenia wojny w przyszłym roku oraz konkretne działania militarne i polityczne. Pojawiają się rozbieżne opinie dotyczące roli Polski w zestrzeliwaniu rakiet oraz ocena konfliktu jako problemu wyłącznie państw zachodnich."
     },
     {
       "name": "Sztuczna inteligencja",
@@ -547,7 +556,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 57,
+      "hype": 55,
       "impact": 58,
       "description": "Sztuczna inteligencja przyspiesza odkrycia naukowe, matematyczne i procesy tworzenia gier, ale budzi obawy o wyniki uczniów oraz błędne rozumienie intencji. Wskazano na jej zastosowania w wojsku, dyplomacji oraz analizie danych neutrinowych."
     },
@@ -741,7 +750,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 54,
+      "hype": 53,
       "impact": 33,
       "description": "Podcasty wskazują na brak gotowości operacyjnej i woli politycznej NATO w kwestii strącania pocisków nad Ukrainą oraz obrony Polski przed zagrożeniami hybrydowymi. Zwracają uwagę na deficyty sił wysokiej gotowości i ryzyko przerzucenia odpowiedzialności za obronę na Europę."
     },
@@ -926,7 +935,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 51,
+      "hype": 50,
       "impact": 50,
       "description": "Podcasty wskazują na zakupy dronów Goblin, ochronę fabryk amunicji oraz budowę obrony przeciwlotniczej przy jednoczesnych brakach w przechwytywaniu rakiet H 101. Podkreślają potrzebę regionalnej współpracy wojskowej, zwiększenia liczby samolotów natowskich i asertywności w obronie terytorium."
     },
@@ -1075,7 +1084,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
         }
       ],
-      "hype": 41,
+      "hype": 39,
       "impact": 25,
       "description": "Podcasty skupiają się na obecności wojskowej USA w Polsce, różniąc się w ocenie jej wpływu na suwerenność i skuteczność odstraszania Rosji. Wspólnie wskazują na kwestie budowy stałej bazy oraz rolę relacji z Donaldem Trumpem."
     },
@@ -1283,7 +1292,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
         }
       ],
-      "hype": 22,
+      "hype": 21,
       "impact": 42,
       "description": "Rosja prowadzi wojnę hybrydową poprzez cyberataki na polskie firmy, sabotaż w Serbii oraz walkę radioelektroniczną. Działania te obejmują dywersje w Europie i na morzach, przy czym niektóre źródła wskazują na konkretną koncepcję grillowania szaszłyków."
     },
@@ -1360,7 +1369,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=2737&s=site&k=moment"
         }
       ],
-      "hype": 19,
+      "hype": 18,
       "impact": 42,
       "description": "Podcasty wskazują na niski poziom przestępczości w Polsce i postrzeganie kraju jako bezpieczniejszego od Francji. Jednocześnie pojawiają się informacje o sabotażu torów kolejowych, braku pełnej odporności państwa na kryzysy oraz potrzebie poprawy bezpieczeństwa na drogach."
     },
@@ -1437,7 +1446,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
         }
       ],
-      "hype": 19,
+      "hype": 18,
       "impact": 25,
       "description": "Podkreślono wzrost polskiej gospodarki, jej 21. miejsce w świecie oraz dziesięciokrotny wzrost eksportu po integracji z UE. Zwrócono uwagę na deficyt budżetowy, deficyt handlowy z Chinami, rejestrację firm technologicznych w USA oraz brak realnych obniżek większości produktów w Black Friday."
     },
@@ -1514,7 +1523,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/u9IWJdiJErw?t=2173&s=site&k=moment"
         }
       ],
-      "hype": 19,
+      "hype": 18,
       "impact": 25,
       "description": "Rosyjska propaganda służy kontroli społeczeństwa, budowaniu wizerunku prezydenta oraz destabilizacji Polski poprzez dezinformację i fałszywe stenogramy. Wykorzystuje przekłamane mapy, symbole historyczne oraz kontrolowaną krytykę armii."
     },
@@ -1573,7 +1582,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=910&s=site&k=moment"
         }
       ],
-      "hype": 14,
+      "hype": 13,
       "impact": 25,
       "description": "Podcasty przedstawiają Rosję jako agresora stosującego taktykę salami oraz agentów jednorazowych, przy czym wskazują na możliwość jej konwencjonalnej porażki. Pojawiają się analizy krytyczne wobec mitu dobrych Rosjan oraz kontrowersyjne opinie o państwie jako agresorze."
     },
@@ -1632,7 +1641,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?s=site&k=start"
         }
       ],
-      "hype": 14,
+      "hype": 13,
       "impact": 25,
       "description": "Strategia inwestycyjna powinna opierać się na dywersyfikacji portfela poprzez akcje, obligacje i złoto w celu ograniczenia spadków. Podkreślono znaczenie wytrwałości inwestora oraz długoterminowe podejście Warrena Buffetta do niedoszacowanych spółek."
     },
@@ -3072,7 +3081,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=947&s=site&k=moment"
         }
       ],
-      "hype": 22,
+      "hype": 21,
       "impact": 25,
       "description": "Podcasty wskazują na dążenia USA do osłabienia relacji Rosji z Chinami oraz tajne działania dyplomatyczne, w tym wizytę szefa FBI w Moskwie. Pojawiają się rozbieżności między strategią równoważenia sił a ryzykiem resetu relacji kosztem Polski i Ukrainy."
     },
@@ -3149,7 +3158,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=910&s=site&k=moment"
         }
       ],
-      "hype": 19,
+      "hype": 18,
       "impact": 25,
       "description": "Obwód królewiecki służy Rosji do koncentracji wojsk, rakiet i potencjalnej broni jądrowej w celu testowania NATO oraz wywierania nacisku hybrydowego. Pojawiają się informacje o planach zwiększenia liczby żołnierzy do 40 000 oraz opinia, że w pełnej wojnie eksklawa będzie ciężarem logistycznym."
     },
@@ -3472,6 +3481,47 @@
       "description": "AfD przejęła władzę w landzie Saksonia Anhalt, gdzie Ulrich Sigmund został premierem i planuje reformy edukacji oraz mediów. Wzrost wpływów partii sprzyja chęci zamknięcia tematu zbrodni nazizmu, a Polska powinna z nią współpracować dla ochrony własnych interesów."
     },
     {
+      "name": "Relacje damsko męskie",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEW",
+      "episodes": 3,
+      "channels": 2,
+      "first": "2026-12-07T17:00:20+00:00",
+      "last": "2026-12-20T15:57:42+00:00",
+      "items": [
+        {
+          "id": "hZ38qCoHlq4",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#620 Jak Matka Robi z Syna Nieudacznika? Dlaczego Czekasz, Aż On Się Domyśli? - Agnieszka Kozak",
+          "published": "2026-12-20T15:57:42+00:00",
+          "claim": "Kobiety często nie komunikują potrzeb wprost, oczekując że partner się ich domyśli",
+          "t": "43:06",
+          "url": "https://podcast-digest.novvicki.pl/o/hZ38qCoHlq4?t=2586&s=site&k=moment"
+        },
+        {
+          "id": "iywHPoM16o4",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#618 Czego Mężczyzna Boi Się w Łóżku? Jak Mieć Lepszy Seks w Związku? - Patrycja Wonatowska",
+          "published": "2026-12-13T15:57:22+00:00",
+          "claim": "Satysfakcja z życia intymnego wynika z otwartości i traktowania seksu jako wspólnej zabawy",
+          "t": "46:26",
+          "url": "https://podcast-digest.novvicki.pl/o/iywHPoM16o4?t=2786&s=site&k=moment"
+        },
+        {
+          "id": "FCz1lCXJC3U",
+          "channel": "Czasem czuły, czasem barbarzyńca",
+          "title": "Czy kobiety naprawdę chcą wrażliwych mężczyzn? Socjolożka o relacjach damsko-męskich",
+          "published": "2026-12-07T17:00:20+00:00",
+          "claim": "Współczesne relacje są w stanie anomii z powodu braku jasnych zasad",
+          "t": "2:03",
+          "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=123&s=site&k=moment"
+        }
+      ],
+      "hype": 8,
+      "impact": 17,
+      "description": "Podcasty wskazują na problemy z komunikacją potrzeb oraz brak jasnych zasad w relacjach. Jednocześnie podkreślają rolę otwartości w sferze intymnej."
+    },
+    {
       "name": "Niemiecka pamięć historyczna",
       "world": "Historia",
       "ring": "NEW",
@@ -3641,36 +3691,36 @@
       "description": "Polska prawica jest przedstawiana jako środowisko rozbite i zdominowane przez konflikty personalne. Jednocześnie Konfederacja staje się realną alternatywą ze względu na starzenie się Jarosława Kaczyńskiego."
     },
     {
-      "name": "Relacje damsko męskie",
+      "name": "Relacje z rodzicami",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEW",
       "episodes": 2,
       "channels": 2,
-      "first": "2026-12-07T17:00:20+00:00",
-      "last": "2026-12-13T15:57:22+00:00",
+      "first": "2026-12-18T16:00:37+00:00",
+      "last": "2026-12-20T15:57:42+00:00",
       "items": [
         {
-          "id": "iywHPoM16o4",
+          "id": "hZ38qCoHlq4",
           "channel": "Przemek Górczyk Podcast",
-          "title": "#618 Czego Mężczyzna Boi Się w Łóżku? Jak Mieć Lepszy Seks w Związku? - Patrycja Wonatowska",
-          "published": "2026-12-13T15:57:22+00:00",
-          "claim": "Satysfakcja z życia intymnego wynika z otwartości i traktowania seksu jako wspólnej zabawy",
-          "t": "46:26",
-          "url": "https://podcast-digest.novvicki.pl/o/iywHPoM16o4?t=2786&s=site&k=moment"
+          "title": "#620 Jak Matka Robi z Syna Nieudacznika? Dlaczego Czekasz, Aż On Się Domyśli? - Agnieszka Kozak",
+          "published": "2026-12-20T15:57:42+00:00",
+          "claim": "Nadmierna opieka matki uczy syna bierności i buduje relacje oparte na zależności",
+          "t": "28:31",
+          "url": "https://podcast-digest.novvicki.pl/o/hZ38qCoHlq4?t=1711&s=site&k=moment"
         },
         {
-          "id": "FCz1lCXJC3U",
-          "channel": "Czasem czuły, czasem barbarzyńca",
-          "title": "Czy kobiety naprawdę chcą wrażliwych mężczyzn? Socjolożka o relacjach damsko-męskich",
-          "published": "2026-12-07T17:00:20+00:00",
-          "claim": "Współczesne relacje są w stanie anomii z powodu braku jasnych zasad",
-          "t": "2:03",
-          "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=123&s=site&k=moment"
+          "id": "9MUKc45mplQ",
+          "channel": "TERAZ WP",
+          "title": "Simlat po „Wśród nocnej ciszy” o rolach, których nigdy nie przyjmie | TERAZ Ratajczak #4",
+          "published": "2026-12-18T16:00:37+00:00",
+          "claim": "Łukasz Simlat podjął decyzję o nieotwieraniu listu otrzymanego od ojca",
+          "t": "27:02",
+          "url": "https://podcast-digest.novvicki.pl/o/9MUKc45mplQ?t=1622&s=site&k=moment"
         }
       ],
       "hype": 5,
       "impact": 17,
-      "description": "Podcasty wskazują na otwartość i zabawę w sferze intymnej oraz na anomię w relacjach wynikającą z braku zasad. Nie wykazują wspólnych punktów zgody ani bezpośrednich różnic."
+      "description": "Nadmierna opieka matki buduje bierność i zależność syna, natomiast w innym przypadku występuje decyzja o nieotwieraniu listu od ojca."
     },
     {
       "name": "Taktyka dronów",
@@ -3897,22 +3947,22 @@
       "description": "Podcasty informują o wymianach jeńców na granicy białorusko ukraińskiej obejmującej 2004 osoby oraz o największej w historii wojny wymianie 3404 osób."
     },
     {
-      "name": "Afera Epsteina",
-      "world": "Społeczeństwo i zdrowie",
+      "name": "Bezpieczeństwo państw bałtyckich",
+      "world": "Geopolityka i wojna",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-18T09:46:30+00:00",
-      "last": "2026-12-18T09:46:30+00:00",
+      "first": "2026-12-20T00:14:38+00:00",
+      "last": "2026-12-20T00:14:38+00:00",
       "items": [
         {
-          "id": "_IDJ68FtmXo",
-          "channel": "HISTORIA REALNA",
-          "title": "USA szykują atak! Kuba nowym celem agresji? Most Krymski znowu w ogniu! - Piotr Zychowicz",
-          "published": "2026-12-18T09:46:30+00:00",
-          "claim": "Kongres USA odrzucił weto Trumpa w sprawie ujawnienia akt afery Epsteina",
-          "t": "23:57",
-          "url": "https://podcast-digest.novvicki.pl/o/_IDJ68FtmXo?t=1437&s=site&k=moment"
+          "id": "mp-1oAPCAY0",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Rośnie napięcie na linii Rosja–NATO. Państwa bałtyckie zagrożone? Maciej Korowaj i M. Lachowski.",
+          "published": "2026-12-20T00:14:38+00:00",
+          "claim": "Łotwa jest uznawana za najskuteczniejszy kierunek ataku Rosji",
+          "t": "1:05:14",
+          "url": "https://podcast-digest.novvicki.pl/o/mp-1oAPCAY0?t=3914&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -4081,6 +4131,29 @@
       "description": ""
     },
     {
+      "name": "Mobilizacja w Rosji",
+      "world": "Geopolityka i wojna",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-20T00:14:38+00:00",
+      "last": "2026-12-20T00:14:38+00:00",
+      "items": [
+        {
+          "id": "mp-1oAPCAY0",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Rośnie napięcie na linii Rosja–NATO. Państwa bałtyckie zagrożone? Maciej Korowaj i M. Lachowski.",
+          "published": "2026-12-20T00:14:38+00:00",
+          "claim": "Rosja stosuje mobilizację kropelkową aby nie brakowało żołnierzy",
+          "t": "25:32",
+          "url": "https://podcast-digest.novvicki.pl/o/mp-1oAPCAY0?t=1532&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Polski system edukacji",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
@@ -4143,29 +4216,6 @@
           "claim": "Rozwój Bliskiego Wschodu zależy od osiągnięcia porozumienia między USA a Iranem",
           "t": "",
           "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=86&s=site&k=start"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Relacje z rodzicami",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-18T16:00:37+00:00",
-      "last": "2026-12-18T16:00:37+00:00",
-      "items": [
-        {
-          "id": "9MUKc45mplQ",
-          "channel": "TERAZ WP",
-          "title": "Simlat po „Wśród nocnej ciszy” o rolach, których nigdy nie przyjmie | TERAZ Ratajczak #4",
-          "published": "2026-12-18T16:00:37+00:00",
-          "claim": "Łukasz Simlat podjął decyzję o nieotwieraniu listu otrzymanego od ojca",
-          "t": "27:02",
-          "url": "https://podcast-digest.novvicki.pl/o/9MUKc45mplQ?t=1622&s=site&k=moment"
         }
       ],
       "hype": 3,

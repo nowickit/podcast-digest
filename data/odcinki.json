@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T21:08:37+00:00",
+  "updated": "2026-12-21T01:51:10+00:00",
   "items": [
     {
       "id": "eNcRmg4fpN0",
@@ -44,6 +44,53 @@
           "t": "1:21:22",
           "url": "https://podcast-digest.novvicki.pl/o/eNcRmg4fpN0?t=4882&s=site&k=moment",
           "topic": "Projekt centrum technologii kosmicznych w kopalni Wujek ma tworzyć analogowe bazy.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "hZ38qCoHlq4",
+      "channel": "Przemek Górczyk Podcast",
+      "title": "#620 Jak Matka Robi z Syna Nieudacznika? Dlaczego Czekasz, Aż On Się Domyśli? - Agnieszka Kozak",
+      "duration": 8019,
+      "url": "https://podcast-digest.novvicki.pl/o/hZ38qCoHlq4?s=site&k=start",
+      "start": "3:39",
+      "start_s": 219,
+      "start_url": "https://podcast-digest.novvicki.pl/o/hZ38qCoHlq4?t=219&s=site&k=start",
+      "summary": "Odcinek analizuje wpływ dziecięcych wzorców na dorosłe relacje oraz pułapki komunikacyjne w związkach. Najważniejszym wnioskiem jest konieczność szczerego komunikowania potrzeb i dawania partnerom przestrzeni do bycia odpowiedzialnymi.",
+      "title_answer": "Matka wychowuje zależnego syna poprzez nadmierną opiekę i przejęcie odpowiedzialności za niego, co uczy go bierności. Kobiety czekają, aż partner się domyśli, ponieważ często nie potrafią wyrażać swoich potrzeb wprost lub boją się oceny.",
+      "title_answer_t": "28:22",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/hZ38qCoHlq4?t=1702&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł stosuje sensacyjne określenie nieudacznik, jednak treść odnosi się do psychologicznych mechanizmów zależności.",
+      "thumbnail_text": "Kiedy Związek Staje Się Więzieniem",
+      "thumbnail_answer": "Dzieje się tak, gdy ludzie porzucają własne pasje i tożsamość dla partnera, co rodzi późniejszą frustrację.",
+      "thumbnail_t": "1:52:12",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/hZ38qCoHlq4?t=6732&s=site&k=thumb",
+      "published": "2026-12-20T15:57:42+00:00",
+      "highlights": [
+        {
+          "t": "28:31",
+          "url": "https://podcast-digest.novvicki.pl/o/hZ38qCoHlq4?t=1711&s=site&k=moment",
+          "topic": "Mężczyźni typu mammoni budują relacje przez zależność i opiekę matki.",
+          "replayed": false
+        },
+        {
+          "t": "34:41",
+          "url": "https://podcast-digest.novvicki.pl/o/hZ38qCoHlq4?t=2081&s=site&k=moment",
+          "topic": "Odpowiedzialność wymaga pozwolenia partnerowi na doświadczenie konsekwencji jego działań.",
+          "replayed": false
+        },
+        {
+          "t": "43:06",
+          "url": "https://podcast-digest.novvicki.pl/o/hZ38qCoHlq4?t=2586&s=site&k=moment",
+          "topic": "Przekazywanie zadań bez kontekstu intencji przypomina działanie automatu z napojami.",
+          "replayed": false
+        },
+        {
+          "t": "1:34:07",
+          "url": "https://podcast-digest.novvicki.pl/o/hZ38qCoHlq4?t=5647&s=site&k=moment",
+          "topic": "Doświadczenie korygujące pozwala domknąć traumatyczne historie z dzieciństwa w relacji.",
           "replayed": false
         }
       ]
@@ -185,6 +232,53 @@
           "t": "1:18:46",
           "url": "https://podcast-digest.novvicki.pl/o/KkzEZ_crAAU?t=4726&s=site&k=moment",
           "topic": "Projekt oswajania starości i walka z samotnością osób starszych",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "mp-1oAPCAY0",
+      "channel": "Mateusz Lachowski - Korespondent PL",
+      "title": "Rośnie napięcie na linii Rosja–NATO. Państwa bałtyckie zagrożone? Maciej Korowaj i M. Lachowski.",
+      "duration": 5328,
+      "url": "https://podcast-digest.novvicki.pl/o/mp-1oAPCAY0?s=site&k=start",
+      "start": "2:28",
+      "start_s": 148,
+      "start_url": "https://podcast-digest.novvicki.pl/o/mp-1oAPCAY0?t=148&s=site&k=start",
+      "summary": "Odcinek analizuje sytuację na froncie w Ukrainie oraz wewnętrzne procesy konsolidacji władzy w Rosji. Najważniejszym wnioskiem jest teza, że wojna potrwa dłużej, a Rosja może dążyć do eskalacji z Europą, by osłabić pomoc dla Kijowa.",
+      "title_answer": "Raczej tak: Łotwa jest uznawana za najskuteczniejszy kierunek ataku, a Estonia ma pełnić rolę zakładnika wobec Obwodu Królewieckiego.",
+      "title_answer_t": "1:03:38",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/mp-1oAPCAY0?t=3818&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura mają sensacyjną formę, ale treść odpowiada na postawione pytania.",
+      "thumbnail_text": "ROSJA CHCE ESKALACJI? PAŃSTWA BAŁTYCKIE ZAGROŻONE?",
+      "thumbnail_answer": "Raczej tak: w Rosji istnieje presja na eskalację wobec Europy w celu ograniczenia wsparcia dla Ukrainy, a państwa bałtyckie są zagrożone, zwłaszcza Łotwa.",
+      "thumbnail_t": "51:36",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/mp-1oAPCAY0?t=3096&s=site&k=thumb",
+      "published": "2026-12-20T00:14:38+00:00",
+      "highlights": [
+        {
+          "t": "4:09",
+          "url": "https://podcast-digest.novvicki.pl/o/mp-1oAPCAY0?t=249&s=site&k=moment",
+          "topic": "Wojna nie zakończy się w przyszłym roku z różnych względów.",
+          "replayed": false
+        },
+        {
+          "t": "25:32",
+          "url": "https://podcast-digest.novvicki.pl/o/mp-1oAPCAY0?t=1532&s=site&k=moment",
+          "topic": "Rosja stosuje mobilizację kropelkową, przez co nie brakuje jej żołnierzy.",
+          "replayed": false
+        },
+        {
+          "t": "31:20",
+          "url": "https://podcast-digest.novvicki.pl/o/mp-1oAPCAY0?t=1880&s=site&k=moment",
+          "topic": "Ukraińcy wykorzystują bezwładność rosyjskiej logistyki na linii frontu.",
+          "replayed": false
+        },
+        {
+          "t": "1:05:14",
+          "url": "https://podcast-digest.novvicki.pl/o/mp-1oAPCAY0?t=3914&s=site&k=moment",
+          "topic": "Łotwa jest najbardziej wydajnym kierunkiem potencjalnego ataku Rosji.",
           "replayed": false
         }
       ]

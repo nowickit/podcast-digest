@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T21:08:37+00:00",
+  "updated": "2026-12-21T01:51:10+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -98,11 +98,11 @@
     },
     {
       "channel": "Mateusz Lachowski - Korespondent PL",
-      "episodes": 6,
-      "rated": 6,
+      "episodes": 7,
+      "rated": 7,
       "clickbait": {
         "nie": 3,
-        "trochę": 2,
+        "trochę": 3,
         "tak": 1
       },
       "tracked": 12,
@@ -110,10 +110,10 @@
       "thumb_tracked": 12,
       "thumb_changed": 3,
       "direct_starts": 2,
-      "last_published": "2026-12-17T17:49:39+00:00",
-      "clickbait_index": 33,
-      "avg_start_s": 67,
-      "avg_duration_s": 4639
+      "last_published": "2026-12-20T00:14:38+00:00",
+      "clickbait_index": 36,
+      "avg_start_s": 79,
+      "avg_duration_s": 4738
     },
     {
       "channel": "Nie wiem, ale się dowiem!",
@@ -136,11 +136,11 @@
     },
     {
       "channel": "Przemek Górczyk Podcast",
-      "episodes": 8,
-      "rated": 8,
+      "episodes": 9,
+      "rated": 9,
       "clickbait": {
         "nie": 4,
-        "trochę": 2,
+        "trochę": 3,
         "tak": 2
       },
       "tracked": 9,
@@ -148,10 +148,10 @@
       "thumb_tracked": 7,
       "thumb_changed": 2,
       "direct_starts": 0,
-      "last_published": "2026-12-17T15:57:52+00:00",
-      "clickbait_index": 38,
-      "avg_start_s": 144,
-      "avg_duration_s": 6162
+      "last_published": "2026-12-20T15:57:42+00:00",
+      "clickbait_index": 39,
+      "avg_start_s": 152,
+      "avg_duration_s": 6368
     },
     {
       "channel": "Radio Naukowe",
