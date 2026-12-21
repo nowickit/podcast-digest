@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-21T18:15:27+00:00",
+  "updated": "2026-12-21T21:46:00+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
-      "episodes": 5,
-      "rated": 5,
+      "episodes": 6,
+      "rated": 6,
       "clickbait": {
-        "nie": 3,
+        "nie": 4,
         "trochę": 2,
         "tak": 0
       },
@@ -15,10 +15,10 @@
       "thumb_tracked": 8,
       "thumb_changed": 0,
       "direct_starts": 1,
-      "last_published": "2026-12-14T17:00:38+00:00",
-      "clickbait_index": 20,
-      "avg_start_s": 37,
-      "avg_duration_s": 2860
+      "last_published": "2026-12-21T17:00:10+00:00",
+      "clickbait_index": 17,
+      "avg_start_s": 40,
+      "avg_duration_s": 2576
     },
     {
       "channel": "Good Times Bad Times Polska",
@@ -79,22 +79,22 @@
     },
     {
       "channel": "Marcin Iwuć",
-      "episodes": 7,
-      "rated": 7,
+      "episodes": 8,
+      "rated": 8,
       "clickbait": {
         "nie": 0,
-        "trochę": 6,
+        "trochę": 7,
         "tak": 1
       },
       "tracked": 14,
       "title_changed": 6,
       "thumb_tracked": 12,
       "thumb_changed": 4,
-      "direct_starts": 4,
-      "last_published": "2026-12-16T12:41:27+00:00",
-      "clickbait_index": 57,
-      "avg_start_s": 19,
-      "avg_duration_s": 2117
+      "direct_starts": 5,
+      "last_published": "2026-12-21T16:49:01+00:00",
+      "clickbait_index": 56,
+      "avg_start_s": 17,
+      "avg_duration_s": 1967
     },
     {
       "channel": "Mateusz Lachowski - Korespondent PL",
@@ -193,10 +193,10 @@
     },
     {
       "channel": "TERAZ WP",
-      "episodes": 28,
-      "rated": 28,
+      "episodes": 29,
+      "rated": 29,
       "clickbait": {
-        "nie": 11,
+        "nie": 12,
         "trochę": 13,
         "tak": 4
       },
@@ -204,11 +204,11 @@
       "title_changed": 9,
       "thumb_tracked": 28,
       "thumb_changed": 3,
-      "direct_starts": 8,
-      "last_published": "2026-12-20T16:00:21+00:00",
-      "clickbait_index": 38,
-      "avg_start_s": 80,
-      "avg_duration_s": 4597
+      "direct_starts": 9,
+      "last_published": "2026-12-21T18:00:18+00:00",
+      "clickbait_index": 36,
+      "avg_start_s": 77,
+      "avg_duration_s": 4594
     },
     {
       "channel": "This is IT",

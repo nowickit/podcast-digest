@@ -1,15 +1,24 @@
 {
-  "updated": "2026-12-21T18:15:27+00:00",
+  "updated": "2026-12-21T21:46:00+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 39,
+      "episodes": 40,
       "channels": 6,
       "first": "2026-11-14T00:00:00+00:00",
-      "last": "2026-12-21T08:31:33+00:00",
+      "last": "2026-12-21T18:00:18+00:00",
       "items": [
+        {
+          "id": "dDDUuv0yE7Y",
+          "channel": "TERAZ WP",
+          "title": "Czy czeka nas \"nowa Jałta\" - o zbliżeniu Rosji i USA II Zychowicz, Parafianowicz II Teraz Debata #12",
+          "published": "2026-12-21T18:00:18+00:00",
+          "claim": "Konflikt na Ukrainie może przekształcić się w nowy rodzaj zamrożonej wojny",
+          "t": "55:02",
+          "url": "https://podcast-digest.novvicki.pl/o/dDDUuv0yE7Y?t=3302&s=site&k=moment"
+        },
         {
           "id": "4U3CTleepCw",
           "channel": "HISTORIA REALNA",
@@ -364,7 +373,7 @@
       ],
       "hype": 100,
       "impact": 50,
-      "description": "Podcasty informują o atakach na most krymski, stratach Rosji oraz roli Polski w zestrzeliwaniu rakiet. Pojawiają się rozbieżne opinie dotyczące czasu zakończenia wojny oraz oceny konfliktu jako problemu państw zachodnich."
+      "description": "Podcasty analizują straty rosyjskie, ataki na most krymski oraz perspektywy zakończenia wojny i bezpieczeństwo Polski. Różnią się w ocenie wpływu konfliktu na państwa zachodnie oraz przewidywanym czasie jego trwania."
     },
     {
       "name": "Sztuczna inteligencja",
@@ -574,9 +583,203 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 56,
+      "hype": 55,
       "impact": 58,
       "description": "Sztuczna inteligencja przyspiesza odkrycia naukowe i prototypowanie, ale budzi obawy o wyniki uczniów oraz błędne rozumienie intencji. Wskazano na jej zastosowania w wojsku, astronomii i matematyce oraz potencjał kwantowy."
+    },
+    {
+      "name": "Obronność Polski",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 20,
+      "channels": 6,
+      "first": "2026-11-17T15:20:25+00:00",
+      "last": "2026-12-21T18:00:18+00:00",
+      "items": [
+        {
+          "id": "dDDUuv0yE7Y",
+          "channel": "TERAZ WP",
+          "title": "Czy czeka nas \"nowa Jałta\" - o zbliżeniu Rosji i USA II Zychowicz, Parafianowicz II Teraz Debata #12",
+          "published": "2026-12-21T18:00:18+00:00",
+          "claim": "Polska powinna budować własną siłę militarną i autonomię zamiast polegać tylko na gwarancjach zewnętrznych",
+          "t": "3:07",
+          "url": "https://podcast-digest.novvicki.pl/o/dDDUuv0yE7Y?t=187&s=site&k=moment"
+        },
+        {
+          "id": "1C4KRvH8xR8",
+          "channel": "Kanał Otwarty",
+          "title": "Jeśli pozwolisz bandycie wybijać okna, wywali ci drzwi. Prof. Andrew Michta ostrzega przed Rosją",
+          "published": "2026-12-19T07:00:28+00:00",
+          "claim": "Polska musi budować regionalne struktury współpracy wojskowej w korytarzu północno-wschodnim",
+          "t": "12:59",
+          "url": "https://podcast-digest.novvicki.pl/o/1C4KRvH8xR8?t=779&s=site&k=moment"
+        },
+        {
+          "id": "8xXzExl-AQ0",
+          "channel": "Kanał Otwarty",
+          "title": "Rosyjskie wojska przetrwałyby 2 tygodnie?Płk Piotr Lewandowski o możliwym ataku na państwa bałtyckie",
+          "published": "2026-12-16T07:00:10+00:00",
+          "claim": "Polska powinna zwiększyć liczbę par dyżurnych samolotów natowskich",
+          "t": "10:05",
+          "url": "https://podcast-digest.novvicki.pl/o/8xXzExl-AQ0?t=605&s=site&k=moment"
+        },
+        {
+          "id": "onUlhmVnh7E",
+          "channel": "HISTORIA REALNA",
+          "title": "Nawrocki u Trumpa! Przemówienie Putina. Ławrow na bankiecie. Kulisy G20 — Piotr Zychowicz",
+          "published": "2026-12-15T09:54:24+00:00",
+          "claim": "Polska podpisała umowę na zakup bezzałogowych pojazdów rozpoznawczo bojowych Goblin",
+          "t": "51:23",
+          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=3083&s=site&k=moment"
+        },
+        {
+          "id": "8i8X1JZ_-nI",
+          "channel": "Kanał Otwarty",
+          "title": "15.12: Rosja zapowiada zawieszenie broni, wojsko będzie ochraniać polskie fabryki amunicji",
+          "published": "2026-12-15T05:00:39+00:00",
+          "claim": "Wojsko będzie chronić fabryki amunicji przed aktami sabotażu",
+          "t": "5:40",
+          "url": "https://podcast-digest.novvicki.pl/o/8i8X1JZ_-nI?t=340&s=site&k=moment"
+        },
+        {
+          "id": "K3bmtM_oWhs",
+          "channel": "HISTORIA REALNA",
+          "title": "1,800 rannych! Gigantyczna eksplozja fabryki amunicji. Trump broni Putina! - Piotr Zychowicz",
+          "published": "2026-12-14T09:58:18+00:00",
+          "claim": "Zakład Nitrochem w Bydgoszczy jest ostatnim dużym producentem trotylu w Europie poza Rosją",
+          "t": "18:23",
+          "url": "https://podcast-digest.novvicki.pl/o/K3bmtM_oWhs?t=1103&s=site&k=moment"
+        },
+        {
+          "id": "U6YEqUROqB0",
+          "channel": "Kanał Otwarty",
+          "title": "Szef FBI w Moskwie. Co Amerykanie potajemnie ustalają z Rosją? ppłk rez. Maciej Korowaj",
+          "published": "2026-12-10T10:58:05+00:00",
+          "claim": "Polska powinna wykazać determinację w obronie terytorium poprzez asertywne działania",
+          "t": "31:33",
+          "url": "https://podcast-digest.novvicki.pl/o/U6YEqUROqB0?t=1893&s=site&k=moment"
+        },
+        {
+          "id": "HP412D2wqCQ",
+          "channel": "HISTORIA REALNA",
+          "title": "Rakiety Putina! NATO boi się eskalacji: Polsko radź sobie sama - Zbigniew Parafianowicz i Zychowicz",
+          "published": "2026-12-09T17:45:03+00:00",
+          "claim": "Polska buduje system obrony przeciwlotniczej, ale decyzje o zakupach zapadły zbyt późno",
+          "t": "47:45",
+          "url": "https://podcast-digest.novvicki.pl/o/HP412D2wqCQ?t=2865&s=site&k=moment"
+        },
+        {
+          "id": "_kiGwypygoM",
+          "channel": "HISTORIA REALNA",
+          "title": "Rosja szykuje atak? Komandosi i samoloty. Napięcie na Bałtyku wzrasta! - Marek Budzisz i Zychowicz",
+          "published": "2026-12-07T15:55:59+00:00",
+          "claim": "Polska nie posiada zdolności do przechwytywania rakiet H-101 i odpowiedzi odwetowej",
+          "t": "53:11",
+          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=3191&s=site&k=moment"
+        },
+        {
+          "id": "77ur4_t732A",
+          "channel": "Strategy&Future",
+          "title": "Dynamiczna sytuacja bezpieczeństwa w naszym regionie |Jacek Bartosiak Albert Świdziński Marek Stefan",
+          "published": "2026-12-04T14:17:23+00:00",
+          "claim": "Polskie władze składają puste deklaracje niezgodne z realnymi zdolnościami obronnymi",
+          "t": "12:02",
+          "url": "https://podcast-digest.novvicki.pl/o/77ur4_t732A?t=722&s=site&k=moment"
+        },
+        {
+          "id": "ogTa-nroHKg",
+          "channel": "Kanał Otwarty",
+          "title": "To oznacza większe ciężary dla Polski -  Marek Budzisz o cenie przegranej Ukrainy. Fragment rozmowy",
+          "published": "2026-12-04T07:00:22+00:00",
+          "claim": "Kapitulacja Ukrainy może wymusić wydatki na zbrojenia na poziomie 15% PKB",
+          "t": "4:18",
+          "url": "https://podcast-digest.novvicki.pl/o/ogTa-nroHKg?t=258&s=site&k=moment"
+        },
+        {
+          "id": "AqHUAwdxISU",
+          "channel": "TERAZ WP",
+          "title": "Rosyjskie rakiety, policja i specjalsi. Polska zdała test odporności? | Płk Lewandowski | TERAZ WP",
+          "published": "2026-12-02T18:00:38+00:00",
+          "claim": "Polska ma poważne ograniczenia w obronie przeciwlotniczej i buduje systemy Patriot",
+          "t": "28:38",
+          "url": "https://podcast-digest.novvicki.pl/o/AqHUAwdxISU?t=1718&s=site&k=moment"
+        },
+        {
+          "id": "EPcqlEtQKFM",
+          "channel": "HISTORIA REALNA",
+          "title": "Zatrzymać i zniszczyć! Generał Kukuła ujawnia plan wojny z Rosją! — gen. Bogusław Samol i Zychowicz",
+          "published": "2026-12-02T14:30:53+00:00",
+          "claim": "Teoria zwycięstwa generała Kukuły nie stanowi kompletnego planu obronnego i wykazuje brak strategii bezpieczeństwa narodowego",
+          "t": "4:48",
+          "url": "https://podcast-digest.novvicki.pl/o/EPcqlEtQKFM?t=288&s=site&k=moment"
+        },
+        {
+          "id": "LquYtD6fUkc",
+          "channel": "HISTORIA REALNA",
+          "title": "Atak na Moskwę! Eskalacja: USA zgodzą się na zestrzeliwanie rakiet nad Ukrainą? — Piotr Zychowicz",
+          "published": "2026-12-02T08:53:52+00:00",
+          "claim": "Polska może zestrzeliwać rakiety w swojej przestrzeni powietrznej",
+          "t": "16:17",
+          "url": "https://podcast-digest.novvicki.pl/o/LquYtD6fUkc?t=977&s=site&k=moment"
+        },
+        {
+          "id": "vFna-LhU1zU",
+          "channel": "HISTORIA REALNA",
+          "title": "Palantir w Polsce! Rewolucja AI w armii czy zagrożenie? — Albert Świdziński i Zychowicz",
+          "published": "2026-11-30T19:00:09+00:00",
+          "claim": "Polska powinna budować własne systemy obronne na wzór Izraela",
+          "t": "14:36",
+          "url": "https://podcast-digest.novvicki.pl/o/vFna-LhU1zU?t=876&s=site&k=moment"
+        },
+        {
+          "id": "HWlRrdNOU3M",
+          "channel": "TERAZ WP",
+          "title": "Rosja czy NATO? Kto wyznaczy kolejną granicę? Parafianowicz odpowiada na Wasze pytania | Teraz WP",
+          "published": "2026-11-30T15:31:52+00:00",
+          "claim": "Polska nie udostępnia swojej przestrzeni powietrznej dla dronów ukraińskich",
+          "t": "27:45",
+          "url": "https://podcast-digest.novvicki.pl/o/HWlRrdNOU3M?t=1665&s=site&k=moment"
+        },
+        {
+          "id": "u9IWJdiJErw",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Rosja szykuje się na NATO? Czy powinniśmy niszczyć wrogie rakiety? mjr Michał Fiszer i M. Lachowski",
+          "published": "2026-11-29T18:02:08+00:00",
+          "claim": "Polska powinna wprowadzić strefę buforową do zestrzeliwania dronów bez wzrokowej identyfikacji",
+          "t": "14:04",
+          "url": "https://podcast-digest.novvicki.pl/o/u9IWJdiJErw?t=844&s=site&k=moment"
+        },
+        {
+          "id": "EFdp0H7jN_U",
+          "channel": "HISTORIA REALNA",
+          "title": "Pakt Trump-Putin! NATO się rozpadnie? Co z Polską? - Jacek Bartosiak i Piotr Zychowicz",
+          "published": "2026-11-27T19:00:08+00:00",
+          "claim": "Polska musi rozwijać własne zdolności obronne i niezależną strategię przed rakietami zamiast polegać na sojusznikach",
+          "t": "6:11",
+          "url": "https://podcast-digest.novvicki.pl/o/EFdp0H7jN_U?t=371&s=site&k=moment"
+        },
+        {
+          "id": "3YVkFFw1ycc",
+          "channel": "Strategy&Future",
+          "title": "Stefan, Budzisz, Świdziński | Rosyjska strategia salami wobec Europy i przyszłość NATO | S&F",
+          "published": "2026-11-26T20:30:49+00:00",
+          "claim": "Polska nie jest samodzielna w konflikcie z Rosją i nie rozwija własnej zdolności eskalacyjnej",
+          "t": "17:22",
+          "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=1042&s=site&k=moment"
+        },
+        {
+          "id": "UVm_wdJ1YLg",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Polska buduje przemysł przyszłości. Od kosmosu po technologie wojskowe.",
+          "published": "2026-11-17T15:20:25+00:00",
+          "claim": "Polskie firmy dostarczają systemy łączności dla armii i NATO oraz kryptografię postkwantową",
+          "t": "19:55",
+          "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
+        }
+      ],
+      "hype": 50,
+      "impact": 50,
+      "description": "Podcasty wskazują na potrzebę budowy autonomii militarnej, regionalnej współpracy i asertywności w obronie terytorium. Wspominają o zakupach pojazdów Goblin, ochronie fabryk amunicji oraz spóźnionych decyzjach o systemie przeciwlotniczym."
     },
     {
       "name": "Obronność NATO",
@@ -768,194 +971,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 51,
+      "hype": 50,
       "impact": 33,
       "description": "Podcasty wskazują na brak gotowości operacyjnej i woli politycznej NATO w kwestii strącania pocisków nad Ukrainą oraz obrony Polski przed zagrożeniami hybrydowymi. Zwracają uwagę na deficyty sił wysokiej gotowości i ryzyko przerzucenia odpowiedzialności za obronę na Europę."
-    },
-    {
-      "name": "Obronność Polski",
-      "world": "Geopolityka i wojna",
-      "ring": "NOW",
-      "episodes": 19,
-      "channels": 6,
-      "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-19T07:00:28+00:00",
-      "items": [
-        {
-          "id": "1C4KRvH8xR8",
-          "channel": "Kanał Otwarty",
-          "title": "Jeśli pozwolisz bandycie wybijać okna, wywali ci drzwi. Prof. Andrew Michta ostrzega przed Rosją",
-          "published": "2026-12-19T07:00:28+00:00",
-          "claim": "Polska musi budować regionalne struktury współpracy wojskowej w korytarzu północno-wschodnim",
-          "t": "12:59",
-          "url": "https://podcast-digest.novvicki.pl/o/1C4KRvH8xR8?t=779&s=site&k=moment"
-        },
-        {
-          "id": "8xXzExl-AQ0",
-          "channel": "Kanał Otwarty",
-          "title": "Rosyjskie wojska przetrwałyby 2 tygodnie?Płk Piotr Lewandowski o możliwym ataku na państwa bałtyckie",
-          "published": "2026-12-16T07:00:10+00:00",
-          "claim": "Polska powinna zwiększyć liczbę par dyżurnych samolotów natowskich",
-          "t": "10:05",
-          "url": "https://podcast-digest.novvicki.pl/o/8xXzExl-AQ0?t=605&s=site&k=moment"
-        },
-        {
-          "id": "onUlhmVnh7E",
-          "channel": "HISTORIA REALNA",
-          "title": "Nawrocki u Trumpa! Przemówienie Putina. Ławrow na bankiecie. Kulisy G20 — Piotr Zychowicz",
-          "published": "2026-12-15T09:54:24+00:00",
-          "claim": "Polska podpisała umowę na zakup bezzałogowych pojazdów rozpoznawczo bojowych Goblin",
-          "t": "51:23",
-          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=3083&s=site&k=moment"
-        },
-        {
-          "id": "8i8X1JZ_-nI",
-          "channel": "Kanał Otwarty",
-          "title": "15.12: Rosja zapowiada zawieszenie broni, wojsko będzie ochraniać polskie fabryki amunicji",
-          "published": "2026-12-15T05:00:39+00:00",
-          "claim": "Wojsko będzie chronić fabryki amunicji przed aktami sabotażu",
-          "t": "5:40",
-          "url": "https://podcast-digest.novvicki.pl/o/8i8X1JZ_-nI?t=340&s=site&k=moment"
-        },
-        {
-          "id": "K3bmtM_oWhs",
-          "channel": "HISTORIA REALNA",
-          "title": "1,800 rannych! Gigantyczna eksplozja fabryki amunicji. Trump broni Putina! - Piotr Zychowicz",
-          "published": "2026-12-14T09:58:18+00:00",
-          "claim": "Zakład Nitrochem w Bydgoszczy jest ostatnim dużym producentem trotylu w Europie poza Rosją",
-          "t": "18:23",
-          "url": "https://podcast-digest.novvicki.pl/o/K3bmtM_oWhs?t=1103&s=site&k=moment"
-        },
-        {
-          "id": "U6YEqUROqB0",
-          "channel": "Kanał Otwarty",
-          "title": "Szef FBI w Moskwie. Co Amerykanie potajemnie ustalają z Rosją? ppłk rez. Maciej Korowaj",
-          "published": "2026-12-10T10:58:05+00:00",
-          "claim": "Polska powinna wykazać determinację w obronie terytorium poprzez asertywne działania",
-          "t": "31:33",
-          "url": "https://podcast-digest.novvicki.pl/o/U6YEqUROqB0?t=1893&s=site&k=moment"
-        },
-        {
-          "id": "HP412D2wqCQ",
-          "channel": "HISTORIA REALNA",
-          "title": "Rakiety Putina! NATO boi się eskalacji: Polsko radź sobie sama - Zbigniew Parafianowicz i Zychowicz",
-          "published": "2026-12-09T17:45:03+00:00",
-          "claim": "Polska buduje system obrony przeciwlotniczej, ale decyzje o zakupach zapadły zbyt późno",
-          "t": "47:45",
-          "url": "https://podcast-digest.novvicki.pl/o/HP412D2wqCQ?t=2865&s=site&k=moment"
-        },
-        {
-          "id": "_kiGwypygoM",
-          "channel": "HISTORIA REALNA",
-          "title": "Rosja szykuje atak? Komandosi i samoloty. Napięcie na Bałtyku wzrasta! - Marek Budzisz i Zychowicz",
-          "published": "2026-12-07T15:55:59+00:00",
-          "claim": "Polska nie posiada zdolności do przechwytywania rakiet H-101 i odpowiedzi odwetowej",
-          "t": "53:11",
-          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=3191&s=site&k=moment"
-        },
-        {
-          "id": "77ur4_t732A",
-          "channel": "Strategy&Future",
-          "title": "Dynamiczna sytuacja bezpieczeństwa w naszym regionie |Jacek Bartosiak Albert Świdziński Marek Stefan",
-          "published": "2026-12-04T14:17:23+00:00",
-          "claim": "Polskie władze składają puste deklaracje niezgodne z realnymi zdolnościami obronnymi",
-          "t": "12:02",
-          "url": "https://podcast-digest.novvicki.pl/o/77ur4_t732A?t=722&s=site&k=moment"
-        },
-        {
-          "id": "ogTa-nroHKg",
-          "channel": "Kanał Otwarty",
-          "title": "To oznacza większe ciężary dla Polski -  Marek Budzisz o cenie przegranej Ukrainy. Fragment rozmowy",
-          "published": "2026-12-04T07:00:22+00:00",
-          "claim": "Kapitulacja Ukrainy może wymusić wydatki na zbrojenia na poziomie 15% PKB",
-          "t": "4:18",
-          "url": "https://podcast-digest.novvicki.pl/o/ogTa-nroHKg?t=258&s=site&k=moment"
-        },
-        {
-          "id": "AqHUAwdxISU",
-          "channel": "TERAZ WP",
-          "title": "Rosyjskie rakiety, policja i specjalsi. Polska zdała test odporności? | Płk Lewandowski | TERAZ WP",
-          "published": "2026-12-02T18:00:38+00:00",
-          "claim": "Polska ma poważne ograniczenia w obronie przeciwlotniczej i buduje systemy Patriot",
-          "t": "28:38",
-          "url": "https://podcast-digest.novvicki.pl/o/AqHUAwdxISU?t=1718&s=site&k=moment"
-        },
-        {
-          "id": "EPcqlEtQKFM",
-          "channel": "HISTORIA REALNA",
-          "title": "Zatrzymać i zniszczyć! Generał Kukuła ujawnia plan wojny z Rosją! — gen. Bogusław Samol i Zychowicz",
-          "published": "2026-12-02T14:30:53+00:00",
-          "claim": "Teoria zwycięstwa generała Kukuły nie stanowi kompletnego planu obronnego i wykazuje brak strategii bezpieczeństwa narodowego",
-          "t": "4:48",
-          "url": "https://podcast-digest.novvicki.pl/o/EPcqlEtQKFM?t=288&s=site&k=moment"
-        },
-        {
-          "id": "LquYtD6fUkc",
-          "channel": "HISTORIA REALNA",
-          "title": "Atak na Moskwę! Eskalacja: USA zgodzą się na zestrzeliwanie rakiet nad Ukrainą? — Piotr Zychowicz",
-          "published": "2026-12-02T08:53:52+00:00",
-          "claim": "Polska może zestrzeliwać rakiety w swojej przestrzeni powietrznej",
-          "t": "16:17",
-          "url": "https://podcast-digest.novvicki.pl/o/LquYtD6fUkc?t=977&s=site&k=moment"
-        },
-        {
-          "id": "vFna-LhU1zU",
-          "channel": "HISTORIA REALNA",
-          "title": "Palantir w Polsce! Rewolucja AI w armii czy zagrożenie? — Albert Świdziński i Zychowicz",
-          "published": "2026-11-30T19:00:09+00:00",
-          "claim": "Polska powinna budować własne systemy obronne na wzór Izraela",
-          "t": "14:36",
-          "url": "https://podcast-digest.novvicki.pl/o/vFna-LhU1zU?t=876&s=site&k=moment"
-        },
-        {
-          "id": "HWlRrdNOU3M",
-          "channel": "TERAZ WP",
-          "title": "Rosja czy NATO? Kto wyznaczy kolejną granicę? Parafianowicz odpowiada na Wasze pytania | Teraz WP",
-          "published": "2026-11-30T15:31:52+00:00",
-          "claim": "Polska nie udostępnia swojej przestrzeni powietrznej dla dronów ukraińskich",
-          "t": "27:45",
-          "url": "https://podcast-digest.novvicki.pl/o/HWlRrdNOU3M?t=1665&s=site&k=moment"
-        },
-        {
-          "id": "u9IWJdiJErw",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "Rosja szykuje się na NATO? Czy powinniśmy niszczyć wrogie rakiety? mjr Michał Fiszer i M. Lachowski",
-          "published": "2026-11-29T18:02:08+00:00",
-          "claim": "Polska powinna wprowadzić strefę buforową do zestrzeliwania dronów bez wzrokowej identyfikacji",
-          "t": "14:04",
-          "url": "https://podcast-digest.novvicki.pl/o/u9IWJdiJErw?t=844&s=site&k=moment"
-        },
-        {
-          "id": "EFdp0H7jN_U",
-          "channel": "HISTORIA REALNA",
-          "title": "Pakt Trump-Putin! NATO się rozpadnie? Co z Polską? - Jacek Bartosiak i Piotr Zychowicz",
-          "published": "2026-11-27T19:00:08+00:00",
-          "claim": "Polska musi rozwijać własne zdolności obronne i niezależną strategię przed rakietami zamiast polegać na sojusznikach",
-          "t": "6:11",
-          "url": "https://podcast-digest.novvicki.pl/o/EFdp0H7jN_U?t=371&s=site&k=moment"
-        },
-        {
-          "id": "3YVkFFw1ycc",
-          "channel": "Strategy&Future",
-          "title": "Stefan, Budzisz, Świdziński | Rosyjska strategia salami wobec Europy i przyszłość NATO | S&F",
-          "published": "2026-11-26T20:30:49+00:00",
-          "claim": "Polska nie jest samodzielna w konflikcie z Rosją i nie rozwija własnej zdolności eskalacyjnej",
-          "t": "17:22",
-          "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=1042&s=site&k=moment"
-        },
-        {
-          "id": "UVm_wdJ1YLg",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Polska buduje przemysł przyszłości. Od kosmosu po technologie wojskowe.",
-          "published": "2026-11-17T15:20:25+00:00",
-          "claim": "Polskie firmy dostarczają systemy łączności dla armii i NATO oraz kryptografię postkwantową",
-          "t": "19:55",
-          "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
-        }
-      ],
-      "hype": 49,
-      "impact": 50,
-      "description": "Podcasty wskazują na zakupy dronów Goblin, ochronę fabryk amunicji oraz budowę obrony przeciwlotniczej przy jednoczesnych brakach w przechwytywaniu rakiet H 101. Podkreślają potrzebę regionalnej współpracy wojskowej, zwiększenia liczby samolotów natowskich i asertywności w obronie terytorium."
     },
     {
       "name": "Relacje USA i Polski",
@@ -1224,7 +1242,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=1864&s=site&k=moment"
         }
       ],
-      "hype": 31,
+      "hype": 30,
       "impact": 33,
       "description": "Podcasty wskazują na ogromny deficyt handlowy Polski z Chinami oraz uzależnienie Europy od chińskich surowców i technologii. Pojawiają się rozbieżne oceny wizyty Donalda Tuska, która z jednej strony przywróciła połączenie lotnicze, a z drugiej nie przyniosła przełomów gospodarczych."
     },
@@ -1319,7 +1337,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
         }
       ],
-      "hype": 23,
+      "hype": 22,
       "impact": 42,
       "description": "Rosja prowadzi wojnę hybrydową poprzez cyberataki na Orlen i Tauron, sabotaże w Serbii oraz próby podpaleń w Gdańsku. Działania obejmują walkę radioelektroniczną przy obwodzie królewieckim oraz koncepcję grillowania szaszłyków."
     },
@@ -1327,11 +1345,20 @@
       "name": "Relacje USA i Rosji",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 8,
-      "channels": 3,
+      "episodes": 9,
+      "channels": 4,
       "first": "2026-12-07T09:48:52+00:00",
-      "last": "2026-12-18T15:07:07+00:00",
+      "last": "2026-12-21T18:00:18+00:00",
       "items": [
+        {
+          "id": "dDDUuv0yE7Y",
+          "channel": "TERAZ WP",
+          "title": "Czy czeka nas \"nowa Jałta\" - o zbliżeniu Rosji i USA II Zychowicz, Parafianowicz II Teraz Debata #12",
+          "published": "2026-12-21T18:00:18+00:00",
+          "claim": "Zbliżenie USA i Rosji może przypominać nową Jałtę i zagrażać interesom Polski",
+          "t": "31:12",
+          "url": "https://podcast-digest.novvicki.pl/o/dDDUuv0yE7Y?t=1872&s=site&k=moment"
+        },
         {
           "id": "t7Ife4qD4VM",
           "channel": "Strategy&Future",
@@ -1405,9 +1432,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=947&s=site&k=moment"
         }
       ],
-      "hype": 21,
-      "impact": 25,
-      "description": "Podcasty wskazują na dążenia USA do osłabienia relacji Rosji z Chinami oraz tajne działania dyplomatyczne, w tym wizytę szefa FBI w Moskwie. Pojawiają się rozbieżności między strategią równoważenia sił a ryzykiem resetu relacji kosztem Polski i Ukrainy."
+      "hype": 22,
+      "impact": 33,
+      "description": "Podcasty wskazują na dążenia USA do współpracy z Rosją przeciwko Chinom oraz ryzyko resetu relacji kosztem Polski i Ukrainy. Wspominają o tajnej wizycie szefa FBI w Moskwie oraz negocjacjach Trumpa w sprawie rozejmu."
     },
     {
       "name": "Bezpieczeństwo w Polsce",
@@ -1772,7 +1799,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=910&s=site&k=moment"
         }
       ],
-      "hype": 13,
+      "hype": 12,
       "impact": 25,
       "description": "Podcasty przedstawiają Rosję jako agresora stosującego taktykę salami oraz agentów jednorazowych, przy czym wskazują na możliwość jej konwencjonalnej porażki. Pojawiają się analizy krytyczne wobec mitu dobrych Rosjan oraz kontrowersyjne opinie o państwie jako agresorze."
     },
@@ -1831,7 +1858,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?s=site&k=start"
         }
       ],
-      "hype": 13,
+      "hype": 12,
       "impact": 25,
       "description": "Strategia inwestycyjna powinna opierać się na dywersyfikacji portfela poprzez akcje, obligacje i złoto w celu ograniczenia spadków. Podkreślono znaczenie wytrwałości inwestora oraz długoterminowe podejście Warrena Buffetta do niedoszacowanych spółek."
     },
@@ -1986,6 +2013,56 @@
       "description": "Podcasty wskazują na ogromne straty Rosji, wymieniając ubytek 3,2 miliona ludności oraz śmierć 65 procent mężczyzn w wieku 18 do 24 lat. Zgadzają się co do wysokiej liczby poległych żołnierzy, szacując ją na ponad 700 tysięcy lub dokładnie 720 000 do września 2026 roku."
     },
     {
+      "name": "Emocje mężczyzn",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NOW",
+      "episodes": 4,
+      "channels": 3,
+      "first": "2026-11-23T18:35:02+00:00",
+      "last": "2026-12-21T17:00:10+00:00",
+      "items": [
+        {
+          "id": "OO_8qxx8JLU",
+          "channel": "Czasem czuły, czasem barbarzyńca",
+          "title": "Dlaczego mężczyźni boją się konfliktów z kobietami?",
+          "published": "2026-12-21T17:00:10+00:00",
+          "claim": "Lęk przed konfliktami może wynikać z doświadczeń z dzieciństwa lub braku umiejętności komunikacyjnych",
+          "t": "2:04",
+          "url": "https://podcast-digest.novvicki.pl/o/OO_8qxx8JLU?t=124&s=site&k=moment"
+        },
+        {
+          "id": "2bpzonNJG4s",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#614 Kto Pokocha Mężczyznę, Który Jest Słaby? Jak Stworzyć Coś Śmiesznego? - Piotr Latała",
+          "published": "2026-11-29T15:58:30+00:00",
+          "claim": "Mężczyźni mają trudności z wyrażaniem swoich emocji",
+          "t": "21:15",
+          "url": "https://podcast-digest.novvicki.pl/o/2bpzonNJG4s?t=1275&s=site&k=moment"
+        },
+        {
+          "id": "u8cq86zEHdo",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "Kobiety NIE POTRZEBUJĄ JUŻ MĘŻCZYZN i nikogo nie powinno to dziwić.",
+          "published": "2026-11-26T18:04:57+00:00",
+          "claim": "Mężczyźni są zagubieni przez zmiany w rolach społecznych",
+          "t": "15:00",
+          "url": "https://podcast-digest.novvicki.pl/o/u8cq86zEHdo?t=900&s=site&k=moment"
+        },
+        {
+          "id": "qIwuc4ZSCTo",
+          "channel": "Czasem czuły, czasem barbarzyńca",
+          "title": "Dlaczego mężczyzna staje się więźniem (nie)swojego życia. Rafał Pniewski i Jacek Masłowski",
+          "published": "2026-11-23T18:35:02+00:00",
+          "claim": "Mężczyźni często żyją projektem innych zamiast własnym życiem i nie rozpoznają swoich potrzeb",
+          "t": "4:15",
+          "url": "https://podcast-digest.novvicki.pl/o/qIwuc4ZSCTo?t=255&s=site&k=moment"
+        }
+      ],
+      "hype": 10,
+      "impact": 25,
+      "description": "Mężczyźni mają trudności z wyrażaniem emocji, nie rozpoznają swoich potrzeb i czują zagubienie przez zmiany ról społecznych. Lęk przed konfliktami może wynikać z dzieciństwa lub braku umiejętności komunikacyjnych."
+    },
+    {
       "name": "Ofiary II wojny światowej",
       "world": "Historia",
       "ring": "NOW",
@@ -2086,6 +2163,56 @@
       "description": "Rynek pracy w Polsce charakteryzuje się wysoką produktywnością godzinową, ale występują problemy z niskimi płacami w handlu i nauce oraz ograniczeniami karier kobiet przez rodzicielstwo."
     },
     {
+      "name": "Relacje damsko męskie",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NOW",
+      "episodes": 4,
+      "channels": 2,
+      "first": "2026-12-07T17:00:20+00:00",
+      "last": "2026-12-21T17:00:10+00:00",
+      "items": [
+        {
+          "id": "OO_8qxx8JLU",
+          "channel": "Czasem czuły, czasem barbarzyńca",
+          "title": "Dlaczego mężczyźni boją się konfliktów z kobietami?",
+          "published": "2026-12-21T17:00:10+00:00",
+          "claim": "Unikanie różnic zdań w imię spokoju niszczy bliskość i prowadzi do utraty autonomii",
+          "t": "5:42",
+          "url": "https://podcast-digest.novvicki.pl/o/OO_8qxx8JLU?t=342&s=site&k=moment"
+        },
+        {
+          "id": "hZ38qCoHlq4",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#620 Jak Matka Robi z Syna Nieudacznika? Dlaczego Czekasz, Aż On Się Domyśli? - Agnieszka Kozak",
+          "published": "2026-12-20T15:57:42+00:00",
+          "claim": "Kobiety często nie komunikują potrzeb wprost, oczekując że partner się ich domyśli",
+          "t": "43:06",
+          "url": "https://podcast-digest.novvicki.pl/o/hZ38qCoHlq4?t=2586&s=site&k=moment"
+        },
+        {
+          "id": "iywHPoM16o4",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#618 Czego Mężczyzna Boi Się w Łóżku? Jak Mieć Lepszy Seks w Związku? - Patrycja Wonatowska",
+          "published": "2026-12-13T15:57:22+00:00",
+          "claim": "Satysfakcja z życia intymnego wynika z otwartości i traktowania seksu jako wspólnej zabawy",
+          "t": "46:26",
+          "url": "https://podcast-digest.novvicki.pl/o/iywHPoM16o4?t=2786&s=site&k=moment"
+        },
+        {
+          "id": "FCz1lCXJC3U",
+          "channel": "Czasem czuły, czasem barbarzyńca",
+          "title": "Czy kobiety naprawdę chcą wrażliwych mężczyzn? Socjolożka o relacjach damsko-męskich",
+          "published": "2026-12-07T17:00:20+00:00",
+          "claim": "Współczesne relacje są w stanie anomii z powodu braku jasnych zasad",
+          "t": "2:03",
+          "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=123&s=site&k=moment"
+        }
+      ],
+      "hype": 10,
+      "impact": 17,
+      "description": "Relacje wymagają otwartej komunikacji potrzeb i seksu oraz unikania zgody za wszelką cenę. Problemem jest brak jasnych zasad oraz oczekiwanie domyślności partnera."
+    },
+    {
       "name": "Tworzenie treści",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
@@ -2134,6 +2261,56 @@
       "hype": 10,
       "impact": 17,
       "description": "Tworzenie treści wiąże się z monetyzacją kontrowersji i upokarzaniem osób z niepełnosprawnością lub negatywnym wpływem TikToka na poczucie jakości życia. W kwestii sukcesu wskazuje się na wyższość charyzmy nad strategią."
+    },
+    {
+      "name": "Oszczędzanie pieniędzy",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 4,
+      "channels": 1,
+      "first": "2026-11-16T17:01:39+00:00",
+      "last": "2026-12-21T16:49:01+00:00",
+      "items": [
+        {
+          "id": "dHDWSOIt6OE",
+          "channel": "Marcin Iwuć",
+          "title": "Zanim zaczniesz 2027 rok, wypełnij TEN plik",
+          "published": "2026-12-21T16:49:01+00:00",
+          "claim": "Konkretny cel finansowy musi zawierać liczbę oraz datę realizacji",
+          "t": "5:54",
+          "url": "https://podcast-digest.novvicki.pl/o/dHDWSOIt6OE?t=354&s=site&k=moment"
+        },
+        {
+          "id": "g2MG0I02oSM",
+          "channel": "Marcin Iwuć",
+          "title": "Dlaczego kupujesz rzeczy, których NIE potrzebujesz?",
+          "published": "2026-11-30T16:51:23+00:00",
+          "claim": "Nawyk Najpierw płacę sobie polega na dzieleniu wypłaty na trzy części i odkładaniu środków przed zakupami",
+          "t": "15:30",
+          "url": "https://podcast-digest.novvicki.pl/o/g2MG0I02oSM?t=930&s=site&k=moment"
+        },
+        {
+          "id": "DdPoXVdCOj0",
+          "channel": "Marcin Iwuć",
+          "title": "Jak nie dać się nabrać na promocje? 5 sposobów",
+          "published": "2026-11-23T16:48:51+00:00",
+          "claim": "Droższy produkt może być tańszy w dłuższym terminie przy uwzględnieniu kosztu jednego użycia",
+          "t": "0:47",
+          "url": "https://podcast-digest.novvicki.pl/o/DdPoXVdCOj0?t=47&s=site&k=moment"
+        },
+        {
+          "id": "Fu8P_wcaiM0",
+          "channel": "Marcin Iwuć",
+          "title": "Gdzie założyć IKE lub IKZE w 2026? ❌ TYCH kont unikaj jak ognia [Ranking IKE IKZE 2026]",
+          "published": "2026-11-16T17:01:39+00:00",
+          "claim": "Transfer środków z TFI na tanie konto maklerskie pozwala na oszczędności w opłatach",
+          "t": "9:22",
+          "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?t=562&s=site&k=moment"
+        }
+      ],
+      "hype": 10,
+      "impact": 8,
+      "description": "Oszczędzanie wymaga wyznaczania celów z datą i liczbą oraz stosowania nawyku najpierw płacę sobie. Efektywność finansową zwiększa analiza kosztu jednego użycia produktu oraz transfer środków z TFI na tanie konto maklerskie."
     },
     {
       "name": "Reforma Unii Europejskiej",
@@ -2234,47 +2411,6 @@
       "hype": 10,
       "impact": 8,
       "description": "AfD przejęła władzę w landzie Saksonia Anhalt, gdzie Ulrich Sigmund został premierem i planuje reformy edukacji oraz mediów. Wzrost wpływów partii sprzyja chęci zamknięcia tematu zbrodni nazizmu, a Polska powinna z nią współpracować dla ochrony własnych interesów."
-    },
-    {
-      "name": "Emocje mężczyzn",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NOW",
-      "episodes": 3,
-      "channels": 3,
-      "first": "2026-11-23T18:35:02+00:00",
-      "last": "2026-11-29T15:58:30+00:00",
-      "items": [
-        {
-          "id": "2bpzonNJG4s",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#614 Kto Pokocha Mężczyznę, Który Jest Słaby? Jak Stworzyć Coś Śmiesznego? - Piotr Latała",
-          "published": "2026-11-29T15:58:30+00:00",
-          "claim": "Mężczyźni mają trudności z wyrażaniem swoich emocji",
-          "t": "21:15",
-          "url": "https://podcast-digest.novvicki.pl/o/2bpzonNJG4s?t=1275&s=site&k=moment"
-        },
-        {
-          "id": "u8cq86zEHdo",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "Kobiety NIE POTRZEBUJĄ JUŻ MĘŻCZYZN i nikogo nie powinno to dziwić.",
-          "published": "2026-11-26T18:04:57+00:00",
-          "claim": "Mężczyźni są zagubieni przez zmiany w rolach społecznych",
-          "t": "15:00",
-          "url": "https://podcast-digest.novvicki.pl/o/u8cq86zEHdo?t=900&s=site&k=moment"
-        },
-        {
-          "id": "qIwuc4ZSCTo",
-          "channel": "Czasem czuły, czasem barbarzyńca",
-          "title": "Dlaczego mężczyzna staje się więźniem (nie)swojego życia. Rafał Pniewski i Jacek Masłowski",
-          "published": "2026-11-23T18:35:02+00:00",
-          "claim": "Mężczyźni często żyją projektem innych zamiast własnym życiem i nie rozpoznają swoich potrzeb",
-          "t": "4:15",
-          "url": "https://podcast-digest.novvicki.pl/o/qIwuc4ZSCTo?t=255&s=site&k=moment"
-        }
-      ],
-      "hype": 8,
-      "impact": 25,
-      "description": "Mężczyźni mają trudności z wyrażaniem emocji, są zagubieni przez zmiany ról społecznych oraz nie rozpoznają własnych potrzeb. Podcasty wskazują na różne aspekty problemów mężczyzn, od kwestii komunikacyjnych po społeczne i egzystencjalne."
     },
     {
       "name": "Kryzys mieszkaniowy w Polsce",
@@ -2398,47 +2534,6 @@
       "hype": 8,
       "impact": 17,
       "description": "Chińczycy widzą w Polakach pracowitych ludzi, a niemieccy generałowie uznawali ich za mężnych przeciwników. Jednocześnie Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu."
-    },
-    {
-      "name": "Relacje damsko męskie",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NOW",
-      "episodes": 3,
-      "channels": 2,
-      "first": "2026-12-07T17:00:20+00:00",
-      "last": "2026-12-20T15:57:42+00:00",
-      "items": [
-        {
-          "id": "hZ38qCoHlq4",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#620 Jak Matka Robi z Syna Nieudacznika? Dlaczego Czekasz, Aż On Się Domyśli? - Agnieszka Kozak",
-          "published": "2026-12-20T15:57:42+00:00",
-          "claim": "Kobiety często nie komunikują potrzeb wprost, oczekując że partner się ich domyśli",
-          "t": "43:06",
-          "url": "https://podcast-digest.novvicki.pl/o/hZ38qCoHlq4?t=2586&s=site&k=moment"
-        },
-        {
-          "id": "iywHPoM16o4",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#618 Czego Mężczyzna Boi Się w Łóżku? Jak Mieć Lepszy Seks w Związku? - Patrycja Wonatowska",
-          "published": "2026-12-13T15:57:22+00:00",
-          "claim": "Satysfakcja z życia intymnego wynika z otwartości i traktowania seksu jako wspólnej zabawy",
-          "t": "46:26",
-          "url": "https://podcast-digest.novvicki.pl/o/iywHPoM16o4?t=2786&s=site&k=moment"
-        },
-        {
-          "id": "FCz1lCXJC3U",
-          "channel": "Czasem czuły, czasem barbarzyńca",
-          "title": "Czy kobiety naprawdę chcą wrażliwych mężczyzn? Socjolożka o relacjach damsko-męskich",
-          "published": "2026-12-07T17:00:20+00:00",
-          "claim": "Współczesne relacje są w stanie anomii z powodu braku jasnych zasad",
-          "t": "2:03",
-          "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=123&s=site&k=moment"
-        }
-      ],
-      "hype": 8,
-      "impact": 17,
-      "description": "Podcasty wskazują na problemy z komunikacją potrzeb oraz brak jasnych zasad w relacjach. Jednocześnie podkreślają rolę otwartości w sferze intymnej."
     },
     {
       "name": "Strategie Donalda Tuska",
@@ -2603,47 +2698,6 @@
       "hype": 8,
       "impact": 8,
       "description": "AfD dąży do zwiększenia roli Bismarcka w nauczaniu historii. Większość Niemców uważa że ich przodkowie nie byli sprawcami zbrodni."
-    },
-    {
-      "name": "Oszczędzanie pieniędzy",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NOW",
-      "episodes": 3,
-      "channels": 1,
-      "first": "2026-11-16T17:01:39+00:00",
-      "last": "2026-11-30T16:51:23+00:00",
-      "items": [
-        {
-          "id": "g2MG0I02oSM",
-          "channel": "Marcin Iwuć",
-          "title": "Dlaczego kupujesz rzeczy, których NIE potrzebujesz?",
-          "published": "2026-11-30T16:51:23+00:00",
-          "claim": "Nawyk Najpierw płacę sobie polega na dzieleniu wypłaty na trzy części i odkładaniu środków przed zakupami",
-          "t": "15:30",
-          "url": "https://podcast-digest.novvicki.pl/o/g2MG0I02oSM?t=930&s=site&k=moment"
-        },
-        {
-          "id": "DdPoXVdCOj0",
-          "channel": "Marcin Iwuć",
-          "title": "Jak nie dać się nabrać na promocje? 5 sposobów",
-          "published": "2026-11-23T16:48:51+00:00",
-          "claim": "Droższy produkt może być tańszy w dłuższym terminie przy uwzględnieniu kosztu jednego użycia",
-          "t": "0:47",
-          "url": "https://podcast-digest.novvicki.pl/o/DdPoXVdCOj0?t=47&s=site&k=moment"
-        },
-        {
-          "id": "Fu8P_wcaiM0",
-          "channel": "Marcin Iwuć",
-          "title": "Gdzie założyć IKE lub IKZE w 2026? ❌ TYCH kont unikaj jak ognia [Ranking IKE IKZE 2026]",
-          "published": "2026-11-16T17:01:39+00:00",
-          "claim": "Transfer środków z TFI na tanie konto maklerskie pozwala na oszczędności w opłatach",
-          "t": "9:22",
-          "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?t=562&s=site&k=moment"
-        }
-      ],
-      "hype": 8,
-      "impact": 8,
-      "description": "Oszczędzanie polega na nawyku płacenia sobie przed zakupami, wyborze produktów o niższym koszcie jednego użycia oraz transferze środków z TFI na tanie konto maklerskie."
     },
     {
       "name": "Polityka samorządowa",
@@ -3490,7 +3544,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
         }
       ],
-      "hype": 26,
+      "hype": 25,
       "impact": 25,
       "description": "Podcasty wskazują na pierwszy udział Polski w G20 dzięki przekroczeniu biliona dolarów PKB oraz korzyści w postaci prestiżu i relacji z liderami. Pojawia się jednak opinia o braku wpływu Europy na komunikaty końcowe szczytu."
     },
@@ -3576,7 +3630,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=1629&s=site&k=moment"
         }
       ],
-      "hype": 21,
+      "hype": 20,
       "impact": 25,
       "description": "Gadi Eisenkot został nowym premierem Izraela po zakończeniu rządów Benjamina Netanjahu. Nowy rząd to koalicja Arabów i ortodoksów, która może dążyć do wygaszenia wojny z Iranem i obniżenia cen ropy."
     },
@@ -3743,6 +3797,38 @@
       "hype": 5,
       "impact": 17,
       "description": "Indie odpowiadają za około połowę amerykańskiego importu smartfonów, a największe zyski generują etapy projektowania oraz marketingu i sprzedaży."
+    },
+    {
+      "name": "Psychologia sukcesu",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-17T14:50:15+00:00",
+      "last": "2026-12-21T16:49:01+00:00",
+      "items": [
+        {
+          "id": "dHDWSOIt6OE",
+          "channel": "Marcin Iwuć",
+          "title": "Zanim zaczniesz 2027 rok, wypełnij TEN plik",
+          "published": "2026-12-21T16:49:01+00:00",
+          "claim": "Zmiana tożsamości i małe codzienne działania są skuteczniejsze niż postanowienia noworoczne",
+          "t": "1:33",
+          "url": "https://podcast-digest.novvicki.pl/o/dHDWSOIt6OE?t=93&s=site&k=moment"
+        },
+        {
+          "id": "AzjB9phKE58",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "MILIONERZY z TikToka pokazują Ci CZYM JEST PRAWDZIWE ŻYCIE.",
+          "published": "2026-12-17T14:50:15+00:00",
+          "claim": "Heurystyka dostępności powoduje przecenianie częstotliwości szybkich sukcesów finansowych",
+          "t": "10:49",
+          "url": "https://podcast-digest.novvicki.pl/o/AzjB9phKE58?t=649&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 17,
+      "description": ""
     },
     {
       "name": "Relacje z rodzicami",
@@ -4179,7 +4265,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/mp-1oAPCAY0?t=3914&s=site&k=moment"
         }
       ],
-      "hype": 3,
+      "hype": 2,
       "impact": 8,
       "description": ""
     },
@@ -4202,7 +4288,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/J5Qh1GHqwrY?t=1059&s=site&k=moment"
         }
       ],
-      "hype": 3,
+      "hype": 2,
       "impact": 8,
       "description": ""
     },
@@ -4225,7 +4311,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/I-UIdqZeU4s?t=674&s=site&k=moment"
         }
       ],
-      "hype": 3,
+      "hype": 2,
       "impact": 8,
       "description": ""
     },
@@ -4248,7 +4334,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/MYZTyTFmEMQ?t=1925&s=site&k=moment"
         }
       ],
-      "hype": 3,
+      "hype": 2,
       "impact": 8,
       "description": ""
     },
@@ -4271,7 +4357,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/gf_PobR-9Xw?t=660&s=site&k=moment"
         }
       ],
-      "hype": 3,
+      "hype": 2,
       "impact": 8,
       "description": ""
     },
@@ -4294,7 +4380,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/-F_oeEVNf2U?t=1150&s=site&k=moment"
         }
       ],
-      "hype": 3,
+      "hype": 2,
       "impact": 8,
       "description": ""
     },
@@ -4317,7 +4403,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/gf_PobR-9Xw?t=2511&s=site&k=moment"
         }
       ],
-      "hype": 3,
+      "hype": 2,
       "impact": 8,
       "description": ""
     },
@@ -4340,7 +4426,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/mp-1oAPCAY0?t=1532&s=site&k=moment"
         }
       ],
-      "hype": 3,
+      "hype": 2,
       "impact": 8,
       "description": ""
     },
@@ -4363,7 +4449,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/MYZTyTFmEMQ?t=306&s=site&k=moment"
         }
       ],
-      "hype": 3,
+      "hype": 2,
       "impact": 8,
       "description": ""
     },
@@ -4386,7 +4472,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/XCf20mFcybk?t=2755&s=site&k=moment"
         }
       ],
-      "hype": 3,
+      "hype": 2,
       "impact": 8,
       "description": ""
     },
@@ -4409,7 +4495,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=86&s=site&k=start"
         }
       ],
-      "hype": 3,
+      "hype": 2,
       "impact": 8,
       "description": ""
     },
@@ -4432,7 +4518,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/ktVok4MnRQM?t=253&s=site&k=moment"
         }
       ],
-      "hype": 3,
+      "hype": 2,
       "impact": 8,
       "description": ""
     },
@@ -4455,7 +4541,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/KkzEZ_crAAU?t=469&s=site&k=moment"
         }
       ],
-      "hype": 3,
+      "hype": 2,
       "impact": 8,
       "description": ""
     },
@@ -4478,7 +4564,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=2694&s=site&k=moment"
         }
       ],
-      "hype": 3,
+      "hype": 2,
       "impact": 8,
       "description": ""
     },
@@ -4501,7 +4587,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/-F_oeEVNf2U?t=22&s=site&k=start"
         }
       ],
-      "hype": 3,
+      "hype": 2,
       "impact": 8,
       "description": ""
     },
@@ -4524,7 +4610,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/KkzEZ_crAAU?t=4726&s=site&k=moment"
         }
       ],
-      "hype": 3,
+      "hype": 2,
       "impact": 8,
       "description": ""
     },
@@ -4547,7 +4633,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/eNcRmg4fpN0?t=942&s=site&k=moment"
         }
       ],
-      "hype": 3,
+      "hype": 2,
       "impact": 8,
       "description": ""
     },
@@ -4570,7 +4656,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/9MUKc45mplQ?s=site&k=start"
         }
       ],
-      "hype": 3,
+      "hype": 2,
       "impact": 8,
       "description": ""
     }
