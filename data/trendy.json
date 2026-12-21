@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-21T21:46:00+00:00",
+  "updated": "2026-12-21T23:35:00+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 40,
+      "episodes": 41,
       "channels": 6,
       "first": "2026-11-14T00:00:00+00:00",
       "last": "2026-12-21T18:00:18+00:00",
@@ -18,6 +18,15 @@
           "claim": "Konflikt na Ukrainie może przekształcić się w nowy rodzaj zamrożonej wojny",
           "t": "55:02",
           "url": "https://podcast-digest.novvicki.pl/o/dDDUuv0yE7Y?t=3302&s=site&k=moment"
+        },
+        {
+          "id": "VlIz4IuWJyQ",
+          "channel": "HISTORIA REALNA",
+          "title": "Polska zagrożona? Rakiety, sabotaż, Królewiec. Ukraina się załamie? - Piotr Lewandowski i Zychowicz",
+          "published": "2026-12-21T16:50:03+00:00",
+          "claim": "Rosjanie ponieśli porażkę w próbie zdobycia Dobropola w kampanii letniej",
+          "t": "1:15:22",
+          "url": "https://podcast-digest.novvicki.pl/o/VlIz4IuWJyQ?t=4522&s=site&k=moment"
         },
         {
           "id": "4U3CTleepCw",
@@ -373,7 +382,7 @@
       ],
       "hype": 100,
       "impact": 50,
-      "description": "Podcasty analizują straty rosyjskie, ataki na most krymski oraz perspektywy zakończenia wojny i bezpieczeństwo Polski. Różnią się w ocenie wpływu konfliktu na państwa zachodnie oraz przewidywanym czasie jego trwania."
+      "description": "Podcasty analizują straty rosyjskie, ataki na most krymski oraz perspektywy przedłużenia konfliktu. Pojawiają się rozbieżne opinie o roli Polski w zestrzeliwaniu rakiet oraz o tym czy wojna jest problemem tylko państw zachodnich."
     },
     {
       "name": "Sztuczna inteligencja",
@@ -583,7 +592,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 55,
+      "hype": 54,
       "impact": 58,
       "description": "Sztuczna inteligencja przyspiesza odkrycia naukowe i prototypowanie, ale budzi obawy o wyniki uczniów oraz błędne rozumienie intencji. Wskazano na jej zastosowania w wojsku, astronomii i matematyce oraz potencjał kwantowy."
     },
@@ -777,7 +786,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 50,
+      "hype": 49,
       "impact": 50,
       "description": "Podcasty wskazują na potrzebę budowy autonomii militarnej, regionalnej współpracy i asertywności w obronie terytorium. Wspominają o zakupach pojazdów Goblin, ochronie fabryk amunicji oraz spóźnionych decyzjach o systemie przeciwlotniczym."
     },
@@ -971,7 +980,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 50,
+      "hype": 49,
       "impact": 33,
       "description": "Podcasty wskazują na brak gotowości operacyjnej i woli politycznej NATO w kwestii strącania pocisków nad Ukrainą oraz obrony Polski przed zagrożeniami hybrydowymi. Zwracają uwagę na deficyty sił wysokiej gotowości i ryzyko przerzucenia odpowiedzialności za obronę na Europę."
     },
@@ -1120,7 +1129,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
         }
       ],
-      "hype": 38,
+      "hype": 37,
       "impact": 25,
       "description": "Podcasty skupiają się na obecności wojskowej USA w Polsce, różniąc się w ocenie jej wpływu na suwerenność i skuteczność odstraszania Rosji. Wspólnie wskazują na kwestie budowy stałej bazy oraz rolę relacji z Donaldem Trumpem."
     },
@@ -1242,7 +1251,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=1864&s=site&k=moment"
         }
       ],
-      "hype": 30,
+      "hype": 29,
       "impact": 33,
       "description": "Podcasty wskazują na ogromny deficyt handlowy Polski z Chinami oraz uzależnienie Europy od chińskich surowców i technologii. Pojawiają się rozbieżne oceny wizyty Donalda Tuska, która z jednej strony przywróciła połączenie lotnicze, a z drugiej nie przyniosła przełomów gospodarczych."
     },
@@ -1250,11 +1259,20 @@
       "name": "Wojna hybrydowa Rosji",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 9,
+      "episodes": 10,
       "channels": 5,
       "first": "2026-11-24T15:00:31+00:00",
-      "last": "2026-12-21T08:31:33+00:00",
+      "last": "2026-12-21T16:50:03+00:00",
       "items": [
+        {
+          "id": "VlIz4IuWJyQ",
+          "channel": "HISTORIA REALNA",
+          "title": "Polska zagrożona? Rakiety, sabotaż, Królewiec. Ukraina się załamie? - Piotr Lewandowski i Zychowicz",
+          "published": "2026-12-21T16:50:03+00:00",
+          "claim": "Rosja prowadzi w Polsce szerokie spektrum działań dywersyjnych, sabotażowych i hakerskich",
+          "t": "21:46",
+          "url": "https://podcast-digest.novvicki.pl/o/VlIz4IuWJyQ?t=1306&s=site&k=moment"
+        },
         {
           "id": "4U3CTleepCw",
           "channel": "HISTORIA REALNA",
@@ -1337,9 +1355,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
         }
       ],
-      "hype": 22,
+      "hype": 24,
       "impact": 42,
-      "description": "Rosja prowadzi wojnę hybrydową poprzez cyberataki na Orlen i Tauron, sabotaże w Serbii oraz próby podpaleń w Gdańsku. Działania obejmują walkę radioelektroniczną przy obwodzie królewieckim oraz koncepcję grillowania szaszłyków."
+      "description": "Rosja prowadzi działania dywersyjne, hakerskie i sabotażowe w Polsce, Serbii oraz przeciwko sąsiadom obwodu królewieckiego. Odcinki wskazują na konkretne ataki na Orlen, Tauron oraz magazyn opon w Gdańsku."
     },
     {
       "name": "Relacje USA i Rosji",
@@ -1437,6 +1455,92 @@
       "description": "Podcasty wskazują na dążenia USA do współpracy z Rosją przeciwko Chinom oraz ryzyko resetu relacji kosztem Polski i Ukrainy. Wspominają o tajnej wizycie szefa FBI w Moskwie oraz negocjacjach Trumpa w sprawie rozejmu."
     },
     {
+      "name": "Obwód królewiecki",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 8,
+      "channels": 3,
+      "first": "2026-12-07T15:55:59+00:00",
+      "last": "2026-12-21T16:50:03+00:00",
+      "items": [
+        {
+          "id": "VlIz4IuWJyQ",
+          "channel": "HISTORIA REALNA",
+          "title": "Polska zagrożona? Rakiety, sabotaż, Królewiec. Ukraina się załamie? - Piotr Lewandowski i Zychowicz",
+          "published": "2026-12-21T16:50:03+00:00",
+          "claim": "Rozmieszczenie broni jądrowej w Królewcu służyłoby ochronie tej rosyjskiej enklawy przed atakiem",
+          "t": "35:57",
+          "url": "https://podcast-digest.novvicki.pl/o/VlIz4IuWJyQ?t=2157&s=site&k=moment"
+        },
+        {
+          "id": "1cGC1o3kjOk",
+          "channel": "Kanał Otwarty",
+          "title": "Płk Piotr Lewandowski: Putin wzmacnia Królewiec. Dlaczego NATO może mieć problem z odpowiedzią?",
+          "published": "2026-12-15T12:00:00+00:00",
+          "claim": "Putin koncentruje tam wojska i siły rakietowe aby przetestować determinację NATO",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/1cGC1o3kjOk?t=139&s=site&k=start"
+        },
+        {
+          "id": "K3bmtM_oWhs",
+          "channel": "HISTORIA REALNA",
+          "title": "1,800 rannych! Gigantyczna eksplozja fabryki amunicji. Trump broni Putina! - Piotr Zychowicz",
+          "published": "2026-12-14T09:58:18+00:00",
+          "claim": "Rosja może rozmieścić taktyczną broń jądrową w obwodzie królewieckim",
+          "t": "40:48",
+          "url": "https://podcast-digest.novvicki.pl/o/K3bmtM_oWhs?t=2448&s=site&k=moment"
+        },
+        {
+          "id": "eAgA_h01VR0",
+          "channel": "Kanał Otwarty",
+          "title": "Cztery godziny Putina. Co naprawdę powiedział Rosjanom? Denis Salnikow, Igor Janke",
+          "published": "2026-12-14T07:00:09+00:00",
+          "claim": "Putin grozi twardym odwetem za próby ingerencji w Królewiec",
+          "t": "2:19",
+          "url": "https://podcast-digest.novvicki.pl/o/eAgA_h01VR0?t=139&s=site&k=moment"
+        },
+        {
+          "id": "TVhHR0SuUB0",
+          "channel": "Kanał Otwarty",
+          "title": "Płk Piotr Lewandowski NATO reaguje, ale nie planuje. Ukraińcy uderzają w rosyjską zbrojeniówkę",
+          "published": "2026-12-12T15:43:35+00:00",
+          "claim": "Rosja koncentruje tam wojska w celu przetestowania sprawczości NATO",
+          "t": "24:37",
+          "url": "https://podcast-digest.novvicki.pl/o/TVhHR0SuUB0?t=1477&s=site&k=moment"
+        },
+        {
+          "id": "qAUwLf80f6E",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Królewiec – rosyjska twierdza czy rosyjski ciężar?",
+          "published": "2026-12-11T17:35:20+00:00",
+          "claim": "Eksklawa jest groźnym narzędziem nacisku hybrydowego, ale w pełnej wojnie staje się logistycznym ciężarem",
+          "t": "20:24",
+          "url": "https://podcast-digest.novvicki.pl/o/qAUwLf80f6E?t=1224&s=site&k=moment"
+        },
+        {
+          "id": "x1vzCrxAwU0",
+          "channel": "HISTORIA REALNA",
+          "title": "Tuż przy Polsce! 40,000 żołnierzy Rosji w Królewcu! Co szykuje Putin? - Piotr Zychowicz",
+          "published": "2026-12-11T08:56:09+00:00",
+          "claim": "Ukraiński wywiad donosi o planach zwiększenia liczby żołnierzy Rosji w Królewcu do 40 000",
+          "t": "13:06",
+          "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=786&s=site&k=moment"
+        },
+        {
+          "id": "_kiGwypygoM",
+          "channel": "HISTORIA REALNA",
+          "title": "Rosja szykuje atak? Komandosi i samoloty. Napięcie na Bałtyku wzrasta! - Marek Budzisz i Zychowicz",
+          "published": "2026-12-07T15:55:59+00:00",
+          "claim": "Rosjanie interpretują ćwiczenia forsowania Niemna jako przygotowania do ataku na obwód królewiecki",
+          "t": "15:10",
+          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=910&s=site&k=moment"
+        }
+      ],
+      "hype": 20,
+      "impact": 25,
+      "description": "Obwód królewiecki jest przedstawiany jako miejsce koncentracji wojsk i potencjalnego rozmieszczenia broni jądrowej w celu nacisku na NATO. Podcasty wskazują na jego rolę jako narzędzia hybrydowego, choć zauważają, że w pełnej wojnie może stać się ciężarem logistycznym."
+    },
+    {
       "name": "Bezpieczeństwo w Polsce",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
@@ -1509,7 +1613,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=2737&s=site&k=moment"
         }
       ],
-      "hype": 18,
+      "hype": 17,
       "impact": 42,
       "description": "Podcasty wskazują na niski poziom przestępczości w Polsce i postrzeganie kraju jako bezpieczniejszego od Francji. Jednocześnie pojawiają się informacje o sabotażu torów kolejowych, braku pełnej odporności państwa na kryzysy oraz potrzebie poprawy bezpieczeństwa na drogach."
     },
@@ -1586,86 +1690,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
         }
       ],
-      "hype": 18,
+      "hype": 17,
       "impact": 25,
       "description": "Podkreślono wzrost polskiej gospodarki, jej 21. miejsce w świecie oraz dziesięciokrotny wzrost eksportu po integracji z UE. Zwrócono uwagę na deficyt budżetowy, deficyt handlowy z Chinami, rejestrację firm technologicznych w USA oraz brak realnych obniżek większości produktów w Black Friday."
-    },
-    {
-      "name": "Obwód królewiecki",
-      "world": "Geopolityka i wojna",
-      "ring": "NOW",
-      "episodes": 7,
-      "channels": 3,
-      "first": "2026-12-07T15:55:59+00:00",
-      "last": "2026-12-15T12:00:00+00:00",
-      "items": [
-        {
-          "id": "1cGC1o3kjOk",
-          "channel": "Kanał Otwarty",
-          "title": "Płk Piotr Lewandowski: Putin wzmacnia Królewiec. Dlaczego NATO może mieć problem z odpowiedzią?",
-          "published": "2026-12-15T12:00:00+00:00",
-          "claim": "Putin koncentruje tam wojska i siły rakietowe aby przetestować determinację NATO",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/1cGC1o3kjOk?t=139&s=site&k=start"
-        },
-        {
-          "id": "K3bmtM_oWhs",
-          "channel": "HISTORIA REALNA",
-          "title": "1,800 rannych! Gigantyczna eksplozja fabryki amunicji. Trump broni Putina! - Piotr Zychowicz",
-          "published": "2026-12-14T09:58:18+00:00",
-          "claim": "Rosja może rozmieścić taktyczną broń jądrową w obwodzie królewieckim",
-          "t": "40:48",
-          "url": "https://podcast-digest.novvicki.pl/o/K3bmtM_oWhs?t=2448&s=site&k=moment"
-        },
-        {
-          "id": "eAgA_h01VR0",
-          "channel": "Kanał Otwarty",
-          "title": "Cztery godziny Putina. Co naprawdę powiedział Rosjanom? Denis Salnikow, Igor Janke",
-          "published": "2026-12-14T07:00:09+00:00",
-          "claim": "Putin grozi twardym odwetem za próby ingerencji w Królewiec",
-          "t": "2:19",
-          "url": "https://podcast-digest.novvicki.pl/o/eAgA_h01VR0?t=139&s=site&k=moment"
-        },
-        {
-          "id": "TVhHR0SuUB0",
-          "channel": "Kanał Otwarty",
-          "title": "Płk Piotr Lewandowski NATO reaguje, ale nie planuje. Ukraińcy uderzają w rosyjską zbrojeniówkę",
-          "published": "2026-12-12T15:43:35+00:00",
-          "claim": "Rosja koncentruje tam wojska w celu przetestowania sprawczości NATO",
-          "t": "24:37",
-          "url": "https://podcast-digest.novvicki.pl/o/TVhHR0SuUB0?t=1477&s=site&k=moment"
-        },
-        {
-          "id": "qAUwLf80f6E",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Królewiec – rosyjska twierdza czy rosyjski ciężar?",
-          "published": "2026-12-11T17:35:20+00:00",
-          "claim": "Eksklawa jest groźnym narzędziem nacisku hybrydowego, ale w pełnej wojnie staje się logistycznym ciężarem",
-          "t": "20:24",
-          "url": "https://podcast-digest.novvicki.pl/o/qAUwLf80f6E?t=1224&s=site&k=moment"
-        },
-        {
-          "id": "x1vzCrxAwU0",
-          "channel": "HISTORIA REALNA",
-          "title": "Tuż przy Polsce! 40,000 żołnierzy Rosji w Królewcu! Co szykuje Putin? - Piotr Zychowicz",
-          "published": "2026-12-11T08:56:09+00:00",
-          "claim": "Ukraiński wywiad donosi o planach zwiększenia liczby żołnierzy Rosji w Królewcu do 40 000",
-          "t": "13:06",
-          "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=786&s=site&k=moment"
-        },
-        {
-          "id": "_kiGwypygoM",
-          "channel": "HISTORIA REALNA",
-          "title": "Rosja szykuje atak? Komandosi i samoloty. Napięcie na Bałtyku wzrasta! - Marek Budzisz i Zychowicz",
-          "published": "2026-12-07T15:55:59+00:00",
-          "claim": "Rosjanie interpretują ćwiczenia forsowania Niemna jako przygotowania do ataku na obwód królewiecki",
-          "t": "15:10",
-          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=910&s=site&k=moment"
-        }
-      ],
-      "hype": 18,
-      "impact": 25,
-      "description": "Obwód królewiecki służy Rosji do koncentracji wojsk, rakiet i potencjalnej broni jądrowej w celu testowania NATO oraz wywierania nacisku hybrydowego. Pojawiają się informacje o planach zwiększenia liczby żołnierzy do 40 000 oraz opinia, że w pełnej wojnie eksklawa będzie ciężarem logistycznym."
     },
     {
       "name": "Rosyjska propaganda",
@@ -1740,7 +1767,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/u9IWJdiJErw?t=2173&s=site&k=moment"
         }
       ],
-      "hype": 18,
+      "hype": 17,
       "impact": 25,
       "description": "Rosyjska propaganda służy kontroli społeczeństwa, budowaniu wizerunku prezydenta oraz destabilizacji Polski poprzez dezinformację i fałszywe stenogramy. Wykorzystuje przekłamane mapy, symbole historyczne oraz kontrolowaną krytykę armii."
     },
@@ -1861,6 +1888,65 @@
       "hype": 12,
       "impact": 25,
       "description": "Strategia inwestycyjna powinna opierać się na dywersyfikacji portfela poprzez akcje, obligacje i złoto w celu ograniczenia spadków. Podkreślono znaczenie wytrwałości inwestora oraz długoterminowe podejście Warrena Buffetta do niedoszacowanych spółek."
+    },
+    {
+      "name": "Reforma Unii Europejskiej",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 5,
+      "channels": 1,
+      "first": "2026-12-07T05:00:02+00:00",
+      "last": "2026-12-21T12:29:49+00:00",
+      "items": [
+        {
+          "id": "CSSAXkQnr1U",
+          "channel": "Kanał Otwarty",
+          "title": "Rafał Ziemkiewicz o Republice, odejściu Owsiaka i kontrowersjach wokół fundacji Pierwszej Damy -LIVE",
+          "published": "2026-12-21T12:29:49+00:00",
+          "claim": "Unia Europejska wprowadza nowe cła i zmienia zasady poza traktatami",
+          "t": "1:04:02",
+          "url": "https://podcast-digest.novvicki.pl/o/CSSAXkQnr1U?t=3842&s=site&k=moment"
+        },
+        {
+          "id": "O1HzkAb8KrU",
+          "channel": "Kanał Otwarty",
+          "title": "Potężny wybuch w Serbii. Czy to rosyjski sabotaż?  Dominika Ćosić, Igor Janke",
+          "published": "2026-12-15T16:00:08+00:00",
+          "claim": "Unia Europejska zniechęciła mieszkańców Bałkanów polityką wymagań bez bonusów",
+          "t": "34:25",
+          "url": "https://podcast-digest.novvicki.pl/o/O1HzkAb8KrU?t=2065&s=site&k=moment"
+        },
+        {
+          "id": "tr1QnwOxuLk",
+          "channel": "Kanał Otwarty",
+          "title": "14.12: Prezydent Nawrocki krytykuje Komisję Europejską, część państw grupy G-20 przeciwko Polsce",
+          "published": "2026-12-14T05:00:02+00:00",
+          "claim": "Prezydent Karol Nawrocki krytykuje Komisję Europejską za odbieranie państwom wolności decydowania o prawie",
+          "t": "1:24",
+          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=84&s=site&k=moment"
+        },
+        {
+          "id": "G9PCoSPX4wU",
+          "channel": "Kanał Otwarty",
+          "title": "Europa w kryzysie, potęga Chin, powrót Wielkiej Brytanii do UE i fenomen Buffetta",
+          "published": "2026-12-07T07:00:09+00:00",
+          "claim": "Lider partii pracy w Wielkiej Brytanii rozważa odwrócenie Brexitu",
+          "t": "26:50",
+          "url": "https://podcast-digest.novvicki.pl/o/G9PCoSPX4wU?t=1610&s=site&k=moment"
+        },
+        {
+          "id": "C4VDqZKj8lM",
+          "channel": "Kanał Otwarty",
+          "title": "7.12: Le Pen chce reformować UE, plany pokojowe i sankcje na Rosję,były prezydent Duda z Morawieckim",
+          "published": "2026-12-07T05:00:02+00:00",
+          "claim": "Marine Le Pen planuje reformę UE we współpracy z Włochami i Hiszpanią",
+          "t": "3:23",
+          "url": "https://podcast-digest.novvicki.pl/o/C4VDqZKj8lM?t=203&s=site&k=moment"
+        }
+      ],
+      "hype": 12,
+      "impact": 8,
+      "description": "Dyskusje dotyczą zmian w cłach, zasadach traktatowych oraz krytyki Komisji Europejskiej za ograniczanie wolności państw. Pojawiają się wątki reformy UE przez Marine Le Pen, rozważań o odwróceniu Brexitu oraz negatywnego wpływu polityki wymagań na mieszkańców Bałkanów."
     },
     {
       "name": "Gospodarka wojenna Rosji",
@@ -2313,56 +2399,6 @@
       "description": "Oszczędzanie wymaga wyznaczania celów z datą i liczbą oraz stosowania nawyku najpierw płacę sobie. Efektywność finansową zwiększa analiza kosztu jednego użycia produktu oraz transfer środków z TFI na tanie konto maklerskie."
     },
     {
-      "name": "Reforma Unii Europejskiej",
-      "world": "Geopolityka i wojna",
-      "ring": "NOW",
-      "episodes": 4,
-      "channels": 1,
-      "first": "2026-12-07T05:00:02+00:00",
-      "last": "2026-12-15T16:00:08+00:00",
-      "items": [
-        {
-          "id": "O1HzkAb8KrU",
-          "channel": "Kanał Otwarty",
-          "title": "Potężny wybuch w Serbii. Czy to rosyjski sabotaż?  Dominika Ćosić, Igor Janke",
-          "published": "2026-12-15T16:00:08+00:00",
-          "claim": "Unia Europejska zniechęciła mieszkańców Bałkanów polityką wymagań bez bonusów",
-          "t": "34:25",
-          "url": "https://podcast-digest.novvicki.pl/o/O1HzkAb8KrU?t=2065&s=site&k=moment"
-        },
-        {
-          "id": "tr1QnwOxuLk",
-          "channel": "Kanał Otwarty",
-          "title": "14.12: Prezydent Nawrocki krytykuje Komisję Europejską, część państw grupy G-20 przeciwko Polsce",
-          "published": "2026-12-14T05:00:02+00:00",
-          "claim": "Prezydent Karol Nawrocki krytykuje Komisję Europejską za odbieranie państwom wolności decydowania o prawie",
-          "t": "1:24",
-          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=84&s=site&k=moment"
-        },
-        {
-          "id": "G9PCoSPX4wU",
-          "channel": "Kanał Otwarty",
-          "title": "Europa w kryzysie, potęga Chin, powrót Wielkiej Brytanii do UE i fenomen Buffetta",
-          "published": "2026-12-07T07:00:09+00:00",
-          "claim": "Lider partii pracy w Wielkiej Brytanii rozważa odwrócenie Brexitu",
-          "t": "26:50",
-          "url": "https://podcast-digest.novvicki.pl/o/G9PCoSPX4wU?t=1610&s=site&k=moment"
-        },
-        {
-          "id": "C4VDqZKj8lM",
-          "channel": "Kanał Otwarty",
-          "title": "7.12: Le Pen chce reformować UE, plany pokojowe i sankcje na Rosję,były prezydent Duda z Morawieckim",
-          "published": "2026-12-07T05:00:02+00:00",
-          "claim": "Marine Le Pen planuje reformę UE we współpracy z Włochami i Hiszpanią",
-          "t": "3:23",
-          "url": "https://podcast-digest.novvicki.pl/o/C4VDqZKj8lM?t=203&s=site&k=moment"
-        }
-      ],
-      "hype": 10,
-      "impact": 8,
-      "description": "Dyskusje dotyczą krytyki Komisji Europejskiej, zniechęcenia mieszkańców Bałkanów oraz planów reformy UE przez Marine Le Pen i rozważań nad odwróceniem Brexitu. Odcinki różnią się perspektywą, skupiając się na różnych krajach i politykach."
-    },
-    {
       "name": "Wpływy AfD",
       "world": "Polityka w Polsce",
       "ring": "NOW",
@@ -2449,7 +2485,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/gvvp3d1Sby8?t=1264&s=site&k=moment"
         }
       ],
-      "hype": 8,
+      "hype": 7,
       "impact": 25,
       "description": "Kryzys mieszkaniowy wiąże się ze wzrostem cen przez program bezpieczny kredyt 2%, ryzykiem utraty środków przy zakupach od dewelopera oraz dominacją celów inwestycyjnych w transakcjach."
     },
@@ -2490,7 +2526,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/884tQHr1G9E?t=1405&s=site&k=moment"
         }
       ],
-      "hype": 8,
+      "hype": 7,
       "impact": 25,
       "description": "Wellness obejmuje dążenie do zdrowia w longevity, dyscyplinę treningową w odchudzaniu oraz komercjalizację nawyków na TikToku. Odcinki różnią się podejściem od zdrowia jako celu biologicznego po symbol statusu."
     },
@@ -2531,7 +2567,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Kdbn-79RC4o?t=2015&s=site&k=moment"
         }
       ],
-      "hype": 8,
+      "hype": 7,
       "impact": 17,
       "description": "Chińczycy widzą w Polakach pracowitych ludzi, a niemieccy generałowie uznawali ich za mężnych przeciwników. Jednocześnie Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu."
     },
@@ -2572,7 +2608,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/jEGoF2gxePM?t=184&s=site&k=start"
         }
       ],
-      "hype": 8,
+      "hype": 7,
       "impact": 17,
       "description": "Podcasty wskazują na dążenie Tuska do władzy, orientację europejską oraz polityczny deal z Kaczyńskim w 2020 roku. Pojawia się też informacja o jego problemach z płynnością języka angielskiego w Chinach."
     },
@@ -2613,7 +2649,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/jEGoF2gxePM?t=3162&s=site&k=moment"
         }
       ],
-      "hype": 8,
+      "hype": 7,
       "impact": 17,
       "description": "Podcasty wskazują na trwający od 2015 roku kryzys Trybunału Konstytucyjnego oraz omawiają jego rozwiązanie. Pojawia się również bezpodstawna sugestia Daniela Olbrychskiego o spożyciu alkoholu przez Karola Nawrockiego przed wejściem do instytucji."
     },
@@ -2654,7 +2690,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/IIX7m6qceB0?t=1503&s=site&k=moment"
         }
       ],
-      "hype": 8,
+      "hype": 7,
       "impact": 17,
       "description": "Wczesne chrześcijaństwo opierało się na przekazie ustnym, stosowało praktyki magiczne utożsamiane z modlitwą, a pierwsze wzmianki o obchodzeniu narodzin Chrystusa pochodzą z lat 330."
     },
@@ -2695,7 +2731,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=417&s=site&k=moment"
         }
       ],
-      "hype": 8,
+      "hype": 7,
       "impact": 8,
       "description": "AfD dąży do zwiększenia roli Bismarcka w nauczaniu historii. Większość Niemców uważa że ich przodkowie nie byli sprawcami zbrodni."
     },
@@ -2736,7 +2772,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Cj79hBwCxUE?t=82&s=site&k=start"
         }
       ],
-      "hype": 8,
+      "hype": 7,
       "impact": 8,
       "description": "Omówiono zniesienie limitu kadencji dla włodarzy, porozumienie PSL z Konfederacją i Rozwojem Plus oraz propozycję wyboru sędziów TK przez włodarzy gmin."
     },
@@ -3544,7 +3580,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
         }
       ],
-      "hype": 25,
+      "hype": 24,
       "impact": 25,
       "description": "Podcasty wskazują na pierwszy udział Polski w G20 dzięki przekroczeniu biliona dolarów PKB oraz korzyści w postaci prestiżu i relacji z liderami. Pojawia się jednak opinia o braku wpływu Europy na komunikaty końcowe szczytu."
     },
@@ -3735,6 +3771,47 @@
       "description": "Postać Jerzego Owsiaka budzi skrajne emocje, od uznania go za bohatera filantropii po oskarżenia o bycie politykiem manipulującym wizerunkiem. Pojawia się informacja o jego rezygnacji z kierowania WOŚP z powodu hejtu w internecie."
     },
     {
+      "name": "Działalność WOŚP",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEW",
+      "episodes": 3,
+      "channels": 1,
+      "first": "2026-12-17T21:20:33+00:00",
+      "last": "2026-12-21T12:29:49+00:00",
+      "items": [
+        {
+          "id": "CSSAXkQnr1U",
+          "channel": "Kanał Otwarty",
+          "title": "Rafał Ziemkiewicz o Republice, odejściu Owsiaka i kontrowersjach wokół fundacji Pierwszej Damy -LIVE",
+          "published": "2026-12-21T12:29:49+00:00",
+          "claim": "Jerzy Owsiak stworzył biznes charytatywny łączący widowisko z lansem",
+          "t": "37:59",
+          "url": "https://podcast-digest.novvicki.pl/o/CSSAXkQnr1U?t=2279&s=site&k=moment"
+        },
+        {
+          "id": "FJg5wzXcSw4",
+          "channel": "Kanał Otwarty",
+          "title": "Warzecha kontra Chrabota. Jerzy Owsiak: polityk czy dobroczyńca? Zapis LIVE",
+          "published": "2026-12-18T19:00:23+00:00",
+          "claim": "Fundacja zebrała ponad 3 miliardy złotych",
+          "t": "7:58",
+          "url": "https://podcast-digest.novvicki.pl/o/FJg5wzXcSw4?t=478&s=site&k=moment"
+        },
+        {
+          "id": "FqvrouWPgK8",
+          "channel": "Kanał Otwarty",
+          "title": "Fenomen Owsiaka. Spięcie: Łukasz Warzecha-Bogusław Chrabota - LIVE",
+          "published": "2026-12-17T21:20:33+00:00",
+          "claim": "Fundacja zebrała ponad 3 miliardy złotych",
+          "t": "8:54",
+          "url": "https://podcast-digest.novvicki.pl/o/FqvrouWPgK8?t=534&s=site&k=moment"
+        }
+      ],
+      "hype": 7,
+      "impact": 8,
+      "description": "Jerzy Owsiak stworzył biznes charytatywny łączący widowisko z lansem. Fundacja zebrała ponad 3 miliardy złotych."
+    },
+    {
       "name": "Edukacja ekologiczna",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEW",
@@ -3828,7 +3905,7 @@
       ],
       "hype": 5,
       "impact": 17,
-      "description": ""
+      "description": "Sukces osiąga się poprzez zmianę tożsamości i małe działania, podczas gdy heurystyka dostępności prowadzi do przeceniania szybkich zysków finansowych."
     },
     {
       "name": "Relacje z rodzicami",
@@ -3989,38 +4066,6 @@
       "hype": 5,
       "impact": 8,
       "description": "Bogusław Chrabota w Kanale Otwartym opowiada się za całkowitym końcem anonimowości w sieci i wskazuje na konieczność jej zakończenia."
-    },
-    {
-      "name": "Działalność WOŚP",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 1,
-      "first": "2026-12-17T21:20:33+00:00",
-      "last": "2026-12-18T19:00:23+00:00",
-      "items": [
-        {
-          "id": "FJg5wzXcSw4",
-          "channel": "Kanał Otwarty",
-          "title": "Warzecha kontra Chrabota. Jerzy Owsiak: polityk czy dobroczyńca? Zapis LIVE",
-          "published": "2026-12-18T19:00:23+00:00",
-          "claim": "Fundacja zebrała ponad 3 miliardy złotych",
-          "t": "7:58",
-          "url": "https://podcast-digest.novvicki.pl/o/FJg5wzXcSw4?t=478&s=site&k=moment"
-        },
-        {
-          "id": "FqvrouWPgK8",
-          "channel": "Kanał Otwarty",
-          "title": "Fenomen Owsiaka. Spięcie: Łukasz Warzecha-Bogusław Chrabota - LIVE",
-          "published": "2026-12-17T21:20:33+00:00",
-          "claim": "Fundacja zebrała ponad 3 miliardy złotych",
-          "t": "8:54",
-          "url": "https://podcast-digest.novvicki.pl/o/FqvrouWPgK8?t=534&s=site&k=moment"
-        }
-      ],
-      "hype": 5,
-      "impact": 8,
-      "description": "Fundacja zebrała ponad 3 miliardy złotych. Wszystkie odcinki podają tę samą informację."
     },
     {
       "name": "Fizyka i matematyka",
