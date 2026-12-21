@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-21T01:51:10+00:00",
+  "updated": "2026-12-21T05:32:46+00:00",
   "items": [
+    {
+      "id": "ktVok4MnRQM",
+      "channel": "Kanał Otwarty",
+      "title": "21.12: Trump  grozi wycofaniem  wojsk z Korei Południowej, starcia w Izraelu, protest pracowników",
+      "duration": 767,
+      "url": "https://podcast-digest.novvicki.pl/o/ktVok4MnRQM?s=site&k=start",
+      "start": "1:05",
+      "start_s": 65,
+      "start_url": "https://podcast-digest.novvicki.pl/o/ktVok4MnRQM?t=65&s=site&k=start",
+      "summary": "Odcinek omawia napięcia w relacjach USA z sojusznikami, w tym groźbę wycofania wojsk z Korei Południowej oraz ostrzeżenia dla prezydenta Ukrainy. Przedstawia również sytuację w Izraelu, otwarcie polskiej ambasady w Syrii i protesty pracowników handlu. Głównym wnioskiem jest wzrost niepewności w globalnych sojuszach z powodu polityki Donalda Trumpa.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura rzetelnie opisują poruszane w odcinku tematy.",
+      "thumbnail_text": "EUROPA OSTRZEGA ZEŁENSKIEGO: NIE DRAŻNIJ TRUMPA",
+      "thumbnail_answer": "Europejscy dyplomaci obawiają się, że krytyczne wypowiedzi Wołodymyra Zełenskiego wobec Donalda Trumpa mogą pogorszyć relacje Ukrainy z USA i zaszkodzić temu państwu.",
+      "thumbnail_t": "2:09",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/ktVok4MnRQM?t=129&s=site&k=thumb",
+      "published": "2026-12-21T05:00:20+00:00",
+      "highlights": [
+        {
+          "t": "1:06",
+          "url": "https://podcast-digest.novvicki.pl/o/ktVok4MnRQM?t=66&s=site&k=moment",
+          "topic": "Sojusznicy USA ograniczają przekazywanie danych wywiadowczych z obawy przed Rosją.",
+          "replayed": false
+        },
+        {
+          "t": "4:13",
+          "url": "https://podcast-digest.novvicki.pl/o/ktVok4MnRQM?t=253&s=site&k=moment",
+          "topic": "Donald Trump grozi wycofaniem wojsk z Korei Południowej.",
+          "replayed": false
+        },
+        {
+          "t": "5:46",
+          "url": "https://podcast-digest.novvicki.pl/o/ktVok4MnRQM?t=346&s=site&k=moment",
+          "topic": "Amerykańscy kongresmeni krytykują plan wysłania broni do Izraela za 6 miliardów dolarów.",
+          "replayed": false
+        },
+        {
+          "t": "9:00",
+          "url": "https://podcast-digest.novvicki.pl/o/ktVok4MnRQM?t=540&s=site&k=moment",
+          "topic": "Polska ponownie otworzyła ambasadę w Syrii po czternastu latach przerwy.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "eNcRmg4fpN0",
       "channel": "TERAZ WP",

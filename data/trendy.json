@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T01:51:10+00:00",
+  "updated": "2026-12-21T05:32:46+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1896,6 +1896,56 @@
       "description": "Tworzenie treści wiąże się z monetyzacją kontrowersji i upokarzaniem osób z niepełnosprawnością lub negatywnym wpływem TikToka na poczucie jakości życia. W kwestii sukcesu wskazuje się na wyższość charyzmy nad strategią."
     },
     {
+      "name": "Reforma Unii Europejskiej",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 4,
+      "channels": 1,
+      "first": "2026-12-07T05:00:02+00:00",
+      "last": "2026-12-15T16:00:08+00:00",
+      "items": [
+        {
+          "id": "O1HzkAb8KrU",
+          "channel": "Kanał Otwarty",
+          "title": "Potężny wybuch w Serbii. Czy to rosyjski sabotaż?  Dominika Ćosić, Igor Janke",
+          "published": "2026-12-15T16:00:08+00:00",
+          "claim": "Unia Europejska zniechęciła mieszkańców Bałkanów polityką wymagań bez bonusów",
+          "t": "34:25",
+          "url": "https://podcast-digest.novvicki.pl/o/O1HzkAb8KrU?t=2065&s=site&k=moment"
+        },
+        {
+          "id": "tr1QnwOxuLk",
+          "channel": "Kanał Otwarty",
+          "title": "14.12: Prezydent Nawrocki krytykuje Komisję Europejską, część państw grupy G-20 przeciwko Polsce",
+          "published": "2026-12-14T05:00:02+00:00",
+          "claim": "Prezydent Karol Nawrocki krytykuje Komisję Europejską za odbieranie państwom wolności decydowania o prawie",
+          "t": "1:24",
+          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=84&s=site&k=moment"
+        },
+        {
+          "id": "G9PCoSPX4wU",
+          "channel": "Kanał Otwarty",
+          "title": "Europa w kryzysie, potęga Chin, powrót Wielkiej Brytanii do UE i fenomen Buffetta",
+          "published": "2026-12-07T07:00:09+00:00",
+          "claim": "Lider partii pracy w Wielkiej Brytanii rozważa odwrócenie Brexitu",
+          "t": "26:50",
+          "url": "https://podcast-digest.novvicki.pl/o/G9PCoSPX4wU?t=1610&s=site&k=moment"
+        },
+        {
+          "id": "C4VDqZKj8lM",
+          "channel": "Kanał Otwarty",
+          "title": "7.12: Le Pen chce reformować UE, plany pokojowe i sankcje na Rosję,były prezydent Duda z Morawieckim",
+          "published": "2026-12-07T05:00:02+00:00",
+          "claim": "Marine Le Pen planuje reformę UE we współpracy z Włochami i Hiszpanią",
+          "t": "3:23",
+          "url": "https://podcast-digest.novvicki.pl/o/C4VDqZKj8lM?t=203&s=site&k=moment"
+        }
+      ],
+      "hype": 11,
+      "impact": 8,
+      "description": "Dyskusje dotyczą krytyki Komisji Europejskiej, zniechęcenia mieszkańców Bałkanów oraz planów reformy UE przez Marine Le Pen i rozważań nad odwróceniem Brexitu. Odcinki różnią się perspektywą, skupiając się na różnych krajach i politykach."
+    },
+    {
       "name": "Emocje mężczyzn",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
@@ -3166,11 +3216,20 @@
       "name": "Polityka Izraela",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
-      "episodes": 6,
+      "episodes": 7,
       "channels": 3,
       "first": "2026-12-11T08:56:09+00:00",
-      "last": "2026-12-18T14:48:49+00:00",
+      "last": "2026-12-21T05:00:20+00:00",
       "items": [
+        {
+          "id": "ktVok4MnRQM",
+          "channel": "Kanał Otwarty",
+          "title": "21.12: Trump  grozi wycofaniem  wojsk z Korei Południowej, starcia w Izraelu, protest pracowników",
+          "published": "2026-12-21T05:00:20+00:00",
+          "claim": "Kongresmeni USA krytykują plan wysłania broni do Izraela za 6 miliardów dolarów",
+          "t": "5:46",
+          "url": "https://podcast-digest.novvicki.pl/o/ktVok4MnRQM?t=346&s=site&k=moment"
+        },
         {
           "id": "XD0LerYqkCs",
           "channel": "Kanał Otwarty",
@@ -3226,9 +3285,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=1629&s=site&k=moment"
         }
       ],
-      "hype": 16,
+      "hype": 18,
       "impact": 25,
-      "description": "Gadi Eisenkot został nowym premierem Izraela po utracie władzy przez Benjamina Netanjahu. Nowy rząd to koalicja Arabów i ortodoksów, która może dążyć do wygaszenia wojny z Iranem oraz powołała komisję śledczą w sprawie ataku Hamasu z 2023 roku."
+      "description": "Podcasty informują o zmianie władzy w Izraelu, gdzie Gadi Eisenkot zastąpił Benjamina Netanjahu na stanowisku premiera. Wspominają o nowej koalicji, powołaniu komisji śledczej w sprawie ataku Hamasu oraz krytyce USA dotyczącej dostaw broni."
     },
     {
       "name": "Męskość",
@@ -3379,56 +3438,6 @@
       "hype": 11,
       "impact": 8,
       "description": "Postać Jerzego Owsiaka budzi skrajne emocje, od uznania go za bohatera filantropii po oskarżenia o bycie politykiem manipulującym wizerunkiem. Pojawia się informacja o jego rezygnacji z kierowania WOŚP z powodu hejtu w internecie."
-    },
-    {
-      "name": "Reforma Unii Europejskiej",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 4,
-      "channels": 1,
-      "first": "2026-12-07T05:00:02+00:00",
-      "last": "2026-12-15T16:00:08+00:00",
-      "items": [
-        {
-          "id": "O1HzkAb8KrU",
-          "channel": "Kanał Otwarty",
-          "title": "Potężny wybuch w Serbii. Czy to rosyjski sabotaż?  Dominika Ćosić, Igor Janke",
-          "published": "2026-12-15T16:00:08+00:00",
-          "claim": "Unia Europejska zniechęciła mieszkańców Bałkanów polityką wymagań bez bonusów",
-          "t": "34:25",
-          "url": "https://podcast-digest.novvicki.pl/o/O1HzkAb8KrU?t=2065&s=site&k=moment"
-        },
-        {
-          "id": "tr1QnwOxuLk",
-          "channel": "Kanał Otwarty",
-          "title": "14.12: Prezydent Nawrocki krytykuje Komisję Europejską, część państw grupy G-20 przeciwko Polsce",
-          "published": "2026-12-14T05:00:02+00:00",
-          "claim": "Prezydent Karol Nawrocki krytykuje Komisję Europejską za odbieranie państwom wolności decydowania o prawie",
-          "t": "1:24",
-          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=84&s=site&k=moment"
-        },
-        {
-          "id": "G9PCoSPX4wU",
-          "channel": "Kanał Otwarty",
-          "title": "Europa w kryzysie, potęga Chin, powrót Wielkiej Brytanii do UE i fenomen Buffetta",
-          "published": "2026-12-07T07:00:09+00:00",
-          "claim": "Lider partii pracy w Wielkiej Brytanii rozważa odwrócenie Brexitu",
-          "t": "26:50",
-          "url": "https://podcast-digest.novvicki.pl/o/G9PCoSPX4wU?t=1610&s=site&k=moment"
-        },
-        {
-          "id": "C4VDqZKj8lM",
-          "channel": "Kanał Otwarty",
-          "title": "7.12: Le Pen chce reformować UE, plany pokojowe i sankcje na Rosję,były prezydent Duda z Morawieckim",
-          "published": "2026-12-07T05:00:02+00:00",
-          "claim": "Marine Le Pen planuje reformę UE we współpracy z Włochami i Hiszpanią",
-          "t": "3:23",
-          "url": "https://podcast-digest.novvicki.pl/o/C4VDqZKj8lM?t=203&s=site&k=moment"
-        }
-      ],
-      "hype": 11,
-      "impact": 8,
-      "description": "Dyskusje dotyczą krytyki Komisji Europejskiej, zniechęcenia mieszkańców Bałkanów oraz planów reformy UE przez Marine Le Pen i rozważań nad odwróceniem Brexitu. Odcinki różnią się perspektywą, skupiając się na różnych krajach i politykach."
     },
     {
       "name": "Wpływy AfD",
@@ -3915,6 +3924,38 @@
       "description": "David Lisnard staje się istotnym graczem francuskiej prawicy i ma szansę pokonać Marine Le Pen w drugiej turze wyborów."
     },
     {
+      "name": "Relacje z Polską",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-11T14:07:32+00:00",
+      "last": "2026-12-21T05:00:20+00:00",
+      "items": [
+        {
+          "id": "ktVok4MnRQM",
+          "channel": "Kanał Otwarty",
+          "title": "21.12: Trump  grozi wycofaniem  wojsk z Korei Południowej, starcia w Izraelu, protest pracowników",
+          "published": "2026-12-21T05:00:20+00:00",
+          "claim": "Polska ponownie otworzyła ambasadę w Syrii po czternastu latach przerwy",
+          "t": "9:00",
+          "url": "https://podcast-digest.novvicki.pl/o/ktVok4MnRQM?t=540&s=site&k=moment"
+        },
+        {
+          "id": "OaJUvtFzXYk",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Wstrząs polityczny w Izraelu. Bójki w Kensecie. Natanjahu odchodzi, ale czy zatonie?",
+          "published": "2026-12-11T14:07:32+00:00",
+          "claim": "Współpraca z Polską może być utrudniona przez powiązania Yaira Lapida z lewicą",
+          "t": "44:52",
+          "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=2692&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 8,
+      "description": "Polska wznowiła działalność ambasady w Syrii po czternastu latach. Jednocześnie powiązania Yaira Lapida z lewicą mogą utrudnić współpracę z Polską."
+    },
+    {
       "name": "Wymiana jeńców",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -4032,29 +4073,6 @@
           "claim": "Istnieje spór między intencjonalistami a strukturalistami o początki ludobójstwa",
           "t": "11:00",
           "url": "https://podcast-digest.novvicki.pl/o/gf_PobR-9Xw?t=660&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Interwencja USA na Kubie",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-18T09:46:30+00:00",
-      "last": "2026-12-18T09:46:30+00:00",
-      "items": [
-        {
-          "id": "_IDJ68FtmXo",
-          "channel": "HISTORIA REALNA",
-          "title": "USA szykują atak! Kuba nowym celem agresji? Most Krymski znowu w ogniu! - Piotr Zychowicz",
-          "published": "2026-12-18T09:46:30+00:00",
-          "claim": "Amerykanie przerzucają komandosów do bazy Guantanamo w celu zmiany reżimu na Kubie",
-          "t": "6:12",
-          "url": "https://podcast-digest.novvicki.pl/o/_IDJ68FtmXo?t=372&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -4216,6 +4234,29 @@
           "claim": "Rozwój Bliskiego Wschodu zależy od osiągnięcia porozumienia między USA a Iranem",
           "t": "",
           "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=86&s=site&k=start"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Relacje USA i Korei",
+      "world": "Geopolityka i wojna",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-21T05:00:20+00:00",
+      "last": "2026-12-21T05:00:20+00:00",
+      "items": [
+        {
+          "id": "ktVok4MnRQM",
+          "channel": "Kanał Otwarty",
+          "title": "21.12: Trump  grozi wycofaniem  wojsk z Korei Południowej, starcia w Izraelu, protest pracowników",
+          "published": "2026-12-21T05:00:20+00:00",
+          "claim": "Donald Trump grozi wycofaniem wojsk z Korei Południowej",
+          "t": "4:13",
+          "url": "https://podcast-digest.novvicki.pl/o/ktVok4MnRQM?t=253&s=site&k=moment"
         }
       ],
       "hype": 3,
