@@ -1,6 +1,100 @@
 {
-  "updated": "2026-12-21T05:32:46+00:00",
+  "updated": "2026-12-21T09:24:00+00:00",
   "items": [
+    {
+      "id": "J5Qh1GHqwrY",
+      "channel": "This is IT",
+      "title": "„Kwantowa AI może w najbliższym czasie wywrócić stół” | Paul Davies, Nagroda Templetona",
+      "duration": 2989,
+      "url": "https://podcast-digest.novvicki.pl/o/J5Qh1GHqwrY?s=site&k=start",
+      "start": "2:00",
+      "start_s": 120,
+      "start_url": "https://podcast-digest.novvicki.pl/o/J5Qh1GHqwrY?t=120&s=site&k=start",
+      "summary": "Rozmowa z fizykiem Paulem Daviesem dotyczy przyszłości sztucznej inteligencji, natury świadomości oraz pochodzenia życia we wszechświecie. Najważniejszym wnioskiem jest teza, że kwantowa AI może stworzyć całkowicie obcy umysł, a wszechświat opiera się na głębokim, racjonalnym porządku matematycznym.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura stosują sensacyjne sformułowania, jednak treść rozmowy potwierdza przełomowy charakter AI.",
+      "thumbnail_text": "DRUGI PRZEŁOM ATOMOWY",
+      "thumbnail_answer": "Rozwój sztucznej inteligencji przypomina energię jądrową, ponieważ postępuje bardzo szybko i może być trudny do uregulowania przed wystąpieniem katastrofy.",
+      "thumbnail_t": "0:00",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/J5Qh1GHqwrY?s=site&k=thumb",
+      "published": "2026-12-21T07:30:37+00:00",
+      "highlights": [
+        {
+          "t": "2:00",
+          "url": "https://podcast-digest.novvicki.pl/o/J5Qh1GHqwrY?t=120&s=site&k=moment",
+          "topic": "Kwantowa AI byłaby naprawdę obcym umysłem działającym w wielu równoległych rzeczywistościach.",
+          "replayed": false
+        },
+        {
+          "t": "17:39",
+          "url": "https://podcast-digest.novvicki.pl/o/J5Qh1GHqwrY?t=1059&s=site&k=moment",
+          "topic": "Biosfera cienia to hipoteza o wielokrotnym powstaniu życia na Ziemi.",
+          "replayed": false
+        },
+        {
+          "t": "26:19",
+          "url": "https://podcast-digest.novvicki.pl/o/J5Qh1GHqwrY?t=1579&s=site&k=moment",
+          "topic": "Najbardziej wyjątkową cechą ludzi jest zdolność uprawiania nauki i odkrywania rzeczywistości.",
+          "replayed": false
+        },
+        {
+          "t": "48:14",
+          "url": "https://podcast-digest.novvicki.pl/o/J5Qh1GHqwrY?t=2894&s=site&k=moment",
+          "topic": "Największą tajemnicą nauki jest kwantowanie grawitacji i połączenie dwóch filarów fizyki.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "I-UIdqZeU4s",
+      "channel": "Kanał Otwarty",
+      "title": "Trump, Chiny, Izrael i AfD. Cztery wydarzenia, które mogą poruszyć rynki",
+      "duration": 2406,
+      "url": "https://podcast-digest.novvicki.pl/o/I-UIdqZeU4s?s=site&k=start",
+      "start": "3:18",
+      "start_s": 198,
+      "start_url": "https://podcast-digest.novvicki.pl/o/I-UIdqZeU4s?t=198&s=site&k=start",
+      "summary": "Odcinek analizuje wpływ zmian politycznych w USA, Izraelu, Niemczech i Azji na rynki finansowe. Głównym wnioskiem jest utrata znaczenia tradycyjnych instytucji na rzecz nowych formatów i regionalnych graczy.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura rzetelnie opisują poruszane w rozmowie wątki.",
+      "thumbnail_text": "NIEMCY PORZUCĄ EURO?",
+      "thumbnail_answer": "Raczej nie: partia AfD postuluje opuszczenie strefy euro, ale samodzielne rządzenie i realizacja tego celu są w Niemczech prawie niemożliwe.",
+      "thumbnail_t": "30:06",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/I-UIdqZeU4s?t=1806&s=site&k=thumb",
+      "published": "2026-12-21T07:00:07+00:00",
+      "highlights": [
+        {
+          "t": "3:18",
+          "url": "https://podcast-digest.novvicki.pl/o/I-UIdqZeU4s?t=198&s=site&k=moment",
+          "topic": "Polska zyskała prestiż i dostęp do najważniejszych graczy dzięki udziałowi w G20",
+          "replayed": false
+        },
+        {
+          "t": "11:14",
+          "url": "https://podcast-digest.novvicki.pl/o/I-UIdqZeU4s?t=674&s=site&k=moment",
+          "topic": "Średnia stawka celna w USA wynosi prawie 14 procent i rośnie",
+          "replayed": false
+        },
+        {
+          "t": "19:02",
+          "url": "https://podcast-digest.novvicki.pl/o/I-UIdqZeU4s?t=1142&s=site&k=moment",
+          "topic": "Gadi Eisenkot stworzył nowy rząd w Izraelu przy pomocy partii arabskich",
+          "replayed": false
+        },
+        {
+          "t": "25:24",
+          "url": "https://podcast-digest.novvicki.pl/o/I-UIdqZeU4s?t=1524&s=site&k=moment",
+          "topic": "Nowy rząd w Izraelu może zatrzymać wojnę z Iranem i obniżyć ceny ropy",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "ktVok4MnRQM",
       "channel": "Kanał Otwarty",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T05:32:46+00:00",
+  "updated": "2026-12-21T09:24:00+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -361,11 +361,20 @@
       "name": "Sztuczna inteligencja",
       "world": "Nauka i technologia",
       "ring": "NOW",
-      "episodes": 21,
+      "episodes": 22,
       "channels": 7,
       "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-20T15:35:57+00:00",
+      "last": "2026-12-21T07:30:37+00:00",
       "items": [
+        {
+          "id": "J5Qh1GHqwrY",
+          "channel": "This is IT",
+          "title": "„Kwantowa AI może w najbliższym czasie wywrócić stół” | Paul Davies, Nagroda Templetona",
+          "published": "2026-12-21T07:30:37+00:00",
+          "claim": "Kwantowa AI może stworzyć całkowicie obcy umysł działający w wielu równoległych rzeczywistościach",
+          "t": "2:00",
+          "url": "https://podcast-digest.novvicki.pl/o/J5Qh1GHqwrY?t=120&s=site&k=moment"
+        },
         {
           "id": "MYZTyTFmEMQ",
           "channel": "Nie wiem, ale się dowiem!",
@@ -556,9 +565,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 55,
+      "hype": 58,
       "impact": 58,
-      "description": "Sztuczna inteligencja przyspiesza odkrycia naukowe, matematyczne i procesy tworzenia gier, ale budzi obawy o wyniki uczniów oraz błędne rozumienie intencji. Wskazano na jej zastosowania w wojsku, dyplomacji oraz analizie danych neutrinowych."
+      "description": "Sztuczna inteligencja przyspiesza odkrycia naukowe i prototypowanie, ale budzi obawy o wyniki uczniów oraz błędne rozumienie intencji. Wskazano na jej zastosowania w wojsku, astronomii i matematyce oraz potencjał kwantowy."
     },
     {
       "name": "Obronność NATO",
@@ -2958,11 +2967,20 @@
       "name": "Grupa G20",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
-      "episodes": 9,
+      "episodes": 10,
       "channels": 3,
       "first": "2026-12-14T05:00:02+00:00",
-      "last": "2026-12-18T15:07:07+00:00",
+      "last": "2026-12-21T07:00:07+00:00",
       "items": [
+        {
+          "id": "I-UIdqZeU4s",
+          "channel": "Kanał Otwarty",
+          "title": "Trump, Chiny, Izrael i AfD. Cztery wydarzenia, które mogą poruszyć rynki",
+          "published": "2026-12-21T07:00:07+00:00",
+          "claim": "Udział w G20 przyniósł Polsce prestiż oraz dostęp do najważniejszych graczy",
+          "t": "3:18",
+          "url": "https://podcast-digest.novvicki.pl/o/I-UIdqZeU4s?t=198&s=site&k=moment"
+        },
         {
           "id": "t7Ife4qD4VM",
           "channel": "Strategy&Future",
@@ -3045,9 +3063,95 @@
           "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
         }
       ],
-      "hype": 24,
+      "hype": 26,
       "impact": 25,
-      "description": "Podcasty wskazują na pierwszą obecność Polski na szczycie G20 jako nobilitację wynikającą z przekroczenia biliona dolarów PKB. Zwracają uwagę na budowanie relacji z liderami oraz brak wpływu Europy na komunikaty końcowe."
+      "description": "Podcasty wskazują na pierwszy udział Polski w G20 dzięki przekroczeniu biliona dolarów PKB oraz korzyści w postaci prestiżu i relacji z liderami. Pojawia się jednak opinia o braku wpływu Europy na komunikaty końcowe szczytu."
+    },
+    {
+      "name": "Polityka Izraela",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 8,
+      "channels": 3,
+      "first": "2026-12-11T08:56:09+00:00",
+      "last": "2026-12-21T07:00:07+00:00",
+      "items": [
+        {
+          "id": "I-UIdqZeU4s",
+          "channel": "Kanał Otwarty",
+          "title": "Trump, Chiny, Izrael i AfD. Cztery wydarzenia, które mogą poruszyć rynki",
+          "published": "2026-12-21T07:00:07+00:00",
+          "claim": "Nowy rząd Gadi Eisenkota może zatrzymać wojnę z Iranem i obniżyć ceny ropy",
+          "t": "25:24",
+          "url": "https://podcast-digest.novvicki.pl/o/I-UIdqZeU4s?t=1524&s=site&k=moment"
+        },
+        {
+          "id": "ktVok4MnRQM",
+          "channel": "Kanał Otwarty",
+          "title": "21.12: Trump  grozi wycofaniem  wojsk z Korei Południowej, starcia w Izraelu, protest pracowników",
+          "published": "2026-12-21T05:00:20+00:00",
+          "claim": "Kongresmeni USA krytykują plan wysłania broni do Izraela za 6 miliardów dolarów",
+          "t": "5:46",
+          "url": "https://podcast-digest.novvicki.pl/o/ktVok4MnRQM?t=346&s=site&k=moment"
+        },
+        {
+          "id": "XD0LerYqkCs",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
+          "published": "2026-12-18T14:48:49+00:00",
+          "claim": "Nowy rząd Izraela to koalicja sprzeczności obejmująca Arabów oraz ortodoksów",
+          "t": "11:07",
+          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=667&s=site&k=moment"
+        },
+        {
+          "id": "8i8X1JZ_-nI",
+          "channel": "Kanał Otwarty",
+          "title": "15.12: Rosja zapowiada zawieszenie broni, wojsko będzie ochraniać polskie fabryki amunicji",
+          "published": "2026-12-15T05:00:39+00:00",
+          "claim": "Izrael powołał komisję śledczą do zbadania ataku Hamasu z 2023 roku",
+          "t": "7:20",
+          "url": "https://podcast-digest.novvicki.pl/o/8i8X1JZ_-nI?t=440&s=site&k=moment"
+        },
+        {
+          "id": "-tkUOrVLWxs",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk wrócił z Chin. Co Polska naprawdę na tym zyska? Paweł Blajer, Grzegorz Ślubowski",
+          "published": "2026-12-14T12:00:07+00:00",
+          "claim": "Nowy rząd w Izraelu może dążyć do wygaszenia wojny z Iranem",
+          "t": "33:13",
+          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=1993&s=site&k=moment"
+        },
+        {
+          "id": "eWDPAELYq_0",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Trump ogłosił noworoczne zawieszenie broni. Nowy rząd w Izraelu. Raport Mateusza Lachowskiego.",
+          "published": "2026-12-12T12:48:51+00:00",
+          "claim": "Gadi Eisenkot został premierem w nowym rządzie Izraela",
+          "t": "27:55",
+          "url": "https://podcast-digest.novvicki.pl/o/eWDPAELYq_0?t=1675&s=site&k=moment"
+        },
+        {
+          "id": "OaJUvtFzXYk",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Wstrząs polityczny w Izraelu. Bójki w Kensecie. Natanjahu odchodzi, ale czy zatonie?",
+          "published": "2026-12-11T14:07:32+00:00",
+          "claim": "Benjamin Netanjahu stracił władzę po głosowaniu w Knesecie a nowym premierem został Gadi Eisenkot",
+          "t": "2:46",
+          "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=166&s=site&k=moment"
+        },
+        {
+          "id": "x1vzCrxAwU0",
+          "channel": "HISTORIA REALNA",
+          "title": "Tuż przy Polsce! 40,000 żołnierzy Rosji w Królewcu! Co szykuje Putin? - Piotr Zychowicz",
+          "published": "2026-12-11T08:56:09+00:00",
+          "claim": "Eisenkot został nowym premierem Izraela po zakończeniu epoki Benjamina Netanjahu",
+          "t": "27:09",
+          "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=1629&s=site&k=moment"
+        }
+      ],
+      "hype": 21,
+      "impact": 25,
+      "description": "Gadi Eisenkot został nowym premierem Izraela po zakończeniu rządów Benjamina Netanjahu. Nowy rząd to koalicja Arabów i ortodoksów, która może dążyć do wygaszenia wojny z Iranem i obniżenia cen ropy."
     },
     {
       "name": "Relacje USA i Rosji",
@@ -3211,83 +3315,6 @@
       "hype": 18,
       "impact": 25,
       "description": "Obwód królewiecki służy Rosji do koncentracji wojsk, rakiet i potencjalnej broni jądrowej w celu testowania NATO oraz wywierania nacisku hybrydowego. Pojawiają się informacje o planach zwiększenia liczby żołnierzy do 40 000 oraz opinia, że w pełnej wojnie eksklawa będzie ciężarem logistycznym."
-    },
-    {
-      "name": "Polityka Izraela",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 7,
-      "channels": 3,
-      "first": "2026-12-11T08:56:09+00:00",
-      "last": "2026-12-21T05:00:20+00:00",
-      "items": [
-        {
-          "id": "ktVok4MnRQM",
-          "channel": "Kanał Otwarty",
-          "title": "21.12: Trump  grozi wycofaniem  wojsk z Korei Południowej, starcia w Izraelu, protest pracowników",
-          "published": "2026-12-21T05:00:20+00:00",
-          "claim": "Kongresmeni USA krytykują plan wysłania broni do Izraela za 6 miliardów dolarów",
-          "t": "5:46",
-          "url": "https://podcast-digest.novvicki.pl/o/ktVok4MnRQM?t=346&s=site&k=moment"
-        },
-        {
-          "id": "XD0LerYqkCs",
-          "channel": "Kanał Otwarty",
-          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
-          "published": "2026-12-18T14:48:49+00:00",
-          "claim": "Nowy rząd Izraela to koalicja sprzeczności obejmująca Arabów oraz ortodoksów",
-          "t": "11:07",
-          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=667&s=site&k=moment"
-        },
-        {
-          "id": "8i8X1JZ_-nI",
-          "channel": "Kanał Otwarty",
-          "title": "15.12: Rosja zapowiada zawieszenie broni, wojsko będzie ochraniać polskie fabryki amunicji",
-          "published": "2026-12-15T05:00:39+00:00",
-          "claim": "Izrael powołał komisję śledczą do zbadania ataku Hamasu z 2023 roku",
-          "t": "7:20",
-          "url": "https://podcast-digest.novvicki.pl/o/8i8X1JZ_-nI?t=440&s=site&k=moment"
-        },
-        {
-          "id": "-tkUOrVLWxs",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk wrócił z Chin. Co Polska naprawdę na tym zyska? Paweł Blajer, Grzegorz Ślubowski",
-          "published": "2026-12-14T12:00:07+00:00",
-          "claim": "Nowy rząd w Izraelu może dążyć do wygaszenia wojny z Iranem",
-          "t": "33:13",
-          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=1993&s=site&k=moment"
-        },
-        {
-          "id": "eWDPAELYq_0",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "Trump ogłosił noworoczne zawieszenie broni. Nowy rząd w Izraelu. Raport Mateusza Lachowskiego.",
-          "published": "2026-12-12T12:48:51+00:00",
-          "claim": "Gadi Eisenkot został premierem w nowym rządzie Izraela",
-          "t": "27:55",
-          "url": "https://podcast-digest.novvicki.pl/o/eWDPAELYq_0?t=1675&s=site&k=moment"
-        },
-        {
-          "id": "OaJUvtFzXYk",
-          "channel": "Kanał Otwarty",
-          "title": "Paweł Rakowski: Wstrząs polityczny w Izraelu. Bójki w Kensecie. Natanjahu odchodzi, ale czy zatonie?",
-          "published": "2026-12-11T14:07:32+00:00",
-          "claim": "Benjamin Netanjahu stracił władzę po głosowaniu w Knesecie a nowym premierem został Gadi Eisenkot",
-          "t": "2:46",
-          "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=166&s=site&k=moment"
-        },
-        {
-          "id": "x1vzCrxAwU0",
-          "channel": "HISTORIA REALNA",
-          "title": "Tuż przy Polsce! 40,000 żołnierzy Rosji w Królewcu! Co szykuje Putin? - Piotr Zychowicz",
-          "published": "2026-12-11T08:56:09+00:00",
-          "claim": "Eisenkot został nowym premierem Izraela po zakończeniu epoki Benjamina Netanjahu",
-          "t": "27:09",
-          "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=1629&s=site&k=moment"
-        }
-      ],
-      "hype": 18,
-      "impact": 25,
-      "description": "Podcasty informują o zmianie władzy w Izraelu, gdzie Gadi Eisenkot zastąpił Benjamina Netanjahu na stanowisku premiera. Wspominają o nowej koalicji, powołaniu komisji śledczej w sprawie ataku Hamasu oraz krytyce USA dotyczącej dostaw broni."
     },
     {
       "name": "Męskość",
@@ -3892,6 +3919,38 @@
       "description": "Fundacja zebrała ponad 3 miliardy złotych. Wszystkie odcinki podają tę samą informację."
     },
     {
+      "name": "Fizyka i matematyka",
+      "world": "Nauka i technologia",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-15T07:30:05+00:00",
+      "last": "2026-12-21T07:30:37+00:00",
+      "items": [
+        {
+          "id": "J5Qh1GHqwrY",
+          "channel": "This is IT",
+          "title": "„Kwantowa AI może w najbliższym czasie wywrócić stół” | Paul Davies, Nagroda Templetona",
+          "published": "2026-12-21T07:30:37+00:00",
+          "claim": "Największą tajemnicą nauki jest kwantowanie grawitacji i połączenie dwóch filarów fizyki",
+          "t": "48:14",
+          "url": "https://podcast-digest.novvicki.pl/o/J5Qh1GHqwrY?t=2894&s=site&k=moment"
+        },
+        {
+          "id": "-If2VgjiPyE",
+          "channel": "This is IT",
+          "title": "4 dni temu odebrał Nobla. Dziś mówi nam o AI i Teorii Wszystkiego | prof. Francis Halzen",
+          "published": "2026-12-15T07:30:05+00:00",
+          "claim": "Fizyka wymaga eksperymentów i aparatury, podczas gdy matematyka jest przedsięwzięciem intelektualnym",
+          "t": "2:10",
+          "url": "https://podcast-digest.novvicki.pl/o/-If2VgjiPyE?t=130&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 8,
+      "description": "Kwantowanie grawitacji i połączenie filarów fizyki stanowią największą tajemnicę nauki. Fizyka opiera się na eksperymentach i aparaturze, a matematyka jest przedsięwzięciem intelektualnym."
+    },
+    {
       "name": "Polityka we Francji",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -4004,6 +4063,52 @@
           "claim": "Łotwa jest uznawana za najskuteczniejszy kierunek ataku Rosji",
           "t": "1:05:14",
           "url": "https://podcast-digest.novvicki.pl/o/mp-1oAPCAY0?t=3914&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Biosfera cienia",
+      "world": "Nauka i technologia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-21T07:30:37+00:00",
+      "last": "2026-12-21T07:30:37+00:00",
+      "items": [
+        {
+          "id": "J5Qh1GHqwrY",
+          "channel": "This is IT",
+          "title": "„Kwantowa AI może w najbliższym czasie wywrócić stół” | Paul Davies, Nagroda Templetona",
+          "published": "2026-12-21T07:30:37+00:00",
+          "claim": "Istnieje hipoteza o wielokrotnym powstaniu życia na Ziemi",
+          "t": "17:39",
+          "url": "https://podcast-digest.novvicki.pl/o/J5Qh1GHqwrY?t=1059&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Cła w USA",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-21T07:00:07+00:00",
+      "last": "2026-12-21T07:00:07+00:00",
+      "items": [
+        {
+          "id": "I-UIdqZeU4s",
+          "channel": "Kanał Otwarty",
+          "title": "Trump, Chiny, Izrael i AfD. Cztery wydarzenia, które mogą poruszyć rynki",
+          "published": "2026-12-21T07:00:07+00:00",
+          "claim": "Średnia stawka celna w USA rośnie i wynosi prawie 14 procent",
+          "t": "11:14",
+          "url": "https://podcast-digest.novvicki.pl/o/I-UIdqZeU4s?t=674&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -4218,29 +4323,6 @@
       "description": ""
     },
     {
-      "name": "Relacje USA i Iranu",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-18T14:48:49+00:00",
-      "last": "2026-12-18T14:48:49+00:00",
-      "items": [
-        {
-          "id": "XD0LerYqkCs",
-          "channel": "Kanał Otwarty",
-          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
-          "published": "2026-12-18T14:48:49+00:00",
-          "claim": "Rozwój Bliskiego Wschodu zależy od osiągnięcia porozumienia między USA a Iranem",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=86&s=site&k=start"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Relacje USA i Korei",
       "world": "Geopolityka i wojna",
       "ring": "NEXT",
@@ -4280,29 +4362,6 @@
           "claim": "Jolanta Kwaśniewska budowała urząd pierwszej damy od podstaw bez żadnych wzorców",
           "t": "7:49",
           "url": "https://podcast-digest.novvicki.pl/o/KkzEZ_crAAU?t=469&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Sytuacja w Iraku",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-18T14:48:49+00:00",
-      "last": "2026-12-18T14:48:49+00:00",
-      "items": [
-        {
-          "id": "XD0LerYqkCs",
-          "channel": "Kanał Otwarty",
-          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
-          "published": "2026-12-18T14:48:49+00:00",
-          "claim": "W Iraku trwa proces rozbrajania trzech brygad katajeb Hezbollah",
-          "t": "44:54",
-          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=2694&s=site&k=moment"
         }
       ],
       "hype": 3,
