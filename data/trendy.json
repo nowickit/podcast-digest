@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T15:45:27+00:00",
+  "updated": "2026-12-21T16:56:17+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1562,6 +1562,83 @@
       "hype": 18,
       "impact": 25,
       "description": "Podkreślono wzrost polskiej gospodarki, jej 21. miejsce w świecie oraz dziesięciokrotny wzrost eksportu po integracji z UE. Zwrócono uwagę na deficyt budżetowy, deficyt handlowy z Chinami, rejestrację firm technologicznych w USA oraz brak realnych obniżek większości produktów w Black Friday."
+    },
+    {
+      "name": "Obwód królewiecki",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 7,
+      "channels": 3,
+      "first": "2026-12-07T15:55:59+00:00",
+      "last": "2026-12-15T12:00:00+00:00",
+      "items": [
+        {
+          "id": "1cGC1o3kjOk",
+          "channel": "Kanał Otwarty",
+          "title": "Płk Piotr Lewandowski: Putin wzmacnia Królewiec. Dlaczego NATO może mieć problem z odpowiedzią?",
+          "published": "2026-12-15T12:00:00+00:00",
+          "claim": "Putin koncentruje tam wojska i siły rakietowe aby przetestować determinację NATO",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/1cGC1o3kjOk?t=139&s=site&k=start"
+        },
+        {
+          "id": "K3bmtM_oWhs",
+          "channel": "HISTORIA REALNA",
+          "title": "1,800 rannych! Gigantyczna eksplozja fabryki amunicji. Trump broni Putina! - Piotr Zychowicz",
+          "published": "2026-12-14T09:58:18+00:00",
+          "claim": "Rosja może rozmieścić taktyczną broń jądrową w obwodzie królewieckim",
+          "t": "40:48",
+          "url": "https://podcast-digest.novvicki.pl/o/K3bmtM_oWhs?t=2448&s=site&k=moment"
+        },
+        {
+          "id": "eAgA_h01VR0",
+          "channel": "Kanał Otwarty",
+          "title": "Cztery godziny Putina. Co naprawdę powiedział Rosjanom? Denis Salnikow, Igor Janke",
+          "published": "2026-12-14T07:00:09+00:00",
+          "claim": "Putin grozi twardym odwetem za próby ingerencji w Królewiec",
+          "t": "2:19",
+          "url": "https://podcast-digest.novvicki.pl/o/eAgA_h01VR0?t=139&s=site&k=moment"
+        },
+        {
+          "id": "TVhHR0SuUB0",
+          "channel": "Kanał Otwarty",
+          "title": "Płk Piotr Lewandowski NATO reaguje, ale nie planuje. Ukraińcy uderzają w rosyjską zbrojeniówkę",
+          "published": "2026-12-12T15:43:35+00:00",
+          "claim": "Rosja koncentruje tam wojska w celu przetestowania sprawczości NATO",
+          "t": "24:37",
+          "url": "https://podcast-digest.novvicki.pl/o/TVhHR0SuUB0?t=1477&s=site&k=moment"
+        },
+        {
+          "id": "qAUwLf80f6E",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Królewiec – rosyjska twierdza czy rosyjski ciężar?",
+          "published": "2026-12-11T17:35:20+00:00",
+          "claim": "Eksklawa jest groźnym narzędziem nacisku hybrydowego, ale w pełnej wojnie staje się logistycznym ciężarem",
+          "t": "20:24",
+          "url": "https://podcast-digest.novvicki.pl/o/qAUwLf80f6E?t=1224&s=site&k=moment"
+        },
+        {
+          "id": "x1vzCrxAwU0",
+          "channel": "HISTORIA REALNA",
+          "title": "Tuż przy Polsce! 40,000 żołnierzy Rosji w Królewcu! Co szykuje Putin? - Piotr Zychowicz",
+          "published": "2026-12-11T08:56:09+00:00",
+          "claim": "Ukraiński wywiad donosi o planach zwiększenia liczby żołnierzy Rosji w Królewcu do 40 000",
+          "t": "13:06",
+          "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=786&s=site&k=moment"
+        },
+        {
+          "id": "_kiGwypygoM",
+          "channel": "HISTORIA REALNA",
+          "title": "Rosja szykuje atak? Komandosi i samoloty. Napięcie na Bałtyku wzrasta! - Marek Budzisz i Zychowicz",
+          "published": "2026-12-07T15:55:59+00:00",
+          "claim": "Rosjanie interpretują ćwiczenia forsowania Niemna jako przygotowania do ataku na obwód królewiecki",
+          "t": "15:10",
+          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=910&s=site&k=moment"
+        }
+      ],
+      "hype": 18,
+      "impact": 25,
+      "description": "Obwód królewiecki służy Rosji do koncentracji wojsk, rakiet i potencjalnej broni jądrowej w celu testowania NATO oraz wywierania nacisku hybrydowego. Pojawiają się informacje o planach zwiększenia liczby żołnierzy do 40 000 oraz opinia, że w pełnej wojnie eksklawa będzie ciężarem logistycznym."
     },
     {
       "name": "Rosyjska propaganda",
@@ -3413,83 +3490,6 @@
       "description": "Gadi Eisenkot został nowym premierem Izraela po zakończeniu rządów Benjamina Netanjahu. Nowy rząd to koalicja Arabów i ortodoksów, która może dążyć do wygaszenia wojny z Iranem i obniżenia cen ropy."
     },
     {
-      "name": "Obwód królewiecki",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 7,
-      "channels": 3,
-      "first": "2026-12-07T15:55:59+00:00",
-      "last": "2026-12-15T12:00:00+00:00",
-      "items": [
-        {
-          "id": "1cGC1o3kjOk",
-          "channel": "Kanał Otwarty",
-          "title": "Płk Piotr Lewandowski: Putin wzmacnia Królewiec. Dlaczego NATO może mieć problem z odpowiedzią?",
-          "published": "2026-12-15T12:00:00+00:00",
-          "claim": "Putin koncentruje tam wojska i siły rakietowe aby przetestować determinację NATO",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/1cGC1o3kjOk?t=139&s=site&k=start"
-        },
-        {
-          "id": "K3bmtM_oWhs",
-          "channel": "HISTORIA REALNA",
-          "title": "1,800 rannych! Gigantyczna eksplozja fabryki amunicji. Trump broni Putina! - Piotr Zychowicz",
-          "published": "2026-12-14T09:58:18+00:00",
-          "claim": "Rosja może rozmieścić taktyczną broń jądrową w obwodzie królewieckim",
-          "t": "40:48",
-          "url": "https://podcast-digest.novvicki.pl/o/K3bmtM_oWhs?t=2448&s=site&k=moment"
-        },
-        {
-          "id": "eAgA_h01VR0",
-          "channel": "Kanał Otwarty",
-          "title": "Cztery godziny Putina. Co naprawdę powiedział Rosjanom? Denis Salnikow, Igor Janke",
-          "published": "2026-12-14T07:00:09+00:00",
-          "claim": "Putin grozi twardym odwetem za próby ingerencji w Królewiec",
-          "t": "2:19",
-          "url": "https://podcast-digest.novvicki.pl/o/eAgA_h01VR0?t=139&s=site&k=moment"
-        },
-        {
-          "id": "TVhHR0SuUB0",
-          "channel": "Kanał Otwarty",
-          "title": "Płk Piotr Lewandowski NATO reaguje, ale nie planuje. Ukraińcy uderzają w rosyjską zbrojeniówkę",
-          "published": "2026-12-12T15:43:35+00:00",
-          "claim": "Rosja koncentruje tam wojska w celu przetestowania sprawczości NATO",
-          "t": "24:37",
-          "url": "https://podcast-digest.novvicki.pl/o/TVhHR0SuUB0?t=1477&s=site&k=moment"
-        },
-        {
-          "id": "qAUwLf80f6E",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Królewiec – rosyjska twierdza czy rosyjski ciężar?",
-          "published": "2026-12-11T17:35:20+00:00",
-          "claim": "Eksklawa jest groźnym narzędziem nacisku hybrydowego, ale w pełnej wojnie staje się logistycznym ciężarem",
-          "t": "20:24",
-          "url": "https://podcast-digest.novvicki.pl/o/qAUwLf80f6E?t=1224&s=site&k=moment"
-        },
-        {
-          "id": "x1vzCrxAwU0",
-          "channel": "HISTORIA REALNA",
-          "title": "Tuż przy Polsce! 40,000 żołnierzy Rosji w Królewcu! Co szykuje Putin? - Piotr Zychowicz",
-          "published": "2026-12-11T08:56:09+00:00",
-          "claim": "Ukraiński wywiad donosi o planach zwiększenia liczby żołnierzy Rosji w Królewcu do 40 000",
-          "t": "13:06",
-          "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=786&s=site&k=moment"
-        },
-        {
-          "id": "_kiGwypygoM",
-          "channel": "HISTORIA REALNA",
-          "title": "Rosja szykuje atak? Komandosi i samoloty. Napięcie na Bałtyku wzrasta! - Marek Budzisz i Zychowicz",
-          "published": "2026-12-07T15:55:59+00:00",
-          "claim": "Rosjanie interpretują ćwiczenia forsowania Niemna jako przygotowania do ataku na obwód królewiecki",
-          "t": "15:10",
-          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=910&s=site&k=moment"
-        }
-      ],
-      "hype": 18,
-      "impact": 25,
-      "description": "Obwód królewiecki służy Rosji do koncentracji wojsk, rakiet i potencjalnej broni jądrowej w celu testowania NATO oraz wywierania nacisku hybrydowego. Pojawiają się informacje o planach zwiększenia liczby żołnierzy do 40 000 oraz opinia, że w pełnej wojnie eksklawa będzie ciężarem logistycznym."
-    },
-    {
       "name": "Męskość",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEW",
@@ -3969,6 +3969,102 @@
       "description": "Kwantowanie grawitacji i połączenie filarów fizyki stanowią największą tajemnicę nauki. Fizyka opiera się na eksperymentach i aparaturze, a matematyka jest przedsięwzięciem intelektualnym."
     },
     {
+      "name": "Fundacja Marty Nawrockiej",
+      "world": "Polityka w Polsce",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-18T16:00:08+00:00",
+      "last": "2026-12-21T16:00:31+00:00",
+      "items": [
+        {
+          "id": "PIQ7M4GMlT4",
+          "channel": "Kanał Otwarty",
+          "title": "Giertych i Stonoga w sprawie Nawrockiego. Co jest faktem, a co oskarżeniem? Kamila Baranowska",
+          "published": "2026-12-21T16:00:31+00:00",
+          "claim": "Teza o handlu ułaskawieniami za wpłaty na fundację jest niewiarygodna z powodu błędnej chronologii zdarzeń",
+          "t": "13:04",
+          "url": "https://podcast-digest.novvicki.pl/o/PIQ7M4GMlT4?t=784&s=site&k=moment"
+        },
+        {
+          "id": "vvi0m0vjQno",
+          "channel": "Kanał Otwarty",
+          "title": "Fundacja Marty Nawrockiej pod ostrzałem. Igor Janke chce jawności darczyńców",
+          "published": "2026-12-18T16:00:08+00:00",
+          "claim": "Fundacja jest oskarżana o handel ułaskawieniami w zamian za wpłaty",
+          "t": "0:57",
+          "url": "https://podcast-digest.novvicki.pl/o/vvi0m0vjQno?t=57&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 8,
+      "description": "Fundacja Marty Nawrockiej jest oskarżana o handel ułaskawieniami za wpłaty. Pojawia się jednak teza, że oskarżenia te są niewiarygodne przez błędną chronologię zdarzeń."
+    },
+    {
+      "name": "Jawność darczyńców",
+      "world": "Polityka w Polsce",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-18T16:00:08+00:00",
+      "last": "2026-12-21T16:00:31+00:00",
+      "items": [
+        {
+          "id": "PIQ7M4GMlT4",
+          "channel": "Kanał Otwarty",
+          "title": "Giertych i Stonoga w sprawie Nawrockiego. Co jest faktem, a co oskarżeniem? Kamila Baranowska",
+          "published": "2026-12-21T16:00:31+00:00",
+          "claim": "Prezes NBP Adam Glapiński odmówił prokuraturze udostępnienia danych darczyńców fundacji",
+          "t": "5:18",
+          "url": "https://podcast-digest.novvicki.pl/o/PIQ7M4GMlT4?t=318&s=site&k=moment"
+        },
+        {
+          "id": "vvi0m0vjQno",
+          "channel": "Kanał Otwarty",
+          "title": "Fundacja Marty Nawrockiej pod ostrzałem. Igor Janke chce jawności darczyńców",
+          "published": "2026-12-18T16:00:08+00:00",
+          "claim": "Fundacje pierwszych dam powinny ujawniać darczyńców dla budowania zaufania publicznego",
+          "t": "10:25",
+          "url": "https://podcast-digest.novvicki.pl/o/vvi0m0vjQno?t=625&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 8,
+      "description": "Podcasty wskazują na odmowę udostępnienia danych darczyńców przez Adama Glapińskiego oraz potrzebę ujawniania darczyńców przez fundacje pierwszych dam dla zaufania publicznego."
+    },
+    {
+      "name": "Karol Nawrocki",
+      "world": "Polityka w Polsce",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-16T11:23:36+00:00",
+      "last": "2026-12-21T16:00:31+00:00",
+      "items": [
+        {
+          "id": "PIQ7M4GMlT4",
+          "channel": "Kanał Otwarty",
+          "title": "Giertych i Stonoga w sprawie Nawrockiego. Co jest faktem, a co oskarżeniem? Kamila Baranowska",
+          "published": "2026-12-21T16:00:31+00:00",
+          "claim": "Prezydent ułaskawił siedem osób z ponad 1700 złożonych wniosków",
+          "t": "8:55",
+          "url": "https://podcast-digest.novvicki.pl/o/PIQ7M4GMlT4?t=535&s=site&k=moment"
+        },
+        {
+          "id": "k7pn3oR9HKg",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk wzmocnił się w 2026. To także zasługa Karola Nawrockiego, który mobilizował wyborców KO",
+          "published": "2026-12-16T11:23:36+00:00",
+          "claim": "Pomaga Tuskowi poprzez budowanie polaryzacji i mobilizację wyborców",
+          "t": "13:08",
+          "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=788&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 8,
+      "description": "Podcasty wskazują na ułaskawienie siedmiu osób z ponad 1700 wniosków oraz pomoc Tuskowi poprzez budowanie polaryzacji i mobilizację wyborców."
+    },
+    {
       "name": "Polityka we Francji",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -4157,29 +4253,6 @@
       "description": ""
     },
     {
-      "name": "Fundacja Marty Nawrockiej",
-      "world": "Polityka w Polsce",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-18T16:00:08+00:00",
-      "last": "2026-12-18T16:00:08+00:00",
-      "items": [
-        {
-          "id": "vvi0m0vjQno",
-          "channel": "Kanał Otwarty",
-          "title": "Fundacja Marty Nawrockiej pod ostrzałem. Igor Janke chce jawności darczyńców",
-          "published": "2026-12-18T16:00:08+00:00",
-          "claim": "Fundacja jest oskarżana o handel ułaskawieniami w zamian za wpłaty",
-          "t": "0:57",
-          "url": "https://podcast-digest.novvicki.pl/o/vvi0m0vjQno?t=57&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Geneza Holokaustu",
       "world": "Historia",
       "ring": "NEXT",
@@ -4196,29 +4269,6 @@
           "claim": "Istnieje spór między intencjonalistami a strukturalistami o początki ludobójstwa",
           "t": "11:00",
           "url": "https://podcast-digest.novvicki.pl/o/gf_PobR-9Xw?t=660&s=site&k=moment"
-        }
-      ],
-      "hype": 3,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Jawność darczyńców",
-      "world": "Polityka w Polsce",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-18T16:00:08+00:00",
-      "last": "2026-12-18T16:00:08+00:00",
-      "items": [
-        {
-          "id": "vvi0m0vjQno",
-          "channel": "Kanał Otwarty",
-          "title": "Fundacja Marty Nawrockiej pod ostrzałem. Igor Janke chce jawności darczyńców",
-          "published": "2026-12-18T16:00:08+00:00",
-          "claim": "Fundacje pierwszych dam powinny ujawniać darczyńców dla budowania zaufania publicznego",
-          "t": "10:25",
-          "url": "https://podcast-digest.novvicki.pl/o/vvi0m0vjQno?t=625&s=site&k=moment"
         }
       ],
       "hype": 3,
@@ -4341,6 +4391,29 @@
       "description": ""
     },
     {
+      "name": "Relacje USA i Iranu",
+      "world": "Geopolityka i wojna",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-18T14:48:49+00:00",
+      "last": "2026-12-18T14:48:49+00:00",
+      "items": [
+        {
+          "id": "XD0LerYqkCs",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
+          "published": "2026-12-18T14:48:49+00:00",
+          "claim": "Rozwój Bliskiego Wschodu zależy od osiągnięcia porozumienia między USA a Iranem",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=86&s=site&k=start"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Relacje USA i Korei",
       "world": "Geopolityka i wojna",
       "ring": "NEXT",
@@ -4380,6 +4453,29 @@
           "claim": "Jolanta Kwaśniewska budowała urząd pierwszej damy od podstaw bez żadnych wzorców",
           "t": "7:49",
           "url": "https://podcast-digest.novvicki.pl/o/KkzEZ_crAAU?t=469&s=site&k=moment"
+        }
+      ],
+      "hype": 3,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Sytuacja w Iraku",
+      "world": "Geopolityka i wojna",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-18T14:48:49+00:00",
+      "last": "2026-12-18T14:48:49+00:00",
+      "items": [
+        {
+          "id": "XD0LerYqkCs",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
+          "published": "2026-12-18T14:48:49+00:00",
+          "claim": "W Iraku trwa proces rozbrajania trzech brygad katajeb Hezbollah",
+          "t": "44:54",
+          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=2694&s=site&k=moment"
         }
       ],
       "hype": 3,

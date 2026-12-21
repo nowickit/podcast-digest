@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-21T13:44:26+00:00",
+  "updated": "2026-12-21T16:56:17+00:00",
   "items": [
+    {
+      "id": "PIQ7M4GMlT4",
+      "channel": "Kanał Otwarty",
+      "title": "Giertych i Stonoga w sprawie Nawrockiego. Co jest faktem, a co oskarżeniem? Kamila Baranowska",
+      "duration": 1248,
+      "url": "https://podcast-digest.novvicki.pl/o/PIQ7M4GMlT4?s=site&k=start",
+      "start": "0:48",
+      "start_s": 48,
+      "start_url": "https://podcast-digest.novvicki.pl/o/PIQ7M4GMlT4?t=48&s=site&k=start",
+      "summary": "Odcinek analizuje doniesienia o handlu ułaskawieniami w Pałacu Prezydenckim za wpłaty na fundację Agaty Nawrockiej. Autorka wykazuje brak dowodów oraz błędy w chronologii zdarzeń, co prowadzi do wniosku, że sprawa ma charakter politycznej manipulacji.",
+      "title_answer": "Faktem jest istnienie nagrań rozmów Mateusza P. z Pawłem Cz. oraz odmowa NBP udostępnienia listy darczyńców fundacji. Oskarżeniem jest teza o handlu ułaskawieniami, która jest niewiarygodna z powodu błędnej chronologii: oferta padła w listopadzie 2025 roku, a fundacja powstała w styczniu 2026 roku.",
+      "title_answer_t": "13:04",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/PIQ7M4GMlT4?t=784&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie zapowiadają analizę faktów i oskarżeń w sprawie domniemanej afery.",
+      "thumbnail_text": "AFERA W PAŁACU? SPRAWDŹMY FAKTY",
+      "thumbnail_answer": "Doniesienia o aferze opierają się na zeznaniach skazanego przestępcy i są sprzeczne z datami rejestracji fundacji Pierwszej Damy.",
+      "thumbnail_t": "0:34",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/PIQ7M4GMlT4?t=34&s=site&k=thumb",
+      "published": "2026-12-21T16:00:31+00:00",
+      "highlights": [
+        {
+          "t": "2:07",
+          "url": "https://podcast-digest.novvicki.pl/o/PIQ7M4GMlT4?t=127&s=site&k=moment",
+          "topic": "Onet opisał zeznania świadka o ułaskawieniach za wpłaty na fundację",
+          "replayed": false
+        },
+        {
+          "t": "5:18",
+          "url": "https://podcast-digest.novvicki.pl/o/PIQ7M4GMlT4?t=318&s=site&k=moment",
+          "topic": "Prezes NBP Adam Glapiński odmówił prokuraturze udostępnienia danych darczyńców fundacji",
+          "replayed": false
+        },
+        {
+          "t": "8:55",
+          "url": "https://podcast-digest.novvicki.pl/o/PIQ7M4GMlT4?t=535&s=site&k=moment",
+          "topic": "Prezydent Karol Nawrocki ułaskawił siedem osób z ponad 1700 wniosków",
+          "replayed": false
+        },
+        {
+          "t": "13:04",
+          "url": "https://podcast-digest.novvicki.pl/o/PIQ7M4GMlT4?t=784&s=site&k=moment",
+          "topic": "Oferta ułaskawienia padła przed formalnym powstaniem fundacji Blisko Ludzkich Spraw",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "4U3CTleepCw",
       "channel": "HISTORIA REALNA",
@@ -239,7 +286,7 @@
     {
       "id": "hZ38qCoHlq4",
       "channel": "Przemek Górczyk Podcast",
-      "title": "#620 Jak Matka Robi z Syna Nieudacznika? Dlaczego Czekasz, Aż On Się Domyśli? - Agnieszka Kozak",
+      "title": "#620 Kiedy Związek Staje Się Więzieniem? Dlaczego Mężczyźni Milczą w Związku? - Agnieszka Kozak",
       "duration": 8019,
       "url": "https://podcast-digest.novvicki.pl/o/hZ38qCoHlq4?s=site&k=start",
       "start": "3:39",
@@ -256,6 +303,8 @@
       "thumbnail_t": "1:52:12",
       "thumbnail_link": "https://podcast-digest.novvicki.pl/o/hZ38qCoHlq4?t=6732&s=site&k=thumb",
       "published": "2026-12-20T15:57:42+00:00",
+      "original_title": "#620 Jak Matka Robi z Syna Nieudacznika? Dlaczego Czekasz, Aż On Się Domyśli? - Agnieszka Kozak",
+      "title_changed": "2026-12-21T16:45:33+00:00",
       "highlights": [
         {
           "t": "28:31",
