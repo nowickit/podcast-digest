@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T13:44:26+00:00",
+  "updated": "2026-12-21T15:45:27+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -2059,6 +2059,56 @@
       "description": "Dyskusje dotyczą krytyki Komisji Europejskiej, zniechęcenia mieszkańców Bałkanów oraz planów reformy UE przez Marine Le Pen i rozważań nad odwróceniem Brexitu. Odcinki różnią się perspektywą, skupiając się na różnych krajach i politykach."
     },
     {
+      "name": "Wpływy AfD",
+      "world": "Polityka w Polsce",
+      "ring": "NOW",
+      "episodes": 4,
+      "channels": 1,
+      "first": "2026-12-07T14:53:01+00:00",
+      "last": "2026-12-18T12:34:09+00:00",
+      "items": [
+        {
+          "id": "o1DytNFXXKE",
+          "channel": "Kanał Otwarty",
+          "title": "Aleksandra Rybińska: AfD chce oddzielnych klas dla migrantów. Co jeszcze zmieni w Niemczech?",
+          "published": "2026-12-18T12:34:09+00:00",
+          "claim": "AfD przejęła władzę w landzie Saksonia Anhalt i planuje reformy w edukacji oraz mediach",
+          "t": "2:39",
+          "url": "https://podcast-digest.novvicki.pl/o/o1DytNFXXKE?t=159&s=site&k=moment"
+        },
+        {
+          "id": "ZJuXt7WG-Dw",
+          "channel": "Kanał Otwarty",
+          "title": "AfD po raz pierwszy u władzy. Czy Polska powinna obawiać się nowych Niemiec? Janke, Ślubowski",
+          "published": "2026-12-10T12:00:30+00:00",
+          "claim": "Polska powinna nawiązywać kontakty z AfD w celu ochrony interesów państwa",
+          "t": "17:16",
+          "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=1036&s=site&k=moment"
+        },
+        {
+          "id": "f9uhonz7hKs",
+          "channel": "Kanał Otwarty",
+          "title": "9.12: Tusk w Pekinie, AfD z premierem landu, prezydent Nawrocki i ambasadorowie, Ukraina i G-20",
+          "published": "2026-12-09T05:00:24+00:00",
+          "claim": "Ulrich Sigmund z AfD został pierwszym w historii premierem landu Saksonia Anhalt.",
+          "t": "3:06",
+          "url": "https://podcast-digest.novvicki.pl/o/f9uhonz7hKs?t=186&s=site&k=moment"
+        },
+        {
+          "id": "op4vKjzX2mI",
+          "channel": "Kanał Otwarty",
+          "title": "Alice Weidel i historia jej rodziny. Jak Niemcy opowiadają o II wojnie światowej? Dr Krzysztof Rak",
+          "published": "2026-12-07T14:53:01+00:00",
+          "claim": "Wzrost wpływów AfD sprzyja chęci całkowitego zamknięcia tematu zbrodni nazizmu",
+          "t": "31:57",
+          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1917&s=site&k=moment"
+        }
+      ],
+      "hype": 10,
+      "impact": 8,
+      "description": "AfD przejęła władzę w landzie Saksonia Anhalt, gdzie Ulrich Sigmund został premierem i planuje reformy edukacji oraz mediów. Wzrost wpływów partii sprzyja chęci zamknięcia tematu zbrodni nazizmu, a Polska powinna z nią współpracować dla ochrony własnych interesów."
+    },
+    {
       "name": "Emocje mężczyzn",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
@@ -2344,6 +2394,47 @@
       "hype": 8,
       "impact": 17,
       "description": "Wczesne chrześcijaństwo opierało się na przekazie ustnym, stosowało praktyki magiczne utożsamiane z modlitwą, a pierwsze wzmianki o obchodzeniu narodzin Chrystusa pochodzą z lat 330."
+    },
+    {
+      "name": "Niemiecka pamięć historyczna",
+      "world": "Historia",
+      "ring": "NOW",
+      "episodes": 3,
+      "channels": 1,
+      "first": "2026-12-07T14:53:01+00:00",
+      "last": "2026-12-18T12:34:09+00:00",
+      "items": [
+        {
+          "id": "o1DytNFXXKE",
+          "channel": "Kanał Otwarty",
+          "title": "Aleksandra Rybińska: AfD chce oddzielnych klas dla migrantów. Co jeszcze zmieni w Niemczech?",
+          "published": "2026-12-18T12:34:09+00:00",
+          "claim": "AfD zapowiada zmianę nauczania historii na rzecz postaci Bismarcka",
+          "t": "16:28",
+          "url": "https://podcast-digest.novvicki.pl/o/o1DytNFXXKE?t=988&s=site&k=moment"
+        },
+        {
+          "id": "ZJuXt7WG-Dw",
+          "channel": "Kanał Otwarty",
+          "title": "AfD po raz pierwszy u władzy. Czy Polska powinna obawiać się nowych Niemiec? Janke, Ślubowski",
+          "published": "2026-12-10T12:00:30+00:00",
+          "claim": "AfD chce kłaść większy nacisk na postać Bismarcka w edukacji",
+          "t": "5:15",
+          "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=315&s=site&k=moment"
+        },
+        {
+          "id": "op4vKjzX2mI",
+          "channel": "Kanał Otwarty",
+          "title": "Alice Weidel i historia jej rodziny. Jak Niemcy opowiadają o II wojnie światowej? Dr Krzysztof Rak",
+          "published": "2026-12-07T14:53:01+00:00",
+          "claim": "69% Niemców uważa że ich przodkowie nie byli sprawcami zbrodni",
+          "t": "6:57",
+          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=417&s=site&k=moment"
+        }
+      ],
+      "hype": 8,
+      "impact": 8,
+      "description": "AfD dąży do zwiększenia roli Bismarcka w nauczaniu historii. Większość Niemców uważa że ich przodkowie nie byli sprawcami zbrodni."
     },
     {
       "name": "Oszczędzanie pieniędzy",
@@ -2682,6 +2773,38 @@
       "hype": 5,
       "impact": 17,
       "description": "Deweloperzy omijają ustawę deweloperską sprzedając lokale użytkowe zamiast mieszkań. Powstają również mikro kawalerki o powierzchni od 10 do 16 metrów kwadratowych."
+    },
+    {
+      "name": "Polska prawica",
+      "world": "Polityka w Polsce",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-07T14:55:31+00:00",
+      "last": "2026-12-15T13:06:42+00:00",
+      "items": [
+        {
+          "id": "BUf9S7rJyxc",
+          "channel": "TERAZ WP",
+          "title": "Analiza wariantów roku wyborczego. Dlaczego PiS nie zyskuje? I prof. Antoni Dudek I TERAZ Wyżga #12",
+          "published": "2026-12-15T13:06:42+00:00",
+          "claim": "Konfederacja staje się realną alternatywą na prawicy ze względu na starzenie się Jarosława Kaczyńskiego",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/BUf9S7rJyxc?t=36&s=site&k=start"
+        },
+        {
+          "id": "m5MQw5Oghps",
+          "channel": "Kanał Otwarty",
+          "title": "PiS z Braunem? Mentzen kontra Bosak? Co się dzieje na polskiej prawicy? Baranowska, Ślubowski",
+          "published": "2026-12-07T14:55:31+00:00",
+          "claim": "Środowisko prawicowe jest obecnie rozbite i zdominowane przez konflikty personalne",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/m5MQw5Oghps?t=50&s=site&k=start"
+        }
+      ],
+      "hype": 5,
+      "impact": 17,
+      "description": "Polska prawica jest przedstawiana jako środowisko rozbite i zdominowane przez konflikty personalne. Jednocześnie Konfederacja staje się realną alternatywą ze względu na starzenie się Jarosława Kaczyńskiego."
     },
     {
       "name": "Pomoc humanitarna",
@@ -3517,56 +3640,6 @@
       "description": "Postać Jerzego Owsiaka budzi skrajne emocje, od uznania go za bohatera filantropii po oskarżenia o bycie politykiem manipulującym wizerunkiem. Pojawia się informacja o jego rezygnacji z kierowania WOŚP z powodu hejtu w internecie."
     },
     {
-      "name": "Wpływy AfD",
-      "world": "Polityka w Polsce",
-      "ring": "NEW",
-      "episodes": 4,
-      "channels": 1,
-      "first": "2026-12-07T14:53:01+00:00",
-      "last": "2026-12-18T12:34:09+00:00",
-      "items": [
-        {
-          "id": "o1DytNFXXKE",
-          "channel": "Kanał Otwarty",
-          "title": "Aleksandra Rybińska: AfD chce oddzielnych klas dla migrantów. Co jeszcze zmieni w Niemczech?",
-          "published": "2026-12-18T12:34:09+00:00",
-          "claim": "AfD przejęła władzę w landzie Saksonia Anhalt i planuje reformy w edukacji oraz mediach",
-          "t": "2:39",
-          "url": "https://podcast-digest.novvicki.pl/o/o1DytNFXXKE?t=159&s=site&k=moment"
-        },
-        {
-          "id": "ZJuXt7WG-Dw",
-          "channel": "Kanał Otwarty",
-          "title": "AfD po raz pierwszy u władzy. Czy Polska powinna obawiać się nowych Niemiec? Janke, Ślubowski",
-          "published": "2026-12-10T12:00:30+00:00",
-          "claim": "Polska powinna nawiązywać kontakty z AfD w celu ochrony interesów państwa",
-          "t": "17:16",
-          "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=1036&s=site&k=moment"
-        },
-        {
-          "id": "f9uhonz7hKs",
-          "channel": "Kanał Otwarty",
-          "title": "9.12: Tusk w Pekinie, AfD z premierem landu, prezydent Nawrocki i ambasadorowie, Ukraina i G-20",
-          "published": "2026-12-09T05:00:24+00:00",
-          "claim": "Ulrich Sigmund z AfD został pierwszym w historii premierem landu Saksonia Anhalt.",
-          "t": "3:06",
-          "url": "https://podcast-digest.novvicki.pl/o/f9uhonz7hKs?t=186&s=site&k=moment"
-        },
-        {
-          "id": "op4vKjzX2mI",
-          "channel": "Kanał Otwarty",
-          "title": "Alice Weidel i historia jej rodziny. Jak Niemcy opowiadają o II wojnie światowej? Dr Krzysztof Rak",
-          "published": "2026-12-07T14:53:01+00:00",
-          "claim": "Wzrost wpływów AfD sprzyja chęci całkowitego zamknięcia tematu zbrodni nazizmu",
-          "t": "31:57",
-          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1917&s=site&k=moment"
-        }
-      ],
-      "hype": 10,
-      "impact": 8,
-      "description": "AfD przejęła władzę w landzie Saksonia Anhalt, gdzie Ulrich Sigmund został premierem i planuje reformy edukacji oraz mediów. Wzrost wpływów partii sprzyja chęci zamknięcia tematu zbrodni nazizmu, a Polska powinna z nią współpracować dla ochrony własnych interesów."
-    },
-    {
       "name": "Relacje damsko męskie",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEW",
@@ -3606,47 +3679,6 @@
       "hype": 8,
       "impact": 17,
       "description": "Podcasty wskazują na problemy z komunikacją potrzeb oraz brak jasnych zasad w relacjach. Jednocześnie podkreślają rolę otwartości w sferze intymnej."
-    },
-    {
-      "name": "Niemiecka pamięć historyczna",
-      "world": "Historia",
-      "ring": "NEW",
-      "episodes": 3,
-      "channels": 1,
-      "first": "2026-12-07T14:53:01+00:00",
-      "last": "2026-12-18T12:34:09+00:00",
-      "items": [
-        {
-          "id": "o1DytNFXXKE",
-          "channel": "Kanał Otwarty",
-          "title": "Aleksandra Rybińska: AfD chce oddzielnych klas dla migrantów. Co jeszcze zmieni w Niemczech?",
-          "published": "2026-12-18T12:34:09+00:00",
-          "claim": "AfD zapowiada zmianę nauczania historii na rzecz postaci Bismarcka",
-          "t": "16:28",
-          "url": "https://podcast-digest.novvicki.pl/o/o1DytNFXXKE?t=988&s=site&k=moment"
-        },
-        {
-          "id": "ZJuXt7WG-Dw",
-          "channel": "Kanał Otwarty",
-          "title": "AfD po raz pierwszy u władzy. Czy Polska powinna obawiać się nowych Niemiec? Janke, Ślubowski",
-          "published": "2026-12-10T12:00:30+00:00",
-          "claim": "AfD chce kłaść większy nacisk na postać Bismarcka w edukacji",
-          "t": "5:15",
-          "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=315&s=site&k=moment"
-        },
-        {
-          "id": "op4vKjzX2mI",
-          "channel": "Kanał Otwarty",
-          "title": "Alice Weidel i historia jej rodziny. Jak Niemcy opowiadają o II wojnie światowej? Dr Krzysztof Rak",
-          "published": "2026-12-07T14:53:01+00:00",
-          "claim": "69% Niemców uważa że ich przodkowie nie byli sprawcami zbrodni",
-          "t": "6:57",
-          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=417&s=site&k=moment"
-        }
-      ],
-      "hype": 8,
-      "impact": 8,
-      "description": "AfD dąży do zwiększenia roli Bismarcka w nauczaniu historii. Większość Niemców uważa że ich przodkowie nie byli sprawcami zbrodni."
     },
     {
       "name": "Edukacja ekologiczna",
@@ -3711,38 +3743,6 @@
       "hype": 5,
       "impact": 17,
       "description": "Indie odpowiadają za około połowę amerykańskiego importu smartfonów, a największe zyski generują etapy projektowania oraz marketingu i sprzedaży."
-    },
-    {
-      "name": "Polska prawica",
-      "world": "Polityka w Polsce",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-12-07T14:55:31+00:00",
-      "last": "2026-12-15T13:06:42+00:00",
-      "items": [
-        {
-          "id": "BUf9S7rJyxc",
-          "channel": "TERAZ WP",
-          "title": "Analiza wariantów roku wyborczego. Dlaczego PiS nie zyskuje? I prof. Antoni Dudek I TERAZ Wyżga #12",
-          "published": "2026-12-15T13:06:42+00:00",
-          "claim": "Konfederacja staje się realną alternatywą na prawicy ze względu na starzenie się Jarosława Kaczyńskiego",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/BUf9S7rJyxc?t=36&s=site&k=start"
-        },
-        {
-          "id": "m5MQw5Oghps",
-          "channel": "Kanał Otwarty",
-          "title": "PiS z Braunem? Mentzen kontra Bosak? Co się dzieje na polskiej prawicy? Baranowska, Ślubowski",
-          "published": "2026-12-07T14:55:31+00:00",
-          "claim": "Środowisko prawicowe jest obecnie rozbite i zdominowane przez konflikty personalne",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/m5MQw5Oghps?t=50&s=site&k=start"
-        }
-      ],
-      "hype": 5,
-      "impact": 17,
-      "description": "Polska prawica jest przedstawiana jako środowisko rozbite i zdominowane przez konflikty personalne. Jednocześnie Konfederacja staje się realną alternatywą ze względu na starzenie się Jarosława Kaczyńskiego."
     },
     {
       "name": "Relacje z rodzicami",
