@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T09:24:00+00:00",
+  "updated": "2026-12-21T10:25:01+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1304,6 +1304,92 @@
       "hype": 21,
       "impact": 42,
       "description": "Rosja prowadzi wojnę hybrydową poprzez cyberataki na polskie firmy, sabotaż w Serbii oraz walkę radioelektroniczną. Działania te obejmują dywersje w Europie i na morzach, przy czym niektóre źródła wskazują na konkretną koncepcję grillowania szaszłyków."
+    },
+    {
+      "name": "Relacje USA i Rosji",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 8,
+      "channels": 3,
+      "first": "2026-12-07T09:48:52+00:00",
+      "last": "2026-12-18T15:07:07+00:00",
+      "items": [
+        {
+          "id": "t7Ife4qD4VM",
+          "channel": "Strategy&Future",
+          "title": "Jacek Bartosiak & Albert Świdziński o przebiegu G20 | Strategy&Future",
+          "published": "2026-12-18T15:07:07+00:00",
+          "claim": "Stany Zjednoczone prowadzą politykę równoważenia sił i współpracują z Rosją przeciwko Chinom",
+          "t": "7:25",
+          "url": "https://podcast-digest.novvicki.pl/o/t7Ife4qD4VM?t=445&s=site&k=moment"
+        },
+        {
+          "id": "uTBCgkoT8cU",
+          "channel": "HISTORIA REALNA",
+          "title": "Cena pokoju? Zeleński ustąpi w zamian za zakończenie wojny? — Piotr Zychowicz",
+          "published": "2026-12-17T09:49:55+00:00",
+          "claim": "Istnieje ryzyko resetu relacji USA i Rosji kosztem Ukrainy oraz Polski",
+          "t": "15:49",
+          "url": "https://podcast-digest.novvicki.pl/o/uTBCgkoT8cU?t=949&s=site&k=moment"
+        },
+        {
+          "id": "lZ7BDAO6le0",
+          "channel": "HISTORIA REALNA",
+          "title": "Spotkanie z Trumpem! Czy możemy ufać USA? Podsumowanie szczytu G20 - Krzysztof Rak i Piotr Zychowicz",
+          "published": "2026-12-16T18:07:09+00:00",
+          "claim": "Donald Trump dąży do osłabienia związków łączących Pekin z Moskwą",
+          "t": "18:10",
+          "url": "https://podcast-digest.novvicki.pl/o/lZ7BDAO6le0?t=1090&s=site&k=moment"
+        },
+        {
+          "id": "onUlhmVnh7E",
+          "channel": "HISTORIA REALNA",
+          "title": "Nawrocki u Trumpa! Przemówienie Putina. Ławrow na bankiecie. Kulisy G20 — Piotr Zychowicz",
+          "published": "2026-12-15T09:54:24+00:00",
+          "claim": "Trump poinformował o zgodzie Putina na rozejm między 24 a 26 grudnia",
+          "t": "14:09",
+          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=849&s=site&k=moment"
+        },
+        {
+          "id": "t7i0FygoKPM",
+          "channel": "HISTORIA REALNA",
+          "title": "Ukraina w szoku! Krwawy atak dronów na cywilów. Trump załatwił rozejm? - Lachowski i Zychowicz",
+          "published": "2026-12-13T12:46:38+00:00",
+          "claim": "Donald Trump wynegocjował częściowe zawieszenie broni na Nowy Rok i święta prawosławne",
+          "t": "18:41",
+          "url": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?t=1121&s=site&k=moment"
+        },
+        {
+          "id": "U6YEqUROqB0",
+          "channel": "Kanał Otwarty",
+          "title": "Szef FBI w Moskwie. Co Amerykanie potajemnie ustalają z Rosją? ppłk rez. Maciej Korowaj",
+          "published": "2026-12-10T10:58:05+00:00",
+          "claim": "Wizyta szefa FBI w Moskwie mogła dotyczyć cyberbezpieczeństwa i wysłania sygnału do Chin",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/U6YEqUROqB0?t=68&s=site&k=start"
+        },
+        {
+          "id": "XtMrxqaQoQA",
+          "channel": "HISTORIA REALNA",
+          "title": "Wojna mocarstw? NATO porzuca Polskę? Tusk w Chinach. Gra Bartosiaka - Jacek Bartosiak i Zychowicz",
+          "published": "2026-12-10T08:45:22+00:00",
+          "claim": "Szef FBI odbył tajną wizytę w Moskwie",
+          "t": "6:47",
+          "url": "https://podcast-digest.novvicki.pl/o/XtMrxqaQoQA?t=407&s=site&k=moment"
+        },
+        {
+          "id": "1pqwbBRYAm4",
+          "channel": "HISTORIA REALNA",
+          "title": "Kolosalne straty! Co 4 minuty ginie Rosjanin! Tajemniczy lot z USA do Moskwy - Piotr Zychowicz",
+          "published": "2026-12-07T09:48:52+00:00",
+          "claim": "Amerykański rządowy samolot Boeing 757 wylądował w Moskwie na godzinę",
+          "t": "15:47",
+          "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=947&s=site&k=moment"
+        }
+      ],
+      "hype": 21,
+      "impact": 25,
+      "description": "Podcasty wskazują na dążenia USA do osłabienia relacji Rosji z Chinami oraz tajne działania dyplomatyczne, w tym wizytę szefa FBI w Moskwie. Pojawiają się rozbieżności między strategią równoważenia sił a ryzykiem resetu relacji kosztem Polski i Ukrainy."
     },
     {
       "name": "Bezpieczeństwo w Polsce",
@@ -3152,92 +3238,6 @@
       "hype": 21,
       "impact": 25,
       "description": "Gadi Eisenkot został nowym premierem Izraela po zakończeniu rządów Benjamina Netanjahu. Nowy rząd to koalicja Arabów i ortodoksów, która może dążyć do wygaszenia wojny z Iranem i obniżenia cen ropy."
-    },
-    {
-      "name": "Relacje USA i Rosji",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 8,
-      "channels": 3,
-      "first": "2026-12-07T09:48:52+00:00",
-      "last": "2026-12-18T15:07:07+00:00",
-      "items": [
-        {
-          "id": "t7Ife4qD4VM",
-          "channel": "Strategy&Future",
-          "title": "Jacek Bartosiak & Albert Świdziński o przebiegu G20 | Strategy&Future",
-          "published": "2026-12-18T15:07:07+00:00",
-          "claim": "Stany Zjednoczone prowadzą politykę równoważenia sił i współpracują z Rosją przeciwko Chinom",
-          "t": "7:25",
-          "url": "https://podcast-digest.novvicki.pl/o/t7Ife4qD4VM?t=445&s=site&k=moment"
-        },
-        {
-          "id": "uTBCgkoT8cU",
-          "channel": "HISTORIA REALNA",
-          "title": "Cena pokoju? Zeleński ustąpi w zamian za zakończenie wojny? — Piotr Zychowicz",
-          "published": "2026-12-17T09:49:55+00:00",
-          "claim": "Istnieje ryzyko resetu relacji USA i Rosji kosztem Ukrainy oraz Polski",
-          "t": "15:49",
-          "url": "https://podcast-digest.novvicki.pl/o/uTBCgkoT8cU?t=949&s=site&k=moment"
-        },
-        {
-          "id": "lZ7BDAO6le0",
-          "channel": "HISTORIA REALNA",
-          "title": "Spotkanie z Trumpem! Czy możemy ufać USA? Podsumowanie szczytu G20 - Krzysztof Rak i Piotr Zychowicz",
-          "published": "2026-12-16T18:07:09+00:00",
-          "claim": "Donald Trump dąży do osłabienia związków łączących Pekin z Moskwą",
-          "t": "18:10",
-          "url": "https://podcast-digest.novvicki.pl/o/lZ7BDAO6le0?t=1090&s=site&k=moment"
-        },
-        {
-          "id": "onUlhmVnh7E",
-          "channel": "HISTORIA REALNA",
-          "title": "Nawrocki u Trumpa! Przemówienie Putina. Ławrow na bankiecie. Kulisy G20 — Piotr Zychowicz",
-          "published": "2026-12-15T09:54:24+00:00",
-          "claim": "Trump poinformował o zgodzie Putina na rozejm między 24 a 26 grudnia",
-          "t": "14:09",
-          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=849&s=site&k=moment"
-        },
-        {
-          "id": "t7i0FygoKPM",
-          "channel": "HISTORIA REALNA",
-          "title": "Ukraina w szoku! Krwawy atak dronów na cywilów. Trump załatwił rozejm? - Lachowski i Zychowicz",
-          "published": "2026-12-13T12:46:38+00:00",
-          "claim": "Donald Trump wynegocjował częściowe zawieszenie broni na Nowy Rok i święta prawosławne",
-          "t": "18:41",
-          "url": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?t=1121&s=site&k=moment"
-        },
-        {
-          "id": "U6YEqUROqB0",
-          "channel": "Kanał Otwarty",
-          "title": "Szef FBI w Moskwie. Co Amerykanie potajemnie ustalają z Rosją? ppłk rez. Maciej Korowaj",
-          "published": "2026-12-10T10:58:05+00:00",
-          "claim": "Wizyta szefa FBI w Moskwie mogła dotyczyć cyberbezpieczeństwa i wysłania sygnału do Chin",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/U6YEqUROqB0?t=68&s=site&k=start"
-        },
-        {
-          "id": "XtMrxqaQoQA",
-          "channel": "HISTORIA REALNA",
-          "title": "Wojna mocarstw? NATO porzuca Polskę? Tusk w Chinach. Gra Bartosiaka - Jacek Bartosiak i Zychowicz",
-          "published": "2026-12-10T08:45:22+00:00",
-          "claim": "Szef FBI odbył tajną wizytę w Moskwie",
-          "t": "6:47",
-          "url": "https://podcast-digest.novvicki.pl/o/XtMrxqaQoQA?t=407&s=site&k=moment"
-        },
-        {
-          "id": "1pqwbBRYAm4",
-          "channel": "HISTORIA REALNA",
-          "title": "Kolosalne straty! Co 4 minuty ginie Rosjanin! Tajemniczy lot z USA do Moskwy - Piotr Zychowicz",
-          "published": "2026-12-07T09:48:52+00:00",
-          "claim": "Amerykański rządowy samolot Boeing 757 wylądował w Moskwie na godzinę",
-          "t": "15:47",
-          "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=947&s=site&k=moment"
-        }
-      ],
-      "hype": 21,
-      "impact": 25,
-      "description": "Podcasty wskazują na dążenia USA do osłabienia relacji Rosji z Chinami oraz tajne działania dyplomatyczne, w tym wizytę szefa FBI w Moskwie. Pojawiają się rozbieżności między strategią równoważenia sił a ryzykiem resetu relacji kosztem Polski i Ukrainy."
     },
     {
       "name": "Obwód królewiecki",
