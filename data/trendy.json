@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T08:57:12+00:00",
+  "updated": "2026-12-22T16:29:33+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1781,6 +1781,65 @@
       "description": "Rosyjska propaganda służy kontroli społeczeństwa, budowaniu wizerunku prezydenta oraz destabilizacji Polski poprzez dezinformację i fałszywe stenogramy. Wykorzystuje przekłamane mapy, symbole historyczne oraz kontrolowaną krytykę armii."
     },
     {
+      "name": "Męskość",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NOW",
+      "episodes": 5,
+      "channels": 4,
+      "first": "2026-12-07T17:00:20+00:00",
+      "last": "2026-12-22T15:30:13+00:00",
+      "items": [
+        {
+          "id": "is850qD4w3s",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "Mężczyźni są TAK UPRZYWILEJOWANI że aż sami ODEBRALI SOBIE prawa?",
+          "published": "2026-12-22T15:30:13+00:00",
+          "claim": "System dyskryminuje mężczyzn poprzez wyższy wiek emerytalny oraz obowiązek kwalifikacji wojskowej",
+          "t": "1:33",
+          "url": "https://podcast-digest.novvicki.pl/o/is850qD4w3s?t=93&s=site&k=moment"
+        },
+        {
+          "id": "9KCqoow0y-c",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "Rozwiązanie EPIDEMII SAMOTNOŚCI MĘŻCZYZN? Czym jest RED PILL?",
+          "published": "2026-12-14T18:29:43+00:00",
+          "claim": "Prawdziwa męskość w kontekście red pillu wiąże się ze stabilnością emocjonalną, racjonalnością i dbaniem o status społeczny",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/9KCqoow0y-c?t=158&s=site&k=start"
+        },
+        {
+          "id": "iywHPoM16o4",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#618 Czego Mężczyzna Boi Się w Łóżku? Jak Mieć Lepszy Seks w Związku? - Patrycja Wonatowska",
+          "published": "2026-12-13T15:57:22+00:00",
+          "claim": "Mężczyźni obawiają się braku erekcji oraz oceny partnerki w łóżku",
+          "t": "17:11",
+          "url": "https://podcast-digest.novvicki.pl/o/iywHPoM16o4?t=1031&s=site&k=moment"
+        },
+        {
+          "id": "TmO72EAV1KE",
+          "channel": "TERAZ WP",
+          "title": "Grzegorz Braun autorytetem na nowe czasy? I prof. Marcin Matczak I TERAZ Wyżga #11",
+          "published": "2026-12-08T14:33:21+00:00",
+          "claim": "Andrew Tate buduje popularność na toksycznej męskości oraz lęku przed byciem ofiarą",
+          "t": "38:50",
+          "url": "https://podcast-digest.novvicki.pl/o/TmO72EAV1KE?t=2330&s=site&k=moment"
+        },
+        {
+          "id": "FCz1lCXJC3U",
+          "channel": "Czasem czuły, czasem barbarzyńca",
+          "title": "Czy kobiety naprawdę chcą wrażliwych mężczyzn? Socjolożka o relacjach damsko-męskich",
+          "published": "2026-12-07T17:00:20+00:00",
+          "claim": "Męskość jest statusem społecznym opartym na sile oraz zarabianiu pieniędzy",
+          "t": "8:23",
+          "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=503&s=site&k=moment"
+        }
+      ],
+      "hype": 12,
+      "impact": 33,
+      "description": "Męskość jest definiowana jako status oparty na sile, pieniądzach, racjonalności i stabilności, choć pojawiają się też wątki dyskryminacji systemowej oraz lęków seksualnych. Różnice widać w podejściu do red pillu i toksyczności Andrew Tate w kontraście do kwestii biologicznych i prawnych."
+    },
+    {
       "name": "Postrzeganie Rosji",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
@@ -2006,56 +2065,6 @@
       "hype": 10,
       "impact": 33,
       "description": "Rosja przeznacza ogromne środki na zbrojenia i planuje budżety pod przyszłe konflikty, jednak wojna generuje braki paliw oraz koszty mogące doprowadzić do bankructwa."
-    },
-    {
-      "name": "Męskość",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NOW",
-      "episodes": 4,
-      "channels": 4,
-      "first": "2026-12-07T17:00:20+00:00",
-      "last": "2026-12-14T18:29:43+00:00",
-      "items": [
-        {
-          "id": "9KCqoow0y-c",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "Rozwiązanie EPIDEMII SAMOTNOŚCI MĘŻCZYZN? Czym jest RED PILL?",
-          "published": "2026-12-14T18:29:43+00:00",
-          "claim": "Prawdziwa męskość w kontekście red pillu wiąże się ze stabilnością emocjonalną, racjonalnością i dbaniem o status społeczny",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/9KCqoow0y-c?t=158&s=site&k=start"
-        },
-        {
-          "id": "iywHPoM16o4",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#618 Czego Mężczyzna Boi Się w Łóżku? Jak Mieć Lepszy Seks w Związku? - Patrycja Wonatowska",
-          "published": "2026-12-13T15:57:22+00:00",
-          "claim": "Mężczyźni obawiają się braku erekcji oraz oceny partnerki w łóżku",
-          "t": "17:11",
-          "url": "https://podcast-digest.novvicki.pl/o/iywHPoM16o4?t=1031&s=site&k=moment"
-        },
-        {
-          "id": "TmO72EAV1KE",
-          "channel": "TERAZ WP",
-          "title": "Grzegorz Braun autorytetem na nowe czasy? I prof. Marcin Matczak I TERAZ Wyżga #11",
-          "published": "2026-12-08T14:33:21+00:00",
-          "claim": "Andrew Tate buduje popularność na toksycznej męskości oraz lęku przed byciem ofiarą",
-          "t": "38:50",
-          "url": "https://podcast-digest.novvicki.pl/o/TmO72EAV1KE?t=2330&s=site&k=moment"
-        },
-        {
-          "id": "FCz1lCXJC3U",
-          "channel": "Czasem czuły, czasem barbarzyńca",
-          "title": "Czy kobiety naprawdę chcą wrażliwych mężczyzn? Socjolożka o relacjach damsko-męskich",
-          "published": "2026-12-07T17:00:20+00:00",
-          "claim": "Męskość jest statusem społecznym opartym na sile oraz zarabianiu pieniędzy",
-          "t": "8:23",
-          "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=503&s=site&k=moment"
-        }
-      ],
-      "hype": 10,
-      "impact": 33,
-      "description": "Męskość jest definiowana przez status społeczny, pieniądze, racjonalność lub toksyczne wzorce i lęk przed byciem ofiarą. Różnice pojawiają się w kwestii stabilności emocjonalnej oraz obaw dotyczących sprawności seksualnej i oceny partnerki."
     },
     {
       "name": "Straty demograficzne Rosji",
@@ -4590,6 +4599,29 @@
       "description": ""
     },
     {
+      "name": "Prawo medyczne",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-22T15:30:13+00:00",
+      "last": "2026-12-22T15:30:13+00:00",
+      "items": [
+        {
+          "id": "is850qD4w3s",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "Mężczyźni są TAK UPRZYWILEJOWANI że aż sami ODEBRALI SOBIE prawa?",
+          "published": "2026-12-22T15:30:13+00:00",
+          "claim": "Podwiązanie jajowodów na życzenie pacjentki jest w Polsce karalne",
+          "t": "26:29",
+          "url": "https://podcast-digest.novvicki.pl/o/is850qD4w3s?t=1589&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Relacje USA i Iranu",
       "world": "Geopolityka i wojna",
       "ring": "NEXT",
@@ -4652,29 +4684,6 @@
           "claim": "Jolanta Kwaśniewska budowała urząd pierwszej damy od podstaw bez żadnych wzorców",
           "t": "7:49",
           "url": "https://podcast-digest.novvicki.pl/o/KkzEZ_crAAU?t=469&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Sytuacja w Iraku",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-18T14:48:49+00:00",
-      "last": "2026-12-18T14:48:49+00:00",
-      "items": [
-        {
-          "id": "XD0LerYqkCs",
-          "channel": "Kanał Otwarty",
-          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
-          "published": "2026-12-18T14:48:49+00:00",
-          "claim": "W Iraku trwa proces rozbrajania trzech brygad katajeb Hezbollah",
-          "t": "44:54",
-          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=2694&s=site&k=moment"
         }
       ],
       "hype": 2,
