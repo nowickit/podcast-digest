@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T16:29:33+00:00",
+  "updated": "2026-12-22T17:42:18+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -2267,6 +2267,56 @@
       "description": "Rynek pracy w Polsce charakteryzuje się wysoką produktywnością godzinową, ale występują problemy z niskimi płacami w handlu i nauce oraz ograniczeniami karier kobiet przez rodzicielstwo."
     },
     {
+      "name": "Ceny energii",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 4,
+      "channels": 2,
+      "first": "2026-11-22T15:57:17+00:00",
+      "last": "2026-12-22T16:00:08+00:00",
+      "items": [
+        {
+          "id": "6xEb7hQ0NNQ",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk, bigos i polityka. Rok 2026 okiem  Marka Jakubiaka",
+          "published": "2026-12-22T16:00:08+00:00",
+          "claim": "Polska płaci Austrii za odbiór nadmiaru energii z fotowoltaiki.",
+          "t": "53:32",
+          "url": "https://podcast-digest.novvicki.pl/o/6xEb7hQ0NNQ?t=3212&s=site&k=moment"
+        },
+        {
+          "id": "pb9s2MJ98Gs",
+          "channel": "Kanał Otwarty",
+          "title": "Ukraina uderza w rosyjskie rafinerie. Czy Putin przegrywa wojnę energetyczną? Szymon Kardaś",
+          "published": "2026-12-21T12:23:15+00:00",
+          "claim": "Blokada cieśniny Ormus oraz ograniczenie eksportu z Rosji podniosły ceny paliw.",
+          "t": "23:08",
+          "url": "https://podcast-digest.novvicki.pl/o/pb9s2MJ98Gs?t=1388&s=site&k=moment"
+        },
+        {
+          "id": "Cj79hBwCxUE",
+          "channel": "Kanał Otwarty",
+          "title": "4.12: Dwukadencyjność zniesiona, zamrożenie cen gazu, kopalnie węgla na nowo, Litwa i podatki",
+          "published": "2026-12-04T05:00:36+00:00",
+          "claim": "Posłowie poparli zamrożenie cen gazu na 2027 rok",
+          "t": "3:17",
+          "url": "https://podcast-digest.novvicki.pl/o/Cj79hBwCxUE?t=197&s=site&k=moment"
+        },
+        {
+          "id": "Ci_FxPH7MTc",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#612 Fakty i Mity o Polskiej Elektrowni Jądrowej, Budowa Elektrowni w Polsce - Zbigniew Wiegner",
+          "published": "2026-11-22T15:57:17+00:00",
+          "claim": "Budowa elektrowni jądrowej wymaga międzynarodowej współpracy i ścisłych norm jakościowych",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=132&s=site&k=start"
+        }
+      ],
+      "hype": 10,
+      "impact": 17,
+      "description": "Podcasty wskazują na wpływ blokady cieśniny Ormus i eksportu z Rosji na ceny paliw oraz zamrożenie cen gazu do 2027 roku. Wspominają o płatnościach dla Austrii za energię z fotowoltaiki i wymogach budowy elektrowni jądrowej."
+    },
+    {
       "name": "Relacje damsko męskie",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
@@ -2588,47 +2638,6 @@
       "hype": 7,
       "impact": 25,
       "description": "Wellness obejmuje dążenie do zdrowia w longevity, dyscyplinę treningową w odchudzaniu oraz komercjalizację nawyków na TikToku. Odcinki różnią się podejściem od zdrowia jako celu biologicznego po symbol statusu."
-    },
-    {
-      "name": "Ceny energii",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NOW",
-      "episodes": 3,
-      "channels": 2,
-      "first": "2026-11-22T15:57:17+00:00",
-      "last": "2026-12-21T12:23:15+00:00",
-      "items": [
-        {
-          "id": "pb9s2MJ98Gs",
-          "channel": "Kanał Otwarty",
-          "title": "Ukraina uderza w rosyjskie rafinerie. Czy Putin przegrywa wojnę energetyczną? Szymon Kardaś",
-          "published": "2026-12-21T12:23:15+00:00",
-          "claim": "Blokada cieśniny Ormus oraz ograniczenie eksportu z Rosji podniosły ceny paliw.",
-          "t": "23:08",
-          "url": "https://podcast-digest.novvicki.pl/o/pb9s2MJ98Gs?t=1388&s=site&k=moment"
-        },
-        {
-          "id": "Cj79hBwCxUE",
-          "channel": "Kanał Otwarty",
-          "title": "4.12: Dwukadencyjność zniesiona, zamrożenie cen gazu, kopalnie węgla na nowo, Litwa i podatki",
-          "published": "2026-12-04T05:00:36+00:00",
-          "claim": "Posłowie poparli zamrożenie cen gazu na 2027 rok",
-          "t": "3:17",
-          "url": "https://podcast-digest.novvicki.pl/o/Cj79hBwCxUE?t=197&s=site&k=moment"
-        },
-        {
-          "id": "Ci_FxPH7MTc",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#612 Fakty i Mity o Polskiej Elektrowni Jądrowej, Budowa Elektrowni w Polsce - Zbigniew Wiegner",
-          "published": "2026-11-22T15:57:17+00:00",
-          "claim": "Budowa elektrowni jądrowej wymaga międzynarodowej współpracy i ścisłych norm jakościowych",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=132&s=site&k=start"
-        }
-      ],
-      "hype": 7,
-      "impact": 17,
-      "description": "Ceny paliw wzrosły przez blokadę cieśniny Ormus i ograniczenie eksportu z Rosji, a posłowie poparli zamrożenie cen gazu do 2027 roku. Budowa elektrowni jądrowej wymaga współpracy międzynarodowej i norm jakościowych."
     },
     {
       "name": "Postrzeganie Polaków",
@@ -3816,6 +3825,47 @@
       "description": "Postać Jerzego Owsiaka budzi skrajne emocje, od uznania go za bohatera filantropii po oskarżenia o bycie politykiem manipulującym wizerunkiem. Pojawia się informacja o jego rezygnacji z kierowania WOŚP z powodu hejtu w internecie."
     },
     {
+      "name": "Wybory 2027",
+      "world": "Polityka w Polsce",
+      "ring": "NEW",
+      "episodes": 3,
+      "channels": 2,
+      "first": "2026-12-15T13:06:42+00:00",
+      "last": "2026-12-22T16:00:08+00:00",
+      "items": [
+        {
+          "id": "6xEb7hQ0NNQ",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk, bigos i polityka. Rok 2026 okiem  Marka Jakubiaka",
+          "published": "2026-12-22T16:00:08+00:00",
+          "claim": "Brak stabilnego rządu doprowadzi do przyspieszonych wyborów wygranych przez prawicę.",
+          "t": "30:08",
+          "url": "https://podcast-digest.novvicki.pl/o/6xEb7hQ0NNQ?t=1808&s=site&k=moment"
+        },
+        {
+          "id": "k7pn3oR9HKg",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk wzmocnił się w 2026. To także zasługa Karola Nawrockiego, który mobilizował wyborców KO",
+          "published": "2026-12-16T11:23:36+00:00",
+          "claim": "Utrzymuje się duopol PO i PiS mimo pojawienia się nowych graczy",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=159&s=site&k=start"
+        },
+        {
+          "id": "BUf9S7rJyxc",
+          "channel": "TERAZ WP",
+          "title": "Analiza wariantów roku wyborczego. Dlaczego PiS nie zyskuje? I prof. Antoni Dudek I TERAZ Wyżga #12",
+          "published": "2026-12-15T13:06:42+00:00",
+          "claim": "Donald Tusk i Jarosław Kaczyński mogą obaj zostać przegranymi wyborów w 2027 roku",
+          "t": "1:37",
+          "url": "https://podcast-digest.novvicki.pl/o/BUf9S7rJyxc?t=97&s=site&k=moment"
+        }
+      ],
+      "hype": 7,
+      "impact": 17,
+      "description": "Podcasty wskazują na możliwe zwycięstwo prawicy przy braku stabilnego rządu oraz szansę na przegraną Tuska i Kaczyńskiego. Pojawia się kwestia utrzymania duopolu PO i PiS mimo nowych graczy."
+    },
+    {
       "name": "Działalność WOŚP",
       "world": "Gospodarka i pieniądze",
       "ring": "NEW",
@@ -4049,38 +4099,6 @@
       "description": "Tłuszcz trzewny może blokować testosteron, prowadząc do chemicznej kastracji. Terapia zastępcza testosteronem jest stosowana pod ścisłą kontrolą lekarską."
     },
     {
-      "name": "Wybory 2027",
-      "world": "Polityka w Polsce",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-12-15T13:06:42+00:00",
-      "last": "2026-12-16T11:23:36+00:00",
-      "items": [
-        {
-          "id": "k7pn3oR9HKg",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk wzmocnił się w 2026. To także zasługa Karola Nawrockiego, który mobilizował wyborców KO",
-          "published": "2026-12-16T11:23:36+00:00",
-          "claim": "Utrzymuje się duopol PO i PiS mimo pojawienia się nowych graczy",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=159&s=site&k=start"
-        },
-        {
-          "id": "BUf9S7rJyxc",
-          "channel": "TERAZ WP",
-          "title": "Analiza wariantów roku wyborczego. Dlaczego PiS nie zyskuje? I prof. Antoni Dudek I TERAZ Wyżga #12",
-          "published": "2026-12-15T13:06:42+00:00",
-          "claim": "Donald Tusk i Jarosław Kaczyński mogą obaj zostać przegranymi wyborów w 2027 roku",
-          "t": "1:37",
-          "url": "https://podcast-digest.novvicki.pl/o/BUf9S7rJyxc?t=97&s=site&k=moment"
-        }
-      ],
-      "hype": 5,
-      "impact": 17,
-      "description": "Podcasty różnią się w ocenie przyszłości liderów, gdyż jeden wskazuje na utrzymanie duopolu PO i PiS, a drugi na możliwość przegranej Tuska i Kaczyńskiego."
-    },
-    {
       "name": "Anonimowość w sieci",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEW",
@@ -4143,6 +4161,38 @@
       "hype": 5,
       "impact": 8,
       "description": "KNF ostrzega przed wzrostem cyberataków na banki z użyciem AI. Hakerzy skupiają się na bazach danych klientów zamiast na instalacjach fizycznych."
+    },
+    {
+      "name": "Donald Tusk",
+      "world": "Polityka w Polsce",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-16T11:23:36+00:00",
+      "last": "2026-12-22T16:00:08+00:00",
+      "items": [
+        {
+          "id": "6xEb7hQ0NNQ",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk, bigos i polityka. Rok 2026 okiem  Marka Jakubiaka",
+          "published": "2026-12-22T16:00:08+00:00",
+          "claim": "Rządy Donalda Tuska są oceniane jako trzy stracone lata dla Polski.",
+          "t": "8:18",
+          "url": "https://podcast-digest.novvicki.pl/o/6xEb7hQ0NNQ?t=498&s=site&k=moment"
+        },
+        {
+          "id": "k7pn3oR9HKg",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk wzmocnił się w 2026. To także zasługa Karola Nawrockiego, który mobilizował wyborców KO",
+          "published": "2026-12-16T11:23:36+00:00",
+          "claim": "Jest największym zwycięzcą roku dzięki odzyskaniu kontroli w koalicji",
+          "t": "3:15",
+          "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=195&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 8,
+      "description": "Donald Tusk jest postrzegany jako największy zwycięzca roku dzięki odzyskaniu kontroli w koalicji. Jednocześnie jego rządy są oceniane jako trzy stracone lata dla Polski."
     },
     {
       "name": "Fizyka i matematyka",

@@ -1,10 +1,57 @@
 {
-  "updated": "2026-12-22T16:29:33+00:00",
+  "updated": "2026-12-22T17:42:18+00:00",
   "items": [
+    {
+      "id": "6xEb7hQ0NNQ",
+      "channel": "Kanał Otwarty",
+      "title": "Tusk, bigos i polityka. Rok 2026 okiem  Marka Jakubiaka",
+      "duration": 3580,
+      "url": "https://podcast-digest.novvicki.pl/o/6xEb7hQ0NNQ?s=site&k=start",
+      "start": "0:45",
+      "start_s": 45,
+      "start_url": "https://podcast-digest.novvicki.pl/o/6xEb7hQ0NNQ?t=45&s=site&k=start",
+      "summary": "Marek Jakubiak ocenia rządy Donalda Tuska jako trzy stracone lata i krytykuje politykę inwigilacji oraz relacje z Unią Europejską. Przewiduje, że obecny układ partyjny doprowadzi do przyspieszonych wyborów, które wygra prawica.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie oddają charakter rozmowy oraz opinie gościa.",
+      "thumbnail_text": "POLITYKA TO DOM WARIATÓW",
+      "thumbnail_answer": "Jakubiak nazywa politykę domem wariatów, wskazując na zlecanie produkcji dronów Niemcom oraz płacenie Austrii za odbiór nadmiaru polskiej energii.",
+      "thumbnail_t": "17:10",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/6xEb7hQ0NNQ?t=1030&s=site&k=thumb",
+      "published": "2026-12-22T16:00:08+00:00",
+      "highlights": [
+        {
+          "t": "8:18",
+          "url": "https://podcast-digest.novvicki.pl/o/6xEb7hQ0NNQ?t=498&s=site&k=moment",
+          "topic": "Polska straciła trzy lata przez rząd Donalda Tuska.",
+          "replayed": false
+        },
+        {
+          "t": "15:36",
+          "url": "https://podcast-digest.novvicki.pl/o/6xEb7hQ0NNQ?t=936&s=site&k=moment",
+          "topic": "Rząd zawiódł w wydawaniu środków unijnych i relacjach z UE.",
+          "replayed": false
+        },
+        {
+          "t": "30:08",
+          "url": "https://podcast-digest.novvicki.pl/o/6xEb7hQ0NNQ?t=1808&s=site&k=moment",
+          "topic": "Nadchodzące wybory nie doprowadzą do stabilnego rządu i będą przyspieszone.",
+          "replayed": false
+        },
+        {
+          "t": "53:32",
+          "url": "https://podcast-digest.novvicki.pl/o/6xEb7hQ0NNQ?t=3212&s=site&k=moment",
+          "topic": "Polska płaci Austrii za odbiór nadmiaru energii z fotowoltaiki.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "is850qD4w3s",
       "channel": "Nie wiem, ale się dowiem!",
-      "title": "Mężczyźni są TAK UPRZYWILEJOWANI że aż sami ODEBRALI SOBIE prawa?",
+      "title": "Dyskryminacja mężczyzn.. JEST DZIŚ W MODZIE?",
       "duration": 1948,
       "url": "https://podcast-digest.novvicki.pl/o/is850qD4w3s?s=site&k=start",
       "start": "0:14",
@@ -21,6 +68,8 @@
       "thumbnail_t": "0:00",
       "thumbnail_link": "https://podcast-digest.novvicki.pl/o/is850qD4w3s?s=site&k=thumb",
       "published": "2026-12-22T15:30:13+00:00",
+      "original_title": "Mężczyźni są TAK UPRZYWILEJOWANI że aż sami ODEBRALI SOBIE prawa?",
+      "title_changed": "2026-12-22T17:30:00+00:00",
       "highlights": [
         {
           "t": "1:33",
