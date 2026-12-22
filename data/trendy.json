@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T23:35:00+00:00",
+  "updated": "2026-12-22T06:45:15+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -2449,6 +2449,47 @@
       "description": "AfD przejęła władzę w landzie Saksonia Anhalt, gdzie Ulrich Sigmund został premierem i planuje reformy edukacji oraz mediów. Wzrost wpływów partii sprzyja chęci zamknięcia tematu zbrodni nazizmu, a Polska powinna z nią współpracować dla ochrony własnych interesów."
     },
     {
+      "name": "Geopolityka Ukrainy",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 3,
+      "channels": 3,
+      "first": "2026-11-25T19:00:11+00:00",
+      "last": "2026-12-22T05:00:30+00:00",
+      "items": [
+        {
+          "id": "kmo2j7dMJnY",
+          "channel": "Kanał Otwarty",
+          "title": "22.12: Ukraina i islamiści w Mali, 7 ułaskawionych przez prezydenta Nawrockiego, fala cyberataków",
+          "published": "2026-12-22T05:00:30+00:00",
+          "claim": "Ukraina dostarcza drony i szkolenia dla malijskich rebeliantów powiązanych z Al Kaidą",
+          "t": "1:07",
+          "url": "https://podcast-digest.novvicki.pl/o/kmo2j7dMJnY?t=67&s=site&k=moment"
+        },
+        {
+          "id": "9CyRdvIB_xc",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Jak wygląda życie w białoruskim łagrze? Dlaczego wrócił na Białoruś? Andrzej Poczobut i M. Lachowski",
+          "published": "2026-12-02T23:29:53+00:00",
+          "claim": "Gospodarka będzie kluczowym czynnikiem określającym politykę po wojnie na Ukrainie",
+          "t": "24:09",
+          "url": "https://podcast-digest.novvicki.pl/o/9CyRdvIB_xc?t=1449&s=site&k=moment"
+        },
+        {
+          "id": "4rZwGmuGtvg",
+          "channel": "HISTORIA REALNA",
+          "title": "Zeleński na celowniku? Rosjanie pozbędą się prezydenta Ukrainy? - Zbigniew Parafianowicz i Zychowicz",
+          "published": "2026-11-25T19:00:11+00:00",
+          "claim": "Analizowane są perspektywy Ukrainy w NATO oraz Unii Europejskiej",
+          "t": "29:50",
+          "url": "https://podcast-digest.novvicki.pl/o/4rZwGmuGtvg?t=1790&s=site&k=moment"
+        }
+      ],
+      "hype": 7,
+      "impact": 25,
+      "description": "Podcasty analizują perspektywy Ukrainy w NATO i UE, wpływ gospodarki na politykę powojenną oraz dostarczanie dronów i szkoleń dla malijskich rebeliantów. Każdy odcinek skupia się na innym aspekcie geopolityki."
+    },
+    {
       "name": "Kryzys mieszkaniowy w Polsce",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
@@ -2903,38 +2944,6 @@
       "hype": 5,
       "impact": 17,
       "description": "Radio Naukowe wskazuje na dążenie gatunków do przetrwania w sieci współzależności, podczas gdy This is IT twierdzi, że medycyna i planowanie rodziny zatrzymały dobór naturalny."
-    },
-    {
-      "name": "Geopolityka Ukrainy",
-      "world": "Geopolityka i wojna",
-      "ring": "NOW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-11-25T19:00:11+00:00",
-      "last": "2026-12-02T23:29:53+00:00",
-      "items": [
-        {
-          "id": "9CyRdvIB_xc",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "Jak wygląda życie w białoruskim łagrze? Dlaczego wrócił na Białoruś? Andrzej Poczobut i M. Lachowski",
-          "published": "2026-12-02T23:29:53+00:00",
-          "claim": "Gospodarka będzie kluczowym czynnikiem określającym politykę po wojnie na Ukrainie",
-          "t": "24:09",
-          "url": "https://podcast-digest.novvicki.pl/o/9CyRdvIB_xc?t=1449&s=site&k=moment"
-        },
-        {
-          "id": "4rZwGmuGtvg",
-          "channel": "HISTORIA REALNA",
-          "title": "Zeleński na celowniku? Rosjanie pozbędą się prezydenta Ukrainy? - Zbigniew Parafianowicz i Zychowicz",
-          "published": "2026-11-25T19:00:11+00:00",
-          "claim": "Analizowane są perspektywy Ukrainy w NATO oraz Unii Europejskiej",
-          "t": "29:50",
-          "url": "https://podcast-digest.novvicki.pl/o/4rZwGmuGtvg?t=1790&s=site&k=moment"
-        }
-      ],
-      "hype": 5,
-      "impact": 17,
-      "description": "Analizowane są perspektywy Ukrainy w NATO i Unii Europejskiej oraz rola gospodarki w kształtowaniu polityki powojennej."
     },
     {
       "name": "Kryzys dzietności",
@@ -4066,6 +4075,38 @@
       "hype": 5,
       "impact": 8,
       "description": "Bogusław Chrabota w Kanale Otwartym opowiada się za całkowitym końcem anonimowości w sieci i wskazuje na konieczność jej zakończenia."
+    },
+    {
+      "name": "Cyberataki na infrastrukturę",
+      "world": "Nauka i technologia",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-17T17:19:19+00:00",
+      "last": "2026-12-22T05:00:30+00:00",
+      "items": [
+        {
+          "id": "kmo2j7dMJnY",
+          "channel": "Kanał Otwarty",
+          "title": "22.12: Ukraina i islamiści w Mali, 7 ułaskawionych przez prezydenta Nawrockiego, fala cyberataków",
+          "published": "2026-12-22T05:00:30+00:00",
+          "claim": "KNF ostrzega przed nasileniem cyberataków na banki z wykorzystaniem AI",
+          "t": "10:21",
+          "url": "https://podcast-digest.novvicki.pl/o/kmo2j7dMJnY?t=621&s=site&k=moment"
+        },
+        {
+          "id": "swgvFwFCTEU",
+          "channel": "Kanał Otwarty",
+          "title": "Atak na Orlen. Wydanie specjalne",
+          "published": "2026-12-17T17:19:19+00:00",
+          "claim": "Hakerzy uderzyli w bazy danych klientów zamiast w fizyczne instalacje",
+          "t": "2:37",
+          "url": "https://podcast-digest.novvicki.pl/o/swgvFwFCTEU?t=157&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 8,
+      "description": "KNF ostrzega przed wzrostem cyberataków na banki z użyciem AI. Hakerzy skupiają się na bazach danych klientów zamiast na instalacjach fizycznych."
     },
     {
       "name": "Fizyka i matematyka",
