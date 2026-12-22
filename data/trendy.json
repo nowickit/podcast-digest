@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T17:42:18+00:00",
+  "updated": "2026-12-22T19:02:18+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1781,6 +1781,74 @@
       "description": "Rosyjska propaganda służy kontroli społeczeństwa, budowaniu wizerunku prezydenta oraz destabilizacji Polski poprzez dezinformację i fałszywe stenogramy. Wykorzystuje przekłamane mapy, symbole historyczne oraz kontrolowaną krytykę armii."
     },
     {
+      "name": "Strategia inwestycyjna",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 6,
+      "channels": 3,
+      "first": "2026-11-16T17:01:39+00:00",
+      "last": "2026-12-22T18:00:23+00:00",
+      "items": [
+        {
+          "id": "eWjcLDjcQG8",
+          "channel": "TERAZ WP",
+          "title": "Masz oszczędności? W 2027 roku zmienią się zasady gry | Wiśniewski, Sobolewski, Siemionczyk | TERAZ",
+          "published": "2026-12-22T18:00:23+00:00",
+          "claim": "Eksperci rekomendują inwestowanie w obligacje skarbowe, fundusze ETF oraz fizyczne złoto",
+          "t": "3:30",
+          "url": "https://podcast-digest.novvicki.pl/o/eWjcLDjcQG8?t=210&s=site&k=moment"
+        },
+        {
+          "id": "StmS32MCyFU",
+          "channel": "Marcin Iwuć",
+          "title": "Masz strategię inwestycyjną? Sprawdź, czy nie jest najgorsza [NOWY KALKULATOR]",
+          "published": "2026-12-16T12:41:27+00:00",
+          "claim": "Najgorsza strategia to taka której inwestor nie jest w stanie utrzymać podczas spadków",
+          "t": "8:01",
+          "url": "https://podcast-digest.novvicki.pl/o/StmS32MCyFU?t=481&s=site&k=moment"
+        },
+        {
+          "id": "KSLVAWs-EHE",
+          "channel": "TERAZ WP",
+          "title": "Światowa gospodarka zmierza w niebezpiecznym kierunku I Kuczyński, Zalewski I Teraz WP debata #10",
+          "published": "2026-12-07T12:44:23+00:00",
+          "claim": "Dywersyfikacja portfela powinna obejmować akcje, obligacje oraz fizyczne złoto",
+          "t": "52:33",
+          "url": "https://podcast-digest.novvicki.pl/o/KSLVAWs-EHE?t=3153&s=site&k=moment"
+        },
+        {
+          "id": "G9PCoSPX4wU",
+          "channel": "Kanał Otwarty",
+          "title": "Europa w kryzysie, potęga Chin, powrót Wielkiej Brytanii do UE i fenomen Buffetta",
+          "published": "2026-12-07T07:00:09+00:00",
+          "claim": "Warren Buffett inwestował długoterminowo w niedoszacowane spółki japońskie",
+          "t": "36:11",
+          "url": "https://podcast-digest.novvicki.pl/o/G9PCoSPX4wU?t=2171&s=site&k=moment"
+        },
+        {
+          "id": "xCeWiYxyxZw",
+          "channel": "Marcin Iwuć",
+          "title": "Myślisz, że wytrzymasz krach? Odwaga znika po pierwszych 10% spadku",
+          "published": "2026-11-26T16:50:18+00:00",
+          "claim": "Zróżnicowany portfel z akcjami, obligacjami i złotem ogranicza spadki w kryzysie do około 20 procent",
+          "t": "8:00",
+          "url": "https://podcast-digest.novvicki.pl/o/xCeWiYxyxZw?t=480&s=site&k=moment"
+        },
+        {
+          "id": "Fu8P_wcaiM0",
+          "channel": "Marcin Iwuć",
+          "title": "Gdzie założyć IKE lub IKZE w 2026? ❌ TYCH kont unikaj jak ognia [Ranking IKE IKZE 2026]",
+          "published": "2026-11-16T17:01:39+00:00",
+          "claim": "eMakler jest najlepszym wyborem na konto IKE lub IKZE w 2026 roku ze względu na stałe niskie koszty",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?s=site&k=start"
+        }
+      ],
+      "hype": 14,
+      "impact": 25,
+      "description": "Rekomendowana jest dywersyfikacja portfela poprzez obligacje skarbowe, fundusze ETF, akcje oraz fizyczne złoto. Podkreślono znaczenie długoterminowego inwestowania w niedoszacowane spółki oraz wybór strategii możliwej do utrzymania podczas spadków."
+    },
+    {
       "name": "Męskość",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
@@ -1899,63 +1967,63 @@
       "description": "Podcasty przedstawiają Rosję jako agresora stosującego taktykę salami oraz agentów jednorazowych, przy czym wskazują na możliwość jej konwencjonalnej porażki. Pojawiają się analizy krytyczne wobec mitu dobrych Rosjan oraz kontrowersyjne opinie o państwie jako agresorze."
     },
     {
-      "name": "Strategia inwestycyjna",
+      "name": "Oszczędzanie pieniędzy",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
       "episodes": 5,
-      "channels": 3,
+      "channels": 2,
       "first": "2026-11-16T17:01:39+00:00",
-      "last": "2026-12-16T12:41:27+00:00",
+      "last": "2026-12-22T18:00:23+00:00",
       "items": [
         {
-          "id": "StmS32MCyFU",
-          "channel": "Marcin Iwuć",
-          "title": "Masz strategię inwestycyjną? Sprawdź, czy nie jest najgorsza [NOWY KALKULATOR]",
-          "published": "2026-12-16T12:41:27+00:00",
-          "claim": "Najgorsza strategia to taka której inwestor nie jest w stanie utrzymać podczas spadków",
-          "t": "8:01",
-          "url": "https://podcast-digest.novvicki.pl/o/StmS32MCyFU?t=481&s=site&k=moment"
-        },
-        {
-          "id": "KSLVAWs-EHE",
+          "id": "eWjcLDjcQG8",
           "channel": "TERAZ WP",
-          "title": "Światowa gospodarka zmierza w niebezpiecznym kierunku I Kuczyński, Zalewski I Teraz WP debata #10",
-          "published": "2026-12-07T12:44:23+00:00",
-          "claim": "Dywersyfikacja portfela powinna obejmować akcje, obligacje oraz fizyczne złoto",
-          "t": "52:33",
-          "url": "https://podcast-digest.novvicki.pl/o/KSLVAWs-EHE?t=3153&s=site&k=moment"
+          "title": "Masz oszczędności? W 2027 roku zmienią się zasady gry | Wiśniewski, Sobolewski, Siemionczyk | TERAZ",
+          "published": "2026-12-22T18:00:23+00:00",
+          "claim": "Polacy posiadają 1,5 biliona złotych na kontach, ale 25% z nich nie ma żadnych oszczędności",
+          "t": "14:00",
+          "url": "https://podcast-digest.novvicki.pl/o/eWjcLDjcQG8?t=840&s=site&k=moment"
         },
         {
-          "id": "G9PCoSPX4wU",
-          "channel": "Kanał Otwarty",
-          "title": "Europa w kryzysie, potęga Chin, powrót Wielkiej Brytanii do UE i fenomen Buffetta",
-          "published": "2026-12-07T07:00:09+00:00",
-          "claim": "Warren Buffett inwestował długoterminowo w niedoszacowane spółki japońskie",
-          "t": "36:11",
-          "url": "https://podcast-digest.novvicki.pl/o/G9PCoSPX4wU?t=2171&s=site&k=moment"
-        },
-        {
-          "id": "xCeWiYxyxZw",
+          "id": "dHDWSOIt6OE",
           "channel": "Marcin Iwuć",
-          "title": "Myślisz, że wytrzymasz krach? Odwaga znika po pierwszych 10% spadku",
-          "published": "2026-11-26T16:50:18+00:00",
-          "claim": "Zróżnicowany portfel z akcjami, obligacjami i złotem ogranicza spadki w kryzysie do około 20 procent",
-          "t": "8:00",
-          "url": "https://podcast-digest.novvicki.pl/o/xCeWiYxyxZw?t=480&s=site&k=moment"
+          "title": "Zanim zaczniesz 2027 rok, wypełnij TEN plik",
+          "published": "2026-12-21T16:49:01+00:00",
+          "claim": "Konkretny cel finansowy musi zawierać liczbę oraz datę realizacji",
+          "t": "5:54",
+          "url": "https://podcast-digest.novvicki.pl/o/dHDWSOIt6OE?t=354&s=site&k=moment"
+        },
+        {
+          "id": "g2MG0I02oSM",
+          "channel": "Marcin Iwuć",
+          "title": "Dlaczego kupujesz rzeczy, których NIE potrzebujesz?",
+          "published": "2026-11-30T16:51:23+00:00",
+          "claim": "Nawyk Najpierw płacę sobie polega na dzieleniu wypłaty na trzy części i odkładaniu środków przed zakupami",
+          "t": "15:30",
+          "url": "https://podcast-digest.novvicki.pl/o/g2MG0I02oSM?t=930&s=site&k=moment"
+        },
+        {
+          "id": "DdPoXVdCOj0",
+          "channel": "Marcin Iwuć",
+          "title": "Jak nie dać się nabrać na promocje? 5 sposobów",
+          "published": "2026-11-23T16:48:51+00:00",
+          "claim": "Droższy produkt może być tańszy w dłuższym terminie przy uwzględnieniu kosztu jednego użycia",
+          "t": "0:47",
+          "url": "https://podcast-digest.novvicki.pl/o/DdPoXVdCOj0?t=47&s=site&k=moment"
         },
         {
           "id": "Fu8P_wcaiM0",
           "channel": "Marcin Iwuć",
           "title": "Gdzie założyć IKE lub IKZE w 2026? ❌ TYCH kont unikaj jak ognia [Ranking IKE IKZE 2026]",
           "published": "2026-11-16T17:01:39+00:00",
-          "claim": "eMakler jest najlepszym wyborem na konto IKE lub IKZE w 2026 roku ze względu na stałe niskie koszty",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?s=site&k=start"
+          "claim": "Transfer środków z TFI na tanie konto maklerskie pozwala na oszczędności w opłatach",
+          "t": "9:22",
+          "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?t=562&s=site&k=moment"
         }
       ],
       "hype": 12,
-      "impact": 25,
-      "description": "Strategia inwestycyjna powinna opierać się na dywersyfikacji portfela poprzez akcje, obligacje i złoto w celu ograniczenia spadków. Podkreślono znaczenie wytrwałości inwestora oraz długoterminowe podejście Warrena Buffetta do niedoszacowanych spółek."
+      "impact": 17,
+      "description": "Polacy mają 1,5 biliona złotych na kontach, choć 25% nie posiada oszczędności. Skuteczne oszczędzanie wymaga konkretnych celów z datą, nawyku płacenia sobie przed zakupami oraz optymalizacji kosztów produktów i opłat maklerskich."
     },
     {
       "name": "Reforma Unii Europejskiej",
@@ -2415,56 +2483,6 @@
       "hype": 10,
       "impact": 17,
       "description": "Tworzenie treści wiąże się z monetyzacją kontrowersji i upokarzaniem osób z niepełnosprawnością lub negatywnym wpływem TikToka na poczucie jakości życia. W kwestii sukcesu wskazuje się na wyższość charyzmy nad strategią."
-    },
-    {
-      "name": "Oszczędzanie pieniędzy",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NOW",
-      "episodes": 4,
-      "channels": 1,
-      "first": "2026-11-16T17:01:39+00:00",
-      "last": "2026-12-21T16:49:01+00:00",
-      "items": [
-        {
-          "id": "dHDWSOIt6OE",
-          "channel": "Marcin Iwuć",
-          "title": "Zanim zaczniesz 2027 rok, wypełnij TEN plik",
-          "published": "2026-12-21T16:49:01+00:00",
-          "claim": "Konkretny cel finansowy musi zawierać liczbę oraz datę realizacji",
-          "t": "5:54",
-          "url": "https://podcast-digest.novvicki.pl/o/dHDWSOIt6OE?t=354&s=site&k=moment"
-        },
-        {
-          "id": "g2MG0I02oSM",
-          "channel": "Marcin Iwuć",
-          "title": "Dlaczego kupujesz rzeczy, których NIE potrzebujesz?",
-          "published": "2026-11-30T16:51:23+00:00",
-          "claim": "Nawyk Najpierw płacę sobie polega na dzieleniu wypłaty na trzy części i odkładaniu środków przed zakupami",
-          "t": "15:30",
-          "url": "https://podcast-digest.novvicki.pl/o/g2MG0I02oSM?t=930&s=site&k=moment"
-        },
-        {
-          "id": "DdPoXVdCOj0",
-          "channel": "Marcin Iwuć",
-          "title": "Jak nie dać się nabrać na promocje? 5 sposobów",
-          "published": "2026-11-23T16:48:51+00:00",
-          "claim": "Droższy produkt może być tańszy w dłuższym terminie przy uwzględnieniu kosztu jednego użycia",
-          "t": "0:47",
-          "url": "https://podcast-digest.novvicki.pl/o/DdPoXVdCOj0?t=47&s=site&k=moment"
-        },
-        {
-          "id": "Fu8P_wcaiM0",
-          "channel": "Marcin Iwuć",
-          "title": "Gdzie założyć IKE lub IKZE w 2026? ❌ TYCH kont unikaj jak ognia [Ranking IKE IKZE 2026]",
-          "published": "2026-11-16T17:01:39+00:00",
-          "claim": "Transfer środków z TFI na tanie konto maklerskie pozwala na oszczędności w opłatach",
-          "t": "9:22",
-          "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?t=562&s=site&k=moment"
-        }
-      ],
-      "hype": 10,
-      "impact": 8,
-      "description": "Oszczędzanie wymaga wyznaczania celów z datą i liczbą oraz stosowania nawyku najpierw płacę sobie. Efektywność finansową zwiększa analiza kosztu jednego użycia produktu oraz transfer środków z TFI na tanie konto maklerskie."
     },
     {
       "name": "Wpływy AfD",
@@ -4534,6 +4552,29 @@
       "description": ""
     },
     {
+      "name": "Instrumenty emerytalne",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-22T18:00:23+00:00",
+      "last": "2026-12-22T18:00:23+00:00",
+      "items": [
+        {
+          "id": "eWjcLDjcQG8",
+          "channel": "TERAZ WP",
+          "title": "Masz oszczędności? W 2027 roku zmienią się zasady gry | Wiśniewski, Sobolewski, Siemionczyk | TERAZ",
+          "published": "2026-12-22T18:00:23+00:00",
+          "claim": "Wypisanie się z PPK jest uznawane za jeden z największych błędów finansowych Polaków",
+          "t": "29:55",
+          "url": "https://podcast-digest.novvicki.pl/o/eWjcLDjcQG8?t=1795&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Karp w kuchni",
       "world": "Historia",
       "ring": "NEXT",
@@ -4665,29 +4706,6 @@
           "claim": "Podwiązanie jajowodów na życzenie pacjentki jest w Polsce karalne",
           "t": "26:29",
           "url": "https://podcast-digest.novvicki.pl/o/is850qD4w3s?t=1589&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Relacje USA i Iranu",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-18T14:48:49+00:00",
-      "last": "2026-12-18T14:48:49+00:00",
-      "items": [
-        {
-          "id": "XD0LerYqkCs",
-          "channel": "Kanał Otwarty",
-          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
-          "published": "2026-12-18T14:48:49+00:00",
-          "claim": "Rozwój Bliskiego Wschodu zależy od osiągnięcia porozumienia między USA a Iranem",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=86&s=site&k=start"
         }
       ],
       "hype": 2,

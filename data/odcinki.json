@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-22T17:42:18+00:00",
+  "updated": "2026-12-22T19:02:18+00:00",
   "items": [
+    {
+      "id": "eWjcLDjcQG8",
+      "channel": "TERAZ WP",
+      "title": "Masz oszczędności? W 2027 roku zmienią się zasady gry | Wiśniewski, Sobolewski, Siemionczyk | TERAZ",
+      "duration": 7455,
+      "url": "https://podcast-digest.novvicki.pl/o/eWjcLDjcQG8?s=site&k=start",
+      "start": "1:11",
+      "start_s": 71,
+      "start_url": "https://podcast-digest.novvicki.pl/o/eWjcLDjcQG8?t=71&s=site&k=start",
+      "summary": "Eksperci omawiają sposoby ochrony oszczędności przed inflacją oraz skuteczne metody budowania majątku. Najważniejszym wnioskiem jest konieczność przejścia z pasywnego trzymania pieniędzy na nisko oprocentowanych kontach bankowych na efektywne podatkowo instrumenty takie jak OKI, IKE czy PPK.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł sugeruje przełomowe zmiany zasad gry w 2027 roku, podczas gdy odcinek skupia się na wprowadzeniu nowego instrumentu finansowego OKI.",
+      "thumbnail_text": "JAK ZACZĄĆ BUDOWAĆ MAJĄTEK",
+      "thumbnail_answer": "Budowanie majątku należy zacząć od edukacji, przeczytania jednej lub dwóch książek o finansach oraz regularnego inwestowania nawet małych kwot od 100 złotych. Warto wykorzystać konta emerytalne IKE, IKZE oraz program PPK.",
+      "thumbnail_t": "25:45",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/eWjcLDjcQG8?t=1545&s=site&k=thumb",
+      "published": "2026-12-22T18:00:23+00:00",
+      "highlights": [
+        {
+          "t": "3:30",
+          "url": "https://podcast-digest.novvicki.pl/o/eWjcLDjcQG8?t=210&s=site&k=moment",
+          "topic": "Eksperci inwestują w obligacje skarbowe, fundusze ETF oraz fizyczne złoto.",
+          "replayed": false
+        },
+        {
+          "t": "14:00",
+          "url": "https://podcast-digest.novvicki.pl/o/eWjcLDjcQG8?t=840&s=site&k=moment",
+          "topic": "Polacy posiadają 1,5 biliona złotych na kontach, lecz 25% nie ma oszczędności.",
+          "replayed": false
+        },
+        {
+          "t": "29:55",
+          "url": "https://podcast-digest.novvicki.pl/o/eWjcLDjcQG8?t=1795&s=site&k=moment",
+          "topic": "Wypisanie się z PPK jest jednym z największych błędów finansowych Polaków.",
+          "replayed": false
+        },
+        {
+          "t": "45:30",
+          "url": "https://podcast-digest.novvicki.pl/o/eWjcLDjcQG8?t=2730&s=site&k=moment",
+          "topic": "Nowy instrument OKI pozwala inwestować bez podatku do 100 000 złotych.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "6xEb7hQ0NNQ",
       "channel": "Kanał Otwarty",
