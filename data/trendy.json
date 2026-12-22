@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-22T06:45:15+00:00",
+  "updated": "2026-12-22T08:57:12+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 41,
+      "episodes": 42,
       "channels": 6,
       "first": "2026-11-14T00:00:00+00:00",
       "last": "2026-12-21T18:00:18+00:00",
@@ -27,6 +27,15 @@
           "claim": "Rosjanie ponieśli porażkę w próbie zdobycia Dobropola w kampanii letniej",
           "t": "1:15:22",
           "url": "https://podcast-digest.novvicki.pl/o/VlIz4IuWJyQ?t=4522&s=site&k=moment"
+        },
+        {
+          "id": "pb9s2MJ98Gs",
+          "channel": "Kanał Otwarty",
+          "title": "Ukraina uderza w rosyjskie rafinerie. Czy Putin przegrywa wojnę energetyczną? Szymon Kardaś",
+          "published": "2026-12-21T12:23:15+00:00",
+          "claim": "Ukraińskie ataki na rafinerie nie wpływają na kalkulacje polityczne Putina.",
+          "t": "3:51",
+          "url": "https://podcast-digest.novvicki.pl/o/pb9s2MJ98Gs?t=231&s=site&k=moment"
         },
         {
           "id": "4U3CTleepCw",
@@ -382,7 +391,7 @@
       ],
       "hype": 100,
       "impact": 50,
-      "description": "Podcasty analizują straty rosyjskie, ataki na most krymski oraz perspektywy przedłużenia konfliktu. Pojawiają się rozbieżne opinie o roli Polski w zestrzeliwaniu rakiet oraz o tym czy wojna jest problemem tylko państw zachodnich."
+      "description": "Podcasty analizują przebieg działań wojennych, w tym ataki na most krymski i rafinerie oraz porażkę Rosjan pod Dobropolem. Pojawiają się rozbieżne opinie o charakterze konfliktu, jego czasie zakończenia oraz roli Polski w zestrzeliwaniu rakiet."
     },
     {
       "name": "Sztuczna inteligencja",
@@ -592,7 +601,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 54,
+      "hype": 52,
       "impact": 58,
       "description": "Sztuczna inteligencja przyspiesza odkrycia naukowe i prototypowanie, ale budzi obawy o wyniki uczniów oraz błędne rozumienie intencji. Wskazano na jej zastosowania w wojsku, astronomii i matematyce oraz potencjał kwantowy."
     },
@@ -786,7 +795,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 49,
+      "hype": 48,
       "impact": 50,
       "description": "Podcasty wskazują na potrzebę budowy autonomii militarnej, regionalnej współpracy i asertywności w obronie terytorium. Wspominają o zakupach pojazdów Goblin, ochronie fabryk amunicji oraz spóźnionych decyzjach o systemie przeciwlotniczym."
     },
@@ -980,7 +989,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 49,
+      "hype": 48,
       "impact": 33,
       "description": "Podcasty wskazują na brak gotowości operacyjnej i woli politycznej NATO w kwestii strącania pocisków nad Ukrainą oraz obrony Polski przed zagrożeniami hybrydowymi. Zwracają uwagę na deficyty sił wysokiej gotowości i ryzyko przerzucenia odpowiedzialności za obronę na Europę."
     },
@@ -1129,7 +1138,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
         }
       ],
-      "hype": 37,
+      "hype": 36,
       "impact": 25,
       "description": "Podcasty skupiają się na obecności wojskowej USA w Polsce, różniąc się w ocenie jej wpływu na suwerenność i skuteczność odstraszania Rosji. Wspólnie wskazują na kwestie budowy stałej bazy oraz rolę relacji z Donaldem Trumpem."
     },
@@ -1450,7 +1459,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=947&s=site&k=moment"
         }
       ],
-      "hype": 22,
+      "hype": 21,
       "impact": 33,
       "description": "Podcasty wskazują na dążenia USA do współpracy z Rosją przeciwko Chinom oraz ryzyko resetu relacji kosztem Polski i Ukrainy. Wspominają o tajnej wizycie szefa FBI w Moskwie oraz negocjacjach Trumpa w sprawie rozejmu."
     },
@@ -1536,7 +1545,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=910&s=site&k=moment"
         }
       ],
-      "hype": 20,
+      "hype": 19,
       "impact": 25,
       "description": "Obwód królewiecki jest przedstawiany jako miejsce koncentracji wojsk i potencjalnego rozmieszczenia broni jądrowej w celu nacisku na NATO. Podcasty wskazują na jego rolę jako narzędzia hybrydowego, choć zauważają, że w pełnej wojnie może stać się ciężarem logistycznym."
     },
@@ -2572,6 +2581,47 @@
       "description": "Wellness obejmuje dążenie do zdrowia w longevity, dyscyplinę treningową w odchudzaniu oraz komercjalizację nawyków na TikToku. Odcinki różnią się podejściem od zdrowia jako celu biologicznego po symbol statusu."
     },
     {
+      "name": "Ceny energii",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 3,
+      "channels": 2,
+      "first": "2026-11-22T15:57:17+00:00",
+      "last": "2026-12-21T12:23:15+00:00",
+      "items": [
+        {
+          "id": "pb9s2MJ98Gs",
+          "channel": "Kanał Otwarty",
+          "title": "Ukraina uderza w rosyjskie rafinerie. Czy Putin przegrywa wojnę energetyczną? Szymon Kardaś",
+          "published": "2026-12-21T12:23:15+00:00",
+          "claim": "Blokada cieśniny Ormus oraz ograniczenie eksportu z Rosji podniosły ceny paliw.",
+          "t": "23:08",
+          "url": "https://podcast-digest.novvicki.pl/o/pb9s2MJ98Gs?t=1388&s=site&k=moment"
+        },
+        {
+          "id": "Cj79hBwCxUE",
+          "channel": "Kanał Otwarty",
+          "title": "4.12: Dwukadencyjność zniesiona, zamrożenie cen gazu, kopalnie węgla na nowo, Litwa i podatki",
+          "published": "2026-12-04T05:00:36+00:00",
+          "claim": "Posłowie poparli zamrożenie cen gazu na 2027 rok",
+          "t": "3:17",
+          "url": "https://podcast-digest.novvicki.pl/o/Cj79hBwCxUE?t=197&s=site&k=moment"
+        },
+        {
+          "id": "Ci_FxPH7MTc",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#612 Fakty i Mity o Polskiej Elektrowni Jądrowej, Budowa Elektrowni w Polsce - Zbigniew Wiegner",
+          "published": "2026-11-22T15:57:17+00:00",
+          "claim": "Budowa elektrowni jądrowej wymaga międzynarodowej współpracy i ścisłych norm jakościowych",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=132&s=site&k=start"
+        }
+      ],
+      "hype": 7,
+      "impact": 17,
+      "description": "Ceny paliw wzrosły przez blokadę cieśniny Ormus i ograniczenie eksportu z Rosji, a posłowie poparli zamrożenie cen gazu do 2027 roku. Budowa elektrowni jądrowej wymaga współpracy międzynarodowej i norm jakościowych."
+    },
+    {
       "name": "Postrzeganie Polaków",
       "world": "Historia",
       "ring": "NOW",
@@ -2611,6 +2661,47 @@
       "hype": 7,
       "impact": 17,
       "description": "Chińczycy widzą w Polakach pracowitych ludzi, a niemieccy generałowie uznawali ich za mężnych przeciwników. Jednocześnie Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu."
+    },
+    {
+      "name": "Rosyjski sektor paliwowy",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 3,
+      "channels": 2,
+      "first": "2026-12-04T15:51:03+00:00",
+      "last": "2026-12-21T12:23:15+00:00",
+      "items": [
+        {
+          "id": "pb9s2MJ98Gs",
+          "channel": "Kanał Otwarty",
+          "title": "Ukraina uderza w rosyjskie rafinerie. Czy Putin przegrywa wojnę energetyczną? Szymon Kardaś",
+          "published": "2026-12-21T12:23:15+00:00",
+          "claim": "Szkody w rosyjskim sektorze naftowym do września szacowano na 23 miliardy dolarów.",
+          "t": "3:51",
+          "url": "https://podcast-digest.novvicki.pl/o/pb9s2MJ98Gs?t=231&s=site&k=moment"
+        },
+        {
+          "id": "eAgA_h01VR0",
+          "channel": "Kanał Otwarty",
+          "title": "Cztery godziny Putina. Co naprawdę powiedział Rosjanom? Denis Salnikow, Igor Janke",
+          "published": "2026-12-14T07:00:09+00:00",
+          "claim": "Firmy Gazprom Neft i Rosneft wprowadziły ograniczenia sprzedaży paliw",
+          "t": "33:04",
+          "url": "https://podcast-digest.novvicki.pl/o/eAgA_h01VR0?t=1984&s=site&k=moment"
+        },
+        {
+          "id": "aBv37GvtgsY",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Rosja straciła 700 000 żołnierzy",
+          "published": "2026-12-04T15:51:03+00:00",
+          "claim": "Ataki na rafinerie doprowadziły do spadku przetwórstwa o 45 procent",
+          "t": "17:08",
+          "url": "https://podcast-digest.novvicki.pl/o/aBv37GvtgsY?t=1028&s=site&k=moment"
+        }
+      ],
+      "hype": 7,
+      "impact": 17,
+      "description": "Rosyjski sektor paliwowy odnotował straty rzędu 23 miliardów dolarów oraz spadek przetwórstwa o 45 procent przez ataki na rafinerie. Gazprom Neft i Rosneft wprowadziły ograniczenia sprzedaży paliw."
     },
     {
       "name": "Strategie Donalda Tuska",
@@ -2848,38 +2939,6 @@
       "hype": 5,
       "impact": 17,
       "description": "Modele językowe generują odpowiedzi w oparciu o rachunek prawdopodobieństwa, natomiast algorytmy internetowe promują teorie spiskowe."
-    },
-    {
-      "name": "Ceny energii",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NOW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-11-22T15:57:17+00:00",
-      "last": "2026-12-04T05:00:36+00:00",
-      "items": [
-        {
-          "id": "Cj79hBwCxUE",
-          "channel": "Kanał Otwarty",
-          "title": "4.12: Dwukadencyjność zniesiona, zamrożenie cen gazu, kopalnie węgla na nowo, Litwa i podatki",
-          "published": "2026-12-04T05:00:36+00:00",
-          "claim": "Posłowie poparli zamrożenie cen gazu na 2027 rok",
-          "t": "3:17",
-          "url": "https://podcast-digest.novvicki.pl/o/Cj79hBwCxUE?t=197&s=site&k=moment"
-        },
-        {
-          "id": "Ci_FxPH7MTc",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#612 Fakty i Mity o Polskiej Elektrowni Jądrowej, Budowa Elektrowni w Polsce - Zbigniew Wiegner",
-          "published": "2026-11-22T15:57:17+00:00",
-          "claim": "Budowa elektrowni jądrowej wymaga międzynarodowej współpracy i ścisłych norm jakościowych",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=132&s=site&k=start"
-        }
-      ],
-      "hype": 5,
-      "impact": 17,
-      "description": "Jedna publikacja informuje o zamrożeniu cen gazu w 2027 roku, a druga wskazuje na potrzebę współpracy międzynarodowej i norm jakościowych przy budowie elektrowni jądrowej."
     },
     {
       "name": "Chińskie samochody",
@@ -3232,38 +3291,6 @@
       "hype": 5,
       "impact": 17,
       "description": "Relacje polsko ukraińskie są analizowane przez pryzmat obecnego traktowania Polski jako przydatnego sojusznika oraz historycznych napięć z okresu przed II wojną światową."
-    },
-    {
-      "name": "Rosyjski sektor paliwowy",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NOW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-12-04T15:51:03+00:00",
-      "last": "2026-12-14T07:00:09+00:00",
-      "items": [
-        {
-          "id": "eAgA_h01VR0",
-          "channel": "Kanał Otwarty",
-          "title": "Cztery godziny Putina. Co naprawdę powiedział Rosjanom? Denis Salnikow, Igor Janke",
-          "published": "2026-12-14T07:00:09+00:00",
-          "claim": "Firmy Gazprom Neft i Rosneft wprowadziły ograniczenia sprzedaży paliw",
-          "t": "33:04",
-          "url": "https://podcast-digest.novvicki.pl/o/eAgA_h01VR0?t=1984&s=site&k=moment"
-        },
-        {
-          "id": "aBv37GvtgsY",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Rosja straciła 700 000 żołnierzy",
-          "published": "2026-12-04T15:51:03+00:00",
-          "claim": "Ataki na rafinerie doprowadziły do spadku przetwórstwa o 45 procent",
-          "t": "17:08",
-          "url": "https://podcast-digest.novvicki.pl/o/aBv37GvtgsY?t=1028&s=site&k=moment"
-        }
-      ],
-      "hype": 5,
-      "impact": 17,
-      "description": "Rosyjski sektor paliwowy mierzy się z ograniczeniami sprzedaży paliw przez Gazprom Neft i Rosneft oraz spadkiem przetwórstwa o 45 procent wskutek ataków na rafinerie."
     },
     {
       "name": "Samochody elektryczne",
@@ -3675,7 +3702,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=1629&s=site&k=moment"
         }
       ],
-      "hype": 20,
+      "hype": 19,
       "impact": 25,
       "description": "Gadi Eisenkot został nowym premierem Izraela po zakończeniu rządów Benjamina Netanjahu. Nowy rząd to koalicja Arabów i ortodoksów, która może dążyć do wygaszenia wojny z Iranem i obniżenia cen ropy."
     },
