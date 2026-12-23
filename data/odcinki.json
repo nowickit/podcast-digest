@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T17:25:26+00:00",
+  "updated": "2026-12-23T20:43:04+00:00",
   "items": [
     {
       "id": "REIIAq9-n1c",
@@ -91,6 +91,53 @@
           "t": "31:16",
           "url": "https://podcast-digest.novvicki.pl/o/16BqO6QqUwE?t=1876&s=site&k=moment",
           "topic": "W klasztorze świętej Tekli w Maalouli rozstrzelano mozaikę Matki Bożej.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "mIY3peKNOxU",
+      "channel": "TERAZ WP",
+      "title": "Polski F-16 był gotowy do strzału. Co go powstrzymało? | gen. Ireneusz Nowak | TERAZ Ratajczak #5",
+      "duration": 4838,
+      "url": "https://podcast-digest.novvicki.pl/o/mIY3peKNOxU?s=site&k=start",
+      "start": "0:00",
+      "start_s": 0,
+      "start_url": "https://podcast-digest.novvicki.pl/o/mIY3peKNOxU?s=site&k=start",
+      "summary": "Generał Ireneusz Nowak omawia stan polskiej obrony powietrznej oraz trudności w zwalczaniu rosyjskich rakiet i dronów. Najważniejszym wnioskiem jest konieczność zmiany zasad użycia siły w NATO oraz pilne uzupełnienie braków w sensorach i systemach dowodzenia.",
+      "title_answer": "Powstrzymała go wykładnia wojskowa NATO, według której obiektu nie można zestrzelić, dopóki nie przekroczy on granicy państwowej.",
+      "title_answer_t": "39:02",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/mIY3peKNOxU?t=2342&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura zapowiadają konkretne odpowiedzi, które generał udziela w trakcie rozmowy.",
+      "thumbnail_text": "DLACZEGO NIE STRĄCAMY RAKIET?",
+      "thumbnail_answer": "Przyczynami są zasady NATO wymagające identyfikacji wizualnej, brak radarów pasywnych i sensorów akustycznych oraz ryzyko uderzenia odłamków w ludzi.",
+      "thumbnail_t": "14:06",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/mIY3peKNOxU?t=846&s=site&k=thumb",
+      "published": "2026-12-23T11:49:50+00:00",
+      "highlights": [
+        {
+          "t": "14:37",
+          "url": "https://podcast-digest.novvicki.pl/o/mIY3peKNOxU?t=877&s=site&k=moment",
+          "topic": "Zasady NATO wymagają kontaktu wizualnego z celem przed jego zestrzeleniem.",
+          "replayed": false
+        },
+        {
+          "t": "16:11",
+          "url": "https://podcast-digest.novvicki.pl/o/mIY3peKNOxU?t=971&s=site&k=moment",
+          "topic": "Generał wydał więcej zgód na zestrzelenie niż przez poprzednie 22 lata.",
+          "replayed": false
+        },
+        {
+          "t": "47:23",
+          "url": "https://podcast-digest.novvicki.pl/o/mIY3peKNOxU?t=2843&s=site&k=moment",
+          "topic": "Polska nie posiada obecnie warstwy obrony przeciwlotniczej Narew.",
+          "replayed": false
+        },
+        {
+          "t": "56:30",
+          "url": "https://podcast-digest.novvicki.pl/o/mIY3peKNOxU?t=3390&s=site&k=moment",
+          "topic": "Budowa pełnego systemu obrony powietrznej zajmie kilka lat.",
           "replayed": false
         }
       ]
