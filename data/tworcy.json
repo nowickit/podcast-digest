@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T14:55:40+00:00",
+  "updated": "2026-12-23T17:25:26+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -22,22 +22,22 @@
     },
     {
       "channel": "Good Times Bad Times Polska",
-      "episodes": 8,
-      "rated": 8,
+      "episodes": 9,
+      "rated": 9,
       "clickbait": {
-        "nie": 5,
+        "nie": 6,
         "trochę": 1,
         "tak": 2
       },
-      "tracked": 20,
+      "tracked": 21,
       "title_changed": 4,
-      "thumb_tracked": 18,
+      "thumb_tracked": 19,
       "thumb_changed": 2,
       "direct_starts": 2,
-      "last_published": "2026-12-17T14:54:53+00:00",
-      "clickbait_index": 31,
-      "avg_start_s": 123,
-      "avg_duration_s": 2626
+      "last_published": "2026-12-23T16:22:07+00:00",
+      "clickbait_index": 28,
+      "avg_start_s": 134,
+      "avg_duration_s": 2607
     },
     {
       "channel": "HISTORIA REALNA",
@@ -48,9 +48,9 @@
         "trochę": 22,
         "tak": 5
       },
-      "tracked": 33,
+      "tracked": 34,
       "title_changed": 0,
-      "thumb_tracked": 33,
+      "thumb_tracked": 34,
       "thumb_changed": 0,
       "direct_starts": 3,
       "last_published": "2026-12-23T09:21:52+00:00",
@@ -60,22 +60,22 @@
     },
     {
       "channel": "Kanał Otwarty",
-      "episodes": 65,
-      "rated": 65,
+      "episodes": 66,
+      "rated": 66,
       "clickbait": {
-        "nie": 42,
+        "nie": 43,
         "trochę": 21,
         "tak": 2
       },
-      "tracked": 66,
+      "tracked": 67,
       "title_changed": 4,
-      "thumb_tracked": 66,
+      "thumb_tracked": 67,
       "thumb_changed": 2,
       "direct_starts": 0,
-      "last_published": "2026-12-23T05:00:23+00:00",
+      "last_published": "2026-12-23T16:00:10+00:00",
       "clickbait_index": 19,
-      "avg_start_s": 86,
-      "avg_duration_s": 2487
+      "avg_start_s": 87,
+      "avg_duration_s": 2489
     },
     {
       "channel": "Marcin Iwuć",
@@ -105,9 +105,9 @@
         "trochę": 3,
         "tak": 1
       },
-      "tracked": 12,
+      "tracked": 13,
       "title_changed": 2,
-      "thumb_tracked": 12,
+      "thumb_tracked": 13,
       "thumb_changed": 3,
       "direct_starts": 2,
       "last_published": "2026-12-20T00:14:38+00:00",
@@ -201,7 +201,7 @@
         "tak": 4
       },
       "tracked": 31,
-      "title_changed": 9,
+      "title_changed": 10,
       "thumb_tracked": 30,
       "thumb_changed": 3,
       "direct_starts": 9,

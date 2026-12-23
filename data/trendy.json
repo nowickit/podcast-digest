@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T14:55:40+00:00",
+  "updated": "2026-12-23T17:25:26+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -627,11 +627,20 @@
       "name": "Obronność Polski",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 20,
+      "episodes": 21,
       "channels": 6,
       "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-21T18:00:18+00:00",
+      "last": "2026-12-23T16:22:07+00:00",
       "items": [
+        {
+          "id": "REIIAq9-n1c",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Czy Polska będzie gotowa na wojnę w 2030 roku?",
+          "published": "2026-12-23T16:22:07+00:00",
+          "claim": "Polska będzie gotowa na wielotygodniowe starcie przy wsparciu NATO, ale nie na samodzielną wojnę",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/REIIAq9-n1c?t=219&s=site&k=start"
+        },
         {
           "id": "dDDUuv0yE7Y",
           "channel": "TERAZ WP",
@@ -813,9 +822,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 45,
+      "hype": 48,
       "impact": 50,
-      "description": "Podcasty wskazują na potrzebę budowy autonomii militarnej, regionalnej współpracy i asertywności w obronie terytorium. Wspominają o zakupach pojazdów Goblin, ochronie fabryk amunicji oraz spóźnionych decyzjach o systemie przeciwlotniczym."
+      "description": "Podcasty wskazują na konieczność budowy autonomii militarnej, regionalnej współpracy i ochrony produkcji amunicji, w tym zakupu pojazdów Goblin. Pojawiają się rozbieżności między poleganiem na wsparciu NATO a dążeniem do samodzielnej siły i asertywności w obronie terytorium."
     },
     {
       "name": "Obronność NATO",
@@ -4670,29 +4679,6 @@
       "description": ""
     },
     {
-      "name": "Karp w kuchni",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-19T09:00:28+00:00",
-      "last": "2026-12-19T09:00:28+00:00",
-      "items": [
-        {
-          "id": "-F_oeEVNf2U",
-          "channel": "Radio Naukowe",
-          "title": "Dlaczego podczas wigilii jemy to, co jemy? | prof. Jarosław Dumanowski",
-          "published": "2026-12-19T09:00:28+00:00",
-          "claim": "Karp był ceniony przez wieki ze względu na wysoką zawartość tłuszczu.",
-          "t": "19:10",
-          "url": "https://podcast-digest.novvicki.pl/o/-F_oeEVNf2U?t=1150&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Konferencja w Wannsee",
       "world": "Historia",
       "ring": "NEXT",
@@ -4739,6 +4725,29 @@
       "description": ""
     },
     {
+      "name": "Modernizacja Wojska Polskiego",
+      "world": "Geopolityka i wojna",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-23T16:22:07+00:00",
+      "last": "2026-12-23T16:22:07+00:00",
+      "items": [
+        {
+          "id": "REIIAq9-n1c",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Czy Polska będzie gotowa na wojnę w 2030 roku?",
+          "published": "2026-12-23T16:22:07+00:00",
+          "claim": "Polska będzie posiadać jedną z największych flot nowoczesnych czołgów w NATO",
+          "t": "18:29",
+          "url": "https://podcast-digest.novvicki.pl/o/REIIAq9-n1c?t=1109&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Polski system edukacji",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
@@ -4755,6 +4764,29 @@
           "claim": "System opiera się na pruskim modelu kształtowania posłusznych obywateli i przedkłada hierarchię nad indywidualizm",
           "t": "5:06",
           "url": "https://podcast-digest.novvicki.pl/o/MYZTyTFmEMQ?t=306&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Potencjał militarny Polski",
+      "world": "Geopolityka i wojna",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-23T16:22:07+00:00",
+      "last": "2026-12-23T16:22:07+00:00",
+      "items": [
+        {
+          "id": "REIIAq9-n1c",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Czy Polska będzie gotowa na wojnę w 2030 roku?",
+          "published": "2026-12-23T16:22:07+00:00",
+          "claim": "Kraj dąży do osiągnięcia potencjału pół miliona żołnierzy do 2039 roku",
+          "t": "32:34",
+          "url": "https://podcast-digest.novvicki.pl/o/REIIAq9-n1c?t=1954&s=site&k=moment"
         }
       ],
       "hype": 2,
@@ -4808,22 +4840,22 @@
       "description": ""
     },
     {
-      "name": "Relacje USA i Iranu",
+      "name": "Prześladowania chrześcijan w Syrii",
       "world": "Geopolityka i wojna",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-18T14:48:49+00:00",
-      "last": "2026-12-18T14:48:49+00:00",
+      "first": "2026-12-23T16:00:10+00:00",
+      "last": "2026-12-23T16:00:10+00:00",
       "items": [
         {
-          "id": "XD0LerYqkCs",
+          "id": "16BqO6QqUwE",
           "channel": "Kanał Otwarty",
-          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
-          "published": "2026-12-18T14:48:49+00:00",
-          "claim": "Rozwój Bliskiego Wschodu zależy od osiągnięcia porozumienia między USA a Iranem",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=86&s=site&k=start"
+          "title": "Z 4000 pielgrzymów zostało 50. Co stało się z Betlejem? Ksiądz Jan Żelazny o dramacie mieszkańców",
+          "published": "2026-12-23T16:00:10+00:00",
+          "claim": "Populacja chrześcijan w Syrii spadła z 20% do około 2 lub 3%",
+          "t": "23:25",
+          "url": "https://podcast-digest.novvicki.pl/o/16BqO6QqUwE?t=1405&s=site&k=moment"
         }
       ],
       "hype": 2,
@@ -4877,22 +4909,22 @@
       "description": ""
     },
     {
-      "name": "Tradycje wigilijne",
-      "world": "Historia",
+      "name": "Sytuacja chrześcijan w Betlejem",
+      "world": "Geopolityka i wojna",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-19T09:00:28+00:00",
-      "last": "2026-12-19T09:00:28+00:00",
+      "first": "2026-12-23T16:00:10+00:00",
+      "last": "2026-12-23T16:00:10+00:00",
       "items": [
         {
-          "id": "-F_oeEVNf2U",
-          "channel": "Radio Naukowe",
-          "title": "Dlaczego podczas wigilii jemy to, co jemy? | prof. Jarosław Dumanowski",
-          "published": "2026-12-19T09:00:28+00:00",
-          "claim": "Menu wigilijne ukształtowały zasady postu, lokalna dostępność produktów oraz dawne metody konserwacji żywności.",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/-F_oeEVNf2U?t=22&s=site&k=start"
+          "id": "16BqO6QqUwE",
+          "channel": "Kanał Otwarty",
+          "title": "Z 4000 pielgrzymów zostało 50. Co stało się z Betlejem? Ksiądz Jan Żelazny o dramacie mieszkańców",
+          "published": "2026-12-23T16:00:10+00:00",
+          "claim": "Liczba odwiedzających Grotę Narodzenia spadła z 4000 do 40 lub 50 osób dziennie",
+          "t": "10:29",
+          "url": "https://podcast-digest.novvicki.pl/o/16BqO6QqUwE?t=629&s=site&k=moment"
         }
       ],
       "hype": 2,
@@ -4939,29 +4971,6 @@
           "claim": "Sputnik 1 oraz lot Jurija Gagarina wywołały szok w USA z powodu niedoceniania poziomu technicznego ZSRR",
           "t": "15:42",
           "url": "https://podcast-digest.novvicki.pl/o/eNcRmg4fpN0?t=942&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Zawód aktora",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-18T16:00:37+00:00",
-      "last": "2026-12-18T16:00:37+00:00",
-      "items": [
-        {
-          "id": "9MUKc45mplQ",
-          "channel": "TERAZ WP",
-          "title": "Simlat po „Wśród nocnej ciszy” o rolach, których nigdy nie przyjmie | TERAZ Ratajczak #4",
-          "published": "2026-12-18T16:00:37+00:00",
-          "claim": "Praca aktora w Polsce wymaga ogromnej odwagi oraz odporności psychofizycznej",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/9MUKc45mplQ?s=site&k=start"
         }
       ],
       "hype": 2,
