@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T20:43:04+00:00",
+  "updated": "2026-12-23T23:01:36+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1313,11 +1313,20 @@
       "name": "Wojna hybrydowa Rosji",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 10,
+      "episodes": 11,
       "channels": 5,
       "first": "2026-11-24T15:00:31+00:00",
-      "last": "2026-12-21T16:50:03+00:00",
+      "last": "2026-12-23T09:19:43+00:00",
       "items": [
+        {
+          "id": "p8zbqFnjg7M",
+          "channel": "HISTORIA REALNA",
+          "title": "Prognoza na 2027! Czy Rosja zaatakuje? Królewiec będzie polski? - Jacek Bartosiak i Piotr Zychowicz",
+          "published": "2026-12-23T09:19:43+00:00",
+          "claim": "Rosja może zastosować kontrolowaną eskalację i prowokacje dronowe w 2027 roku",
+          "t": "58:21",
+          "url": "https://podcast-digest.novvicki.pl/o/p8zbqFnjg7M?t=3501&s=site&k=moment"
+        },
         {
           "id": "VlIz4IuWJyQ",
           "channel": "HISTORIA REALNA",
@@ -1409,9 +1418,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
         }
       ],
-      "hype": 23,
+      "hype": 25,
       "impact": 42,
-      "description": "Rosja prowadzi działania dywersyjne, hakerskie i sabotażowe w Polsce, Serbii oraz przeciwko sąsiadom obwodu królewieckiego. Odcinki wskazują na konkretne ataki na Orlen, Tauron oraz magazyn opon w Gdańsku."
+      "description": "Rosja prowadzi działania dywersyjne, hakerskie i sabotażowe w Polsce oraz Serbii, atakując systemy Orlenu i Taurona. Podcasty wskazują na walkę radioelektroniczną przy obwodzie królewieckim oraz możliwość eskalacji i prowokacji dronowych w 2027 roku."
     },
     {
       "name": "Relacje USA i Rosji",
@@ -1521,11 +1530,20 @@
       "name": "Obwód królewiecki",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 8,
+      "episodes": 9,
       "channels": 3,
       "first": "2026-12-07T15:55:59+00:00",
-      "last": "2026-12-21T16:50:03+00:00",
+      "last": "2026-12-23T09:19:43+00:00",
       "items": [
+        {
+          "id": "p8zbqFnjg7M",
+          "channel": "HISTORIA REALNA",
+          "title": "Prognoza na 2027! Czy Rosja zaatakuje? Królewiec będzie polski? - Jacek Bartosiak i Piotr Zychowicz",
+          "published": "2026-12-23T09:19:43+00:00",
+          "claim": "Strategia unii celnej i otwartych granic może wciągnąć Królewiec do Polski za 30 lat",
+          "t": "24:22",
+          "url": "https://podcast-digest.novvicki.pl/o/p8zbqFnjg7M?t=1462&s=site&k=moment"
+        },
         {
           "id": "VlIz4IuWJyQ",
           "channel": "HISTORIA REALNA",
@@ -1599,9 +1617,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=910&s=site&k=moment"
         }
       ],
-      "hype": 18,
+      "hype": 20,
       "impact": 25,
-      "description": "Obwód królewiecki jest przedstawiany jako miejsce koncentracji wojsk i potencjalnego rozmieszczenia broni jądrowej w celu nacisku na NATO. Podcasty wskazują na jego rolę jako narzędzia hybrydowego, choć zauważają, że w pełnej wojnie może stać się ciężarem logistycznym."
+      "description": "Obwód królewiecki jest przedstawiany jako miejsce koncentracji wojsk i potencjalnego rozmieszczenia broni jądrowej w celu nacisku na NATO. Pojawiają się opinie o jego roli jako narzędzia hybrydowego, logistycznego ciężaru lub przyszłej możliwości włączenia do Polski."
     },
     {
       "name": "Rosyjska propaganda",
@@ -4164,6 +4182,38 @@
       "hype": 5,
       "impact": 17,
       "description": "Sukces osiąga się poprzez zmianę tożsamości i małe działania, podczas gdy heurystyka dostępności prowadzi do przeceniania szybkich zysków finansowych."
+    },
+    {
+      "name": "Relacje USA i Iranu",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-18T14:48:49+00:00",
+      "last": "2026-12-23T09:19:43+00:00",
+      "items": [
+        {
+          "id": "p8zbqFnjg7M",
+          "channel": "HISTORIA REALNA",
+          "title": "Prognoza na 2027! Czy Rosja zaatakuje? Królewiec będzie polski? - Jacek Bartosiak i Piotr Zychowicz",
+          "published": "2026-12-23T09:19:43+00:00",
+          "claim": "Wojna z Iranem obnażyła brak zdolności USA do projekcji siły",
+          "t": "40:07",
+          "url": "https://podcast-digest.novvicki.pl/o/p8zbqFnjg7M?t=2407&s=site&k=moment"
+        },
+        {
+          "id": "XD0LerYqkCs",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
+          "published": "2026-12-18T14:48:49+00:00",
+          "claim": "Rozwój Bliskiego Wschodu zależy od osiągnięcia porozumienia między USA a Iranem",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=86&s=site&k=start"
+        }
+      ],
+      "hype": 5,
+      "impact": 17,
+      "description": "Podcasty wskazują na brak zdolności USA do projekcji siły oraz konieczność porozumienia z Iranem dla rozwoju Bliskiego Wschodu. Różnią się w ocenie skutków wojny i warunków stabilizacji regionu."
     },
     {
       "name": "Relacje z rodzicami",
