@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-23T23:01:36+00:00",
+  "updated": "2026-12-23T23:44:25+00:00",
   "items": [
+    {
+      "id": "BqSEHnvSBfI",
+      "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+      "title": "Dolar ciągle rośnie, a ja już obstawiam jego spadek. Co dalej w 2027 roku?",
+      "duration": 1132,
+      "url": "https://podcast-digest.novvicki.pl/o/BqSEHnvSBfI?s=site&k=start",
+      "start": "2:55",
+      "start_s": 175,
+      "start_url": "https://podcast-digest.novvicki.pl/o/BqSEHnvSBfI?t=175&s=site&k=start",
+      "summary": "Odcinek analizuje przyczyny ostatniego wzrostu kursu dolara i wyjaśnia, dlaczego w 2027 roku waluta ta prawdopodobnie stanieje. Autor wskazuje na spadającą inflację w USA oraz efekty kalendarzowe jako kluczowe czynniki hamujące dalsze wzrosty.",
+      "title_answer": "Dolar prawdopodobnie stanieje w pierwszej połowie 2027 roku, co może zniwelować zyski z amerykańskich akcji.",
+      "title_answer_t": "16:06",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/BqSEHnvSBfI?t=966&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura zapowiadają prognozy na 2027 rok oraz kwestię kursu 5 zł, co jest bezpośrednio omówione w materiale.",
+      "thumbnail_text": "DOLAR PO 5 ZŁ? NIE LICZ NA TO!",
+      "thumbnail_answer": "Obecnie nie ma danych uzasadniających wzrost kursu dolara do poziomu 5 zł.",
+      "thumbnail_t": "17:39",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/BqSEHnvSBfI?t=1059&s=site&k=thumb",
+      "published": "2026-12-23T17:53:10+00:00",
+      "highlights": [
+        {
+          "t": "4:28",
+          "url": "https://podcast-digest.novvicki.pl/o/BqSEHnvSBfI?t=268&s=site&k=moment",
+          "topic": "Wzrost dolara w IV kwartale 2026 wynika ze zmiany oczekiwań wobec Fedu.",
+          "replayed": false
+        },
+        {
+          "t": "7:12",
+          "url": "https://podcast-digest.novvicki.pl/o/BqSEHnvSBfI?t=432&s=site&k=moment",
+          "topic": "Rynek wycenia inflację w USA na najbliższy rok na niecałe 1,6%.",
+          "replayed": false
+        },
+        {
+          "t": "12:10",
+          "url": "https://podcast-digest.novvicki.pl/o/BqSEHnvSBfI?t=730&s=site&k=moment",
+          "topic": "Kupowanie dolara jest obecnie najbardziej zatłoczonym tradem na rynku.",
+          "replayed": false
+        },
+        {
+          "t": "14:00",
+          "url": "https://podcast-digest.novvicki.pl/o/BqSEHnvSBfI?t=840&s=site&k=moment",
+          "topic": "Historycznie po podwyżkach prognoz stóp dolar średnio spadał po kilku miesiącach.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "REIIAq9-n1c",
       "channel": "Good Times Bad Times Polska",
