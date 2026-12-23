@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-22T19:02:18+00:00",
+  "updated": "2026-12-23T08:56:02+00:00",
   "items": [
+    {
+      "id": "c0utNxgN1q0",
+      "channel": "Kanał Otwarty",
+      "title": "23.12: Ceny gazu zamrożone, prezydent wetuje, wojska USA w pobliżu Kuby, gwarancje dla Ukrainy",
+      "duration": 741,
+      "url": "https://podcast-digest.novvicki.pl/o/c0utNxgN1q0?s=site&k=start",
+      "start": "1:02",
+      "start_s": 62,
+      "start_url": "https://podcast-digest.novvicki.pl/o/c0utNxgN1q0?t=62&s=site&k=start",
+      "summary": "Odcinek omawia aktualne wydarzenia polityczne i militarne, w tym zamrożenie cen gazu w Polsce oraz weta prezydenta Karola Nawrockiego. Przedstawiono informacje o manewrach USA przy Kubie oraz pierwszym ataku Ukrainy na Rosję przy użyciu własnej rakiety. Głównym wnioskiem jest wzrost napięć międzynarodowych oraz wewnętrznych sporów prawnych w Polsce.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura rzetelnie opisują poruszane w odcinku tematy.",
+      "thumbnail_text": "ĆWICZENIA WOJSKOWE USA W POBLIŻU KUBY",
+      "thumbnail_answer": "Dowództwo Południowe USA prowadzi ćwiczenia morskie i desantowe na Karaibach, w tym w pobliżu bazy Guantanamo. W manewrach uczestniczą setki żołnierzy piechoty morskiej oraz jednostek specjalnych.",
+      "thumbnail_t": "7:48",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/c0utNxgN1q0?t=468&s=site&k=thumb",
+      "published": "2026-12-23T05:00:23+00:00",
+      "highlights": [
+        {
+          "t": "1:04",
+          "url": "https://podcast-digest.novvicki.pl/o/c0utNxgN1q0?t=64&s=site&k=moment",
+          "topic": "Ceny gazu dla gospodarstw domowych zostaną zamrożone do poziomu 197,29 zł.",
+          "replayed": false
+        },
+        {
+          "t": "2:39",
+          "url": "https://podcast-digest.novvicki.pl/o/c0utNxgN1q0?t=159&s=site&k=moment",
+          "topic": "Prezydent Karol Nawrocki zawetował ustawę sankcyjną oraz nowelizację kodeksu wyborczego.",
+          "replayed": false
+        },
+        {
+          "t": "6:21",
+          "url": "https://podcast-digest.novvicki.pl/o/c0utNxgN1q0?t=381&s=site&k=moment",
+          "topic": "Ukraina po raz pierwszy zaatakowała Rosję rakietą własnej produkcji FP7.",
+          "replayed": false
+        },
+        {
+          "t": "10:00",
+          "url": "https://podcast-digest.novvicki.pl/o/c0utNxgN1q0?t=600&s=site&k=moment",
+          "topic": "Trybunał Konstytucyjny zbada karalność pomocy przy przeprowadzaniu aborcji.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "eWjcLDjcQG8",
       "channel": "TERAZ WP",
@@ -140,6 +187,53 @@
           "t": "30:06",
           "url": "https://podcast-digest.novvicki.pl/o/is850qD4w3s?t=1806&s=site&k=moment",
           "topic": "Odpowiedzialność za systemowe nierówności ponoszą rządzący, a nie przeciwna płeć.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "Na0qtYgJRK0",
+      "channel": "Kanał Otwarty",
+      "title": "Rosja bez Bożego Narodzenia? Putin zastąpił Boga sowiecką tradycją? Denis Salnikov o świętach",
+      "duration": 1904,
+      "url": "https://podcast-digest.novvicki.pl/o/Na0qtYgJRK0?s=site&k=start",
+      "start": "1:44",
+      "start_s": 104,
+      "start_url": "https://podcast-digest.novvicki.pl/o/Na0qtYgJRK0?t=104&s=site&k=start",
+      "summary": "Odcinek analizuje dominację Nowego Roku nad Bożym Narodzeniem w Rosji jako efekt polityki Związku Radzieckiego. Głównym wnioskiem jest to, że Putin wykorzystuje synkretyzm tradycji carskich, sowieckich i religijnych do kontroli społeczeństwa.",
+      "title_answer": "Raczej tak: Nowy Rok jest najważniejszym świętem dla 92% Rosjan, ponieważ Związek Radziecki zastąpił tradycje religijne świeckimi. Putin łączy prawosławie z tradycjami carskimi i sowieckimi, aby budować tożsamość narodową.",
+      "title_answer_t": "1:43",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/Na0qtYgJRK0?t=103&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł stosuje sensacyjne pytania, ale treść potwierdza marginalizację Bożego Narodzenia na rzecz Nowego Roku.",
+      "thumbnail_text": "BOŻE NARODZENIE PRZEGRAŁO Z NOWYM ROKIEM",
+      "thumbnail_answer": "Nowy Rok świętuje 92% Rosjan, podczas gdy Boże Narodzenie obchodzi około 60% z nich. W 2024 roku w cerkwiach uczestniczyło około 1,5 miliona osób.",
+      "thumbnail_t": "1:43",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/Na0qtYgJRK0?t=103&s=site&k=thumb",
+      "published": "2026-12-22T09:39:13+00:00",
+      "highlights": [
+        {
+          "t": "1:44",
+          "url": "https://podcast-digest.novvicki.pl/o/Na0qtYgJRK0?t=104&s=site&k=moment",
+          "topic": "Związek Radziecki zastąpił Boże Narodzenie Nowym Rokiem dla walki z religią.",
+          "replayed": false
+        },
+        {
+          "t": "17:11",
+          "url": "https://podcast-digest.novvicki.pl/o/Na0qtYgJRK0?t=1031&s=site&k=moment",
+          "topic": "Orędzie Putina ogląda od 60 do 65 milionów Rosjan.",
+          "replayed": false
+        },
+        {
+          "t": "21:18",
+          "url": "https://podcast-digest.novvicki.pl/o/Na0qtYgJRK0?t=1278&s=site&k=moment",
+          "topic": "Cerkiew Prawosławna jest całkowicie podporządkowana państwu i wspiera wojnę.",
+          "replayed": false
+        },
+        {
+          "t": "24:02",
+          "url": "https://podcast-digest.novvicki.pl/o/Na0qtYgJRK0?t=1442&s=site&k=moment",
+          "topic": "W Rosji trwa rehabilitacja Feliksa Dzierżyńskiego i powrót jego pomników.",
           "replayed": false
         }
       ]

@@ -1,15 +1,24 @@
 {
-  "updated": "2026-12-22T19:02:18+00:00",
+  "updated": "2026-12-23T08:56:02+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 42,
+      "episodes": 43,
       "channels": 6,
       "first": "2026-11-14T00:00:00+00:00",
-      "last": "2026-12-21T18:00:18+00:00",
+      "last": "2026-12-23T05:00:23+00:00",
       "items": [
+        {
+          "id": "c0utNxgN1q0",
+          "channel": "Kanał Otwarty",
+          "title": "23.12: Ceny gazu zamrożone, prezydent wetuje, wojska USA w pobliżu Kuby, gwarancje dla Ukrainy",
+          "published": "2026-12-23T05:00:23+00:00",
+          "claim": "Ukraina po raz pierwszy zaatakowała Rosję rakietą własnej produkcji FP7",
+          "t": "6:21",
+          "url": "https://podcast-digest.novvicki.pl/o/c0utNxgN1q0?t=381&s=site&k=moment"
+        },
         {
           "id": "dDDUuv0yE7Y",
           "channel": "TERAZ WP",
@@ -391,7 +400,7 @@
       ],
       "hype": 100,
       "impact": 50,
-      "description": "Podcasty analizują przebieg działań wojennych, w tym ataki na most krymski i rafinerie oraz porażkę Rosjan pod Dobropolem. Pojawiają się rozbieżne opinie o charakterze konfliktu, jego czasie zakończenia oraz roli Polski w zestrzeliwaniu rakiet."
+      "description": "Podcasty informują o ukraińskich atakach rakietowych na Rosję i most krymski oraz porażkach Rosjan pod Dobropolem. Pojawiają się rozbieżne opinie o wpływie ataków na Putina, przyszłym czasie zakończenia wojny i roli państw zachodnich."
     },
     {
       "name": "Sztuczna inteligencja",
@@ -601,7 +610,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 52,
+      "hype": 51,
       "impact": 58,
       "description": "Sztuczna inteligencja przyspiesza odkrycia naukowe i prototypowanie, ale budzi obawy o wyniki uczniów oraz błędne rozumienie intencji. Wskazano na jej zastosowania w wojsku, astronomii i matematyce oraz potencjał kwantowy."
     },
@@ -795,7 +804,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 48,
+      "hype": 47,
       "impact": 50,
       "description": "Podcasty wskazują na potrzebę budowy autonomii militarnej, regionalnej współpracy i asertywności w obronie terytorium. Wspominają o zakupach pojazdów Goblin, ochronie fabryk amunicji oraz spóźnionych decyzjach o systemie przeciwlotniczym."
     },
@@ -989,7 +998,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 48,
+      "hype": 47,
       "impact": 33,
       "description": "Podcasty wskazują na brak gotowości operacyjnej i woli politycznej NATO w kwestii strącania pocisków nad Ukrainą oraz obrony Polski przed zagrożeniami hybrydowymi. Zwracają uwagę na deficyty sił wysokiej gotowości i ryzyko przerzucenia odpowiedzialności za obronę na Europę."
     },
@@ -1138,7 +1147,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
         }
       ],
-      "hype": 36,
+      "hype": 35,
       "impact": 25,
       "description": "Podcasty skupiają się na obecności wojskowej USA w Polsce, różniąc się w ocenie jej wpływu na suwerenność i skuteczność odstraszania Rosji. Wspólnie wskazują na kwestie budowy stałej bazy oraz rolę relacji z Donaldem Trumpem."
     },
@@ -1260,7 +1269,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=1864&s=site&k=moment"
         }
       ],
-      "hype": 29,
+      "hype": 28,
       "impact": 33,
       "description": "Podcasty wskazują na ogromny deficyt handlowy Polski z Chinami oraz uzależnienie Europy od chińskich surowców i technologii. Pojawiają się rozbieżne oceny wizyty Donalda Tuska, która z jednej strony przywróciła połączenie lotnicze, a z drugiej nie przyniosła przełomów gospodarczych."
     },
@@ -1364,7 +1373,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
         }
       ],
-      "hype": 24,
+      "hype": 23,
       "impact": 42,
       "description": "Rosja prowadzi działania dywersyjne, hakerskie i sabotażowe w Polsce, Serbii oraz przeciwko sąsiadom obwodu królewieckiego. Odcinki wskazują na konkretne ataki na Orlen, Tauron oraz magazyn opon w Gdańsku."
     },
@@ -1550,6 +1559,92 @@
       "description": "Obwód królewiecki jest przedstawiany jako miejsce koncentracji wojsk i potencjalnego rozmieszczenia broni jądrowej w celu nacisku na NATO. Podcasty wskazują na jego rolę jako narzędzia hybrydowego, choć zauważają, że w pełnej wojnie może stać się ciężarem logistycznym."
     },
     {
+      "name": "Rosyjska propaganda",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 8,
+      "channels": 3,
+      "first": "2026-11-29T18:02:08+00:00",
+      "last": "2026-12-22T09:39:13+00:00",
+      "items": [
+        {
+          "id": "Na0qtYgJRK0",
+          "channel": "Kanał Otwarty",
+          "title": "Rosja bez Bożego Narodzenia? Putin zastąpił Boga sowiecką tradycją? Denis Salnikov o świętach",
+          "published": "2026-12-22T09:39:13+00:00",
+          "claim": "Orędzie Putina ogląda od 60 do 65 milionów Rosjan",
+          "t": "17:11",
+          "url": "https://podcast-digest.novvicki.pl/o/Na0qtYgJRK0?t=1031&s=site&k=moment"
+        },
+        {
+          "id": "eLdeLf8coFg",
+          "channel": "Kanał Otwarty",
+          "title": "Płk. Piotr Lewandowski: Rosja ogłosiła zdobycie 8000 km². Rzeczywisty bilans to tylko 83 km²",
+          "published": "2026-12-17T15:49:31+00:00",
+          "claim": "Rosyjskie mapy przekłamują postępy terytorialne o 15 do 20 kilometrów",
+          "t": "3:10",
+          "url": "https://podcast-digest.novvicki.pl/o/eLdeLf8coFg?t=190&s=site&k=moment"
+        },
+        {
+          "id": "eAgA_h01VR0",
+          "channel": "Kanał Otwarty",
+          "title": "Cztery godziny Putina. Co naprawdę powiedział Rosjanom? Denis Salnikow, Igor Janke",
+          "published": "2026-12-14T07:00:09+00:00",
+          "claim": "Reżim utrzymuje kontrolę nad społeczeństwem poprzez propagandę i obarczanie winą lokalnych urzędników",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/eAgA_h01VR0?t=123&s=site&k=start"
+        },
+        {
+          "id": "S7c8b5YZY0k",
+          "channel": "Kanał Otwarty",
+          "title": "Berezyna 1812. Wielka klęska Napoleona czy genialne zwycięstwo? Prof. Hieronim Grala",
+          "published": "2026-12-12T16:00:08+00:00",
+          "claim": "Rosja wykorzystała Berezynę w propagandzie jako symbol ostatecznej klęski najeźdźcy",
+          "t": "57:08",
+          "url": "https://podcast-digest.novvicki.pl/o/S7c8b5YZY0k?t=3428&s=site&k=moment"
+        },
+        {
+          "id": "KV4q3Y0nR7I",
+          "channel": "TERAZ WP",
+          "title": "Trzy miliony pytań do Putina i telefony od narodu. Jak Rosja podsumowuje rok? | Anna Maria Dyner",
+          "published": "2026-12-11T07:00:30+00:00",
+          "claim": "Bezpośrednia linia z obywatelami służy budowaniu wizerunku troskliwego prezydenta",
+          "t": "12:41",
+          "url": "https://podcast-digest.novvicki.pl/o/KV4q3Y0nR7I?t=761&s=site&k=moment"
+        },
+        {
+          "id": "zYtuaeDMPi0",
+          "channel": "Kanał Otwarty",
+          "title": "Rosjanie chcą wracać do domu? Putin ma coraz większy problem - Sadłowski, Pieczyński",
+          "published": "2026-12-09T07:00:08+00:00",
+          "claim": "Władze Rosji mogą tolerować kontrolowaną krytykę armii jako formę szczepionki",
+          "t": "10:38",
+          "url": "https://podcast-digest.novvicki.pl/o/zYtuaeDMPi0?t=638&s=site&k=moment"
+        },
+        {
+          "id": "lqziT4vNIBE",
+          "channel": "Kanał Otwarty",
+          "title": "Kreml straszy wojną z NATO. Denis Salnikow ujawnia mechanizm rosyjskiej propagandy",
+          "published": "2026-12-04T16:00:06+00:00",
+          "claim": "Kreml stosuje fałszywe stenogramy rozmów liderów zachodnich w operacjach informacyjnych",
+          "t": "1:06",
+          "url": "https://podcast-digest.novvicki.pl/o/lqziT4vNIBE?t=66&s=site&k=start"
+        },
+        {
+          "id": "u9IWJdiJErw",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Rosja szykuje się na NATO? Czy powinniśmy niszczyć wrogie rakiety? mjr Michał Fiszer i M. Lachowski",
+          "published": "2026-11-29T18:02:08+00:00",
+          "claim": "Rosja stosuje dezinformację w celu destabilizacji Polski",
+          "t": "36:13",
+          "url": "https://podcast-digest.novvicki.pl/o/u9IWJdiJErw?t=2173&s=site&k=moment"
+        }
+      ],
+      "hype": 19,
+      "impact": 25,
+      "description": "Rosyjska propaganda służy kontroli społeczeństwa, budowaniu wizerunku prezydenta oraz destabilizacji Polski poprzez dezinformację i przekłamania terytorialne. Podcasty wskazują na różne metody manipulacji, od fałszywych stenogramów po wykorzystywanie symboliki historycznej."
+    },
+    {
       "name": "Bezpieczeństwo w Polsce",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
@@ -1622,7 +1717,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=2737&s=site&k=moment"
         }
       ],
-      "hype": 17,
+      "hype": 16,
       "impact": 42,
       "description": "Podcasty wskazują na niski poziom przestępczości w Polsce i postrzeganie kraju jako bezpieczniejszego od Francji. Jednocześnie pojawiają się informacje o sabotażu torów kolejowych, braku pełnej odporności państwa na kryzysy oraz potrzebie poprawy bezpieczeństwa na drogach."
     },
@@ -1699,86 +1794,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
         }
       ],
-      "hype": 17,
+      "hype": 16,
       "impact": 25,
       "description": "Podkreślono wzrost polskiej gospodarki, jej 21. miejsce w świecie oraz dziesięciokrotny wzrost eksportu po integracji z UE. Zwrócono uwagę na deficyt budżetowy, deficyt handlowy z Chinami, rejestrację firm technologicznych w USA oraz brak realnych obniżek większości produktów w Black Friday."
-    },
-    {
-      "name": "Rosyjska propaganda",
-      "world": "Geopolityka i wojna",
-      "ring": "NOW",
-      "episodes": 7,
-      "channels": 3,
-      "first": "2026-11-29T18:02:08+00:00",
-      "last": "2026-12-17T15:49:31+00:00",
-      "items": [
-        {
-          "id": "eLdeLf8coFg",
-          "channel": "Kanał Otwarty",
-          "title": "Płk. Piotr Lewandowski: Rosja ogłosiła zdobycie 8000 km². Rzeczywisty bilans to tylko 83 km²",
-          "published": "2026-12-17T15:49:31+00:00",
-          "claim": "Rosyjskie mapy przekłamują postępy terytorialne o 15 do 20 kilometrów",
-          "t": "3:10",
-          "url": "https://podcast-digest.novvicki.pl/o/eLdeLf8coFg?t=190&s=site&k=moment"
-        },
-        {
-          "id": "eAgA_h01VR0",
-          "channel": "Kanał Otwarty",
-          "title": "Cztery godziny Putina. Co naprawdę powiedział Rosjanom? Denis Salnikow, Igor Janke",
-          "published": "2026-12-14T07:00:09+00:00",
-          "claim": "Reżim utrzymuje kontrolę nad społeczeństwem poprzez propagandę i obarczanie winą lokalnych urzędników",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/eAgA_h01VR0?t=123&s=site&k=start"
-        },
-        {
-          "id": "S7c8b5YZY0k",
-          "channel": "Kanał Otwarty",
-          "title": "Berezyna 1812. Wielka klęska Napoleona czy genialne zwycięstwo? Prof. Hieronim Grala",
-          "published": "2026-12-12T16:00:08+00:00",
-          "claim": "Rosja wykorzystała Berezynę w propagandzie jako symbol ostatecznej klęski najeźdźcy",
-          "t": "57:08",
-          "url": "https://podcast-digest.novvicki.pl/o/S7c8b5YZY0k?t=3428&s=site&k=moment"
-        },
-        {
-          "id": "KV4q3Y0nR7I",
-          "channel": "TERAZ WP",
-          "title": "Trzy miliony pytań do Putina i telefony od narodu. Jak Rosja podsumowuje rok? | Anna Maria Dyner",
-          "published": "2026-12-11T07:00:30+00:00",
-          "claim": "Bezpośrednia linia z obywatelami służy budowaniu wizerunku troskliwego prezydenta",
-          "t": "12:41",
-          "url": "https://podcast-digest.novvicki.pl/o/KV4q3Y0nR7I?t=761&s=site&k=moment"
-        },
-        {
-          "id": "zYtuaeDMPi0",
-          "channel": "Kanał Otwarty",
-          "title": "Rosjanie chcą wracać do domu? Putin ma coraz większy problem - Sadłowski, Pieczyński",
-          "published": "2026-12-09T07:00:08+00:00",
-          "claim": "Władze Rosji mogą tolerować kontrolowaną krytykę armii jako formę szczepionki",
-          "t": "10:38",
-          "url": "https://podcast-digest.novvicki.pl/o/zYtuaeDMPi0?t=638&s=site&k=moment"
-        },
-        {
-          "id": "lqziT4vNIBE",
-          "channel": "Kanał Otwarty",
-          "title": "Kreml straszy wojną z NATO. Denis Salnikow ujawnia mechanizm rosyjskiej propagandy",
-          "published": "2026-12-04T16:00:06+00:00",
-          "claim": "Kreml stosuje fałszywe stenogramy rozmów liderów zachodnich w operacjach informacyjnych",
-          "t": "1:06",
-          "url": "https://podcast-digest.novvicki.pl/o/lqziT4vNIBE?t=66&s=site&k=start"
-        },
-        {
-          "id": "u9IWJdiJErw",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "Rosja szykuje się na NATO? Czy powinniśmy niszczyć wrogie rakiety? mjr Michał Fiszer i M. Lachowski",
-          "published": "2026-11-29T18:02:08+00:00",
-          "claim": "Rosja stosuje dezinformację w celu destabilizacji Polski",
-          "t": "36:13",
-          "url": "https://podcast-digest.novvicki.pl/o/u9IWJdiJErw?t=2173&s=site&k=moment"
-        }
-      ],
-      "hype": 17,
-      "impact": 25,
-      "description": "Rosyjska propaganda służy kontroli społeczeństwa, budowaniu wizerunku prezydenta oraz destabilizacji Polski poprzez dezinformację i fałszywe stenogramy. Wykorzystuje przekłamane mapy, symbole historyczne oraz kontrolowaną krytykę armii."
     },
     {
       "name": "Strategia inwestycyjna",
@@ -1967,6 +1985,65 @@
       "description": "Podcasty przedstawiają Rosję jako agresora stosującego taktykę salami oraz agentów jednorazowych, przy czym wskazują na możliwość jej konwencjonalnej porażki. Pojawiają się analizy krytyczne wobec mitu dobrych Rosjan oraz kontrowersyjne opinie o państwie jako agresorze."
     },
     {
+      "name": "Ceny energii",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 5,
+      "channels": 2,
+      "first": "2026-11-22T15:57:17+00:00",
+      "last": "2026-12-23T05:00:23+00:00",
+      "items": [
+        {
+          "id": "c0utNxgN1q0",
+          "channel": "Kanał Otwarty",
+          "title": "23.12: Ceny gazu zamrożone, prezydent wetuje, wojska USA w pobliżu Kuby, gwarancje dla Ukrainy",
+          "published": "2026-12-23T05:00:23+00:00",
+          "claim": "Ceny gazu dla gospodarstw domowych zostaną zamrożone do poziomu 197,29 zł",
+          "t": "1:04",
+          "url": "https://podcast-digest.novvicki.pl/o/c0utNxgN1q0?t=64&s=site&k=moment"
+        },
+        {
+          "id": "6xEb7hQ0NNQ",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk, bigos i polityka. Rok 2026 okiem  Marka Jakubiaka",
+          "published": "2026-12-22T16:00:08+00:00",
+          "claim": "Polska płaci Austrii za odbiór nadmiaru energii z fotowoltaiki.",
+          "t": "53:32",
+          "url": "https://podcast-digest.novvicki.pl/o/6xEb7hQ0NNQ?t=3212&s=site&k=moment"
+        },
+        {
+          "id": "pb9s2MJ98Gs",
+          "channel": "Kanał Otwarty",
+          "title": "Ukraina uderza w rosyjskie rafinerie. Czy Putin przegrywa wojnę energetyczną? Szymon Kardaś",
+          "published": "2026-12-21T12:23:15+00:00",
+          "claim": "Blokada cieśniny Ormus oraz ograniczenie eksportu z Rosji podniosły ceny paliw.",
+          "t": "23:08",
+          "url": "https://podcast-digest.novvicki.pl/o/pb9s2MJ98Gs?t=1388&s=site&k=moment"
+        },
+        {
+          "id": "Cj79hBwCxUE",
+          "channel": "Kanał Otwarty",
+          "title": "4.12: Dwukadencyjność zniesiona, zamrożenie cen gazu, kopalnie węgla na nowo, Litwa i podatki",
+          "published": "2026-12-04T05:00:36+00:00",
+          "claim": "Posłowie poparli zamrożenie cen gazu na 2027 rok",
+          "t": "3:17",
+          "url": "https://podcast-digest.novvicki.pl/o/Cj79hBwCxUE?t=197&s=site&k=moment"
+        },
+        {
+          "id": "Ci_FxPH7MTc",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#612 Fakty i Mity o Polskiej Elektrowni Jądrowej, Budowa Elektrowni w Polsce - Zbigniew Wiegner",
+          "published": "2026-11-22T15:57:17+00:00",
+          "claim": "Budowa elektrowni jądrowej wymaga międzynarodowej współpracy i ścisłych norm jakościowych",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=132&s=site&k=start"
+        }
+      ],
+      "hype": 12,
+      "impact": 17,
+      "description": "Podcasty informują o zamrożeniu cen gazu do 2027 roku oraz wpływie blokady cieśniny Ormus i eksportu z Rosji na ceny paliw. Wspominają o płatnościach dla Austrii za nadmiar energii z fotowoltaiki oraz wymogach budowy elektrowni jądrowej."
+    },
+    {
       "name": "Oszczędzanie pieniędzy",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
@@ -2130,7 +2207,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=818&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 33,
       "description": "Rosja przeznacza ogromne środki na zbrojenia i planuje budżety pod przyszłe konflikty, jednak wojna generuje braki paliw oraz koszty mogące doprowadzić do bankructwa."
     },
@@ -2180,7 +2257,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/0OHolS2Kcmg?t=1&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 33,
       "description": "Podcasty wskazują na ogromne straty Rosji, wymieniając ubytek 3,2 miliona ludności oraz śmierć 65 procent mężczyzn w wieku 18 do 24 lat. Zgadzają się co do wysokiej liczby poległych żołnierzy, szacując ją na ponad 700 tysięcy lub dokładnie 720 000 do września 2026 roku."
     },
@@ -2230,7 +2307,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/qIwuc4ZSCTo?t=255&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 25,
       "description": "Mężczyźni mają trudności z wyrażaniem emocji, nie rozpoznają swoich potrzeb i czują zagubienie przez zmiany ról społecznych. Lęk przed konfliktami może wynikać z dzieciństwa lub braku umiejętności komunikacyjnych."
     },
@@ -2280,7 +2357,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/GVDXAkTcIQs?t=3647&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 25,
       "description": "Podcasty wskazują na masowe morderstwa Żydów, ludobójstwo jeńców Armii Czerwonej oraz śmierć 1,5 miliona Polych etnicznych i 10 tysięcy osób w katastrofie Wilhelma Gustloffa. Wszystkie odcinki skupiają się na różnych grupach ofiar i konkretnych liczbach zgonów."
     },
@@ -2330,59 +2407,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/c0nGWITuobY?t=373&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 25,
       "description": "Rynek pracy w Polsce charakteryzuje się wysoką produktywnością godzinową, ale występują problemy z niskimi płacami w handlu i nauce oraz ograniczeniami karier kobiet przez rodzicielstwo."
-    },
-    {
-      "name": "Ceny energii",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NOW",
-      "episodes": 4,
-      "channels": 2,
-      "first": "2026-11-22T15:57:17+00:00",
-      "last": "2026-12-22T16:00:08+00:00",
-      "items": [
-        {
-          "id": "6xEb7hQ0NNQ",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk, bigos i polityka. Rok 2026 okiem  Marka Jakubiaka",
-          "published": "2026-12-22T16:00:08+00:00",
-          "claim": "Polska płaci Austrii za odbiór nadmiaru energii z fotowoltaiki.",
-          "t": "53:32",
-          "url": "https://podcast-digest.novvicki.pl/o/6xEb7hQ0NNQ?t=3212&s=site&k=moment"
-        },
-        {
-          "id": "pb9s2MJ98Gs",
-          "channel": "Kanał Otwarty",
-          "title": "Ukraina uderza w rosyjskie rafinerie. Czy Putin przegrywa wojnę energetyczną? Szymon Kardaś",
-          "published": "2026-12-21T12:23:15+00:00",
-          "claim": "Blokada cieśniny Ormus oraz ograniczenie eksportu z Rosji podniosły ceny paliw.",
-          "t": "23:08",
-          "url": "https://podcast-digest.novvicki.pl/o/pb9s2MJ98Gs?t=1388&s=site&k=moment"
-        },
-        {
-          "id": "Cj79hBwCxUE",
-          "channel": "Kanał Otwarty",
-          "title": "4.12: Dwukadencyjność zniesiona, zamrożenie cen gazu, kopalnie węgla na nowo, Litwa i podatki",
-          "published": "2026-12-04T05:00:36+00:00",
-          "claim": "Posłowie poparli zamrożenie cen gazu na 2027 rok",
-          "t": "3:17",
-          "url": "https://podcast-digest.novvicki.pl/o/Cj79hBwCxUE?t=197&s=site&k=moment"
-        },
-        {
-          "id": "Ci_FxPH7MTc",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#612 Fakty i Mity o Polskiej Elektrowni Jądrowej, Budowa Elektrowni w Polsce - Zbigniew Wiegner",
-          "published": "2026-11-22T15:57:17+00:00",
-          "claim": "Budowa elektrowni jądrowej wymaga międzynarodowej współpracy i ścisłych norm jakościowych",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=132&s=site&k=start"
-        }
-      ],
-      "hype": 10,
-      "impact": 17,
-      "description": "Podcasty wskazują na wpływ blokady cieśniny Ormus i eksportu z Rosji na ceny paliw oraz zamrożenie cen gazu do 2027 roku. Wspominają o płatnościach dla Austrii za energię z fotowoltaiki i wymogach budowy elektrowni jądrowej."
     },
     {
       "name": "Relacje damsko męskie",
@@ -2430,7 +2457,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=123&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 17,
       "description": "Relacje wymagają otwartej komunikacji potrzeb i seksu oraz unikania zgody za wszelką cenę. Problemem jest brak jasnych zasad oraz oczekiwanie domyślności partnera."
     },
@@ -2480,7 +2507,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/884tQHr1G9E?t=751&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 17,
       "description": "Tworzenie treści wiąże się z monetyzacją kontrowersji i upokarzaniem osób z niepełnosprawnością lub negatywnym wpływem TikToka na poczucie jakości życia. W kwestii sukcesu wskazuje się na wyższość charyzmy nad strategią."
     },
@@ -2530,7 +2557,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1917&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 8,
       "description": "AfD przejęła władzę w landzie Saksonia Anhalt, gdzie Ulrich Sigmund został premierem i planuje reformy edukacji oraz mediów. Wzrost wpływów partii sprzyja chęci zamknięcia tematu zbrodni nazizmu, a Polska powinna z nią współpracować dla ochrony własnych interesów."
     },
@@ -3652,7 +3679,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
         }
       ],
-      "hype": 24,
+      "hype": 23,
       "impact": 25,
       "description": "Podcasty wskazują na pierwszy udział Polski w G20 dzięki przekroczeniu biliona dolarów PKB oraz korzyści w postaci prestiżu i relacji z liderami. Pojawia się jednak opinia o braku wpływu Europy na komunikaty końcowe szczytu."
     },
@@ -3788,7 +3815,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=597&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 17,
       "description": "Relacje z Rosją są przedstawiane jako zagrożenie i obszar rywalizacji w ONZ, ale także jako cel odbudowy handlu przez AfD. Wpływ na sentyment do Rosji w Serbii ma pamięć o nalotach NATO."
     },
@@ -3838,7 +3865,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/FqvrouWPgK8?t=255&s=site&k=moment"
         }
       ],
-      "hype": 10,
+      "hype": 9,
       "impact": 8,
       "description": "Postać Jerzego Owsiaka budzi skrajne emocje, od uznania go za bohatera filantropii po oskarżenia o bycie politykiem manipulującym wizerunkiem. Pojawia się informacja o jego rezygnacji z kierowania WOŚP z powodu hejtu w internecie."
     },
@@ -3923,6 +3950,47 @@
       "hype": 7,
       "impact": 8,
       "description": "Jerzy Owsiak stworzył biznes charytatywny łączący widowisko z lansem. Fundacja zebrała ponad 3 miliardy złotych."
+    },
+    {
+      "name": "Karol Nawrocki",
+      "world": "Polityka w Polsce",
+      "ring": "NEW",
+      "episodes": 3,
+      "channels": 1,
+      "first": "2026-12-16T11:23:36+00:00",
+      "last": "2026-12-23T05:00:23+00:00",
+      "items": [
+        {
+          "id": "c0utNxgN1q0",
+          "channel": "Kanał Otwarty",
+          "title": "23.12: Ceny gazu zamrożone, prezydent wetuje, wojska USA w pobliżu Kuby, gwarancje dla Ukrainy",
+          "published": "2026-12-23T05:00:23+00:00",
+          "claim": "Prezydent zawetował ustawę sankcyjną oraz nowelizację kodeksu wyborczego",
+          "t": "2:39",
+          "url": "https://podcast-digest.novvicki.pl/o/c0utNxgN1q0?t=159&s=site&k=moment"
+        },
+        {
+          "id": "PIQ7M4GMlT4",
+          "channel": "Kanał Otwarty",
+          "title": "Giertych i Stonoga w sprawie Nawrockiego. Co jest faktem, a co oskarżeniem? Kamila Baranowska",
+          "published": "2026-12-21T16:00:31+00:00",
+          "claim": "Prezydent ułaskawił siedem osób z ponad 1700 złożonych wniosków",
+          "t": "8:55",
+          "url": "https://podcast-digest.novvicki.pl/o/PIQ7M4GMlT4?t=535&s=site&k=moment"
+        },
+        {
+          "id": "k7pn3oR9HKg",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk wzmocnił się w 2026. To także zasługa Karola Nawrockiego, który mobilizował wyborców KO",
+          "published": "2026-12-16T11:23:36+00:00",
+          "claim": "Pomaga Tuskowi poprzez budowanie polaryzacji i mobilizację wyborców",
+          "t": "13:08",
+          "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=788&s=site&k=moment"
+        }
+      ],
+      "hype": 7,
+      "impact": 8,
+      "description": "Podcasty wskazują na wetowanie ustaw sankcyjnej i wyborczej oraz ułaskawienie siedmiu osób. Pojawia się opinia o pomaganiu Tuskowi poprzez budowanie polaryzacji i mobilizację wyborców."
     },
     {
       "name": "Edukacja ekologiczna",
@@ -4051,6 +4119,38 @@
       "hype": 5,
       "impact": 17,
       "description": "Nadmierna opieka matki buduje bierność i zależność syna, natomiast w innym przypadku występuje decyzja o nieotwieraniu listu od ojca."
+    },
+    {
+      "name": "Rosyjska ideologia",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-11T07:00:30+00:00",
+      "last": "2026-12-22T09:39:13+00:00",
+      "items": [
+        {
+          "id": "Na0qtYgJRK0",
+          "channel": "Kanał Otwarty",
+          "title": "Rosja bez Bożego Narodzenia? Putin zastąpił Boga sowiecką tradycją? Denis Salnikov o świętach",
+          "published": "2026-12-22T09:39:13+00:00",
+          "claim": "Putin łączy prawosławie z tradycjami carskimi i sowieckimi do budowania tożsamości narodowej",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/Na0qtYgJRK0?t=104&s=site&k=start"
+        },
+        {
+          "id": "KV4q3Y0nR7I",
+          "channel": "TERAZ WP",
+          "title": "Trzy miliony pytań do Putina i telefony od narodu. Jak Rosja podsumowuje rok? | Anna Maria Dyner",
+          "published": "2026-12-11T07:00:30+00:00",
+          "claim": "Rosja zachowuje imperialną ideologię i nie szuka kompromisu z Zachodem",
+          "t": "15:21",
+          "url": "https://podcast-digest.novvicki.pl/o/KV4q3Y0nR7I?t=921&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 17,
+      "description": "Rosja opiera swoją tożsamość na połączeniu prawosławia, tradycji carskich i sowieckich oraz zachowuje imperialną ideologię. Oba źródła wskazują na brak chęci kompromisu z Zachodem i budowanie narodowej tożsamości."
     },
     {
       "name": "Taktyka dronów",
@@ -4307,38 +4407,6 @@
       "hype": 5,
       "impact": 8,
       "description": "Podcasty wskazują na odmowę udostępnienia danych darczyńców przez Adama Glapińskiego oraz potrzebę ujawniania darczyńców przez fundacje pierwszych dam dla zaufania publicznego."
-    },
-    {
-      "name": "Karol Nawrocki",
-      "world": "Polityka w Polsce",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 1,
-      "first": "2026-12-16T11:23:36+00:00",
-      "last": "2026-12-21T16:00:31+00:00",
-      "items": [
-        {
-          "id": "PIQ7M4GMlT4",
-          "channel": "Kanał Otwarty",
-          "title": "Giertych i Stonoga w sprawie Nawrockiego. Co jest faktem, a co oskarżeniem? Kamila Baranowska",
-          "published": "2026-12-21T16:00:31+00:00",
-          "claim": "Prezydent ułaskawił siedem osób z ponad 1700 złożonych wniosków",
-          "t": "8:55",
-          "url": "https://podcast-digest.novvicki.pl/o/PIQ7M4GMlT4?t=535&s=site&k=moment"
-        },
-        {
-          "id": "k7pn3oR9HKg",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk wzmocnił się w 2026. To także zasługa Karola Nawrockiego, który mobilizował wyborców KO",
-          "published": "2026-12-16T11:23:36+00:00",
-          "claim": "Pomaga Tuskowi poprzez budowanie polaryzacji i mobilizację wyborców",
-          "t": "13:08",
-          "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=788&s=site&k=moment"
-        }
-      ],
-      "hype": 5,
-      "impact": 8,
-      "description": "Podcasty wskazują na ułaskawienie siedmiu osób z ponad 1700 wniosków oraz pomoc Tuskowi poprzez budowanie polaryzacji i mobilizację wyborców."
     },
     {
       "name": "Polityka we Francji",
