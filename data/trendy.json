@@ -1,15 +1,24 @@
 {
-  "updated": "2026-12-23T08:56:02+00:00",
+  "updated": "2026-12-23T14:55:40+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 43,
+      "episodes": 44,
       "channels": 6,
       "first": "2026-11-14T00:00:00+00:00",
-      "last": "2026-12-23T05:00:23+00:00",
+      "last": "2026-12-23T09:21:52+00:00",
       "items": [
+        {
+          "id": "Ngu19oD1-ng",
+          "channel": "HISTORIA REALNA",
+          "title": "Polacy na Litwie! Czy to odstraszy Rosję? Ultimatum Kuschnera dla Europy!- Zychowicz LIVE ŚWIĄTECZNY",
+          "published": "2026-12-23T09:21:52+00:00",
+          "claim": "Rosjanie wykorzystali pociski przeciwokrętowe H-22 w atakach na Kijów",
+          "t": "37:55",
+          "url": "https://podcast-digest.novvicki.pl/o/Ngu19oD1-ng?t=2275&s=site&k=moment"
+        },
         {
           "id": "c0utNxgN1q0",
           "channel": "Kanał Otwarty",
@@ -400,7 +409,7 @@
       ],
       "hype": 100,
       "impact": 50,
-      "description": "Podcasty informują o ukraińskich atakach rakietowych na Rosję i most krymski oraz porażkach Rosjan pod Dobropolem. Pojawiają się rozbieżne opinie o wpływie ataków na Putina, przyszłym czasie zakończenia wojny i roli państw zachodnich."
+      "description": "Podcasty analizują przebieg działań wojennych, w tym ataki rakietowe obu stron oraz porażki Rosjan pod Dobropolem. Pojawiają się prognozy o braku końca wojny w przyszłym roku i ryzyku powstania zamrożonego konfliktu."
     },
     {
       "name": "Sztuczna inteligencja",
@@ -610,7 +619,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 51,
+      "hype": 50,
       "impact": 58,
       "description": "Sztuczna inteligencja przyspiesza odkrycia naukowe i prototypowanie, ale budzi obawy o wyniki uczniów oraz błędne rozumienie intencji. Wskazano na jej zastosowania w wojsku, astronomii i matematyce oraz potencjał kwantowy."
     },
@@ -804,7 +813,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 47,
+      "hype": 45,
       "impact": 50,
       "description": "Podcasty wskazują na potrzebę budowy autonomii militarnej, regionalnej współpracy i asertywności w obronie terytorium. Wspominają o zakupach pojazdów Goblin, ochronie fabryk amunicji oraz spóźnionych decyzjach o systemie przeciwlotniczym."
     },
@@ -998,7 +1007,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 47,
+      "hype": 45,
       "impact": 33,
       "description": "Podcasty wskazują na brak gotowości operacyjnej i woli politycznej NATO w kwestii strącania pocisków nad Ukrainą oraz obrony Polski przed zagrożeniami hybrydowymi. Zwracają uwagę na deficyty sił wysokiej gotowości i ryzyko przerzucenia odpowiedzialności za obronę na Europę."
     },
@@ -1147,7 +1156,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
         }
       ],
-      "hype": 35,
+      "hype": 34,
       "impact": 25,
       "description": "Podcasty skupiają się na obecności wojskowej USA w Polsce, różniąc się w ocenie jej wpływu na suwerenność i skuteczność odstraszania Rosji. Wspólnie wskazują na kwestie budowy stałej bazy oraz rolę relacji z Donaldem Trumpem."
     },
@@ -1269,7 +1278,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=1864&s=site&k=moment"
         }
       ],
-      "hype": 28,
+      "hype": 27,
       "impact": 33,
       "description": "Podcasty wskazują na ogromny deficyt handlowy Polski z Chinami oraz uzależnienie Europy od chińskich surowców i technologii. Pojawiają się rozbieżne oceny wizyty Donalda Tuska, która z jednej strony przywróciła połączenie lotnicze, a z drugiej nie przyniosła przełomów gospodarczych."
     },
@@ -1381,11 +1390,20 @@
       "name": "Relacje USA i Rosji",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 9,
+      "episodes": 10,
       "channels": 4,
       "first": "2026-12-07T09:48:52+00:00",
-      "last": "2026-12-21T18:00:18+00:00",
+      "last": "2026-12-23T09:21:52+00:00",
       "items": [
+        {
+          "id": "Ngu19oD1-ng",
+          "channel": "HISTORIA REALNA",
+          "title": "Polacy na Litwie! Czy to odstraszy Rosję? Ultimatum Kuschnera dla Europy!- Zychowicz LIVE ŚWIĄTECZNY",
+          "published": "2026-12-23T09:21:52+00:00",
+          "claim": "Jared Kushner uzależnia gwarancje dla Ukrainy od ustanowienia nowego ładu bezpieczeństwa z Rosją",
+          "t": "25:00",
+          "url": "https://podcast-digest.novvicki.pl/o/Ngu19oD1-ng?t=1500&s=site&k=moment"
+        },
         {
           "id": "dDDUuv0yE7Y",
           "channel": "TERAZ WP",
@@ -1468,9 +1486,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=947&s=site&k=moment"
         }
       ],
-      "hype": 21,
+      "hype": 23,
       "impact": 33,
-      "description": "Podcasty wskazują na dążenia USA do współpracy z Rosją przeciwko Chinom oraz ryzyko resetu relacji kosztem Polski i Ukrainy. Wspominają o tajnej wizycie szefa FBI w Moskwie oraz negocjacjach Trumpa w sprawie rozejmu."
+      "description": "Podcasty wskazują na dążenia USA do resetu relacji z Rosją i zawieszenia broni, co może zagrażać interesom Polski i Ukrainy. Wspólnym wątkiem jest współpraca USA z Rosją w celu osłabienia wpływów Chin."
     },
     {
       "name": "Obwód królewiecki",
@@ -1554,7 +1572,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=910&s=site&k=moment"
         }
       ],
-      "hype": 19,
+      "hype": 18,
       "impact": 25,
       "description": "Obwód królewiecki jest przedstawiany jako miejsce koncentracji wojsk i potencjalnego rozmieszczenia broni jądrowej w celu nacisku na NATO. Podcasty wskazują na jego rolę jako narzędzia hybrydowego, choć zauważają, że w pełnej wojnie może stać się ciężarem logistycznym."
     },
@@ -1640,7 +1658,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/u9IWJdiJErw?t=2173&s=site&k=moment"
         }
       ],
-      "hype": 19,
+      "hype": 18,
       "impact": 25,
       "description": "Rosyjska propaganda służy kontroli społeczeństwa, budowaniu wizerunku prezydenta oraz destabilizacji Polski poprzez dezinformację i przekłamania terytorialne. Podcasty wskazują na różne metody manipulacji, od fałszywych stenogramów po wykorzystywanie symboliki historycznej."
     },
@@ -1921,7 +1939,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=503&s=site&k=moment"
         }
       ],
-      "hype": 12,
+      "hype": 11,
       "impact": 33,
       "description": "Męskość jest definiowana jako status oparty na sile, pieniądzach, racjonalności i stabilności, choć pojawiają się też wątki dyskryminacji systemowej oraz lęków seksualnych. Różnice widać w podejściu do red pillu i toksyczności Andrew Tate w kontraście do kwestii biologicznych i prawnych."
     },
@@ -1980,7 +1998,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=910&s=site&k=moment"
         }
       ],
-      "hype": 12,
+      "hype": 11,
       "impact": 25,
       "description": "Podcasty przedstawiają Rosję jako agresora stosującego taktykę salami oraz agentów jednorazowych, przy czym wskazują na możliwość jej konwencjonalnej porażki. Pojawiają się analizy krytyczne wobec mitu dobrych Rosjan oraz kontrowersyjne opinie o państwie jako agresorze."
     },
@@ -2039,7 +2057,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=132&s=site&k=start"
         }
       ],
-      "hype": 12,
+      "hype": 11,
       "impact": 17,
       "description": "Podcasty informują o zamrożeniu cen gazu do 2027 roku oraz wpływie blokady cieśniny Ormus i eksportu z Rosji na ceny paliw. Wspominają o płatnościach dla Austrii za nadmiar energii z fotowoltaiki oraz wymogach budowy elektrowni jądrowej."
     },
@@ -2098,7 +2116,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?t=562&s=site&k=moment"
         }
       ],
-      "hype": 12,
+      "hype": 11,
       "impact": 17,
       "description": "Polacy mają 1,5 biliona złotych na kontach, choć 25% nie posiada oszczędności. Skuteczne oszczędzanie wymaga konkretnych celów z datą, nawyku płacenia sobie przed zakupami oraz optymalizacji kosztów produktów i opłat maklerskich."
     },
@@ -2157,7 +2175,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/C4VDqZKj8lM?t=203&s=site&k=moment"
         }
       ],
-      "hype": 12,
+      "hype": 11,
       "impact": 8,
       "description": "Dyskusje dotyczą zmian w cłach, zasadach traktatowych oraz krytyki Komisji Europejskiej za ograniczanie wolności państw. Pojawiają się wątki reformy UE przez Marine Le Pen, rozważań o odwróceniu Brexitu oraz negatywnego wpływu polityki wymagań na mieszkańców Bałkanów."
     },
@@ -3765,7 +3783,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=1629&s=site&k=moment"
         }
       ],
-      "hype": 19,
+      "hype": 18,
       "impact": 25,
       "description": "Gadi Eisenkot został nowym premierem Izraela po zakończeniu rządów Benjamina Netanjahu. Nowy rząd to koalicja Arabów i ortodoksów, która może dążyć do wygaszenia wojny z Iranem i obniżenia cen ropy."
     },
@@ -3991,6 +4009,38 @@
       "hype": 7,
       "impact": 8,
       "description": "Podcasty wskazują na wetowanie ustaw sankcyjnej i wyborczej oraz ułaskawienie siedmiu osób. Pojawia się opinia o pomaganiu Tuskowi poprzez budowanie polaryzacji i mobilizację wyborców."
+    },
+    {
+      "name": "Bezpieczeństwo państw bałtyckich",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-20T00:14:38+00:00",
+      "last": "2026-12-23T09:21:52+00:00",
+      "items": [
+        {
+          "id": "Ngu19oD1-ng",
+          "channel": "HISTORIA REALNA",
+          "title": "Polacy na Litwie! Czy to odstraszy Rosję? Ultimatum Kuschnera dla Europy!- Zychowicz LIVE ŚWIĄTECZNY",
+          "published": "2026-12-23T09:21:52+00:00",
+          "claim": "Polska zadeklarowała gotowość do rozmieszczenia żołnierzy na Litwie w celu wzmocnienia jej obronności",
+          "t": "16:37",
+          "url": "https://podcast-digest.novvicki.pl/o/Ngu19oD1-ng?t=997&s=site&k=moment"
+        },
+        {
+          "id": "mp-1oAPCAY0",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Rośnie napięcie na linii Rosja–NATO. Państwa bałtyckie zagrożone? Maciej Korowaj i M. Lachowski.",
+          "published": "2026-12-20T00:14:38+00:00",
+          "claim": "Łotwa jest uznawana za najskuteczniejszy kierunek ataku Rosji",
+          "t": "1:05:14",
+          "url": "https://podcast-digest.novvicki.pl/o/mp-1oAPCAY0?t=3914&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 17,
+      "description": "Polska deklaruje gotowość do rozmieszczenia żołnierzy na Litwie, podczas gdy Łotwa jest wskazywana jako najskuteczniejszy kierunek ataku Rosji."
     },
     {
       "name": "Edukacja ekologiczna",
@@ -4505,29 +4555,6 @@
       "description": "Podcasty informują o wymianach jeńców na granicy białorusko ukraińskiej obejmującej 2004 osoby oraz o największej w historii wojny wymianie 3404 osób."
     },
     {
-      "name": "Bezpieczeństwo państw bałtyckich",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-20T00:14:38+00:00",
-      "last": "2026-12-20T00:14:38+00:00",
-      "items": [
-        {
-          "id": "mp-1oAPCAY0",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "Rośnie napięcie na linii Rosja–NATO. Państwa bałtyckie zagrożone? Maciej Korowaj i M. Lachowski.",
-          "published": "2026-12-20T00:14:38+00:00",
-          "claim": "Łotwa jest uznawana za najskuteczniejszy kierunek ataku Rosji",
-          "t": "1:05:14",
-          "url": "https://podcast-digest.novvicki.pl/o/mp-1oAPCAY0?t=3914&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Biosfera cienia",
       "world": "Nauka i technologia",
       "ring": "NEXT",
@@ -4774,6 +4801,29 @@
           "claim": "Podwiązanie jajowodów na życzenie pacjentki jest w Polsce karalne",
           "t": "26:29",
           "url": "https://podcast-digest.novvicki.pl/o/is850qD4w3s?t=1589&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Relacje USA i Iranu",
+      "world": "Geopolityka i wojna",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-18T14:48:49+00:00",
+      "last": "2026-12-18T14:48:49+00:00",
+      "items": [
+        {
+          "id": "XD0LerYqkCs",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
+          "published": "2026-12-18T14:48:49+00:00",
+          "claim": "Rozwój Bliskiego Wschodu zależy od osiągnięcia porozumienia między USA a Iranem",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=86&s=site&k=start"
         }
       ],
       "hype": 2,
