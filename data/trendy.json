@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T09:43:04+00:00",
+  "updated": "2026-12-24T12:44:57+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -2552,6 +2552,56 @@
       "description": "Rynek pracy w Polsce charakteryzuje się wysoką produktywnością godzinową, ale występują problemy z niskimi płacami w handlu i nauce oraz ograniczeniami karier kobiet przez rodzicielstwo."
     },
     {
+      "name": "Relacje z Rosją",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 4,
+      "channels": 2,
+      "first": "2026-12-10T12:00:30+00:00",
+      "last": "2026-12-15T16:00:08+00:00",
+      "items": [
+        {
+          "id": "O1HzkAb8KrU",
+          "channel": "Kanał Otwarty",
+          "title": "Potężny wybuch w Serbii. Czy to rosyjski sabotaż?  Dominika Ćosić, Igor Janke",
+          "published": "2026-12-15T16:00:08+00:00",
+          "claim": "Sentyment do Rosji w Serbii buduje pamięć o nalotach NATO z 1999 roku",
+          "t": "27:01",
+          "url": "https://podcast-digest.novvicki.pl/o/O1HzkAb8KrU?t=1621&s=site&k=moment"
+        },
+        {
+          "id": "OqhTJnKP8uw",
+          "channel": "Kanał Otwarty",
+          "title": "Nowy rywal Marine Le Pen. Kim jest David Lisnard, który chce zmienić Francję? Jędrzej Bielecki",
+          "published": "2026-12-14T12:38:54+00:00",
+          "claim": "David Lisnard popiera wsparcie dla Ukrainy i postrzega Rosję jako zagrożenie",
+          "t": "18:44",
+          "url": "https://podcast-digest.novvicki.pl/o/OqhTJnKP8uw?t=1124&s=site&k=moment"
+        },
+        {
+          "id": "IeTA9x9esVc",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "Rosja to UPADŁE MOCARSTWO żuli.",
+          "published": "2026-12-10T16:30:11+00:00",
+          "claim": "Polska pokonała Rosję w wyborach do jednostki kontrolnej ONZ",
+          "t": "26:28",
+          "url": "https://podcast-digest.novvicki.pl/o/IeTA9x9esVc?t=1588&s=site&k=moment"
+        },
+        {
+          "id": "ZJuXt7WG-Dw",
+          "channel": "Kanał Otwarty",
+          "title": "AfD po raz pierwszy u władzy. Czy Polska powinna obawiać się nowych Niemiec? Janke, Ślubowski",
+          "published": "2026-12-10T12:00:30+00:00",
+          "claim": "Partia AfD dąży do odtworzenia relacji handlowych i gazowych z Rosją",
+          "t": "9:57",
+          "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=597&s=site&k=moment"
+        }
+      ],
+      "hype": 9,
+      "impact": 15,
+      "description": "Relacje z Rosją są przedstawiane jako zagrożenie i obszar rywalizacji w ONZ, ale także jako cel odbudowy handlu przez AfD. Wpływ na sentyment do Rosji w Serbii ma pamięć o nalotach NATO."
+    },
+    {
       "name": "Tworzenie treści",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
@@ -3890,56 +3940,6 @@
       "hype": 18,
       "impact": 23,
       "description": "Gadi Eisenkot został nowym premierem Izraela po zakończeniu rządów Benjamina Netanjahu. Nowy rząd to koalicja Arabów i ortodoksów, która może dążyć do wygaszenia wojny z Iranem i obniżenia cen ropy."
-    },
-    {
-      "name": "Relacje z Rosją",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 4,
-      "channels": 2,
-      "first": "2026-12-10T12:00:30+00:00",
-      "last": "2026-12-15T16:00:08+00:00",
-      "items": [
-        {
-          "id": "O1HzkAb8KrU",
-          "channel": "Kanał Otwarty",
-          "title": "Potężny wybuch w Serbii. Czy to rosyjski sabotaż?  Dominika Ćosić, Igor Janke",
-          "published": "2026-12-15T16:00:08+00:00",
-          "claim": "Sentyment do Rosji w Serbii buduje pamięć o nalotach NATO z 1999 roku",
-          "t": "27:01",
-          "url": "https://podcast-digest.novvicki.pl/o/O1HzkAb8KrU?t=1621&s=site&k=moment"
-        },
-        {
-          "id": "OqhTJnKP8uw",
-          "channel": "Kanał Otwarty",
-          "title": "Nowy rywal Marine Le Pen. Kim jest David Lisnard, który chce zmienić Francję? Jędrzej Bielecki",
-          "published": "2026-12-14T12:38:54+00:00",
-          "claim": "David Lisnard popiera wsparcie dla Ukrainy i postrzega Rosję jako zagrożenie",
-          "t": "18:44",
-          "url": "https://podcast-digest.novvicki.pl/o/OqhTJnKP8uw?t=1124&s=site&k=moment"
-        },
-        {
-          "id": "IeTA9x9esVc",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "Rosja to UPADŁE MOCARSTWO żuli.",
-          "published": "2026-12-10T16:30:11+00:00",
-          "claim": "Polska pokonała Rosję w wyborach do jednostki kontrolnej ONZ",
-          "t": "26:28",
-          "url": "https://podcast-digest.novvicki.pl/o/IeTA9x9esVc?t=1588&s=site&k=moment"
-        },
-        {
-          "id": "ZJuXt7WG-Dw",
-          "channel": "Kanał Otwarty",
-          "title": "AfD po raz pierwszy u władzy. Czy Polska powinna obawiać się nowych Niemiec? Janke, Ślubowski",
-          "published": "2026-12-10T12:00:30+00:00",
-          "claim": "Partia AfD dąży do odtworzenia relacji handlowych i gazowych z Rosją",
-          "t": "9:57",
-          "url": "https://podcast-digest.novvicki.pl/o/ZJuXt7WG-Dw?t=597&s=site&k=moment"
-        }
-      ],
-      "hype": 9,
-      "impact": 15,
-      "description": "Relacje z Rosją są przedstawiane jako zagrożenie i obszar rywalizacji w ONZ, ale także jako cel odbudowy handlu przez AfD. Wpływ na sentyment do Rosji w Serbii ma pamięć o nalotach NATO."
     },
     {
       "name": "Jerzy Owsiak",
