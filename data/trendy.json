@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T07:45:57+00:00",
+  "updated": "2026-12-24T09:43:04+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -415,11 +415,20 @@
       "name": "Sztuczna inteligencja",
       "world": "Nauka i technologia",
       "ring": "NOW",
-      "episodes": 22,
+      "episodes": 23,
       "channels": 7,
       "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-21T07:30:37+00:00",
+      "last": "2026-12-24T08:00:26+00:00",
       "items": [
+        {
+          "id": "P2bvCdTREmU",
+          "channel": "TERAZ WP",
+          "title": "Kto spowiada kardynała? O grzechach ludzi i Kościoła | kard. Grzegorz Ryś | TERAZ Ratajczak #6",
+          "published": "2026-12-24T08:00:26+00:00",
+          "claim": "Sztuczna inteligencja może prowadzić do ucieczki od rzeczywistych relacji międzyludzkich.",
+          "t": "36:00",
+          "url": "https://podcast-digest.novvicki.pl/o/P2bvCdTREmU?t=2160&s=site&k=moment"
+        },
         {
           "id": "J5Qh1GHqwrY",
           "channel": "This is IT",
@@ -619,9 +628,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 50,
+      "hype": 52,
       "impact": 54,
-      "description": "Sztuczna inteligencja przyspiesza odkrycia naukowe i prototypowanie, ale budzi obawy o wyniki uczniów oraz błędne rozumienie intencji. Wskazano na jej zastosowania w wojsku, astronomii i matematyce oraz potencjał kwantowy."
+      "description": "Sztuczna inteligencja przyspiesza odkrycia naukowe i transformację zbrojną, ale budzi obawy o relacje międzyludzkie, wyniki uczniów oraz błędne rozumienie intencji. Podcasty różnią się w ocenie AI, wskazując zarówno na przełomy w matematyce i astronomii, jak i na zagrożenia społeczne."
     },
     {
       "name": "Obronność Polski",
@@ -1625,11 +1634,20 @@
       "name": "Rosyjska propaganda",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 8,
+      "episodes": 9,
       "channels": 3,
       "first": "2026-11-29T18:02:08+00:00",
-      "last": "2026-12-22T09:39:13+00:00",
+      "last": "2026-12-24T07:00:24+00:00",
       "items": [
+        {
+          "id": "Uc7QxUI-VN4",
+          "channel": "Kanał Otwarty",
+          "title": "Narwa - pierwszy cel rosyjskiej agresji na NATO? - Misja Bałtyk",
+          "published": "2026-12-24T07:00:24+00:00",
+          "claim": "Rosjanie postawili na swoim brzegu czołg strzelający ślepymi nabojami",
+          "t": "13:15",
+          "url": "https://podcast-digest.novvicki.pl/o/Uc7QxUI-VN4?t=795&s=site&k=moment"
+        },
         {
           "id": "Na0qtYgJRK0",
           "channel": "Kanał Otwarty",
@@ -1703,9 +1721,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/u9IWJdiJErw?t=2173&s=site&k=moment"
         }
       ],
-      "hype": 18,
+      "hype": 20,
       "impact": 23,
-      "description": "Rosyjska propaganda służy kontroli społeczeństwa, budowaniu wizerunku prezydenta oraz destabilizacji Polski poprzez dezinformację i przekłamania terytorialne. Podcasty wskazują na różne metody manipulacji, od fałszywych stenogramów po wykorzystywanie symboliki historycznej."
+      "description": "Rosyjska propaganda opiera się na manipulowaniu mapami, fałszywych stenogramach i budowaniu wizerunku prezydenta poprzez bezpośrednie linie z obywatelami. Reżim kontroluje społeczeństwo propagandą, wykorzystując symbole historyczne oraz kontrolowaną krytykę armii."
     },
     {
       "name": "Bezpieczeństwo w Polsce",
@@ -2046,6 +2064,65 @@
       "hype": 11,
       "impact": 23,
       "description": "Podcasty przedstawiają Rosję jako agresora stosującego taktykę salami oraz agentów jednorazowych, przy czym wskazują na możliwość jej konwencjonalnej porażki. Pojawiają się analizy krytyczne wobec mitu dobrych Rosjan oraz kontrowersyjne opinie o państwie jako agresorze."
+    },
+    {
+      "name": "Relacje damsko męskie",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NOW",
+      "episodes": 5,
+      "channels": 3,
+      "first": "2026-12-07T17:00:20+00:00",
+      "last": "2026-12-24T07:59:34+00:00",
+      "items": [
+        {
+          "id": "p6X6v_5NI0U",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "Choroba, która trawi współczesny świat (i jak z niej wyjść)",
+          "published": "2026-12-24T07:59:34+00:00",
+          "claim": "Badania CBOS wskazują, że 86% Polaków potępia zdradę w związku",
+          "t": "31:01",
+          "url": "https://podcast-digest.novvicki.pl/o/p6X6v_5NI0U?t=1861&s=site&k=moment"
+        },
+        {
+          "id": "OO_8qxx8JLU",
+          "channel": "Czasem czuły, czasem barbarzyńca",
+          "title": "Dlaczego mężczyźni boją się konfliktów z kobietami?",
+          "published": "2026-12-21T17:00:10+00:00",
+          "claim": "Unikanie różnic zdań w imię spokoju niszczy bliskość i prowadzi do utraty autonomii",
+          "t": "5:42",
+          "url": "https://podcast-digest.novvicki.pl/o/OO_8qxx8JLU?t=342&s=site&k=moment"
+        },
+        {
+          "id": "hZ38qCoHlq4",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#620 Jak Matka Robi z Syna Nieudacznika? Dlaczego Czekasz, Aż On Się Domyśli? - Agnieszka Kozak",
+          "published": "2026-12-20T15:57:42+00:00",
+          "claim": "Kobiety często nie komunikują potrzeb wprost, oczekując że partner się ich domyśli",
+          "t": "43:06",
+          "url": "https://podcast-digest.novvicki.pl/o/hZ38qCoHlq4?t=2586&s=site&k=moment"
+        },
+        {
+          "id": "iywHPoM16o4",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#618 Czego Mężczyzna Boi Się w Łóżku? Jak Mieć Lepszy Seks w Związku? - Patrycja Wonatowska",
+          "published": "2026-12-13T15:57:22+00:00",
+          "claim": "Satysfakcja z życia intymnego wynika z otwartości i traktowania seksu jako wspólnej zabawy",
+          "t": "46:26",
+          "url": "https://podcast-digest.novvicki.pl/o/iywHPoM16o4?t=2786&s=site&k=moment"
+        },
+        {
+          "id": "FCz1lCXJC3U",
+          "channel": "Czasem czuły, czasem barbarzyńca",
+          "title": "Czy kobiety naprawdę chcą wrażliwych mężczyzn? Socjolożka o relacjach damsko-męskich",
+          "published": "2026-12-07T17:00:20+00:00",
+          "claim": "Współczesne relacje są w stanie anomii z powodu braku jasnych zasad",
+          "t": "2:03",
+          "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=123&s=site&k=moment"
+        }
+      ],
+      "hype": 11,
+      "impact": 23,
+      "description": "Podcasty wskazują na problem braku jasnych zasad, unikania konfliktów oraz niedopowiedzeń w komunikacji potrzeb. Podkreślają rolę otwartości w sferze intymnej oraz powszechne potępienie zdrady."
     },
     {
       "name": "Ceny energii",
@@ -2473,56 +2550,6 @@
       "hype": 9,
       "impact": 23,
       "description": "Rynek pracy w Polsce charakteryzuje się wysoką produktywnością godzinową, ale występują problemy z niskimi płacami w handlu i nauce oraz ograniczeniami karier kobiet przez rodzicielstwo."
-    },
-    {
-      "name": "Relacje damsko męskie",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NOW",
-      "episodes": 4,
-      "channels": 2,
-      "first": "2026-12-07T17:00:20+00:00",
-      "last": "2026-12-21T17:00:10+00:00",
-      "items": [
-        {
-          "id": "OO_8qxx8JLU",
-          "channel": "Czasem czuły, czasem barbarzyńca",
-          "title": "Dlaczego mężczyźni boją się konfliktów z kobietami?",
-          "published": "2026-12-21T17:00:10+00:00",
-          "claim": "Unikanie różnic zdań w imię spokoju niszczy bliskość i prowadzi do utraty autonomii",
-          "t": "5:42",
-          "url": "https://podcast-digest.novvicki.pl/o/OO_8qxx8JLU?t=342&s=site&k=moment"
-        },
-        {
-          "id": "hZ38qCoHlq4",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#620 Jak Matka Robi z Syna Nieudacznika? Dlaczego Czekasz, Aż On Się Domyśli? - Agnieszka Kozak",
-          "published": "2026-12-20T15:57:42+00:00",
-          "claim": "Kobiety często nie komunikują potrzeb wprost, oczekując że partner się ich domyśli",
-          "t": "43:06",
-          "url": "https://podcast-digest.novvicki.pl/o/hZ38qCoHlq4?t=2586&s=site&k=moment"
-        },
-        {
-          "id": "iywHPoM16o4",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#618 Czego Mężczyzna Boi Się w Łóżku? Jak Mieć Lepszy Seks w Związku? - Patrycja Wonatowska",
-          "published": "2026-12-13T15:57:22+00:00",
-          "claim": "Satysfakcja z życia intymnego wynika z otwartości i traktowania seksu jako wspólnej zabawy",
-          "t": "46:26",
-          "url": "https://podcast-digest.novvicki.pl/o/iywHPoM16o4?t=2786&s=site&k=moment"
-        },
-        {
-          "id": "FCz1lCXJC3U",
-          "channel": "Czasem czuły, czasem barbarzyńca",
-          "title": "Czy kobiety naprawdę chcą wrażliwych mężczyzn? Socjolożka o relacjach damsko-męskich",
-          "published": "2026-12-07T17:00:20+00:00",
-          "claim": "Współczesne relacje są w stanie anomii z powodu braku jasnych zasad",
-          "t": "2:03",
-          "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=123&s=site&k=moment"
-        }
-      ],
-      "hype": 9,
-      "impact": 15,
-      "description": "Relacje wymagają otwartej komunikacji potrzeb i seksu oraz unikania zgody za wszelką cenę. Problemem jest brak jasnych zasad oraz oczekiwanie domyślności partnera."
     },
     {
       "name": "Tworzenie treści",
@@ -3965,6 +3992,47 @@
       "description": "Postać Jerzego Owsiaka budzi skrajne emocje, od uznania go za bohatera filantropii po oskarżenia o bycie politykiem manipulującym wizerunkiem. Pojawia się informacja o jego rezygnacji z kierowania WOŚP z powodu hejtu w internecie."
     },
     {
+      "name": "Bezpieczeństwo państw bałtyckich",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 3,
+      "channels": 3,
+      "first": "2026-12-20T00:14:38+00:00",
+      "last": "2026-12-24T07:00:24+00:00",
+      "items": [
+        {
+          "id": "Uc7QxUI-VN4",
+          "channel": "Kanał Otwarty",
+          "title": "Narwa - pierwszy cel rosyjskiej agresji na NATO? - Misja Bałtyk",
+          "published": "2026-12-24T07:00:24+00:00",
+          "claim": "Istnieje obawa przed pojawieniem się zielonych ludzików i ogłoszeniem Narewskiej Republiki Ludowej",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/Uc7QxUI-VN4?t=116&s=site&k=start"
+        },
+        {
+          "id": "Ngu19oD1-ng",
+          "channel": "HISTORIA REALNA",
+          "title": "Polacy na Litwie! Czy to odstraszy Rosję? Ultimatum Kuschnera dla Europy!- Zychowicz LIVE ŚWIĄTECZNY",
+          "published": "2026-12-23T09:21:52+00:00",
+          "claim": "Polska zadeklarowała gotowość do rozmieszczenia żołnierzy na Litwie w celu wzmocnienia jej obronności",
+          "t": "16:37",
+          "url": "https://podcast-digest.novvicki.pl/o/Ngu19oD1-ng?t=997&s=site&k=moment"
+        },
+        {
+          "id": "mp-1oAPCAY0",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Rośnie napięcie na linii Rosja–NATO. Państwa bałtyckie zagrożone? Maciej Korowaj i M. Lachowski.",
+          "published": "2026-12-20T00:14:38+00:00",
+          "claim": "Łotwa jest uznawana za najskuteczniejszy kierunek ataku Rosji",
+          "t": "1:05:14",
+          "url": "https://podcast-digest.novvicki.pl/o/mp-1oAPCAY0?t=3914&s=site&k=moment"
+        }
+      ],
+      "hype": 7,
+      "impact": 23,
+      "description": "Podcasty wskazują na zagrożenia ze strony Rosji, w tym ryzyko ataku przez Łotwę oraz obawy przed zielonymi ludzikami. Wspomniano o gotowości Polski do rozmieszczenia żołnierzy na Litwie."
+    },
+    {
       "name": "Wybory 2027",
       "world": "Polityka w Polsce",
       "ring": "NEW",
@@ -4086,38 +4154,6 @@
       "hype": 7,
       "impact": 8,
       "description": "Podcasty wskazują na wetowanie ustaw sankcyjnej i wyborczej oraz ułaskawienie siedmiu osób. Pojawia się opinia o pomaganiu Tuskowi poprzez budowanie polaryzacji i mobilizację wyborców."
-    },
-    {
-      "name": "Bezpieczeństwo państw bałtyckich",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-12-20T00:14:38+00:00",
-      "last": "2026-12-23T09:21:52+00:00",
-      "items": [
-        {
-          "id": "Ngu19oD1-ng",
-          "channel": "HISTORIA REALNA",
-          "title": "Polacy na Litwie! Czy to odstraszy Rosję? Ultimatum Kuschnera dla Europy!- Zychowicz LIVE ŚWIĄTECZNY",
-          "published": "2026-12-23T09:21:52+00:00",
-          "claim": "Polska zadeklarowała gotowość do rozmieszczenia żołnierzy na Litwie w celu wzmocnienia jej obronności",
-          "t": "16:37",
-          "url": "https://podcast-digest.novvicki.pl/o/Ngu19oD1-ng?t=997&s=site&k=moment"
-        },
-        {
-          "id": "mp-1oAPCAY0",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "Rośnie napięcie na linii Rosja–NATO. Państwa bałtyckie zagrożone? Maciej Korowaj i M. Lachowski.",
-          "published": "2026-12-20T00:14:38+00:00",
-          "claim": "Łotwa jest uznawana za najskuteczniejszy kierunek ataku Rosji",
-          "t": "1:05:14",
-          "url": "https://podcast-digest.novvicki.pl/o/mp-1oAPCAY0?t=3914&s=site&k=moment"
-        }
-      ],
-      "hype": 5,
-      "impact": 15,
-      "description": "Polska deklaruje gotowość do rozmieszczenia żołnierzy na Litwie, podczas gdy Łotwa jest wskazywana jako najskuteczniejszy kierunek ataku Rosji."
     },
     {
       "name": "Edukacja ekologiczna",
@@ -4678,22 +4714,22 @@
       "description": ""
     },
     {
-      "name": "Edukacja domowa",
+      "name": "Dekadencja w internecie",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-20T15:35:57+00:00",
-      "last": "2026-12-20T15:35:57+00:00",
+      "first": "2026-12-24T07:59:34+00:00",
+      "last": "2026-12-24T07:59:34+00:00",
       "items": [
         {
-          "id": "MYZTyTFmEMQ",
+          "id": "p6X6v_5NI0U",
           "channel": "Nie wiem, ale się dowiem!",
-          "title": "Wykuć, zdać - zmarnować 10 lat życia. Jak współczesna szkoła ograbiła nas z marzeń?",
-          "published": "2026-12-20T15:35:57+00:00",
-          "claim": "Edukacja domowa zapewnia większą elastyczność planu oraz indywidualne tempo nauki",
-          "t": "32:05",
-          "url": "https://podcast-digest.novvicki.pl/o/MYZTyTFmEMQ?t=1925&s=site&k=moment"
+          "title": "Choroba, która trawi współczesny świat (i jak z niej wyjść)",
+          "published": "2026-12-24T07:59:34+00:00",
+          "claim": "Internet promuje egoizm, hedonizm i brak wstydu, co prowadzi do stanu anomii i frustracji",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/p6X6v_5NI0U?t=271&s=site&k=start"
         }
       ],
       "hype": 2,
@@ -4701,22 +4737,45 @@
       "description": ""
     },
     {
-      "name": "Geneza Holokaustu",
+      "name": "Historia Narwy",
       "world": "Historia",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-20T11:10:27+00:00",
-      "last": "2026-12-20T11:10:27+00:00",
+      "first": "2026-12-24T07:00:24+00:00",
+      "last": "2026-12-24T07:00:24+00:00",
       "items": [
         {
-          "id": "gf_PobR-9Xw",
-          "channel": "HISTORIA REALNA",
-          "title": "Geneza Zagłady. Jaką rolę odegrał Hitler? Czy wydał rozkaz o dokonaniu Holokaustu? - Piotr Zychowicz",
-          "published": "2026-12-20T11:10:27+00:00",
-          "claim": "Istnieje spór między intencjonalistami a strukturalistami o początki ludobójstwa",
-          "t": "11:00",
-          "url": "https://podcast-digest.novvicki.pl/o/gf_PobR-9Xw?t=660&s=site&k=moment"
+          "id": "Uc7QxUI-VN4",
+          "channel": "Kanał Otwarty",
+          "title": "Narwa - pierwszy cel rosyjskiej agresji na NATO? - Misja Bałtyk",
+          "published": "2026-12-24T07:00:24+00:00",
+          "claim": "W 1918 roku w Narwie ogłoszono powstanie Narewskiej Republiki Ludowej",
+          "t": "29:16",
+          "url": "https://podcast-digest.novvicki.pl/o/Uc7QxUI-VN4?t=1756&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Indoeuropejczycy",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-24T07:00:12+00:00",
+      "last": "2026-12-24T07:00:12+00:00",
+      "items": [
+        {
+          "id": "L5fzgnO84_g",
+          "channel": "Radio Naukowe",
+          "title": "Indoeuropejczycy – świat naszych przodków zapisany w języku | prof. Andrzej Piotr Kowalski",
+          "published": "2026-12-24T07:00:12+00:00",
+          "claim": "Grupa ludów wywodząca się z jednego wspólnego pnia językowego",
+          "t": "3:08",
+          "url": "https://podcast-digest.novvicki.pl/o/L5fzgnO84_g?t=188&s=site&k=moment"
         }
       ],
       "hype": 2,
@@ -4770,22 +4829,22 @@
       "description": ""
     },
     {
-      "name": "Konferencja w Wannsee",
-      "world": "Historia",
+      "name": "Klerykalizm w Kościele",
+      "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-20T11:10:27+00:00",
-      "last": "2026-12-20T11:10:27+00:00",
+      "first": "2026-12-24T08:00:26+00:00",
+      "last": "2026-12-24T08:00:26+00:00",
       "items": [
         {
-          "id": "gf_PobR-9Xw",
-          "channel": "HISTORIA REALNA",
-          "title": "Geneza Zagłady. Jaką rolę odegrał Hitler? Czy wydał rozkaz o dokonaniu Holokaustu? - Piotr Zychowicz",
-          "published": "2026-12-20T11:10:27+00:00",
-          "claim": "Spotkanie to służyło koordynacji działań a nie zapoczątkowaniu zagłady",
-          "t": "41:51",
-          "url": "https://podcast-digest.novvicki.pl/o/gf_PobR-9Xw?t=2511&s=site&k=moment"
+          "id": "P2bvCdTREmU",
+          "channel": "TERAZ WP",
+          "title": "Kto spowiada kardynała? O grzechach ludzi i Kościoła | kard. Grzegorz Ryś | TERAZ Ratajczak #6",
+          "published": "2026-12-24T08:00:26+00:00",
+          "claim": "Największym grzechem Kościoła jest klerykalizm oraz nadużywanie władzy i stanowiska.",
+          "t": "1:15:00",
+          "url": "https://podcast-digest.novvicki.pl/o/P2bvCdTREmU?t=4500&s=site&k=moment"
         }
       ],
       "hype": 2,
@@ -4839,29 +4898,6 @@
       "description": ""
     },
     {
-      "name": "Polski system edukacji",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-20T15:35:57+00:00",
-      "last": "2026-12-20T15:35:57+00:00",
-      "items": [
-        {
-          "id": "MYZTyTFmEMQ",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "Wykuć, zdać - zmarnować 10 lat życia. Jak współczesna szkoła ograbiła nas z marzeń?",
-          "published": "2026-12-20T15:35:57+00:00",
-          "claim": "System opiera się na pruskim modelu kształtowania posłusznych obywateli i przedkłada hierarchię nad indywidualizm",
-          "t": "5:06",
-          "url": "https://podcast-digest.novvicki.pl/o/MYZTyTFmEMQ?t=306&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Potencjał militarny Polski",
       "world": "Geopolityka i wojna",
       "ring": "NEXT",
@@ -4908,6 +4944,29 @@
       "description": ""
     },
     {
+      "name": "Prokrastynacja",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-24T07:59:34+00:00",
+      "last": "2026-12-24T07:59:34+00:00",
+      "items": [
+        {
+          "id": "p6X6v_5NI0U",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "Choroba, która trawi współczesny świat (i jak z niej wyjść)",
+          "published": "2026-12-24T07:59:34+00:00",
+          "claim": "Prokrastynacja połączona z konsumpcją treści internetowych niszczy potencjał człowieka",
+          "t": "21:15",
+          "url": "https://podcast-digest.novvicki.pl/o/p6X6v_5NI0U?t=1275&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Prześladowania chrześcijan w Syrii",
       "world": "Geopolityka i wojna",
       "ring": "NEXT",
@@ -4924,6 +4983,29 @@
           "claim": "Populacja chrześcijan w Syrii spadła z 20% do około 2 lub 3%",
           "t": "23:25",
           "url": "https://podcast-digest.novvicki.pl/o/16BqO6QqUwE?t=1405&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Rekonstrukcja języka",
+      "world": "Nauka i technologia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-24T07:00:12+00:00",
+      "last": "2026-12-24T07:00:12+00:00",
+      "items": [
+        {
+          "id": "L5fzgnO84_g",
+          "channel": "Radio Naukowe",
+          "title": "Indoeuropejczycy – świat naszych przodków zapisany w języku | prof. Andrzej Piotr Kowalski",
+          "published": "2026-12-24T07:00:12+00:00",
+          "claim": "Lingwistyka pozwala odtworzyć dawne struktury społeczne i wyobrażenia mityczne",
+          "t": "30:44",
+          "url": "https://podcast-digest.novvicki.pl/o/L5fzgnO84_g?t=1844&s=site&k=moment"
         }
       ],
       "hype": 2,
@@ -4954,29 +5036,6 @@
       "description": ""
     },
     {
-      "name": "Rola pierwszej damy",
-      "world": "Polityka w Polsce",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-20T07:30:19+00:00",
-      "last": "2026-12-20T07:30:19+00:00",
-      "items": [
-        {
-          "id": "KkzEZ_crAAU",
-          "channel": "This is IT",
-          "title": "Pierwsza rozmowa rzeka z okazji 30-lecia fundacji Jolanty Kwaśniewskiej Porozumienie Bez Barier",
-          "published": "2026-12-20T07:30:19+00:00",
-          "claim": "Jolanta Kwaśniewska budowała urząd pierwszej damy od podstaw bez żadnych wzorców",
-          "t": "7:49",
-          "url": "https://podcast-digest.novvicki.pl/o/KkzEZ_crAAU?t=469&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Sytuacja chrześcijan w Betlejem",
       "world": "Geopolityka i wojna",
       "ring": "NEXT",
@@ -5000,45 +5059,22 @@
       "description": ""
     },
     {
-      "name": "Walka z samotnością",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-20T07:30:19+00:00",
-      "last": "2026-12-20T07:30:19+00:00",
-      "items": [
-        {
-          "id": "KkzEZ_crAAU",
-          "channel": "This is IT",
-          "title": "Pierwsza rozmowa rzeka z okazji 30-lecia fundacji Jolanty Kwaśniewskiej Porozumienie Bez Barier",
-          "published": "2026-12-20T07:30:19+00:00",
-          "claim": "Realizowany jest projekt oswajania starości i walki z samotnością osób starszych",
-          "t": "1:18:46",
-          "url": "https://podcast-digest.novvicki.pl/o/KkzEZ_crAAU?t=4726&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Wyścig kosmiczny",
+      "name": "Teoria stepowa",
       "world": "Historia",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-20T16:00:21+00:00",
-      "last": "2026-12-20T16:00:21+00:00",
+      "first": "2026-12-24T07:00:12+00:00",
+      "last": "2026-12-24T07:00:12+00:00",
       "items": [
         {
-          "id": "eNcRmg4fpN0",
-          "channel": "TERAZ WP",
-          "title": "Na Marsie wszystko nas zabije. I właśnie dlatego musimy tam polecieć. Tomasz Rożek TERAZ Giełzak #11",
-          "published": "2026-12-20T16:00:21+00:00",
-          "claim": "Sputnik 1 oraz lot Jurija Gagarina wywołały szok w USA z powodu niedoceniania poziomu technicznego ZSRR",
-          "t": "15:42",
-          "url": "https://podcast-digest.novvicki.pl/o/eNcRmg4fpN0?t=942&s=site&k=moment"
+          "id": "L5fzgnO84_g",
+          "channel": "Radio Naukowe",
+          "title": "Indoeuropejczycy – świat naszych przodków zapisany w języku | prof. Andrzej Piotr Kowalski",
+          "published": "2026-12-24T07:00:12+00:00",
+          "claim": "Tereny nadczarnomorskie uznaje się za główną kolebkę Indoeuropejczyków",
+          "t": "12:29",
+          "url": "https://podcast-digest.novvicki.pl/o/L5fzgnO84_g?t=749&s=site&k=moment"
         }
       ],
       "hype": 2,

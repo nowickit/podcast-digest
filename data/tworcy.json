@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:44:25+00:00",
+  "updated": "2026-12-24T09:43:04+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -60,22 +60,22 @@
     },
     {
       "channel": "Kanał Otwarty",
-      "episodes": 66,
-      "rated": 66,
+      "episodes": 67,
+      "rated": 67,
       "clickbait": {
-        "nie": 43,
+        "nie": 44,
         "trochę": 21,
         "tak": 2
       },
-      "tracked": 68,
+      "tracked": 69,
       "title_changed": 4,
-      "thumb_tracked": 68,
+      "thumb_tracked": 69,
       "thumb_changed": 2,
       "direct_starts": 0,
-      "last_published": "2026-12-23T16:00:10+00:00",
+      "last_published": "2026-12-24T07:00:24+00:00",
       "clickbait_index": 19,
       "avg_start_s": 87,
-      "avg_duration_s": 2489
+      "avg_duration_s": 2486
     },
     {
       "channel": "Marcin Iwuć",
@@ -117,22 +117,22 @@
     },
     {
       "channel": "Nie wiem, ale się dowiem!",
-      "episodes": 15,
-      "rated": 15,
+      "episodes": 16,
+      "rated": 16,
       "clickbait": {
         "nie": 1,
-        "trochę": 11,
+        "trochę": 12,
         "tak": 3
       },
-      "tracked": 16,
+      "tracked": 17,
       "title_changed": 5,
-      "thumb_tracked": 15,
+      "thumb_tracked": 16,
       "thumb_changed": 0,
       "direct_starts": 1,
-      "last_published": "2026-12-22T15:30:13+00:00",
-      "clickbait_index": 57,
-      "avg_start_s": 120,
-      "avg_duration_s": 2239
+      "last_published": "2026-12-24T07:59:34+00:00",
+      "clickbait_index": 56,
+      "avg_start_s": 130,
+      "avg_duration_s": 2258
     },
     {
       "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
@@ -174,22 +174,22 @@
     },
     {
       "channel": "Radio Naukowe",
-      "episodes": 7,
-      "rated": 7,
+      "episodes": 8,
+      "rated": 8,
       "clickbait": {
-        "nie": 4,
+        "nie": 5,
         "trochę": 2,
         "tak": 1
       },
-      "tracked": 12,
+      "tracked": 13,
       "title_changed": 1,
-      "thumb_tracked": 12,
+      "thumb_tracked": 13,
       "thumb_changed": 0,
       "direct_starts": 0,
-      "last_published": "2026-12-19T09:00:28+00:00",
-      "clickbait_index": 29,
-      "avg_start_s": 82,
-      "avg_duration_s": 4198
+      "last_published": "2026-12-24T07:00:12+00:00",
+      "clickbait_index": 25,
+      "avg_start_s": 85,
+      "avg_duration_s": 4334
     },
     {
       "channel": "Strategy&Future",
@@ -212,22 +212,22 @@
     },
     {
       "channel": "TERAZ WP",
-      "episodes": 31,
-      "rated": 31,
+      "episodes": 32,
+      "rated": 32,
       "clickbait": {
-        "nie": 13,
+        "nie": 14,
         "trochę": 14,
         "tak": 4
       },
-      "tracked": 31,
+      "tracked": 32,
       "title_changed": 10,
-      "thumb_tracked": 30,
+      "thumb_tracked": 31,
       "thumb_changed": 3,
       "direct_starts": 10,
-      "last_published": "2026-12-23T11:49:50+00:00",
-      "clickbait_index": 35,
+      "last_published": "2026-12-24T08:00:26+00:00",
+      "clickbait_index": 34,
       "avg_start_s": 75,
-      "avg_duration_s": 4694
+      "avg_duration_s": 4705
     },
     {
       "channel": "This is IT",
