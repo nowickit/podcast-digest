@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:44:25+00:00",
+  "updated": "2026-12-24T07:45:57+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -3131,6 +3131,38 @@
       "description": "Radio Naukowe wskazuje na dążenie gatunków do przetrwania w sieci współzależności, podczas gdy This is IT twierdzi, że medycyna i planowanie rodziny zatrzymały dobór naturalny."
     },
     {
+      "name": "Globalne łańcuchy wartości",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-10T07:00:28+00:00",
+      "last": "2026-12-17T14:54:53+00:00",
+      "items": [
+        {
+          "id": "b5QvcZQMYO4",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Indie niemal wyeliminowały ubóstwo (ale czy się wzbogacą?)",
+          "published": "2026-12-17T14:54:53+00:00",
+          "claim": "Indie odpowiadają obecnie za około połowę amerykańskiego importu smartfonów",
+          "t": "12:22",
+          "url": "https://podcast-digest.novvicki.pl/o/b5QvcZQMYO4?t=742&s=site&k=moment"
+        },
+        {
+          "id": "T9BKZuZd-nE",
+          "channel": "Radio Naukowe",
+          "title": "Kto zarabia na Twoich zakupach? Globalne Łańcuchy Wartości | prof. Aleksandra Parteka",
+          "published": "2026-12-10T07:00:28+00:00",
+          "claim": "Największe zyski generują etapy projektowania oraz marketingu i sprzedaży",
+          "t": "8:48",
+          "url": "https://podcast-digest.novvicki.pl/o/T9BKZuZd-nE?t=528&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 15,
+      "description": "Indie odpowiadają za około połowę amerykańskiego importu smartfonów, a największe zyski generują etapy projektowania oraz marketingu i sprzedaży."
+    },
+    {
       "name": "Kryzys dzietności",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
@@ -4118,38 +4150,6 @@
       "hype": 5,
       "impact": 15,
       "description": "Edukacja ekologiczna i wzorce osób cenionych są skuteczniejsze niż zakazy, a używanie starych przedmiotów sprzyja planecie bardziej niż produkcja nowych."
-    },
-    {
-      "name": "Globalne łańcuchy wartości",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-12-10T07:00:28+00:00",
-      "last": "2026-12-17T14:54:53+00:00",
-      "items": [
-        {
-          "id": "b5QvcZQMYO4",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Indie niemal wyeliminowały ubóstwo (ale czy się wzbogacą?)",
-          "published": "2026-12-17T14:54:53+00:00",
-          "claim": "Indie odpowiadają obecnie za około połowę amerykańskiego importu smartfonów",
-          "t": "12:22",
-          "url": "https://podcast-digest.novvicki.pl/o/b5QvcZQMYO4?t=742&s=site&k=moment"
-        },
-        {
-          "id": "T9BKZuZd-nE",
-          "channel": "Radio Naukowe",
-          "title": "Kto zarabia na Twoich zakupach? Globalne Łańcuchy Wartości | prof. Aleksandra Parteka",
-          "published": "2026-12-10T07:00:28+00:00",
-          "claim": "Największe zyski generują etapy projektowania oraz marketingu i sprzedaży",
-          "t": "8:48",
-          "url": "https://podcast-digest.novvicki.pl/o/T9BKZuZd-nE?t=528&s=site&k=moment"
-        }
-      ],
-      "hype": 5,
-      "impact": 15,
-      "description": "Indie odpowiadają za około połowę amerykańskiego importu smartfonów, a największe zyski generują etapy projektowania oraz marketingu i sprzedaży."
     },
     {
       "name": "Psychologia sukcesu",
