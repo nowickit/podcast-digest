@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T17:00:54+00:00",
+  "updated": "2026-12-24T19:20:13+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -136,22 +136,22 @@
     },
     {
       "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
-      "episodes": 1,
-      "rated": 1,
+      "episodes": 2,
+      "rated": 2,
       "clickbait": {
-        "nie": 0,
+        "nie": 1,
         "trochę": 1,
         "tak": 0
       },
-      "tracked": 8,
+      "tracked": 9,
       "title_changed": 0,
-      "thumb_tracked": 8,
+      "thumb_tracked": 9,
       "thumb_changed": 0,
       "direct_starts": 0,
-      "last_published": "2026-12-23T17:53:10+00:00",
-      "clickbait_index": 50,
-      "avg_start_s": 175,
-      "avg_duration_s": 1132
+      "last_published": "2026-12-24T17:57:25+00:00",
+      "clickbait_index": 25,
+      "avg_start_s": 158,
+      "avg_duration_s": 1322
     },
     {
       "channel": "Przemek Górczyk Podcast",

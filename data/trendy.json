@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T17:00:54+00:00",
+  "updated": "2026-12-24T19:20:13+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1892,11 +1892,20 @@
       "name": "Strategia inwestycyjna",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
-      "episodes": 6,
-      "channels": 3,
+      "episodes": 7,
+      "channels": 4,
       "first": "2026-11-16T17:01:39+00:00",
-      "last": "2026-12-22T18:00:23+00:00",
+      "last": "2026-12-24T17:57:25+00:00",
       "items": [
+        {
+          "id": "j_47Xwb0NRg",
+          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+          "title": "Kiedy sprzedać akcje? 5 sygnałów, że Twoja inwestycja przestała mieć sens!",
+          "published": "2026-12-24T17:57:25+00:00",
+          "claim": "Akcje należy sprzedać gdy zniknie powód zakupu lub zostaną złamane własne zasady inwestycyjne",
+          "t": "21:24",
+          "url": "https://podcast-digest.novvicki.pl/o/j_47Xwb0NRg?t=1284&s=site&k=moment"
+        },
         {
           "id": "eWjcLDjcQG8",
           "channel": "TERAZ WP",
@@ -1952,9 +1961,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?s=site&k=start"
         }
       ],
-      "hype": 14,
-      "impact": 23,
-      "description": "Rekomendowana jest dywersyfikacja portfela poprzez obligacje skarbowe, fundusze ETF, akcje oraz fizyczne złoto. Podkreślono znaczenie długoterminowego inwestowania w niedoszacowane spółki oraz wybór strategii możliwej do utrzymania podczas spadków."
+      "hype": 16,
+      "impact": 31,
+      "description": "Rekomendowana jest dywersyfikacja portfela poprzez akcje, obligacje i złoto w celu ograniczenia spadków. Podkreślono znaczenie dyscypliny w trzymaniu strategii oraz sprzedaży akcji po utracie powodu zakupu."
     },
     {
       "name": "Męskość",
@@ -3578,6 +3587,38 @@
       "description": "W Jaworznie powstanie centrum produkcji samochodów elektrycznych, jednak pojawia się niechęć do ich użytkowania na trasach."
     },
     {
+      "name": "Taktyka dronów",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-10T18:30:11+00:00",
+      "last": "2026-12-16T07:00:10+00:00",
+      "items": [
+        {
+          "id": "8xXzExl-AQ0",
+          "channel": "Kanał Otwarty",
+          "title": "Rosyjskie wojska przetrwałyby 2 tygodnie?Płk Piotr Lewandowski o możliwym ataku na państwa bałtyckie",
+          "published": "2026-12-16T07:00:10+00:00",
+          "claim": "Fabryka dronów w Ałabudze stanowi kluczowy i trudny do zniszczenia cel",
+          "t": "35:15",
+          "url": "https://podcast-digest.novvicki.pl/o/8xXzExl-AQ0?t=2115&s=site&k=moment"
+        },
+        {
+          "id": "tmMZnVwEAQo",
+          "channel": "Strategy&Future",
+          "title": "Przedpremierowa Prezentacja Trybu Multiplayer SYSTEMIC WAR by Play of Battle",
+          "published": "2026-12-10T18:30:11+00:00",
+          "claim": "Drony zmieniają geometrię pola walki i wymagają balansowania skuteczności",
+          "t": "21:22",
+          "url": "https://podcast-digest.novvicki.pl/o/tmMZnVwEAQo?t=1282&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 15,
+      "description": "Drony zmieniają geometrię pola walki i wymagają balansowania skuteczności, a fabryka w Ałabudze jest kluczowym i trudnym do zniszczenia celem."
+    },
+    {
       "name": "Terapia testosteronem",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
@@ -4398,36 +4439,36 @@
       "description": "Rosja opiera swoją tożsamość na połączeniu prawosławia, tradycji carskich i sowieckich oraz zachowuje imperialną ideologię. Oba źródła wskazują na brak chęci kompromisu z Zachodem i budowanie narodowej tożsamości."
     },
     {
-      "name": "Taktyka dronów",
-      "world": "Geopolityka i wojna",
+      "name": "Zarządzanie ryzykiem",
+      "world": "Gospodarka i pieniądze",
       "ring": "NEW",
       "episodes": 2,
       "channels": 2,
-      "first": "2026-12-10T18:30:11+00:00",
-      "last": "2026-12-16T07:00:10+00:00",
+      "first": "2026-12-16T12:41:27+00:00",
+      "last": "2026-12-24T17:57:25+00:00",
       "items": [
         {
-          "id": "8xXzExl-AQ0",
-          "channel": "Kanał Otwarty",
-          "title": "Rosyjskie wojska przetrwałyby 2 tygodnie?Płk Piotr Lewandowski o możliwym ataku na państwa bałtyckie",
-          "published": "2026-12-16T07:00:10+00:00",
-          "claim": "Fabryka dronów w Ałabudze stanowi kluczowy i trudny do zniszczenia cel",
-          "t": "35:15",
-          "url": "https://podcast-digest.novvicki.pl/o/8xXzExl-AQ0?t=2115&s=site&k=moment"
+          "id": "j_47Xwb0NRg",
+          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+          "title": "Kiedy sprzedać akcje? 5 sygnałów, że Twoja inwestycja przestała mieć sens!",
+          "published": "2026-12-24T17:57:25+00:00",
+          "claim": "Elastyczność i przyznanie się do pomyłki chronią kapitał przed nieodwracalnymi stratami",
+          "t": "16:53",
+          "url": "https://podcast-digest.novvicki.pl/o/j_47Xwb0NRg?t=1013&s=site&k=moment"
         },
         {
-          "id": "tmMZnVwEAQo",
-          "channel": "Strategy&Future",
-          "title": "Przedpremierowa Prezentacja Trybu Multiplayer SYSTEMIC WAR by Play of Battle",
-          "published": "2026-12-10T18:30:11+00:00",
-          "claim": "Drony zmieniają geometrię pola walki i wymagają balansowania skuteczności",
-          "t": "21:22",
-          "url": "https://podcast-digest.novvicki.pl/o/tmMZnVwEAQo?t=1282&s=site&k=moment"
+          "id": "StmS32MCyFU",
+          "channel": "Marcin Iwuć",
+          "title": "Masz strategię inwestycyjną? Sprawdź, czy nie jest najgorsza [NOWY KALKULATOR]",
+          "published": "2026-12-16T12:41:27+00:00",
+          "claim": "Analiza najgłębszych spadków pomaga określić realną granicę ryzyka inwestora",
+          "t": "19:55",
+          "url": "https://podcast-digest.novvicki.pl/o/StmS32MCyFU?t=1195&s=site&k=moment"
         }
       ],
       "hype": 5,
       "impact": 15,
-      "description": "Drony zmieniają geometrię pola walki i wymagają balansowania skuteczności, a fabryka w Ałabudze jest kluczowym i trudnym do zniszczenia celem."
+      "description": "Zarządzanie ryzykiem opiera się na elastyczności i analizie spadków w celu ochrony kapitału oraz określenia granic inwestora. Autorzy różnią się podejściem, wskazując odpowiednio na przyznanie się do błędu oraz badanie historycznych minimów."
     },
     {
       "name": "Anonimowość w sieci",

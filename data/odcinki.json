@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-24T17:00:54+00:00",
+  "updated": "2026-12-24T19:20:13+00:00",
   "items": [
+    {
+      "id": "j_47Xwb0NRg",
+      "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+      "title": "Kiedy sprzedać akcje? 5 sygnałów, że Twoja inwestycja przestała mieć sens!",
+      "duration": 1513,
+      "url": "https://podcast-digest.novvicki.pl/o/j_47Xwb0NRg?s=site&k=start",
+      "start": "2:20",
+      "start_s": 140,
+      "start_url": "https://podcast-digest.novvicki.pl/o/j_47Xwb0NRg?t=140&s=site&k=start",
+      "summary": "Odcinek przedstawia pięć sygnałów ostrzegawczych, które wskazują na błąd w decyzji inwestycyjnej. Najważniejszym wnioskiem jest to, że elastyczność i umiejętność przyznania się do pomyłki chronią kapitał przed nieodwracalnymi stratami.",
+      "title_answer": "Akcje należy sprzedać, gdy zniknie powód zakupu, złe wiadomości zaczną pojawiać się seryjnie, teza nie zrealizuje się w rozsądnym czasie, zaufanie do zarządu przeważy nad faktami lub zostaną złamane własne zasady inwestycyjne.",
+      "title_answer_t": "4:09",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/j_47Xwb0NRg?t=249&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie zapowiadają treść odcinka.",
+      "thumbnail_text": "CZEKASZ, AŻ ODBIJE? OTO KIEDY SIĘ MYLISZ",
+      "thumbnail_answer": "Błąd ten występuje, gdy fundamenty biznesu uległy pogorszeniu lub teza inwestycyjna przestała być aktualna.",
+      "thumbnail_t": "0:32",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/j_47Xwb0NRg?t=32&s=site&k=thumb",
+      "published": "2026-12-24T17:57:25+00:00",
+      "highlights": [
+        {
+          "t": "4:19",
+          "url": "https://podcast-digest.novvicki.pl/o/j_47Xwb0NRg?t=259&s=site&k=moment",
+          "topic": "Powód zakupu zniknął, co widać na przykładzie Chegga i ChatGPT.",
+          "replayed": false
+        },
+        {
+          "t": "7:34",
+          "url": "https://podcast-digest.novvicki.pl/o/j_47Xwb0NRg?t=454&s=site&k=moment",
+          "topic": "Złe wiadomości w spółkach często przychodzą seriami jak karaluchy.",
+          "replayed": false
+        },
+        {
+          "t": "16:53",
+          "url": "https://podcast-digest.novvicki.pl/o/j_47Xwb0NRg?t=1013&s=site&k=moment",
+          "topic": "Bill Ackman stracił 4 miliardy dolarów przez nadmierną wiarę w lidera.",
+          "replayed": false
+        },
+        {
+          "t": "21:24",
+          "url": "https://podcast-digest.novvicki.pl/o/j_47Xwb0NRg?t=1284&s=site&k=moment",
+          "topic": "Złamanie własnych zasad z powodu zazdrości prowadzi do kosztownych błędów.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "2G9vv9X1bQ8",
       "channel": "Kanał Otwarty",
