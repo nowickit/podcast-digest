@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-24T09:43:04+00:00",
+  "updated": "2026-12-24T17:00:54+00:00",
   "items": [
+    {
+      "id": "2G9vv9X1bQ8",
+      "channel": "Kanał Otwarty",
+      "title": "Prof. Andrew Michta: Polska zrobiła ogromny skok. Teraz musi zbudować silne państwo",
+      "duration": 5715,
+      "url": "https://podcast-digest.novvicki.pl/o/2G9vv9X1bQ8?s=site&k=start",
+      "start": "1:19",
+      "start_s": 79,
+      "start_url": "https://podcast-digest.novvicki.pl/o/2G9vv9X1bQ8?t=79&s=site&k=start",
+      "summary": "Profesor Andrew Michta analizuje ogromny skok cywilizacyjny Polski oraz jej obecną sytuację bezpieczeństwa. Najważniejszym wnioskiem jest konieczność przekucia sukcesu gospodarczego w siłę polityczną i budowę silnego państwa opartego na interesie narodowym.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie opisują treść rozmowy.",
+      "thumbnail_text": "POLSKA ZASKOCZYŁA AMERYKĘ?",
+      "thumbnail_answer": "Raczej tak: Amerykanie są pod wrażeniem skoku cywilizacyjnego Polski oraz jej kluczowej roli w pomocy Ukrainie.",
+      "thumbnail_t": "1:04",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/2G9vv9X1bQ8?t=64&s=site&k=thumb",
+      "published": "2026-12-24T16:00:38+00:00",
+      "highlights": [
+        {
+          "t": "1:19",
+          "url": "https://podcast-digest.novvicki.pl/o/2G9vv9X1bQ8?t=79&s=site&k=moment",
+          "topic": "Polska dokonała ogromnego skoku cywilizacyjnego, który jest fascynujący dla Amerykanów.",
+          "replayed": false
+        },
+        {
+          "t": "14:06",
+          "url": "https://podcast-digest.novvicki.pl/o/2G9vv9X1bQ8?t=846&s=site&k=moment",
+          "topic": "W relacjach Polaków z Ukraińcami pojawia się zmęczenie i znużenie.",
+          "replayed": false
+        },
+        {
+          "t": "21:30",
+          "url": "https://podcast-digest.novvicki.pl/o/2G9vv9X1bQ8?t=1290&s=site&k=moment",
+          "topic": "Polska powinna proaktywnie kształtować swoje sąsiedztwo zamiast tylko reagować.",
+          "replayed": false
+        },
+        {
+          "t": "1:01:15",
+          "url": "https://podcast-digest.novvicki.pl/o/2G9vv9X1bQ8?t=3675&s=site&k=moment",
+          "topic": "Polska musi posiadać rezerwę na ponad milionową armię w kryzysie.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "P2bvCdTREmU",
       "channel": "TERAZ WP",
