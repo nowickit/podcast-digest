@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T09:38:00+00:00",
+  "updated": "2026-12-25T12:52:16+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -4713,6 +4713,38 @@
       "description": "Podcasty wskazują na odmowę udostępnienia danych darczyńców przez Adama Glapińskiego oraz potrzebę ujawniania darczyńców przez fundacje pierwszych dam dla zaufania publicznego."
     },
     {
+      "name": "Pochodzenie Słowian",
+      "world": "Historia",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-17T16:00:10+00:00",
+      "last": "2026-12-25T12:00:32+00:00",
+      "items": [
+        {
+          "id": "FWvjMN8FxIY",
+          "channel": "Kanał Otwarty",
+          "title": "Jak Słowianie opanowali pół Europy w 200 lat? - prof. Gościwit Malinowski",
+          "published": "2026-12-25T12:00:32+00:00",
+          "claim": "Kolebka Słowian znajdowała się na obszarze między Wisłą a Dnieprem",
+          "t": "5:19",
+          "url": "https://podcast-digest.novvicki.pl/o/FWvjMN8FxIY?t=319&s=site&k=moment"
+        },
+        {
+          "id": "us_qMswGbDw",
+          "channel": "Kanał Otwarty",
+          "title": "Prof. Gościwit Malinowski: Kto w starożytności żył na ziemiach polskich?",
+          "published": "2026-12-17T16:00:10+00:00",
+          "claim": "Badania genetyczne wskazują na obecność przodków Słowian na ziemiach polskich już w III wieku",
+          "t": "40:47",
+          "url": "https://podcast-digest.novvicki.pl/o/us_qMswGbDw?t=2447&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 8,
+      "description": "Kolebka Słowian znajdowała się między Wisłą a Dnieprem. Badania genetyczne potwierdzają obecność ich przodków na ziemiach polskich od III wieku."
+    },
+    {
       "name": "Relacje z Polską",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -4800,29 +4832,6 @@
       "description": ""
     },
     {
-      "name": "Cła w USA",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-21T07:00:07+00:00",
-      "last": "2026-12-21T07:00:07+00:00",
-      "items": [
-        {
-          "id": "I-UIdqZeU4s",
-          "channel": "Kanał Otwarty",
-          "title": "Trump, Chiny, Izrael i AfD. Cztery wydarzenia, które mogą poruszyć rynki",
-          "published": "2026-12-21T07:00:07+00:00",
-          "claim": "Średnia stawka celna w USA rośnie i wynosi prawie 14 procent",
-          "t": "11:14",
-          "url": "https://podcast-digest.novvicki.pl/o/I-UIdqZeU4s?t=674&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Dekadencja w internecie",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
@@ -4839,6 +4848,29 @@
           "claim": "Internet promuje egoizm, hedonizm i brak wstydu, co prowadzi do stanu anomii i frustracji",
           "t": "",
           "url": "https://podcast-digest.novvicki.pl/o/p6X6v_5NI0U?t=271&s=site&k=start"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Germania Slavica",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-25T12:00:32+00:00",
+      "last": "2026-12-25T12:00:32+00:00",
+      "items": [
+        {
+          "id": "FWvjMN8FxIY",
+          "channel": "Kanał Otwarty",
+          "title": "Jak Słowianie opanowali pół Europy w 200 lat? - prof. Gościwit Malinowski",
+          "published": "2026-12-25T12:00:32+00:00",
+          "claim": "Berlin stanowił w pewnym czasie centrum słowiańszczyzny",
+          "t": "23:07",
+          "url": "https://podcast-digest.novvicki.pl/o/FWvjMN8FxIY?t=1387&s=site&k=moment"
         }
       ],
       "hype": 2,
@@ -5122,29 +5154,6 @@
       "description": ""
     },
     {
-      "name": "Relacje USA i Korei",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-21T05:00:20+00:00",
-      "last": "2026-12-21T05:00:20+00:00",
-      "items": [
-        {
-          "id": "ktVok4MnRQM",
-          "channel": "Kanał Otwarty",
-          "title": "21.12: Trump  grozi wycofaniem  wojsk z Korei Południowej, starcia w Izraelu, protest pracowników",
-          "published": "2026-12-21T05:00:20+00:00",
-          "claim": "Donald Trump grozi wycofaniem wojsk z Korei Południowej",
-          "t": "4:13",
-          "url": "https://podcast-digest.novvicki.pl/o/ktVok4MnRQM?t=253&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Sytuacja chrześcijan w Betlejem",
       "world": "Geopolityka i wojna",
       "ring": "NEXT",
@@ -5161,6 +5170,29 @@
           "claim": "Liczba odwiedzających Grotę Narodzenia spadła z 4000 do 40 lub 50 osób dziennie",
           "t": "10:29",
           "url": "https://podcast-digest.novvicki.pl/o/16BqO6QqUwE?t=629&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Słowiańska ekspansja",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-25T12:00:32+00:00",
+      "last": "2026-12-25T12:00:32+00:00",
+      "items": [
+        {
+          "id": "FWvjMN8FxIY",
+          "channel": "Kanał Otwarty",
+          "title": "Jak Słowianie opanowali pół Europy w 200 lat? - prof. Gościwit Malinowski",
+          "published": "2026-12-25T12:00:32+00:00",
+          "claim": "Słowianie zajęli dwie trzecie kontynentu między 550 a 750 rokiem",
+          "t": "2:07",
+          "url": "https://podcast-digest.novvicki.pl/o/FWvjMN8FxIY?t=127&s=site&k=moment"
         }
       ],
       "hype": 2,

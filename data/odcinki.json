@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-25T08:37:12+00:00",
+  "updated": "2026-12-25T12:52:16+00:00",
   "items": [
+    {
+      "id": "FWvjMN8FxIY",
+      "channel": "Kanał Otwarty",
+      "title": "Jak Słowianie opanowali pół Europy w 200 lat? - prof. Gościwit Malinowski",
+      "duration": 2688,
+      "url": "https://podcast-digest.novvicki.pl/o/FWvjMN8FxIY?s=site&k=start",
+      "start": "1:20",
+      "start_s": 80,
+      "start_url": "https://podcast-digest.novvicki.pl/o/FWvjMN8FxIY?t=80&s=site&k=start",
+      "summary": "Prof. Gościwit Malinowski wyjaśnia pochodzenie, kulturę i szybką ekspansję wczesnych Słowian. Najważniejszym wnioskiem jest to, że ich sukces wynikał z jedności językowej oraz niezwykłej zdolności adaptacji do trudnych warunków środowiskowych.",
+      "title_answer": "Słowianie rozprzestrzenili się od Peloponezu i Alp po Nowogród Wielki między 550 a 750 rokiem. Ich szybka ekspansja wynikała z dużej zdolności przetrwania w trudnych warunkach oraz wcześniejszego ukrywania się pod nazwą Wenedów.",
+      "title_answer_t": "2:07",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/FWvjMN8FxIY?t=127&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł uczciwie opisuje ramy czasowe i zasięg ekspansji omówione w rozmowie.",
+      "thumbnail_text": "SŁOWIAŃSKA EKSPANSJA W EUROPIE",
+      "thumbnail_answer": "Słowianie zajęli ogromne obszary od Alp i Dunaju po Nowogród, docierając za Łabę i na południowe wyspy duńskie. Berlin stanowił wówczas centrum słowiańszczyzny, a ich obecność w Niemczech określa się jako Germania Slavica.",
+      "thumbnail_t": "19:28",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/FWvjMN8FxIY?t=1168&s=site&k=thumb",
+      "published": "2026-12-25T12:00:32+00:00",
+      "highlights": [
+        {
+          "t": "2:07",
+          "url": "https://podcast-digest.novvicki.pl/o/FWvjMN8FxIY?t=127&s=site&k=moment",
+          "topic": "Słowianie zajęli dwie trzecie kontynentu między 550 a 750 rokiem.",
+          "replayed": false
+        },
+        {
+          "t": "5:19",
+          "url": "https://podcast-digest.novvicki.pl/o/FWvjMN8FxIY?t=319&s=site&k=moment",
+          "topic": "Kolebka Słowian znajdowała się na obszarze między Wisłą a Dnieprem.",
+          "replayed": false
+        },
+        {
+          "t": "12:11",
+          "url": "https://podcast-digest.novvicki.pl/o/FWvjMN8FxIY?t=731&s=site&k=moment",
+          "topic": "Słowianie przetrwali trudne warunki dzięki adaptacji do lasów i wód.",
+          "replayed": false
+        },
+        {
+          "t": "23:07",
+          "url": "https://podcast-digest.novvicki.pl/o/FWvjMN8FxIY?t=1387&s=site&k=moment",
+          "topic": "Berlin był w pewnym czasie centrum słowiańszczyzny.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "Vv16WtGyoow",
       "channel": "Kanał Otwarty",
