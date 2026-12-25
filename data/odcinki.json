@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-25T17:10:35+00:00",
+  "updated": "2026-12-25T18:23:48+00:00",
   "items": [
+    {
+      "id": "FjsrkzuogLU",
+      "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+      "title": "Nie inwestujesz, bo boisz się stracić? 5 „rozsądnych” wymówek, które kosztują fortunę!",
+      "duration": 1061,
+      "url": "https://podcast-digest.novvicki.pl/o/FjsrkzuogLU?s=site&k=start",
+      "start": "3:33",
+      "start_s": 213,
+      "start_url": "https://podcast-digest.novvicki.pl/o/FjsrkzuogLU?t=213&s=site&k=start",
+      "summary": "Odcinek analizuje pięć popularnych mitów, które powstrzymują ludzi przed rozpoczęciem inwestowania na giełdzie. Najważniejszym wnioskiem jest to, że brak inwestowania gwarantuje stratę z powodu inflacji, a czas jest cenniejszy niż idealny moment wejścia na rynek.",
+      "title_answer": "Unikanie inwestowania jest bardziej ryzykowne niż inwestycje giełdowe, ponieważ inflacja gwarantuje utratę siły nabywczej pieniędzy. Przykładowo 10 000 zł odłożone w 2015 roku pozwalało w 2025 roku kupić tyle, co niecałe 6 400 zł.",
+      "title_answer_t": "3:44",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/FjsrkzuogLU?t=224&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł używa emocjonalnego sformułowania o kosztowaniu fortuny, ale faktycznie omawia pięć konkretnych wymówek i ich finansowe skutki.",
+      "thumbnail_text": "GIEŁDA NIE DLA CIEBIE? TO TYLKO MITY!",
+      "thumbnail_answer": "Przekonania o konieczności wyboru najlepszych spółek czy codziennym śledzeniu rynku to mity, ponieważ dywersyfikacja i długi horyzont czasowy pozwalają zarabiać bez specjalistycznej wiedzy.",
+      "thumbnail_t": "3:13",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/FjsrkzuogLU?t=193&s=site&k=thumb",
+      "published": "2026-12-25T17:59:14+00:00",
+      "highlights": [
+        {
+          "t": "3:44",
+          "url": "https://podcast-digest.novvicki.pl/o/FjsrkzuogLU?t=224&s=site&k=moment",
+          "topic": "Trzymanie gotówki przez 30 lat gwarantuje 100% szans na stratę",
+          "replayed": false
+        },
+        {
+          "t": "6:19",
+          "url": "https://podcast-digest.novvicki.pl/o/FjsrkzuogLU?t=379&s=site&k=moment",
+          "topic": "Start w wieku 45 lat wymaga ponad trzykrotnie wyższych wpłat niż w wieku 25",
+          "replayed": false
+        },
+        {
+          "t": "8:51",
+          "url": "https://podcast-digest.novvicki.pl/o/FjsrkzuogLU?t=531&s=site&k=moment",
+          "topic": "Zaledwie 4% amerykańskich firm wypracowało całą przewagę rynku akcji nad bonami skarbowymi",
+          "replayed": false
+        },
+        {
+          "t": "10:55",
+          "url": "https://podcast-digest.novvicki.pl/o/FjsrkzuogLU?t=655&s=site&k=moment",
+          "topic": "Zakup indeksu S&P 500 na szczycie dawał średnio 14% zysku w kolejnym roku",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "KL7Db0zJBjk",
       "channel": "Kanał Otwarty",
