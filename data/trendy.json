@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T07:23:47+00:00",
+  "updated": "2026-12-25T08:37:12+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1197,6 +1197,128 @@
       "description": "Podcasty skupiają się na obecności wojskowej USA w Polsce, różniąc się w ocenie jej wpływu na suwerenność i skuteczność odstraszania Rosji. Wspólnie wskazują na kwestie budowy stałej bazy oraz rolę relacji z Donaldem Trumpem."
     },
     {
+      "name": "Wojna hybrydowa Rosji",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 12,
+      "channels": 5,
+      "first": "2026-11-24T15:00:31+00:00",
+      "last": "2026-12-25T07:00:34+00:00",
+      "items": [
+        {
+          "id": "Vv16WtGyoow",
+          "channel": "Kanał Otwarty",
+          "title": "Rosyjskie miasto wewnątrz NATO? Byliśmy w Dyneburgu - Misja Bałtyk",
+          "published": "2026-12-25T07:00:34+00:00",
+          "claim": "Na granicy z Białorusią odkryto wybetonowany tunel dla nielegalnych imigrantów",
+          "t": "16:08",
+          "url": "https://podcast-digest.novvicki.pl/o/Vv16WtGyoow?t=968&s=site&k=moment"
+        },
+        {
+          "id": "p8zbqFnjg7M",
+          "channel": "HISTORIA REALNA",
+          "title": "Prognoza na 2027! Czy Rosja zaatakuje? Królewiec będzie polski? - Jacek Bartosiak i Piotr Zychowicz",
+          "published": "2026-12-23T09:19:43+00:00",
+          "claim": "Rosja może zastosować kontrolowaną eskalację i prowokacje dronowe w 2027 roku",
+          "t": "58:21",
+          "url": "https://podcast-digest.novvicki.pl/o/p8zbqFnjg7M?t=3501&s=site&k=moment"
+        },
+        {
+          "id": "VlIz4IuWJyQ",
+          "channel": "HISTORIA REALNA",
+          "title": "Polska zagrożona? Rakiety, sabotaż, Królewiec. Ukraina się załamie? - Piotr Lewandowski i Zychowicz",
+          "published": "2026-12-21T16:50:03+00:00",
+          "claim": "Rosja prowadzi w Polsce szerokie spektrum działań dywersyjnych, sabotażowych i hakerskich",
+          "t": "21:46",
+          "url": "https://podcast-digest.novvicki.pl/o/VlIz4IuWJyQ?t=1306&s=site&k=moment"
+        },
+        {
+          "id": "4U3CTleepCw",
+          "channel": "HISTORIA REALNA",
+          "title": "Krym odcięty od Rosji! Ukochany most Putina zniszczony. Miał być zamach w Gdańsku? — Piotr Zychowicz",
+          "published": "2026-12-21T08:31:33+00:00",
+          "claim": "Rosyjskie GRU planowało podpalenie magazynu opon w Gdańsku",
+          "t": "21:59",
+          "url": "https://podcast-digest.novvicki.pl/o/4U3CTleepCw?t=1319&s=site&k=moment"
+        },
+        {
+          "id": "swgvFwFCTEU",
+          "channel": "Kanał Otwarty",
+          "title": "Atak na Orlen. Wydanie specjalne",
+          "published": "2026-12-17T17:19:19+00:00",
+          "claim": "Ataki na systemy informatyczne Orlenu i Taurona pochodzą z Rosji",
+          "t": "0:31",
+          "url": "https://podcast-digest.novvicki.pl/o/swgvFwFCTEU?t=31&s=site&k=moment"
+        },
+        {
+          "id": "K3bmtM_oWhs",
+          "channel": "HISTORIA REALNA",
+          "title": "1,800 rannych! Gigantyczna eksplozja fabryki amunicji. Trump broni Putina! - Piotr Zychowicz",
+          "published": "2026-12-14T09:58:18+00:00",
+          "claim": "Rosyjskie służby mogły dokonać sabotażu w serbskiej fabryce Prvda Iskra w ramach kary za dostawy amunicji na Ukrainę",
+          "t": "6:50",
+          "url": "https://podcast-digest.novvicki.pl/o/K3bmtM_oWhs?t=410&s=site&k=moment"
+        },
+        {
+          "id": "eWDPAELYq_0",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Trump ogłosił noworoczne zawieszenie broni. Nowy rząd w Izraelu. Raport Mateusza Lachowskiego.",
+          "published": "2026-12-12T12:48:51+00:00",
+          "claim": "W serbskiej fabryce materiałów wybuchowych doszło do serii potężnych eksplozji",
+          "t": "20:04",
+          "url": "https://podcast-digest.novvicki.pl/o/eWDPAELYq_0?t=1204&s=site&k=moment"
+        },
+        {
+          "id": "qAUwLf80f6E",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Królewiec – rosyjska twierdza czy rosyjski ciężar?",
+          "published": "2026-12-11T17:35:20+00:00",
+          "claim": "Rosja nęka sąsiadów obwodu królewieckiego walką radioelektroniczną",
+          "t": "6:19",
+          "url": "https://podcast-digest.novvicki.pl/o/qAUwLf80f6E?t=379&s=site&k=moment"
+        },
+        {
+          "id": "HP412D2wqCQ",
+          "channel": "HISTORIA REALNA",
+          "title": "Rakiety Putina! NATO boi się eskalacji: Polsko radź sobie sama - Zbigniew Parafianowicz i Zychowicz",
+          "published": "2026-12-09T17:45:03+00:00",
+          "claim": "Rosjanie stosują koncepcję grillowania szaszłyków, aby przeciwnik nie zauważył momentu przegranej",
+          "t": "12:17",
+          "url": "https://podcast-digest.novvicki.pl/o/HP412D2wqCQ?t=737&s=site&k=moment"
+        },
+        {
+          "id": "I-6eTeN3b6Y",
+          "channel": "TERAZ WP",
+          "title": "Armia Putina odtwarza siły, gdzie uderzy po przerwie? Analiza mapy frontu | TERAZ Lewandowski",
+          "published": "2026-12-08T15:00:29+00:00",
+          "claim": "Ukraińskie drony morskie i powietrzne atakowały rosyjskie jednostki w Libii oraz na Bałtyku",
+          "t": "44:28",
+          "url": "https://podcast-digest.novvicki.pl/o/I-6eTeN3b6Y?t=2668&s=site&k=moment"
+        },
+        {
+          "id": "_kiGwypygoM",
+          "channel": "HISTORIA REALNA",
+          "title": "Rosja szykuje atak? Komandosi i samoloty. Napięcie na Bałtyku wzrasta! - Marek Budzisz i Zychowicz",
+          "published": "2026-12-07T15:55:59+00:00",
+          "claim": "Możliwe są ataki na statki oraz dywersje analogiczne do działań na Morzu Czarnym",
+          "t": "34:55",
+          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=2095&s=site&k=moment"
+        },
+        {
+          "id": "USQeWw2BTzI",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Jak Rosja prowadzi wojnę (hybrydową) przeciwko Europie.",
+          "published": "2026-11-24T15:00:31+00:00",
+          "claim": "Rosja prowadzi wojnę w cieniu wykorzystując sabotaż, cyberataki i dywersje przeciwko Europie",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
+        }
+      ],
+      "hype": 27,
+      "impact": 38,
+      "description": "Rosja prowadzi działania dywersyjne, hakerskie i sabotażowe w Polsce oraz Serbii, wykorzystując m.in. tunele dla imigrantów i walkę radioelektroniczną. Podcasty wskazują na konkretne ataki na Orlen, Tauron oraz planowane podpalenie magazynu w Gdańsku."
+    },
+    {
       "name": "Relacje z Chinami",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
@@ -1317,119 +1439,6 @@
       "hype": 27,
       "impact": 31,
       "description": "Podcasty wskazują na ogromny deficyt handlowy Polski z Chinami oraz uzależnienie Europy od chińskich surowców i technologii. Pojawiają się rozbieżne oceny wizyty Donalda Tuska, która z jednej strony przywróciła połączenie lotnicze, a z drugiej nie przyniosła przełomów gospodarczych."
-    },
-    {
-      "name": "Wojna hybrydowa Rosji",
-      "world": "Geopolityka i wojna",
-      "ring": "NOW",
-      "episodes": 11,
-      "channels": 5,
-      "first": "2026-11-24T15:00:31+00:00",
-      "last": "2026-12-23T09:19:43+00:00",
-      "items": [
-        {
-          "id": "p8zbqFnjg7M",
-          "channel": "HISTORIA REALNA",
-          "title": "Prognoza na 2027! Czy Rosja zaatakuje? Królewiec będzie polski? - Jacek Bartosiak i Piotr Zychowicz",
-          "published": "2026-12-23T09:19:43+00:00",
-          "claim": "Rosja może zastosować kontrolowaną eskalację i prowokacje dronowe w 2027 roku",
-          "t": "58:21",
-          "url": "https://podcast-digest.novvicki.pl/o/p8zbqFnjg7M?t=3501&s=site&k=moment"
-        },
-        {
-          "id": "VlIz4IuWJyQ",
-          "channel": "HISTORIA REALNA",
-          "title": "Polska zagrożona? Rakiety, sabotaż, Królewiec. Ukraina się załamie? - Piotr Lewandowski i Zychowicz",
-          "published": "2026-12-21T16:50:03+00:00",
-          "claim": "Rosja prowadzi w Polsce szerokie spektrum działań dywersyjnych, sabotażowych i hakerskich",
-          "t": "21:46",
-          "url": "https://podcast-digest.novvicki.pl/o/VlIz4IuWJyQ?t=1306&s=site&k=moment"
-        },
-        {
-          "id": "4U3CTleepCw",
-          "channel": "HISTORIA REALNA",
-          "title": "Krym odcięty od Rosji! Ukochany most Putina zniszczony. Miał być zamach w Gdańsku? — Piotr Zychowicz",
-          "published": "2026-12-21T08:31:33+00:00",
-          "claim": "Rosyjskie GRU planowało podpalenie magazynu opon w Gdańsku",
-          "t": "21:59",
-          "url": "https://podcast-digest.novvicki.pl/o/4U3CTleepCw?t=1319&s=site&k=moment"
-        },
-        {
-          "id": "swgvFwFCTEU",
-          "channel": "Kanał Otwarty",
-          "title": "Atak na Orlen. Wydanie specjalne",
-          "published": "2026-12-17T17:19:19+00:00",
-          "claim": "Ataki na systemy informatyczne Orlenu i Taurona pochodzą z Rosji",
-          "t": "0:31",
-          "url": "https://podcast-digest.novvicki.pl/o/swgvFwFCTEU?t=31&s=site&k=moment"
-        },
-        {
-          "id": "K3bmtM_oWhs",
-          "channel": "HISTORIA REALNA",
-          "title": "1,800 rannych! Gigantyczna eksplozja fabryki amunicji. Trump broni Putina! - Piotr Zychowicz",
-          "published": "2026-12-14T09:58:18+00:00",
-          "claim": "Rosyjskie służby mogły dokonać sabotażu w serbskiej fabryce Prvda Iskra w ramach kary za dostawy amunicji na Ukrainę",
-          "t": "6:50",
-          "url": "https://podcast-digest.novvicki.pl/o/K3bmtM_oWhs?t=410&s=site&k=moment"
-        },
-        {
-          "id": "eWDPAELYq_0",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "Trump ogłosił noworoczne zawieszenie broni. Nowy rząd w Izraelu. Raport Mateusza Lachowskiego.",
-          "published": "2026-12-12T12:48:51+00:00",
-          "claim": "W serbskiej fabryce materiałów wybuchowych doszło do serii potężnych eksplozji",
-          "t": "20:04",
-          "url": "https://podcast-digest.novvicki.pl/o/eWDPAELYq_0?t=1204&s=site&k=moment"
-        },
-        {
-          "id": "qAUwLf80f6E",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Królewiec – rosyjska twierdza czy rosyjski ciężar?",
-          "published": "2026-12-11T17:35:20+00:00",
-          "claim": "Rosja nęka sąsiadów obwodu królewieckiego walką radioelektroniczną",
-          "t": "6:19",
-          "url": "https://podcast-digest.novvicki.pl/o/qAUwLf80f6E?t=379&s=site&k=moment"
-        },
-        {
-          "id": "HP412D2wqCQ",
-          "channel": "HISTORIA REALNA",
-          "title": "Rakiety Putina! NATO boi się eskalacji: Polsko radź sobie sama - Zbigniew Parafianowicz i Zychowicz",
-          "published": "2026-12-09T17:45:03+00:00",
-          "claim": "Rosjanie stosują koncepcję grillowania szaszłyków, aby przeciwnik nie zauważył momentu przegranej",
-          "t": "12:17",
-          "url": "https://podcast-digest.novvicki.pl/o/HP412D2wqCQ?t=737&s=site&k=moment"
-        },
-        {
-          "id": "I-6eTeN3b6Y",
-          "channel": "TERAZ WP",
-          "title": "Armia Putina odtwarza siły, gdzie uderzy po przerwie? Analiza mapy frontu | TERAZ Lewandowski",
-          "published": "2026-12-08T15:00:29+00:00",
-          "claim": "Ukraińskie drony morskie i powietrzne atakowały rosyjskie jednostki w Libii oraz na Bałtyku",
-          "t": "44:28",
-          "url": "https://podcast-digest.novvicki.pl/o/I-6eTeN3b6Y?t=2668&s=site&k=moment"
-        },
-        {
-          "id": "_kiGwypygoM",
-          "channel": "HISTORIA REALNA",
-          "title": "Rosja szykuje atak? Komandosi i samoloty. Napięcie na Bałtyku wzrasta! - Marek Budzisz i Zychowicz",
-          "published": "2026-12-07T15:55:59+00:00",
-          "claim": "Możliwe są ataki na statki oraz dywersje analogiczne do działań na Morzu Czarnym",
-          "t": "34:55",
-          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=2095&s=site&k=moment"
-        },
-        {
-          "id": "USQeWw2BTzI",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Jak Rosja prowadzi wojnę (hybrydową) przeciwko Europie.",
-          "published": "2026-11-24T15:00:31+00:00",
-          "claim": "Rosja prowadzi wojnę w cieniu wykorzystując sabotaż, cyberataki i dywersje przeciwko Europie",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
-        }
-      ],
-      "hype": 25,
-      "impact": 38,
-      "description": "Rosja prowadzi działania dywersyjne, hakerskie i sabotażowe w Polsce oraz Serbii, atakując systemy Orlenu i Taurona. Podcasty wskazują na walkę radioelektroniczną przy obwodzie królewieckim oraz możliwość eskalacji i prowokacji dronowych w 2027 roku."
     },
     {
       "name": "Relacje USA i Rosji",
@@ -4097,6 +4106,56 @@
       "description": "Gadi Eisenkot został nowym premierem Izraela po zakończeniu rządów Benjamina Netanjahu. Nowy rząd to koalicja Arabów i ortodoksów, która może dążyć do wygaszenia wojny z Iranem i obniżenia cen ropy."
     },
     {
+      "name": "Bezpieczeństwo państw bałtyckich",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 4,
+      "channels": 3,
+      "first": "2026-12-20T00:14:38+00:00",
+      "last": "2026-12-25T07:00:34+00:00",
+      "items": [
+        {
+          "id": "Vv16WtGyoow",
+          "channel": "Kanał Otwarty",
+          "title": "Rosyjskie miasto wewnątrz NATO? Byliśmy w Dyneburgu - Misja Bałtyk",
+          "published": "2026-12-25T07:00:34+00:00",
+          "claim": "Dyneburg to miasto na Łotwie z dominacją języka rosyjskiego i prorosyjskimi sympatiami",
+          "t": "1:04",
+          "url": "https://podcast-digest.novvicki.pl/o/Vv16WtGyoow?t=64&s=site&k=moment"
+        },
+        {
+          "id": "Uc7QxUI-VN4",
+          "channel": "Kanał Otwarty",
+          "title": "Narwa - pierwszy cel rosyjskiej agresji na NATO? - Misja Bałtyk",
+          "published": "2026-12-24T07:00:24+00:00",
+          "claim": "Istnieje obawa przed pojawieniem się zielonych ludzików i ogłoszeniem Narewskiej Republiki Ludowej",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/Uc7QxUI-VN4?t=116&s=site&k=start"
+        },
+        {
+          "id": "Ngu19oD1-ng",
+          "channel": "HISTORIA REALNA",
+          "title": "Polacy na Litwie! Czy to odstraszy Rosję? Ultimatum Kuschnera dla Europy!- Zychowicz LIVE ŚWIĄTECZNY",
+          "published": "2026-12-23T09:21:52+00:00",
+          "claim": "Polska zadeklarowała gotowość do rozmieszczenia żołnierzy na Litwie w celu wzmocnienia jej obronności",
+          "t": "16:37",
+          "url": "https://podcast-digest.novvicki.pl/o/Ngu19oD1-ng?t=997&s=site&k=moment"
+        },
+        {
+          "id": "mp-1oAPCAY0",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Rośnie napięcie na linii Rosja–NATO. Państwa bałtyckie zagrożone? Maciej Korowaj i M. Lachowski.",
+          "published": "2026-12-20T00:14:38+00:00",
+          "claim": "Łotwa jest uznawana za najskuteczniejszy kierunek ataku Rosji",
+          "t": "1:05:14",
+          "url": "https://podcast-digest.novvicki.pl/o/mp-1oAPCAY0?t=3914&s=site&k=moment"
+        }
+      ],
+      "hype": 9,
+      "impact": 23,
+      "description": "Bezpieczeństwo państw bałtyckich wiąże się z zagrożeniem atakiem Rosji przez Łotwę oraz prorosyjskimi sympatiami w Dyneburgu. Polska deklaruje wsparcie militarne dla Litwy, podczas gdy pojawiają się obawy przed działaniami zielonych ludzików i powstaniem Narewskiej Republiki Ludowej."
+    },
+    {
       "name": "Jerzy Owsiak",
       "world": "Polityka w Polsce",
       "ring": "NEW",
@@ -4145,47 +4204,6 @@
       "hype": 9,
       "impact": 8,
       "description": "Postać Jerzego Owsiaka budzi skrajne emocje, od uznania go za bohatera filantropii po oskarżenia o bycie politykiem manipulującym wizerunkiem. Pojawia się informacja o jego rezygnacji z kierowania WOŚP z powodu hejtu w internecie."
-    },
-    {
-      "name": "Bezpieczeństwo państw bałtyckich",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 3,
-      "channels": 3,
-      "first": "2026-12-20T00:14:38+00:00",
-      "last": "2026-12-24T07:00:24+00:00",
-      "items": [
-        {
-          "id": "Uc7QxUI-VN4",
-          "channel": "Kanał Otwarty",
-          "title": "Narwa - pierwszy cel rosyjskiej agresji na NATO? - Misja Bałtyk",
-          "published": "2026-12-24T07:00:24+00:00",
-          "claim": "Istnieje obawa przed pojawieniem się zielonych ludzików i ogłoszeniem Narewskiej Republiki Ludowej",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/Uc7QxUI-VN4?t=116&s=site&k=start"
-        },
-        {
-          "id": "Ngu19oD1-ng",
-          "channel": "HISTORIA REALNA",
-          "title": "Polacy na Litwie! Czy to odstraszy Rosję? Ultimatum Kuschnera dla Europy!- Zychowicz LIVE ŚWIĄTECZNY",
-          "published": "2026-12-23T09:21:52+00:00",
-          "claim": "Polska zadeklarowała gotowość do rozmieszczenia żołnierzy na Litwie w celu wzmocnienia jej obronności",
-          "t": "16:37",
-          "url": "https://podcast-digest.novvicki.pl/o/Ngu19oD1-ng?t=997&s=site&k=moment"
-        },
-        {
-          "id": "mp-1oAPCAY0",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "Rośnie napięcie na linii Rosja–NATO. Państwa bałtyckie zagrożone? Maciej Korowaj i M. Lachowski.",
-          "published": "2026-12-20T00:14:38+00:00",
-          "claim": "Łotwa jest uznawana za najskuteczniejszy kierunek ataku Rosji",
-          "t": "1:05:14",
-          "url": "https://podcast-digest.novvicki.pl/o/mp-1oAPCAY0?t=3914&s=site&k=moment"
-        }
-      ],
-      "hype": 7,
-      "impact": 23,
-      "description": "Podcasty wskazują na zagrożenia ze strony Rosji, w tym ryzyko ataku przez Łotwę oraz obawy przed zielonymi ludzikami. Wspomniano o gotowości Polski do rozmieszczenia żołnierzy na Litwie."
     },
     {
       "name": "Wybory 2027",
@@ -4920,6 +4938,29 @@
       "description": ""
     },
     {
+      "name": "Józef Piłsudski",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-25T07:00:34+00:00",
+      "last": "2026-12-25T07:00:34+00:00",
+      "items": [
+        {
+          "id": "Vv16WtGyoow",
+          "channel": "Kanał Otwarty",
+          "title": "Rosyjskie miasto wewnątrz NATO? Byliśmy w Dyneburgu - Misja Bałtyk",
+          "published": "2026-12-25T07:00:34+00:00",
+          "claim": "Piłsudski oddał miasto Łotwie w celu budowy sojuszy",
+          "t": "30:50",
+          "url": "https://podcast-digest.novvicki.pl/o/Vv16WtGyoow?t=1850&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Klerykalizm w Kościele",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
@@ -5143,29 +5184,6 @@
           "claim": "Tereny nadczarnomorskie uznaje się za główną kolebkę Indoeuropejczyków",
           "t": "12:29",
           "url": "https://podcast-digest.novvicki.pl/o/L5fzgnO84_g?t=749&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Wyścig kosmiczny",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-20T16:00:21+00:00",
-      "last": "2026-12-20T16:00:21+00:00",
-      "items": [
-        {
-          "id": "eNcRmg4fpN0",
-          "channel": "TERAZ WP",
-          "title": "Na Marsie wszystko nas zabije. I właśnie dlatego musimy tam polecieć. Tomasz Rożek TERAZ Giełzak #11",
-          "published": "2026-12-20T16:00:21+00:00",
-          "claim": "Sputnik 1 oraz lot Jurija Gagarina wywołały szok w USA z powodu niedoceniania poziomu technicznego ZSRR",
-          "t": "15:42",
-          "url": "https://podcast-digest.novvicki.pl/o/eNcRmg4fpN0?t=942&s=site&k=moment"
         }
       ],
       "hype": 2,

@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-24T19:20:13+00:00",
+  "updated": "2026-12-25T08:37:12+00:00",
   "items": [
+    {
+      "id": "Vv16WtGyoow",
+      "channel": "Kanał Otwarty",
+      "title": "Rosyjskie miasto wewnątrz NATO? Byliśmy w Dyneburgu - Misja Bałtyk",
+      "duration": 2860,
+      "url": "https://podcast-digest.novvicki.pl/o/Vv16WtGyoow?s=site&k=start",
+      "start": "3:22",
+      "start_s": 202,
+      "start_url": "https://podcast-digest.novvicki.pl/o/Vv16WtGyoow?t=202&s=site&k=start",
+      "summary": "Autorzy odwiedzają Dyneburg, aby zbadać rosyjskie wpływy w tym łotewskim mieście. Najważniejszym wnioskiem jest istnienie głębokich podziałów społecznych wśród rosyjskojęzycznych mieszkańców.",
+      "title_answer": "Raczej nie: Dyneburg to miasto na Łotwie, w którym dominuje język rosyjski i panują prorosyjskie sympatie.",
+      "title_answer_t": "1:04",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/Vv16WtGyoow?t=64&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł nazywa miasto rosyjskim, choć jest ono łotewskie z przewagą rosyjskojęzycznej ludności.",
+      "thumbnail_text": "CZEKAJĄ NA PUTINA?",
+      "thumbnail_answer": "Częściowo: niektórzy mieszkańcy sympatyzują z Putinem, inni popierają Ukrainę.",
+      "thumbnail_t": "7:48",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/Vv16WtGyoow?t=468&s=site&k=thumb",
+      "published": "2026-12-25T07:00:34+00:00",
+      "highlights": [
+        {
+          "t": "1:04",
+          "url": "https://podcast-digest.novvicki.pl/o/Vv16WtGyoow?t=64&s=site&k=moment",
+          "topic": "Dyneburg jest miastem rosyjskojęzycznym z silnymi wpływami Władimira Putina.",
+          "replayed": false
+        },
+        {
+          "t": "10:25",
+          "url": "https://podcast-digest.novvicki.pl/o/Vv16WtGyoow?t=625&s=site&k=moment",
+          "topic": "Rosyjskojęzycznych mieszkańców dzielą na zintegrowanych, straconych oraz szarą strefę.",
+          "replayed": false
+        },
+        {
+          "t": "16:08",
+          "url": "https://podcast-digest.novvicki.pl/o/Vv16WtGyoow?t=968&s=site&k=moment",
+          "topic": "Na granicy z Białorusią odkryto wybetonowany tunel dla nielegalnych imigrantów.",
+          "replayed": false
+        },
+        {
+          "t": "30:50",
+          "url": "https://podcast-digest.novvicki.pl/o/Vv16WtGyoow?t=1850&s=site&k=moment",
+          "topic": "Józef Piłsudski oddał miasto Łotwie w celu budowy sojuszy.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "j_47Xwb0NRg",
       "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
