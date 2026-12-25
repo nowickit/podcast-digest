@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T19:20:13+00:00",
+  "updated": "2026-12-25T07:23:47+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -3555,6 +3555,38 @@
       "description": "Firmy opierają ceny na psychologii konsumenta i percepcji wartości. Historia cen w serwisie Ceneo pomaga wykryć sztuczne podwyżki przed Black Friday."
     },
     {
+      "name": "Rosyjska ideologia",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-11T07:00:30+00:00",
+      "last": "2026-12-22T09:39:13+00:00",
+      "items": [
+        {
+          "id": "Na0qtYgJRK0",
+          "channel": "Kanał Otwarty",
+          "title": "Rosja bez Bożego Narodzenia? Putin zastąpił Boga sowiecką tradycją? Denis Salnikov o świętach",
+          "published": "2026-12-22T09:39:13+00:00",
+          "claim": "Putin łączy prawosławie z tradycjami carskimi i sowieckimi do budowania tożsamości narodowej",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/Na0qtYgJRK0?t=104&s=site&k=start"
+        },
+        {
+          "id": "KV4q3Y0nR7I",
+          "channel": "TERAZ WP",
+          "title": "Trzy miliony pytań do Putina i telefony od narodu. Jak Rosja podsumowuje rok? | Anna Maria Dyner",
+          "published": "2026-12-11T07:00:30+00:00",
+          "claim": "Rosja zachowuje imperialną ideologię i nie szuka kompromisu z Zachodem",
+          "t": "15:21",
+          "url": "https://podcast-digest.novvicki.pl/o/KV4q3Y0nR7I?t=921&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 15,
+      "description": "Rosja opiera swoją tożsamość na połączeniu prawosławia, tradycji carskich i sowieckich oraz zachowuje imperialną ideologię. Oba źródła wskazują na brak chęci kompromisu z Zachodem i budowanie narodowej tożsamości."
+    },
+    {
       "name": "Samochody elektryczne",
       "world": "Nauka i technologia",
       "ring": "NOW",
@@ -3809,6 +3841,38 @@
       "hype": 5,
       "impact": 8,
       "description": "Podcasty wskazują na zmuszanie Polaków do pracy w Rzeszy oraz sytuację, w której ojciec Janiny uniknął aresztowania podczas łapanki dzięki blefowi."
+    },
+    {
+      "name": "Polityka we Francji",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-11T07:00:10+00:00",
+      "last": "2026-12-14T12:38:54+00:00",
+      "items": [
+        {
+          "id": "OqhTJnKP8uw",
+          "channel": "Kanał Otwarty",
+          "title": "Nowy rywal Marine Le Pen. Kim jest David Lisnard, który chce zmienić Francję? Jędrzej Bielecki",
+          "published": "2026-12-14T12:38:54+00:00",
+          "claim": "David Lisnard jest kandydatem mającym szansę pokonać Marine Le Pen w drugiej turze wyborów",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/OqhTJnKP8uw?t=72&s=site&k=start"
+        },
+        {
+          "id": "-C6Oysa6ZiU",
+          "channel": "Kanał Otwarty",
+          "title": "Francuz, który od 30 lat mieszka w Polsce. Co go urzekło? Oliver Bault, Kamila Baranowska",
+          "published": "2026-12-11T07:00:10+00:00",
+          "claim": "David Lisnard staje się nowym istotnym graczem francuskiej prawicy",
+          "t": "2:04",
+          "url": "https://podcast-digest.novvicki.pl/o/-C6Oysa6ZiU?t=124&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 8,
+      "description": "David Lisnard staje się istotnym graczem francuskiej prawicy i ma szansę pokonać Marine Le Pen w drugiej turze wyborów."
     },
     {
       "name": "Teorie spiskowe",
@@ -4407,38 +4471,6 @@
       "description": "Nadmierna opieka matki buduje bierność i zależność syna, natomiast w innym przypadku występuje decyzja o nieotwieraniu listu od ojca."
     },
     {
-      "name": "Rosyjska ideologia",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-12-11T07:00:30+00:00",
-      "last": "2026-12-22T09:39:13+00:00",
-      "items": [
-        {
-          "id": "Na0qtYgJRK0",
-          "channel": "Kanał Otwarty",
-          "title": "Rosja bez Bożego Narodzenia? Putin zastąpił Boga sowiecką tradycją? Denis Salnikov o świętach",
-          "published": "2026-12-22T09:39:13+00:00",
-          "claim": "Putin łączy prawosławie z tradycjami carskimi i sowieckimi do budowania tożsamości narodowej",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/Na0qtYgJRK0?t=104&s=site&k=start"
-        },
-        {
-          "id": "KV4q3Y0nR7I",
-          "channel": "TERAZ WP",
-          "title": "Trzy miliony pytań do Putina i telefony od narodu. Jak Rosja podsumowuje rok? | Anna Maria Dyner",
-          "published": "2026-12-11T07:00:30+00:00",
-          "claim": "Rosja zachowuje imperialną ideologię i nie szuka kompromisu z Zachodem",
-          "t": "15:21",
-          "url": "https://podcast-digest.novvicki.pl/o/KV4q3Y0nR7I?t=921&s=site&k=moment"
-        }
-      ],
-      "hype": 5,
-      "impact": 15,
-      "description": "Rosja opiera swoją tożsamość na połączeniu prawosławia, tradycji carskich i sowieckich oraz zachowuje imperialną ideologię. Oba źródła wskazują na brak chęci kompromisu z Zachodem i budowanie narodowej tożsamości."
-    },
-    {
       "name": "Zarządzanie ryzykiem",
       "world": "Gospodarka i pieniądze",
       "ring": "NEW",
@@ -4661,38 +4693,6 @@
       "hype": 5,
       "impact": 8,
       "description": "Podcasty wskazują na odmowę udostępnienia danych darczyńców przez Adama Glapińskiego oraz potrzebę ujawniania darczyńców przez fundacje pierwszych dam dla zaufania publicznego."
-    },
-    {
-      "name": "Polityka we Francji",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 1,
-      "first": "2026-12-11T07:00:10+00:00",
-      "last": "2026-12-14T12:38:54+00:00",
-      "items": [
-        {
-          "id": "OqhTJnKP8uw",
-          "channel": "Kanał Otwarty",
-          "title": "Nowy rywal Marine Le Pen. Kim jest David Lisnard, który chce zmienić Francję? Jędrzej Bielecki",
-          "published": "2026-12-14T12:38:54+00:00",
-          "claim": "David Lisnard jest kandydatem mającym szansę pokonać Marine Le Pen w drugiej turze wyborów",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/OqhTJnKP8uw?t=72&s=site&k=start"
-        },
-        {
-          "id": "-C6Oysa6ZiU",
-          "channel": "Kanał Otwarty",
-          "title": "Francuz, który od 30 lat mieszka w Polsce. Co go urzekło? Oliver Bault, Kamila Baranowska",
-          "published": "2026-12-11T07:00:10+00:00",
-          "claim": "David Lisnard staje się nowym istotnym graczem francuskiej prawicy",
-          "t": "2:04",
-          "url": "https://podcast-digest.novvicki.pl/o/-C6Oysa6ZiU?t=124&s=site&k=moment"
-        }
-      ],
-      "hype": 5,
-      "impact": 8,
-      "description": "David Lisnard staje się istotnym graczem francuskiej prawicy i ma szansę pokonać Marine Le Pen w drugiej turze wyborów."
     },
     {
       "name": "Relacje z Polską",
