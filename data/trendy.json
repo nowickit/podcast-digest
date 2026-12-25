@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T14:53:07+00:00",
+  "updated": "2026-12-25T17:10:35+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1545,6 +1545,101 @@
       "description": "Podcasty wskazują na dążenia USA do resetu relacji z Rosją i zawieszenia broni, co może zagrażać interesom Polski i Ukrainy. Wspólnym wątkiem jest współpraca USA z Rosją w celu osłabienia wpływów Chin."
     },
     {
+      "name": "Ekonomia Polski",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 9,
+      "channels": 3,
+      "first": "2026-11-26T18:00:29+00:00",
+      "last": "2026-12-25T16:00:00+00:00",
+      "items": [
+        {
+          "id": "KL7Db0zJBjk",
+          "channel": "Kanał Otwarty",
+          "title": "Czesi stawiają na Polskę! Niemcy przestają być wzorem - Maciej Ruczaj",
+          "published": "2026-12-25T16:00:00+00:00",
+          "claim": "Czesi podziwiają polski cud gospodarczy oraz rozwój sieci autostrad",
+          "t": "3:12",
+          "url": "https://podcast-digest.novvicki.pl/o/KL7Db0zJBjk?t=192&s=site&k=moment"
+        },
+        {
+          "id": "2G9vv9X1bQ8",
+          "channel": "Kanał Otwarty",
+          "title": "Prof. Andrew Michta: Polska zrobiła ogromny skok. Teraz musi zbudować silne państwo",
+          "published": "2026-12-24T16:00:38+00:00",
+          "claim": "Polska dokonała ogromnego skoku cywilizacyjnego, który budzi fascynację Amerykanów",
+          "t": "1:19",
+          "url": "https://podcast-digest.novvicki.pl/o/2G9vv9X1bQ8?t=79&s=site&k=moment"
+        },
+        {
+          "id": "UGRSRmF380w",
+          "channel": "Kanał Otwarty",
+          "title": "Cztery lata przy najważniejszym stole. Co Polska zyskała na G20? Igor Janke, Grzegorz Ślubowski",
+          "published": "2026-12-17T07:00:26+00:00",
+          "claim": "Wzrost polskiej gospodarki został podkreślony podczas wystąpienia Karola Nawrockiego",
+          "t": "2:08",
+          "url": "https://podcast-digest.novvicki.pl/o/UGRSRmF380w?t=128&s=site&k=moment"
+        },
+        {
+          "id": "IM_LcXg2PPY",
+          "channel": "Kanał Otwarty",
+          "title": "16.12: Prezydent ostrzega, Ukraińcy ewakuują miejscowości,208 miliardów złotych deficytu budżetowego",
+          "published": "2026-12-16T05:00:30+00:00",
+          "claim": "Deficyt budżetowy do listopada wyniósł około 208,7 miliarda złotych",
+          "t": "5:42",
+          "url": "https://podcast-digest.novvicki.pl/o/IM_LcXg2PPY?t=342&s=site&k=moment"
+        },
+        {
+          "id": "s8o_ODqQ6yk",
+          "channel": "Kanał Otwarty",
+          "title": "Andrew Michta: Polska na G20 dzięki USA. Co zyskamy na zaproszeniu Trumpa? LIVE",
+          "published": "2026-12-14T14:02:47+00:00",
+          "claim": "Polska jest 21. gospodarką świata i zyskała dzięki temu uznanie międzynarodowe",
+          "t": "2:27",
+          "url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=147&s=site&k=moment"
+        },
+        {
+          "id": "2fwvlP3oyxo",
+          "channel": "Kanał Otwarty",
+          "title": "Wielkie deklaracje, mało konkretów? Radosław Pyffel o wizycie Tuska w Pekinie",
+          "published": "2026-12-09T10:29:58+00:00",
+          "claim": "Deficyt handlowy Polski z Chinami wynosi około 1 do 20",
+          "t": "6:59",
+          "url": "https://podcast-digest.novvicki.pl/o/2fwvlP3oyxo?t=419&s=site&k=moment"
+        },
+        {
+          "id": "VzbXFKYKM84",
+          "channel": "Kanał Otwarty",
+          "title": "Niemcy mają się czego obawiać? Polski multimilioner o nadchodzącym przełomie - Tomasz Karwatka",
+          "published": "2026-12-09T08:20:24+00:00",
+          "claim": "Polskie firmy technologiczne rejestrują się w USA ze względu na dostęp do największego rynku i inwestorów",
+          "t": "9:05",
+          "url": "https://podcast-digest.novvicki.pl/o/VzbXFKYKM84?t=545&s=site&k=moment"
+        },
+        {
+          "id": "u_Ou800KyOg",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Bogatsi niż Japonia? Ekonomia Polandmaxxingu",
+          "published": "2026-11-27T10:22:34+00:00",
+          "claim": "Eksport Polski wzrósł dziesięciokrotnie dzięki integracji z UE i inwestycjom",
+          "t": "21:48",
+          "url": "https://podcast-digest.novvicki.pl/o/u_Ou800KyOg?t=1308&s=site&k=moment"
+        },
+        {
+          "id": "TvlsJ0155RE",
+          "channel": "TERAZ WP",
+          "title": "Jak wygląda proces ustalania cen w firmach? | Maciej Kraus | TERAZ Korościel #9",
+          "published": "2026-11-26T18:00:29+00:00",
+          "claim": "W polskim e-commerce tylko 33% produktów faktycznie potaniało w Black Friday",
+          "t": "21:13",
+          "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
+        }
+      ],
+      "hype": 20,
+      "impact": 23,
+      "description": "Polska odnosi sukcesy gospodarcze i budzi międzynarodowy podziw, co wiąże się ze wzrostem eksportu i wysoką pozycją w rankingu światowym. Równocześnie wskazano na problemy w postaci deficytu budżetowego oraz handlowego z Chinami."
+    },
+    {
       "name": "Obwód królewiecki",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
@@ -1733,92 +1828,6 @@
       "hype": 20,
       "impact": 23,
       "description": "Rosyjska propaganda opiera się na manipulowaniu mapami, fałszywych stenogramach i budowaniu wizerunku prezydenta poprzez bezpośrednie linie z obywatelami. Reżim kontroluje społeczeństwo propagandą, wykorzystując symbole historyczne oraz kontrolowaną krytykę armii."
-    },
-    {
-      "name": "Ekonomia Polski",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NOW",
-      "episodes": 8,
-      "channels": 3,
-      "first": "2026-11-26T18:00:29+00:00",
-      "last": "2026-12-24T16:00:38+00:00",
-      "items": [
-        {
-          "id": "2G9vv9X1bQ8",
-          "channel": "Kanał Otwarty",
-          "title": "Prof. Andrew Michta: Polska zrobiła ogromny skok. Teraz musi zbudować silne państwo",
-          "published": "2026-12-24T16:00:38+00:00",
-          "claim": "Polska dokonała ogromnego skoku cywilizacyjnego, który budzi fascynację Amerykanów",
-          "t": "1:19",
-          "url": "https://podcast-digest.novvicki.pl/o/2G9vv9X1bQ8?t=79&s=site&k=moment"
-        },
-        {
-          "id": "UGRSRmF380w",
-          "channel": "Kanał Otwarty",
-          "title": "Cztery lata przy najważniejszym stole. Co Polska zyskała na G20? Igor Janke, Grzegorz Ślubowski",
-          "published": "2026-12-17T07:00:26+00:00",
-          "claim": "Wzrost polskiej gospodarki został podkreślony podczas wystąpienia Karola Nawrockiego",
-          "t": "2:08",
-          "url": "https://podcast-digest.novvicki.pl/o/UGRSRmF380w?t=128&s=site&k=moment"
-        },
-        {
-          "id": "IM_LcXg2PPY",
-          "channel": "Kanał Otwarty",
-          "title": "16.12: Prezydent ostrzega, Ukraińcy ewakuują miejscowości,208 miliardów złotych deficytu budżetowego",
-          "published": "2026-12-16T05:00:30+00:00",
-          "claim": "Deficyt budżetowy do listopada wyniósł około 208,7 miliarda złotych",
-          "t": "5:42",
-          "url": "https://podcast-digest.novvicki.pl/o/IM_LcXg2PPY?t=342&s=site&k=moment"
-        },
-        {
-          "id": "s8o_ODqQ6yk",
-          "channel": "Kanał Otwarty",
-          "title": "Andrew Michta: Polska na G20 dzięki USA. Co zyskamy na zaproszeniu Trumpa? LIVE",
-          "published": "2026-12-14T14:02:47+00:00",
-          "claim": "Polska jest 21. gospodarką świata i zyskała dzięki temu uznanie międzynarodowe",
-          "t": "2:27",
-          "url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=147&s=site&k=moment"
-        },
-        {
-          "id": "2fwvlP3oyxo",
-          "channel": "Kanał Otwarty",
-          "title": "Wielkie deklaracje, mało konkretów? Radosław Pyffel o wizycie Tuska w Pekinie",
-          "published": "2026-12-09T10:29:58+00:00",
-          "claim": "Deficyt handlowy Polski z Chinami wynosi około 1 do 20",
-          "t": "6:59",
-          "url": "https://podcast-digest.novvicki.pl/o/2fwvlP3oyxo?t=419&s=site&k=moment"
-        },
-        {
-          "id": "VzbXFKYKM84",
-          "channel": "Kanał Otwarty",
-          "title": "Niemcy mają się czego obawiać? Polski multimilioner o nadchodzącym przełomie - Tomasz Karwatka",
-          "published": "2026-12-09T08:20:24+00:00",
-          "claim": "Polskie firmy technologiczne rejestrują się w USA ze względu na dostęp do największego rynku i inwestorów",
-          "t": "9:05",
-          "url": "https://podcast-digest.novvicki.pl/o/VzbXFKYKM84?t=545&s=site&k=moment"
-        },
-        {
-          "id": "u_Ou800KyOg",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Bogatsi niż Japonia? Ekonomia Polandmaxxingu",
-          "published": "2026-11-27T10:22:34+00:00",
-          "claim": "Eksport Polski wzrósł dziesięciokrotnie dzięki integracji z UE i inwestycjom",
-          "t": "21:48",
-          "url": "https://podcast-digest.novvicki.pl/o/u_Ou800KyOg?t=1308&s=site&k=moment"
-        },
-        {
-          "id": "TvlsJ0155RE",
-          "channel": "TERAZ WP",
-          "title": "Jak wygląda proces ustalania cen w firmach? | Maciej Kraus | TERAZ Korościel #9",
-          "published": "2026-11-26T18:00:29+00:00",
-          "claim": "W polskim e-commerce tylko 33% produktów faktycznie potaniało w Black Friday",
-          "t": "21:13",
-          "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
-        }
-      ],
-      "hype": 18,
-      "impact": 23,
-      "description": "Polska odnotowała skok cywilizacyjny, wzrost gospodarczy i dziesięciokrotny wzrost eksportu, stając się 21. gospodarką świata. Zwrócono uwagę na deficyt budżetowy oraz handlowy z Chinami, rejestrację firm w USA i niską realną obniżkę cen w Black Friday."
     },
     {
       "name": "Polityka Izraela",
@@ -3266,6 +3275,47 @@
       "description": "Omówiono zniesienie limitu kadencji dla włodarzy, porozumienie PSL z Konfederacją i Rozwojem Plus oraz propozycję wyboru sędziów TK przez włodarzy gmin."
     },
     {
+      "name": "Relacje z Polską",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 3,
+      "channels": 1,
+      "first": "2026-12-11T14:07:32+00:00",
+      "last": "2026-12-25T16:00:00+00:00",
+      "items": [
+        {
+          "id": "KL7Db0zJBjk",
+          "channel": "Kanał Otwarty",
+          "title": "Czesi stawiają na Polskę! Niemcy przestają być wzorem - Maciej Ruczaj",
+          "published": "2026-12-25T16:00:00+00:00",
+          "claim": "Polska uzyskała 81% wskazań jako największy sojusznik Republiki Czeskiej",
+          "t": "2:08",
+          "url": "https://podcast-digest.novvicki.pl/o/KL7Db0zJBjk?t=128&s=site&k=moment"
+        },
+        {
+          "id": "ktVok4MnRQM",
+          "channel": "Kanał Otwarty",
+          "title": "21.12: Trump  grozi wycofaniem  wojsk z Korei Południowej, starcia w Izraelu, protest pracowników",
+          "published": "2026-12-21T05:00:20+00:00",
+          "claim": "Polska ponownie otworzyła ambasadę w Syrii po czternastu latach przerwy",
+          "t": "9:00",
+          "url": "https://podcast-digest.novvicki.pl/o/ktVok4MnRQM?t=540&s=site&k=moment"
+        },
+        {
+          "id": "OaJUvtFzXYk",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Wstrząs polityczny w Izraelu. Bójki w Kensecie. Natanjahu odchodzi, ale czy zatonie?",
+          "published": "2026-12-11T14:07:32+00:00",
+          "claim": "Współpraca z Polską może być utrudniona przez powiązania Yaira Lapida z lewicą",
+          "t": "44:52",
+          "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=2692&s=site&k=moment"
+        }
+      ],
+      "hype": 7,
+      "impact": 8,
+      "description": "Polska jest postrzegana jako największy sojusznik Czech i wznawia obecność dyplomatyczną w Syrii. Jednocześnie wskazuje się na możliwe utrudnienia we współpracy z powodu powiązań Yaira Lapida z lewicą."
+    },
+    {
       "name": "Algorytmy internetowe",
       "world": "Nauka i technologia",
       "ring": "NOW",
@@ -3968,38 +4018,6 @@
       "hype": 5,
       "impact": 8,
       "description": "David Lisnard staje się istotnym graczem francuskiej prawicy i ma szansę pokonać Marine Le Pen w drugiej turze wyborów."
-    },
-    {
-      "name": "Relacje z Polską",
-      "world": "Geopolityka i wojna",
-      "ring": "NOW",
-      "episodes": 2,
-      "channels": 1,
-      "first": "2026-12-11T14:07:32+00:00",
-      "last": "2026-12-21T05:00:20+00:00",
-      "items": [
-        {
-          "id": "ktVok4MnRQM",
-          "channel": "Kanał Otwarty",
-          "title": "21.12: Trump  grozi wycofaniem  wojsk z Korei Południowej, starcia w Izraelu, protest pracowników",
-          "published": "2026-12-21T05:00:20+00:00",
-          "claim": "Polska ponownie otworzyła ambasadę w Syrii po czternastu latach przerwy",
-          "t": "9:00",
-          "url": "https://podcast-digest.novvicki.pl/o/ktVok4MnRQM?t=540&s=site&k=moment"
-        },
-        {
-          "id": "OaJUvtFzXYk",
-          "channel": "Kanał Otwarty",
-          "title": "Paweł Rakowski: Wstrząs polityczny w Izraelu. Bójki w Kensecie. Natanjahu odchodzi, ale czy zatonie?",
-          "published": "2026-12-11T14:07:32+00:00",
-          "claim": "Współpraca z Polską może być utrudniona przez powiązania Yaira Lapida z lewicą",
-          "t": "44:52",
-          "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=2692&s=site&k=moment"
-        }
-      ],
-      "hype": 5,
-      "impact": 8,
-      "description": "Polska wznowiła działalność ambasady w Syrii po czternastu latach. Jednocześnie powiązania Yaira Lapida z lewicą mogą utrudnić współpracę z Polską."
     },
     {
       "name": "Teorie spiskowe",
@@ -4809,29 +4827,6 @@
       "description": "Podcasty informują o wymianach jeńców na granicy białorusko ukraińskiej obejmującej 2004 osoby oraz o największej w historii wojny wymianie 3404 osób."
     },
     {
-      "name": "Biosfera cienia",
-      "world": "Nauka i technologia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-21T07:30:37+00:00",
-      "last": "2026-12-21T07:30:37+00:00",
-      "items": [
-        {
-          "id": "J5Qh1GHqwrY",
-          "channel": "This is IT",
-          "title": "„Kwantowa AI może w najbliższym czasie wywrócić stół” | Paul Davies, Nagroda Templetona",
-          "published": "2026-12-21T07:30:37+00:00",
-          "claim": "Istnieje hipoteza o wielokrotnym powstaniu życia na Ziemi",
-          "t": "17:39",
-          "url": "https://podcast-digest.novvicki.pl/o/J5Qh1GHqwrY?t=1059&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Dekadencja w internecie",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
@@ -5055,6 +5050,29 @@
           "claim": "Polska będzie posiadać jedną z największych flot nowoczesnych czołgów w NATO",
           "t": "18:29",
           "url": "https://podcast-digest.novvicki.pl/o/REIIAq9-n1c?t=1109&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Polityka w Niemczech",
+      "world": "Geopolityka i wojna",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-25T16:00:00+00:00",
+      "last": "2026-12-25T16:00:00+00:00",
+      "items": [
+        {
+          "id": "KL7Db0zJBjk",
+          "channel": "Kanał Otwarty",
+          "title": "Czesi stawiają na Polskę! Niemcy przestają być wzorem - Maciej Ruczaj",
+          "published": "2026-12-25T16:00:00+00:00",
+          "claim": "Polityka energetyczna i kryzys migracyjny obniżyły prestiż Berlina",
+          "t": "11:00",
+          "url": "https://podcast-digest.novvicki.pl/o/KL7Db0zJBjk?t=660&s=site&k=moment"
         }
       ],
       "hype": 2,

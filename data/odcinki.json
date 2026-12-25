@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-25T12:52:16+00:00",
+  "updated": "2026-12-25T17:10:35+00:00",
   "items": [
+    {
+      "id": "KL7Db0zJBjk",
+      "channel": "Kanał Otwarty",
+      "title": "Czesi stawiają na Polskę! Niemcy przestają być wzorem - Maciej Ruczaj",
+      "duration": 3427,
+      "url": "https://podcast-digest.novvicki.pl/o/KL7Db0zJBjk?s=site&k=start",
+      "start": "1:05",
+      "start_s": 65,
+      "start_url": "https://podcast-digest.novvicki.pl/o/KL7Db0zJBjk?t=65&s=site&k=start",
+      "summary": "Odcinek omawia zmianę postrzegania Polski przez Czechów, którzy obecnie podziwiają polski rozwój gospodarczy i infrastrukturę. Gość wskazuje na spadek atrakcyjności modelu niemieckiego oraz podkreśla rolę Polski jako filaru bezpieczeństwa w regionie. Najważniejszym wnioskiem jest potencjał stworzenia nowej osi gospodarczej między Warszawą a Pragą.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł używa emocjonalnych sformułowań, ale treść potwierdza wzrost szacunku Czechów do Polski i kryzys wzorca niemieckiego.",
+      "thumbnail_text": "POLSKA ROŚNIE W OCZACH CZECHÓW",
+      "thumbnail_answer": "Czesi postrzegają Polskę jako kluczowego sojusznika, a w mediach mówi się o polskim cudzie gospodarczym. Podziwiają polską infrastrukturę, cyfryzację usług publicznych oraz rolę kraju jako bufora bezpieczeństwa.",
+      "thumbnail_t": "0:33",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/KL7Db0zJBjk?t=33&s=site&k=thumb",
+      "published": "2026-12-25T16:00:00+00:00",
+      "highlights": [
+        {
+          "t": "2:08",
+          "url": "https://podcast-digest.novvicki.pl/o/KL7Db0zJBjk?t=128&s=site&k=moment",
+          "topic": "Polska uzyskała 81% wskazań jako największy sojusznik Republiki Czeskiej.",
+          "replayed": false
+        },
+        {
+          "t": "3:12",
+          "url": "https://podcast-digest.novvicki.pl/o/KL7Db0zJBjk?t=192&s=site&k=moment",
+          "topic": "Czesi podziwiają polski cud gospodarczy oraz rozwój sieci autostrad.",
+          "replayed": false
+        },
+        {
+          "t": "11:00",
+          "url": "https://podcast-digest.novvicki.pl/o/KL7Db0zJBjk?t=660&s=site&k=moment",
+          "topic": "Niemiecka polityka energetyczna i kryzys migracyjny obniżyły prestiż Berlina.",
+          "replayed": false
+        },
+        {
+          "t": "35:04",
+          "url": "https://podcast-digest.novvicki.pl/o/KL7Db0zJBjk?t=2104&s=site&k=moment",
+          "topic": "Czeska gospodarka opiera się na kilku bardzo dużych prywatnych koncernach.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "FWvjMN8FxIY",
       "channel": "Kanał Otwarty",
