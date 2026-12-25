@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T18:23:48+00:00",
+  "updated": "2026-12-25T20:07:23+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -98,22 +98,22 @@
     },
     {
       "channel": "Mateusz Lachowski - Korespondent PL",
-      "episodes": 7,
-      "rated": 7,
+      "episodes": 8,
+      "rated": 8,
       "clickbait": {
         "nie": 3,
-        "trochę": 3,
+        "trochę": 4,
         "tak": 1
       },
       "tracked": 13,
       "title_changed": 2,
       "thumb_tracked": 13,
-      "thumb_changed": 3,
+      "thumb_changed": 4,
       "direct_starts": 2,
-      "last_published": "2026-12-20T00:14:38+00:00",
-      "clickbait_index": 36,
-      "avg_start_s": 79,
-      "avg_duration_s": 4738
+      "last_published": "2026-12-23T14:54:19+00:00",
+      "clickbait_index": 38,
+      "avg_start_s": 84,
+      "avg_duration_s": 4510
     },
     {
       "channel": "Nie wiem, ale się dowiem!",
@@ -193,10 +193,10 @@
     },
     {
       "channel": "Strategy&Future",
-      "episodes": 7,
-      "rated": 7,
+      "episodes": 8,
+      "rated": 8,
       "clickbait": {
-        "nie": 6,
+        "nie": 7,
         "trochę": 1,
         "tak": 0
       },
@@ -205,29 +205,29 @@
       "thumb_tracked": 23,
       "thumb_changed": 0,
       "direct_starts": 0,
-      "last_published": "2026-12-18T15:07:07+00:00",
-      "clickbait_index": 7,
-      "avg_start_s": 78,
-      "avg_duration_s": 4277
+      "last_published": "2026-12-25T18:00:10+00:00",
+      "clickbait_index": 6,
+      "avg_start_s": 73,
+      "avg_duration_s": 4015
     },
     {
       "channel": "TERAZ WP",
-      "episodes": 32,
-      "rated": 32,
+      "episodes": 33,
+      "rated": 33,
       "clickbait": {
-        "nie": 14,
+        "nie": 15,
         "trochę": 14,
         "tak": 4
       },
-      "tracked": 32,
+      "tracked": 33,
       "title_changed": 10,
-      "thumb_tracked": 31,
+      "thumb_tracked": 32,
       "thumb_changed": 4,
-      "direct_starts": 10,
-      "last_published": "2026-12-24T08:00:26+00:00",
-      "clickbait_index": 34,
-      "avg_start_s": 75,
-      "avg_duration_s": 4705
+      "direct_starts": 11,
+      "last_published": "2026-12-25T18:00:11+00:00",
+      "clickbait_index": 33,
+      "avg_start_s": 73,
+      "avg_duration_s": 4681
     },
     {
       "channel": "This is IT",
