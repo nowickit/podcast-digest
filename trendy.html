@@ -23,16 +23,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
-<link rel="stylesheet" href="style.css?v=202612031500">
+<link rel="stylesheet" href="style.css?v=202612251200">
 </head>
 <body>
 <nav class="tabs" aria-label="Zakładki"><div class="wide tabs-in"><a class="brand" href="./">Samo Sedno</a><a href="./">O projekcie</a><a href="odcinki.html">Odcinki</a><a href="trendy.html" aria-current="page">Trendy</a><a href="testy-ab.html">Testy A/B</a><a href="tworcy.html">Twórcy</a></div></nav>
-<script>{const t=document.querySelector(".tabs-in"),a=t.querySelector("[aria-current]");if(a&&t.scrollWidth>t.clientWidth)t.scrollLeft=a.offsetLeft-(t.clientWidth-a.offsetWidth)/2;}</script>
+<script src="site.js?v=202612251200"></script>
 <style>
-.tr-filters { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 1rem; }
-.tr-filters button { font: 600 .8rem var(--f-body); border: 1px solid var(--line); background: var(--surface); color: var(--ink);
-  border-radius: 999px; padding: .3rem .75rem; cursor: pointer; }
-.tr-filters button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.tr-filters { margin: 0 0 1rem; }
 .tr-radar { margin-bottom: 1rem; }
 /* opis pod nagłówkiem i „Jak to powstaje” na szerokość radaru (ogólny styl zwęża akapity do ~65 znaków) */
 .page .lede, main section > p { max-width: none; }
@@ -81,17 +78,17 @@
 .tr-drawer li .src { font-size: .8rem; color: var(--muted); display: block; margin-top: .2rem; }
 .tr-drawer h3 { font: 600 .8rem var(--f-mono); letter-spacing: .1em; margin: 1.6rem 0 .4rem; }
 </style>
-<div class="wide" style="padding: 0 1rem">
+<div class="wide">
   <header class="page">
     <h1>Trendy</h1>
     <p class="lede">O czym mówią polskie podcasty, które śledzę: tematy z ostatnich <span id="tr-days">60</span> dni na radarze. Im bliżej środka, tym dłużej temat jest obecny; im większa kropka, tym więcej kanałów o nim mówi.</p>
   </header>
   <main>
     <div>  <!-- jeden blok: main ma duże odstępy między blokami (4rem) -->
-    <div class="tr-filters" id="tr-filters" role="group" aria-label="Filtr świata"></div>
+    <div class="filters tr-filters" id="tr-filters" role="group" aria-label="Filtr świata"></div>
     <div class="tr-radar">
       <div id="tr-radar"><p class="tc-empty">Wczytuję trendy…</p></div>
-      <div class="tr-legend" aria-hidden="true"><span><i></i>obecny od tygodni</span><span><i class="new"></i>nowy temat</span><span><i class="next"></i>pojedynczy sygnał</span></div>
+      <div class="tr-legend" aria-hidden="true"><span><i></i><b>Teraz:</b> obecny od tygodni</span><span><i class="new"></i><b>Nowe:</b> nowy temat</span><span><i class="next"></i><b>Na horyzoncie:</b> pojedynczy sygnał</span></div>
       <p class="tr-hint">Kliknij kropkę, żeby zobaczyć opis tematu i odcinki, w których o nim mowa.</p>
     </div>
     </div>
@@ -102,26 +99,27 @@
     <section>
       <span class="label">Jak to powstaje</span>
       <p>Model językowy dostaje analizę każdego odcinka (streszczenie, odpowiedzi, najciekawsze momenty) i wypisuje jego 1–3 główne tematy, a przy każdym jedno zdanie: co odcinek o nim mówi. Widzi też tematy już użyte w innych odcinkach, żeby ten sam temat z różnych kanałów trafiał pod jedną nazwę. Radar liczy z tego tylko liczby:</p>
-      <p><b>Pierścienie.</b> Wewnętrzny: temat w co najmniej dwóch odcinkach, obecny dłużej niż <span class="tr-new">14</span> dni. Środkowy: temat w co najmniej dwóch odcinkach, który pojawił się w ostatnich <span class="tr-new">14</span> dniach. Zewnętrzny: pojedynczy sygnał, temat z jednego odcinka. Temat, o którym nikt nie mówił od <span id="tr-recent">30</span> dni, znika z radaru.</p>
+      <p><b>Pierścienie.</b> Wewnętrzny (Teraz): temat w co najmniej dwóch odcinkach, obecny dłużej niż <span class="tr-new">14</span> dni. Środkowy (Nowe): temat w co najmniej dwóch odcinkach, który pojawił się w ostatnich <span class="tr-new">14</span> dniach. Zewnętrzny (Na horyzoncie): pojedynczy sygnał, temat z jednego odcinka. Temat, o którym nikt nie mówił od <span id="tr-recent">30</span> dni, znika z radaru.</p>
       <p><b>Podbicie</b> to liczba odcinków o temacie (100 = najczęstszy temat), <b>Wpływ</b> to liczba różnych kanałów, które o nim mówią (100 = wszystkie kanały z tego okresu). Opis trendu pisze model na podstawie zdań z odcinków, więc może coś uprościć. Przy każdym odcinku jest link do minuty, w której o tym mowa.</p>
     </section>
   </main>
 </div>
 
 <div class="wrap">
-  <footer>Samo Sedno · Podcast Digest · <a href="mailto:podcast-digest@novvicki.pl">podcast-digest@novvicki.pl</a> · <a href="https://www.facebook.com/sedno.podcast.digest" rel="noopener">Facebook</a> · <a href="feed.xml">RSS</a><span id="visits" hidden> · Odwiedziny: <b></b></span></footer>
+  <footer>Samo Sedno · <a href="./#zapis">Zapisz się na mail</a> · <a href="mailto:podcast-digest@novvicki.pl">podcast-digest@novvicki.pl</a> · <a href="https://www.facebook.com/sedno.podcast.digest" rel="noopener">Facebook</a> · <a href="feed.xml">RSS</a><span id="visits" hidden> · Odwiedziny: <b></b></span></footer>
 </div>
 <script>
 (async () => {
   const NS = "http://www.w3.org/2000/svg";
-  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  const { el, plural } = SS;
   const sv = (tag, attrs, text) => { const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); if (text != null) n.textContent = text; return n; };
   const day = iso => { const d = new Date(iso); return String(d.getDate()).padStart(2, "0") + "." + String(d.getMonth() + 1).padStart(2, "0"); };
-  const odc = n => n === 1 ? "odcinek" : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20)) ? "odcinki" : "odcinków";
-  const kan = n => n === 1 ? "kanał" : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20)) ? "kanały" : "kanałów";
+  const odc = n => plural(n, "odcinek", "odcinki", "odcinków");
+  const kan = n => plural(n, "kanał", "kanały", "kanałów");
   const RINGS = ["NOW", "NEW", "NEXT"], R = { NOW: [34, 125], NEW: [125, 205], NEXT: [205, 280] };
   const RING_DESC = { NOW: "obecny od tygodni", NEW: "nowy temat", NEXT: "pojedynczy sygnał" };
   const RING_NAME = { NOW: "TERAZ", NEW: "NOWE", NEXT: "NA HORYZONCIE" };  // w danych kody NOW/NEW/NEXT, na stronie po polsku
+  const RING_LABEL = { NOW: "Teraz", NEW: "Nowe", NEXT: "Na horyzoncie" };  // te same nazwy w legendzie i panelu
   const radarBox = document.getElementById("tr-radar"), drawer = document.getElementById("tr-drawer"), card = drawer.querySelector(".tr-drawer-body"), closeBtn = drawer.querySelector(".tr-close");
   let data, world = "", selected = null;
   const tip = el("div", "tr-tip"); tip.hidden = true; document.body.append(tip);
@@ -133,8 +131,8 @@
     card.replaceChildren();
     const h = el("h2", null, t.name); h.id = "tr-name";
     card.append(el("div", "meta", t.world), h);
-    // rodzaj tematu jak w legendzie: kropka w kolorze pierścienia i opis (nazwa pierścienia jest na radarze)
-    const b = el("div", "tr-ring"); b.append(el("i", { NEW: "new", NEXT: "next" }[t.ring] || null), RING_DESC[t.ring]); card.append(b);
+    // rodzaj tematu jak w legendzie: kropka w kolorze pierścienia, jego nazwa i opis
+    const b = el("div", "tr-ring"); b.append(el("i", { NEW: "new", NEXT: "next" }[t.ring] || null), el("b", null, RING_LABEL[t.ring] + ": "), RING_DESC[t.ring]); card.append(b);
     const metric = (label, val, text) => {
       const m = el("div", "tr-metric"); const bar = el("div", "bar"); const fill = el("b"); fill.style.width = val + "%"; bar.append(fill);
       m.append(el("span", null, label + " " + val), bar, el("span", "hint", text)); return m;
@@ -264,7 +262,7 @@
     if (!data.items.length) { radarBox.replaceChildren(el("p", "tc-empty", "Trendy pojawią się, gdy model opisze tematy odcinków.")); return; }
     const fb = document.getElementById("tr-filters");
     for (const w of ["", ...data.worlds]) {
-      const b = el("button", null, w || "Wszystkie"); b.type = "button"; b.dataset.world = w;
+      const b = el("button", "chip", w || "Wszystkie"); b.type = "button"; b.dataset.world = w;
       b.addEventListener("click", () => filter(w)); fb.append(b);
     }
     radar(); filter("");
@@ -272,20 +270,6 @@
     radarBox.replaceChildren(el("p", "tc-empty", "Nie udało się wczytać trendów."));
   }
 })();
-</script>
-<script src="https://novvicki.pl/api/web.js" async></script>
-<script>
-// Licznik wspólny dla stron novvicki.pl: web.js zgłasza wizytę do Splunka,
-// count.php zwraca łączną liczbę sesji tej strony (cache 1 minuta).
-fetch("https://novvicki.pl/api/count.php?host=" + location.hostname)
-  .then(r => r.ok ? r.json() : null)
-  .then(d => {
-    if (!d || !d.sessions) return;
-    const v = document.getElementById("visits");
-    v.querySelector("b").textContent = d.sessions.toLocaleString("pl-PL");
-    v.hidden = false;
-  })
-  .catch(() => {});
 </script>
 </body>
 </html>

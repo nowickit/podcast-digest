@@ -23,22 +23,23 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
-<link rel="stylesheet" href="style.css?v=202612031500">
+<link rel="stylesheet" href="style.css?v=202612251200">
 </head>
 <body>
 <nav class="tabs" aria-label="Zakładki"><div class="wide tabs-in"><a class="brand" href="./">Samo Sedno</a><a href="./">O projekcie</a><a href="odcinki.html" aria-current="page">Odcinki</a><a href="trendy.html">Trendy</a><a href="testy-ab.html">Testy A/B</a><a href="tworcy.html">Twórcy</a></div></nav>
-<script>{const t=document.querySelector(".tabs-in"),a=t.querySelector("[aria-current]");if(a&&t.scrollWidth>t.clientWidth)t.scrollLeft=a.offsetLeft-(t.clientWidth-a.offsetWidth)/2;}</script>
+<script src="site.js?v=202612251200"></script>
 <div class="wrap">
   <header class="page">
     <h1>Odcinki</h1>
-    <p class="lede">Kliknij tytuł, żeby zacząć od właściwej rozmowy, po reklamach i zapowiedziach. „W skrócie” to sama lista z odpowiedziami na pytania z tytułów i miniatur, „Pełne” to wszystko, co trafia do maila. Na start widać dwa ostatnie tygodnie.</p>
+    <p class="lede">Kliknij tytuł, żeby zacząć od właściwej rozmowy, po reklamach i zapowiedziach.</p>
   </header>
   <main>
     <section>
       <div class="toolbar">
         <div class="view-toggle" id="view" role="group" aria-label="Widok">
-          <button type="button" data-view="krotko">W skrócie</button><button type="button" data-view="pelne">Pełne</button>
+          <button type="button" data-view="krotko" title="Lista z odpowiedziami na pytania z tytułów i miniatur">W skrócie</button><button type="button" data-view="pelne" title="Wszystko, co trafia do maila: streszczenie, clickbait, najciekawsze momenty">Pełne</button>
         </div>
+        <label class="filter-select"><span>Kanał</span><select id="ch-select"></select></label>
       </div>
       <div class="filters" id="filters" role="group" aria-label="Filtr kanałów"></div>
       <div class="episodes" id="episodes"><p class="tc-empty">Wczytuję odcinki…</p></div>
@@ -48,15 +49,14 @@
 </div>
 
 <div class="wrap">
-  <footer>Samo Sedno · Podcast Digest · <a href="mailto:podcast-digest@novvicki.pl">podcast-digest@novvicki.pl</a> · <a href="https://www.facebook.com/sedno.podcast.digest" rel="noopener">Facebook</a> · <a href="feed.xml">RSS</a><span id="visits" hidden> · Odwiedziny: <b></b></span></footer>
+  <footer>Samo Sedno · <a href="./#zapis">Zapisz się na mail</a> · <a href="mailto:podcast-digest@novvicki.pl">podcast-digest@novvicki.pl</a> · <a href="https://www.facebook.com/sedno.podcast.digest" rel="noopener">Facebook</a> · <a href="feed.xml">RSS</a><span id="visits" hidden> · Odwiedziny: <b></b></span></footer>
 </div>
 <script>
 (async () => {
-  const box = document.getElementById("episodes"), filters = document.getElementById("filters");
+  const { el, plural, day } = SS;
+  const box = document.getElementById("episodes"), filters = document.getElementById("filters"), select = document.getElementById("ch-select");
   const updated = document.getElementById("episodes-updated");
-  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
   const link = (href, text, cls) => { const a = el("a", cls, text); a.href = href; a.target = "_blank"; a.rel = "noopener"; return a; };
-  const day = iso => new Date(iso).toLocaleDateString("pl-PL", { day: "2-digit", month: "2-digit" });
   const dur = s => { const m = Math.floor((s || 0) / 60); return m >= 60 ? Math.floor(m / 60) + ":" + String(m % 60).padStart(2, "0") + " h" : m + " min"; };
   const labeled = (label, ...rest) => { const p = el("p"); p.append(el("b", null, label + " "), ...rest); return p; };
 
@@ -147,7 +147,14 @@
     let shownWeeks = WEEKS_START;
     const monday = d => { const m = new Date(d); m.setHours(0, 0, 0, 0); m.setDate(m.getDate() - (m.getDay() + 6) % 7); return m; };
     const thisWeek = monday(new Date()).getTime();
-    const odc = n => n === 1 ? "odcinek" : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? "odcinki" : "odcinków";
+    const odc = n => plural(n, "odcinek", "odcinki", "odcinków");
+    // zachęta do zapisu po pierwszym tygodniu: tu widać, co przychodzi mailem
+    function cta() {
+      const a = el("aside", "cta");
+      a.append(el("p", null, "Dostawaj to mailem: tylko z wybranych kanałów, w wybrane dni, z linkiem do minuty, w której zaczyna się rozmowa."));
+      const b = el("a", "btn btn-primary", "Zapisz się"); b.href = "./#zapis"; a.append(b);
+      return a;
+    }
     function weekLabel(start) {
       const diff = Math.round((thisWeek - start.getTime()) / (7 * 864e5));
       if (diff === 0) return "Ten tydzień";
@@ -174,6 +181,7 @@
         h.append(el("span", "week-n", " · " + w.items.length + " " + odc(w.items.length)));
         box.append(h);
         w.items.forEach(e => box.append(view === "krotko" ? compact(e) : card(e)));
+        if (w === weeks[0]) box.append(cta());
       }
       const rest = weeks.slice(shownWeeks).reduce((n, w) => n + w.items.length, 0);
       if (rest) {
@@ -183,40 +191,29 @@
         box.append(more);
       }
       filters.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", String((c.dataset.ch || null) === active)));
+      select.value = active || "";
       viewBox.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.view === view)));
     }
     viewBox.querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
       view = b.dataset.view; render(); setParam("widok", view === "pelne" ? "pelne" : null);
     }));
+    // filtr kanału: przyciski na szerokim ekranie, lista rozwijana na telefonie (style.css); ten sam stan
+    const pickChannel = ch => { active = ch; shownWeeks = WEEKS_START; render(); setParam("kanal", ch); };
     for (const ch of [null, ...channels]) {
       const b = el("button", "chip", ch || "Wszystkie"); b.type = "button";
       if (ch) b.dataset.ch = ch;
-      b.addEventListener("click", () => { active = ch; shownWeeks = WEEKS_START; render(); setParam("kanal", ch); });
+      b.addEventListener("click", () => pickChannel(ch));
       filters.append(b);
+      const o = el("option", null, ch || "Wszystkie (" + channels.length + ")"); o.value = ch || ""; select.append(o);
     }
+    select.addEventListener("change", () => pickChannel(select.value || null));
     render();
-    const on = filters.querySelector('[aria-pressed="true"]');
-    if (on) filters.scrollLeft = on.offsetLeft - (filters.clientWidth - on.offsetWidth) / 2;  // na telefonie filtry przewijają się w bok
-    updated.textContent = "Ostatnia aktualizacja: " + new Date(data.updated).toLocaleString("pl-PL", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
+    updated.textContent = SS.updated(data.updated);
   } catch {
     box.textContent = "";
     box.append(el("p", "tc-empty", "Nie udało się wczytać odcinków. Odśwież stronę za chwilę."));
   }
 })();
-</script>
-<script src="https://novvicki.pl/api/web.js" async></script>
-<script>
-// Licznik wspólny dla stron novvicki.pl: web.js zgłasza wizytę do Splunka,
-// count.php zwraca łączną liczbę sesji tej strony (cache 1 minuta).
-fetch("https://novvicki.pl/api/count.php?host=" + location.hostname)
-  .then(r => r.ok ? r.json() : null)
-  .then(d => {
-    if (!d || !d.sessions) return;
-    const v = document.getElementById("visits");
-    v.querySelector("b").textContent = d.sessions.toLocaleString("pl-PL");
-    v.hidden = false;
-  })
-  .catch(() => {});
 </script>
 </body>
 </html>

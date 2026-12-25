@@ -23,14 +23,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
-<link rel="stylesheet" href="style.css?v=202612031500">
+<link rel="stylesheet" href="style.css?v=202612251200">
 </head>
 <body>
 <nav class="tabs" aria-label="Zakładki"><div class="wide tabs-in"><a class="brand" href="./">Samo Sedno</a><a href="./" aria-current="page">O projekcie</a><a href="odcinki.html">Odcinki</a><a href="trendy.html">Trendy</a><a href="testy-ab.html">Testy A/B</a><a href="tworcy.html">Twórcy</a></div></nav>
-<script>{const t=document.querySelector(".tabs-in"),a=t.querySelector("[aria-current]");if(a&&t.scrollWidth>t.clientWidth)t.scrollLeft=a.offsetLeft-(t.clientWidth-a.offsetWidth)/2;}</script>
+<script src="site.js?v=202612251200"></script>
 <div class="wrap">
   <header>
-    <span class="label">Podcast Digest · w wybrane dni</span>
+    <span class="label">Podsumowania podcastów · w wybrane dni</span>
     <h1>Samo Sedno</h1>
     <p class="lede">Mail z nowymi odcinkami podcastów z YouTube, w dni, które sam wybierzesz. Przy każdym <strong>link do minuty, w której zaczyna się właściwa rozmowa</strong>, już po zapowiedziach i reklamach, krótkie streszczenie i najciekawsze momenty.</p>
     <div class="actions">
@@ -43,7 +43,7 @@
 <div class="wide">
   <figure class="tape" style="margin:0" aria-label="Pierwsze 6 minut odcinka podzielone na 30-sekundowe bloki">
     <div class="tape-head">
-      <h3>Przykładowy odcinek</h3>
+      <h2>Przykładowy odcinek</h2>
       <span class="label">pierwsze 6 minut, bloki po 30 s</span>
     </div>
     <div class="track">
@@ -80,7 +80,7 @@
     <section>
       <span class="label">Co przychodzi mailem</span>
       <h2>Najpierw lista, potem szczegóły</h2>
-      <p>Mail przychodzi o 6:00 rano w dni, które wybierzesz, i zbiera odcinki od poprzedniej wysyłki. Gdy w Twoich kanałach nic nowego się nie pojawiło, nie przychodzi. Na górze krótka lista: kliknięcie tytułu otwiera odcinek od miejsca, w którym zaczyna się rozmowa. Niżej zwięzłe rozwinięcie. Poniżej prawdziwy mail, skrócony do jednego rozwinięcia.</p>
+      <p>Mail przychodzi o 6:00 rano w dni, które wybierzesz, i zbiera odcinki od poprzedniej wysyłki. Gdy w Twoich kanałach nic nowego się nie pojawiło, nie przychodzi wcale. Na górze krótka lista: kliknięcie tytułu otwiera odcinek od miejsca, w którym zaczyna się rozmowa. Niżej zwięzłe rozwinięcie. Poniżej prawdziwy mail, skrócony do jednego rozwinięcia.</p>
       <div class="mail">
         <div class="mail-head">
           <span class="subject">Samo Sedno: nowe odcinki (2)</span>
@@ -114,49 +114,57 @@
     <section id="zapis">
       <span class="label">Zapis</span>
       <h2>Wybierz kanały i zapisz się</h2>
-      <p>Mail przychodzi tylko z odcinkami z wybranych kanałów, w wybrane dni. Gdy nic nowego się nie pojawi, nie przychodzi.</p>
-      <p class="pick-summary" id="pick-summary" aria-live="polite">Wszystkie kanały (11) · w niedzielę o 6:00</p>
+      <p>Zaznacz kanały i dni, podaj adres e-mail, a dopiszę Cię do listy.</p>
+      <p class="pick-summary" id="pick-summary" aria-live="polite">Wszystkie kanały (13) · w niedzielę o 6:00</p>
       <details class="pick" id="pick">
         <summary>Zmień kanały i dni</summary>
         <div class="pick-body">
           <h3>Kanały</h3>
           <p class="hint"><button type="button" class="linkbtn" id="toggle-all">Odznacz wszystkie</button></p>
           <ul class="channels" id="channels">
-            <li><label for="ch-1"><input type="checkbox" id="ch-1" name="kanal" value="Czasem czuły, czasem barbarzyńca" checked><span><strong>Czasem czuły, czasem barbarzyńca</strong><span>psychologia, relacje, męskość</span></span></label></li>
-            <li><label for="ch-2"><input type="checkbox" id="ch-2" name="kanal" value="Good Times Bad Times Polska" checked><span><strong>Good Times Bad Times Polska</strong><span>gospodarka, geopolityka, historia</span></span></label></li>
-            <li><label for="ch-3"><input type="checkbox" id="ch-3" name="kanal" value="HISTORIA REALNA" checked><span><strong>HISTORIA REALNA</strong><span>historia i geopolityka: II wojna światowa, Rosja, NATO</span></span></label></li>
-            <li><label for="ch-4"><input type="checkbox" id="ch-4" name="kanal" value="Marcin Iwuć" checked><span><strong>Marcin Iwuć</strong><span>finanse osobiste, inwestowanie, IKE i IKZE</span></span></label></li>
-            <li><label for="ch-5"><input type="checkbox" id="ch-5" name="kanal" value="Mateusz Lachowski - Korespondent PL" checked><span><strong>Mateusz Lachowski - Korespondent PL</strong><span>wojna w Ukrainie, front, wojskowość</span></span></label></li>
-            <li><label for="ch-6"><input type="checkbox" id="ch-6" name="kanal" value="Nie wiem, ale się dowiem!" checked><span><strong>Nie wiem, ale się dowiem!</strong><span>społeczeństwo, praca, pokolenia</span></span></label></li>
-            <li><label for="ch-7"><input type="checkbox" id="ch-7" name="kanal" value="Przemek Górczyk Podcast" checked><span><strong>Przemek Górczyk Podcast</strong><span>długie rozmowy z ekspertami: zdrowie, nauka, technologia</span></span></label></li>
-            <li><label for="ch-8"><input type="checkbox" id="ch-8" name="kanal" value="Radio Naukowe" checked><span><strong>Radio Naukowe</strong><span>rozmowy z naukowcami: historia, przyroda, kosmos, psychologia</span></span></label></li>
-            <li><label for="ch-9"><input type="checkbox" id="ch-9" name="kanal" value="Strategy&amp;Future" checked><span><strong>Strategy&amp;Future</strong><span>geopolityka i strategia</span></span></label></li>
-            <li><label for="ch-10"><input type="checkbox" id="ch-10" name="kanal" value="TERAZ WP" checked><span><strong>TERAZ WP</strong><span>rozmowy i debaty: polityka, historia, gospodarka, nauka</span></span></label></li>
-            <li><label for="ch-11"><input type="checkbox" id="ch-11" name="kanal" value="This is IT" checked><span><strong>This is IT</strong><span>Maciej Kawecki: technologia, AI, nauka</span></span></label></li>
+            <li><label for="ch-1"><input type="checkbox" id="ch-1" name="kanal[]" form="signup" value="Czasem czuły, czasem barbarzyńca" checked><span><strong>Czasem czuły, czasem barbarzyńca</strong><span>psychologia, relacje, męskość</span></span></label></li>
+            <li><label for="ch-2"><input type="checkbox" id="ch-2" name="kanal[]" form="signup" value="Good Times Bad Times Polska" checked><span><strong>Good Times Bad Times Polska</strong><span>gospodarka, geopolityka, historia</span></span></label></li>
+            <li><label for="ch-3"><input type="checkbox" id="ch-3" name="kanal[]" form="signup" value="HISTORIA REALNA" checked><span><strong>HISTORIA REALNA</strong><span>historia i geopolityka: II wojna światowa, Rosja, NATO</span></span></label></li>
+            <li><label for="ch-4"><input type="checkbox" id="ch-4" name="kanal[]" form="signup" value="Kanał Otwarty" checked><span><strong>Kanał Otwarty</strong><span>geopolityka, historia, Polska w regionie</span></span></label></li>
+            <li><label for="ch-5"><input type="checkbox" id="ch-5" name="kanal[]" form="signup" value="Marcin Iwuć" checked><span><strong>Marcin Iwuć</strong><span>finanse osobiste, inwestowanie, IKE i IKZE</span></span></label></li>
+            <li><label for="ch-6"><input type="checkbox" id="ch-6" name="kanal[]" form="signup" value="Mateusz Lachowski - Korespondent PL" checked><span><strong>Mateusz Lachowski - Korespondent PL</strong><span>wojna w Ukrainie, front, wojskowość</span></span></label></li>
+            <li><label for="ch-7"><input type="checkbox" id="ch-7" name="kanal[]" form="signup" value="Nie wiem, ale się dowiem!" checked><span><strong>Nie wiem, ale się dowiem!</strong><span>społeczeństwo, praca, pokolenia</span></span></label></li>
+            <li><label for="ch-8"><input type="checkbox" id="ch-8" name="kanal[]" form="signup" value="Piotr Cymcyk - Merytorycznie o Finansach" checked><span><strong>Piotr Cymcyk - Merytorycznie o Finansach</strong><span>inwestowanie, giełda, finanse osobiste</span></span></label></li>
+            <li><label for="ch-9"><input type="checkbox" id="ch-9" name="kanal[]" form="signup" value="Przemek Górczyk Podcast" checked><span><strong>Przemek Górczyk Podcast</strong><span>długie rozmowy z ekspertami: zdrowie, nauka, technologia</span></span></label></li>
+            <li><label for="ch-10"><input type="checkbox" id="ch-10" name="kanal[]" form="signup" value="Radio Naukowe" checked><span><strong>Radio Naukowe</strong><span>rozmowy z naukowcami: historia, przyroda, kosmos, psychologia</span></span></label></li>
+            <li><label for="ch-11"><input type="checkbox" id="ch-11" name="kanal[]" form="signup" value="Strategy&amp;Future" checked><span><strong>Strategy&amp;Future</strong><span>geopolityka i strategia</span></span></label></li>
+            <li><label for="ch-12"><input type="checkbox" id="ch-12" name="kanal[]" form="signup" value="TERAZ WP" checked><span><strong>TERAZ WP</strong><span>rozmowy i debaty: polityka, historia, gospodarka, nauka</span></span></label></li>
+            <li><label for="ch-13"><input type="checkbox" id="ch-13" name="kanal[]" form="signup" value="This is IT" checked><span><strong>This is IT</strong><span>Maciej Kawecki: technologia, AI, nauka</span></span></label></li>
           </ul>
           <p>Lista nie jest zamknięta. Jeśli znasz ciekawy podcast na YouTube, napisz, a mogę go dodać.</p>
           <h3>W które dni?</h3>
-          <p>Mail przychodzi o 6:00 rano w zaznaczone dni i zbiera wszystko od poprzedniej wysyłki.</p>
+          <p>Mail zbiera wszystko od poprzedniej wysyłki, więc wystarczy nawet jeden dzień w tygodniu.</p>
           <div class="days" role="group" aria-label="Dni wysyłki">
-            <label class="day"><input type="checkbox" name="dzien" value="poniedziałek" data-kiedy="w poniedziałek"><span>pn</span></label>
-            <label class="day"><input type="checkbox" name="dzien" value="wtorek" data-kiedy="we wtorek"><span>wt</span></label>
-            <label class="day"><input type="checkbox" name="dzien" value="środa" data-kiedy="w środę"><span>śr</span></label>
-            <label class="day"><input type="checkbox" name="dzien" value="czwartek" data-kiedy="w czwartek"><span>cz</span></label>
-            <label class="day"><input type="checkbox" name="dzien" value="piątek" data-kiedy="w piątek"><span>pt</span></label>
-            <label class="day"><input type="checkbox" name="dzien" value="sobota" data-kiedy="w sobotę"><span>sb</span></label>
-            <label class="day"><input type="checkbox" name="dzien" value="niedziela" data-kiedy="w niedzielę" checked><span>nd</span></label>
+            <label class="day"><input type="checkbox" name="dzien[]" form="signup" value="poniedziałek" data-kiedy="w poniedziałek"><span>pn</span></label>
+            <label class="day"><input type="checkbox" name="dzien[]" form="signup" value="wtorek" data-kiedy="we wtorek"><span>wt</span></label>
+            <label class="day"><input type="checkbox" name="dzien[]" form="signup" value="środa" data-kiedy="w środę"><span>śr</span></label>
+            <label class="day"><input type="checkbox" name="dzien[]" form="signup" value="czwartek" data-kiedy="w czwartek"><span>cz</span></label>
+            <label class="day"><input type="checkbox" name="dzien[]" form="signup" value="piątek" data-kiedy="w piątek"><span>pt</span></label>
+            <label class="day"><input type="checkbox" name="dzien[]" form="signup" value="sobota" data-kiedy="w sobotę"><span>sb</span></label>
+            <label class="day"><input type="checkbox" name="dzien[]" form="signup" value="niedziela" data-kiedy="w niedzielę" checked><span>nd</span></label>
           </div>
         </div>
       </details>
-      <div class="signup">
-        <p class="addr">Napisz na <a class="js-signup" href="mailto:podcast-digest@novvicki.pl?subject=Zapis%20na%20Samo%20Sedno&amp;body=Cze%C5%9B%C4%87%2C%0D%0A%0D%0Achc%C4%99%20dostawa%C4%87%20podsumowania%20podcast%C3%B3w%20na%20ten%20adres.%0D%0A%0D%0AImi%C4%99%3A%20%0D%0A">podcast-digest@novvicki.pl</a>, a dopiszę Cię do listy.</p>
+      <form class="signup" id="signup" action="zapis.php" method="post">
+        <label class="field" for="email"><span>Twój adres e-mail</span>
+          <input type="email" id="email" name="email" required maxlength="200" autocomplete="email" inputmode="email" placeholder="imie@example.com"></label>
+        <label class="field" for="imie"><span>Imię <span class="hint">(nieobowiązkowe)</span></span>
+          <input type="text" id="imie" name="imie" maxlength="60" autocomplete="given-name"></label>
+        <!-- pułapka na boty: ludzie tego pola nie widzą -->
+        <label class="hp" aria-hidden="true">Strona www <input type="text" name="www" tabindex="-1" autocomplete="off"></label>
+        <input type="hidden" name="wszystkie" id="wszystkie" value="">
         <div class="actions">
-          <a class="btn btn-primary js-signup" id="btn-mailto" href="mailto:podcast-digest@novvicki.pl?subject=Zapis%20na%20Samo%20Sedno">Zapisz się mailem</a>
+          <button type="submit" class="btn btn-primary" id="btn-submit">Zapisz się</button>
         </div>
-        <p class="hint">Nie otwiera się poczta? <a id="btn-gmail" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=podcast-digest%40novvicki.pl&amp;su=Zapis%20na%20Samo%20Sedno" target="_blank" rel="noopener">Napisz przez Gmaila</a> albo <button type="button" class="linkbtn" id="copy-addr" data-addr="podcast-digest@novvicki.pl">skopiuj adres</button>.</p>
-        <p class="hint" id="copy-status" role="status" aria-live="polite"></p>
+        <p class="hint" id="signup-status" role="status" aria-live="polite"></p>
+        <p class="hint">Wolisz napisać sam? Wyślij maila na <a class="js-signup" href="mailto:podcast-digest@novvicki.pl?subject=Zapis%20na%20Samo%20Sedno">podcast-digest@novvicki.pl</a>, <a id="btn-gmail" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=podcast-digest%40novvicki.pl&amp;su=Zapis%20na%20Samo%20Sedno" target="_blank" rel="noopener">przez Gmaila</a> albo <button type="button" class="linkbtn" id="copy-addr" data-addr="podcast-digest@novvicki.pl">skopiuj adres</button>.</p>
         <p>Zmienić kanały, dni albo wypisać się możesz w każdej chwili, pisząc na ten sam adres. Każdy dostaje osobną wiadomość, więc nikt nie widzi adresów innych osób.</p>
-      </div>
+      </form>
       <p class="hint">Wolisz czytnik RSS? Wszystkie odcinki są też w kanale <a href="feed.xml">feed.xml</a>, bez zapisu i od razu po analizie.</p>
     </section>
 
@@ -178,7 +186,7 @@
         <li><div><h3>Początek rozmowy</h3><p>Model językowy ocenia każdy blok z pierwszych 12 minut: treść, zapowiedź, reklama, autopromocja albo czołówka. Start to pierwsze 3 minuty treści bez przerwy.</p></div></li>
         <li><div><h3>Miniatura</h3><p>Model wizyjny odczytuje hasło z miniatury. Jeśli mówi coś innego niż tytuł, sprawdzam, co odcinek mówi na ten temat i od której minuty.</p></div></li>
         <li><div><h3>Streszczenie</h3><p>Na podstawie całej rozmowy powstaje streszczenie, ocena, czy tytuł i miniatura nie są clickbaitem, odpowiedź na pytanie z tytułu i z miniatury (gdy je zadają) i 3–4 najciekawsze momenty z czasem.</p></div></li>
-        <li><div><h3>Mail w wybrane dni</h3><p>Nowe odcinki z Twoich kanałów od poprzedniej wysyłki trafiają do jednego maila, o 6:00 rano. Na bieżąco są też w zakładce <a href="odcinki.html">Odcinki</a>.</p></div></li>
+        <li><div><h3>Mail w wybrane dni</h3><p>Nowe odcinki z Twoich kanałów od poprzedniej wysyłki trafiają do jednego maila. Na bieżąco są też w zakładce <a href="odcinki.html">Odcinki</a>.</p></div></li>
       </ol>
     </section>
 
@@ -203,36 +211,42 @@
     <section id="prywatnosc">
       <span class="label">Prywatność</span>
       <h2>Bez ciasteczek</h2>
-      <p>Strona nie używa ciasteczek i nie zapisuje adresu IP. Zapisuję tylko dwie rzeczy:</p>
+      <p>Strona nie używa ciasteczek i nie zapisuje adresu IP. Zapisuję tylko trzy rzeczy:</p>
       <ul>
-        <li><strong>Liczbę wizyt.</strong> Jedna na sesję, z ogólnymi kategoriami: przeglądarka, system, rodzaj urządzenia, język, motyw, przybliżona szerokość ekranu, kraj (ze strefy czasowej) i strona, z której przyszła wizyta. Nie da się z tego ustalić, kim jesteś.</li>
+        <li><strong>Liczbę wizyt.</strong> Jedna na sesję, z ogólnymi kategoriami: przeglądarka, system, rodzaj urządzenia, język, motyw, przybliżona szerokość ekranu i strona, z której przyszła wizyta. Serwer ustala też z adresu IP przybliżone miejsce (kraj, region, miasto) i dostawcę internetu, po czym adres odrzuca. Wizyty z jednego dnia łączy jednodniowy, nieodwracalny skrót, który następnego dnia jest już inny. Nie da się z tego ustalić, kim jesteś.</li>
+        <li><strong>Kliknięcia w linki do odcinków</strong> (z maila, strony, Facebooka i RSS): który odcinek, skąd było kliknięcie i z jakiego urządzenia, z tym samym przybliżonym miejscem.</li>
         <li><strong>Adres e-mail, jeśli się zapiszesz.</strong> Służy tylko do wysyłki maila. Wypisanie to jedna wiadomość.</li>
       </ul>
+      <p>Gdy przeglądarka wysyła sygnał „Do Not Track” albo „Global Privacy Control”, wizyta i kliknięcie trafiają tylko do ogólnych liczników, bez szczegółów (miasta, dostawcy internetu, odcinka).</p>
       <p>Żeby nie liczyć tej samej wizyty dwa razy, przeglądarka trzyma znacznik w pamięci karty. Znika po jej zamknięciu i nie trafia na serwer.</p>
     </section>
   </main>
 </div>
 
 <div class="wrap">
-  <footer>Samo Sedno · Podcast Digest · <a href="mailto:podcast-digest@novvicki.pl">podcast-digest@novvicki.pl</a> · <a href="https://www.facebook.com/sedno.podcast.digest" rel="noopener">Facebook</a> · <a href="feed.xml">RSS</a><span id="visits" hidden> · Odwiedziny: <b></b></span></footer>
+  <footer>Samo Sedno · <a href="./#zapis">Zapisz się na mail</a> · <a href="mailto:podcast-digest@novvicki.pl">podcast-digest@novvicki.pl</a> · <a href="https://www.facebook.com/sedno.podcast.digest" rel="noopener">Facebook</a> · <a href="feed.xml">RSS</a><span id="visits" hidden> · Odwiedziny: <b></b></span></footer>
 </div>
 <script>
 (() => {
+  const { el, plural } = SS;
   const ADDR = "podcast-digest@novvicki.pl";
   const SUBJECT = "Zapis na Samo Sedno";
-  const boxes = [...document.querySelectorAll('input[name="kanal"]')];
-  const days = [...document.querySelectorAll('input[name="dzien"]')];
-  const status = document.getElementById("copy-status");
+  const list = document.getElementById("channels");
+  const boxes = () => [...document.querySelectorAll('input[name="kanal[]"]')];
+  const days = [...document.querySelectorAll('input[name="dzien[]"]')];
+  const form = document.getElementById("signup");
+  const submit = document.getElementById("btn-submit");
+  const status = document.getElementById("signup-status");
   const toggle = document.getElementById("toggle-all");
   const summary = document.getElementById("pick-summary");
   const pick = document.getElementById("pick");
-  const kanaly = n => n === 1 ? "kanał" : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? "kanały" : "kanałów";
+  const all = document.getElementById("wszystkie");
 
   // podsumowanie wyboru widoczne także przy zwiniętej liście
   function describe() {
-    const n = boxes.filter(b => b.checked).length;
+    const bs = boxes(), n = bs.filter(b => b.checked).length;
     const chosenDays = days.filter(d => d.checked);
-    const chan = n === boxes.length ? "Wszystkie kanały (" + n + ")" : n ? n + " " + kanaly(n) : "Brak kanałów";
+    const chan = n === bs.length ? "Wszystkie kanały (" + n + ")" : n ? n + " " + plural(n, "kanał", "kanały", "kanałów") : "Brak kanałów";
     const when = chosenDays.length === 7 ? "codziennie"
       : chosenDays.length === 1 ? chosenDays[0].dataset.kiedy
       : chosenDays.length ? "w dni: " + chosenDays.map(d => d.nextElementSibling.textContent).join(", ")
@@ -240,41 +254,88 @@
     return chan + " · " + when + (chosenDays.length ? " o 6:00" : "");
   }
 
+  // treść maila dla tych, którzy wolą napisać sami (mailto i Gmail)
   function body(nl) {
-    const chosen = boxes.filter(b => b.checked).map(b => b.value);
-    const list = chosen.length === boxes.length
-      ? "wszystkich kanałów"
-      : "tych kanałów:" + nl + chosen.map(c => "- " + c).join(nl);
+    const bs = boxes(), chosen = bs.filter(b => b.checked).map(b => b.value);
+    const what = chosen.length === bs.length ? "wszystkich kanałów" : "tych kanałów:" + nl + chosen.map(c => "- " + c).join(nl);
     const when = days.filter(d => d.checked).map(d => d.value).join(", ");
-    return "Cześć," + nl + nl + "chcę dostawać podsumowania " + list + nl + nl + "Dni: " + when + nl + nl + "Imię: " + nl;
+    return "Cześć," + nl + nl + "chcę dostawać podsumowania " + what + nl + nl + "Dni: " + when + nl + nl + "Imię: " + nl;
   }
 
   function update() {
-    const none = !boxes.some(b => b.checked) || !days.some(d => d.checked);
+    const bs = boxes(), anyCh = bs.some(b => b.checked), anyDay = days.some(d => d.checked);
     const mailto = "mailto:" + ADDR + "?subject=" + encodeURIComponent(SUBJECT) + "&body=" + encodeURIComponent(body("\r\n"));
     const gmail = "https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(ADDR) +
       "&su=" + encodeURIComponent(SUBJECT) + "&body=" + encodeURIComponent(body("\n"));
     document.querySelectorAll(".js-signup").forEach(a => a.href = mailto);
     document.getElementById("btn-gmail").href = gmail;
-    ["btn-mailto", "btn-gmail"].forEach(id => document.getElementById(id).setAttribute("aria-disabled", none));
-    status.textContent = !boxes.some(b => b.checked) ? "Zaznacz co najmniej jeden kanał."
-      : !days.some(d => d.checked) ? "Zaznacz co najmniej jeden dzień." : "";
-    toggle.textContent = boxes.some(b => b.checked) ? "Odznacz wszystkie" : "Zaznacz wszystkie";
+    if (!status.classList.contains("ok")) submit.setAttribute("aria-disabled", String(!anyCh || !anyDay));  // po wysłaniu zostaje wyłączony
+    all.value = bs.every(b => b.checked) ? "1" : "";
+    if (!status.dataset.sent) status.textContent = !anyCh ? "Zaznacz co najmniej jeden kanał." : !anyDay ? "Zaznacz co najmniej jeden dzień." : "";
+    toggle.textContent = anyCh ? "Odznacz wszystkie" : "Zaznacz wszystkie";
     summary.textContent = describe();
-    if (none) pick.open = true;  // brak wyboru: pokaż, co trzeba zaznaczyć
+    if (!anyCh || !anyDay) pick.open = true;  // brak wyboru: pokaż, co trzeba zaznaczyć
   }
 
-  [...boxes, ...days].forEach(b => b.addEventListener("change", update));
+  // kanał dodany w workerze, a jeszcze nie na tej liście: dopisujemy go z data/tworcy.json (bez opisu)
+  fetch("data/tworcy.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(d => {
+    if (!d) return;
+    const have = new Set(boxes().map(b => b.value));
+    for (const c of d.items.map(i => i.channel).filter(c => !have.has(c))) {
+      const li = el("li"), label = el("label"), box = el("input"), id = "ch-" + (boxes().length + 1);
+      label.htmlFor = box.id = id;
+      Object.assign(box, { type: "checkbox", name: "kanal[]", value: c, checked: true });
+      box.setAttribute("form", "signup");
+      box.addEventListener("change", update);
+      const txt = el("span"); txt.append(el("strong", null, c));
+      label.append(box, txt); li.append(label);
+      const next = [...list.children].find(x => x.querySelector("input").value.localeCompare(c, "pl") > 0);
+      list.insertBefore(li, next || null);
+    }
+    update();
+  }).catch(() => {});
+
+  [...boxes(), ...days].forEach(b => b.addEventListener("change", update));
   toggle.addEventListener("click", () => {
-    const check = !boxes.some(b => b.checked);
-    boxes.forEach(b => b.checked = check);
+    const check = !boxes().some(b => b.checked);
+    boxes().forEach(b => b.checked = check);
     update();
   });
+
+  // wysyłka formularza bez przeładowania; bez JS formularz idzie zwykłym POST-em i wraca z ?zapis=ok|blad
+  const FAIL = "Nie udało się wysłać zgłoszenia. Napisz po prostu maila na " + ADDR + ", dopiszę Cię ręcznie.";
+  const OK = "Dziękuję! Zgłoszenie dotarło, dopiszę Cię do listy. Pierwszy mail przyjdzie w najbliższy wybrany dzień po dopisaniu.";
+  function done(text, ok) {
+    status.textContent = text; status.dataset.sent = "1";
+    status.classList.toggle("ok", ok); status.classList.toggle("err", !ok);
+    if (ok) { submit.textContent = "Wysłane"; submit.setAttribute("aria-disabled", "true"); }
+  }
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    if (submit.getAttribute("aria-disabled") === "true") return;
+    if (!form.reportValidity()) return;
+    submit.setAttribute("aria-disabled", "true"); submit.textContent = "Wysyłam…";
+    try {
+      const r = await fetch(form.action, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } });
+      const d = await r.json().catch(() => ({}));
+      if (r.ok && d.ok) return done(OK, true);
+      submit.textContent = "Zapisz się"; submit.setAttribute("aria-disabled", "false");
+      status.dataset.sent = "";
+      status.textContent = d.error === "email" ? "Sprawdź adres e-mail." : d.error === "limit" ? "Za dużo zgłoszeń w tej godzinie. " + FAIL : FAIL;
+      status.classList.add("err");
+    } catch {
+      submit.textContent = "Zapisz się"; submit.setAttribute("aria-disabled", "false");
+      status.textContent = FAIL; status.classList.add("err");
+    }
+  });
+  const back = new URLSearchParams(location.search).get("zapis");
+  if (back) done(back === "ok" ? OK : FAIL, back === "ok");
+
   update();
 })();
 document.getElementById("copy-addr").addEventListener("click", async (e) => {
   const addr = e.currentTarget.dataset.addr;
-  const status = document.getElementById("copy-status");
+  const status = document.getElementById("signup-status");
   try {
     await navigator.clipboard.writeText(addr);
     status.textContent = "Skopiowano " + addr + ". Wklej go w nowej wiadomości w swojej poczcie.";
@@ -282,20 +343,6 @@ document.getElementById("copy-addr").addEventListener("click", async (e) => {
     status.textContent = "Nie udało się skopiować. Adres: " + addr;
   }
 });
-</script>
-<script src="https://novvicki.pl/api/web.js" async></script>
-<script>
-// Licznik wspólny dla stron novvicki.pl: web.js zgłasza wizytę do Splunka,
-// count.php zwraca łączną liczbę sesji tej strony (cache 1 minuta).
-fetch("https://novvicki.pl/api/count.php?host=" + location.hostname)
-  .then(r => r.ok ? r.json() : null)
-  .then(d => {
-    if (!d || !d.sessions) return;
-    const v = document.getElementById("visits");
-    v.querySelector("b").textContent = d.sessions.toLocaleString("pl-PL");
-    v.hidden = false;
-  })
-  .catch(() => {});
 </script>
 </body>
 </html>

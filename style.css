@@ -1,4 +1,5 @@
-/* Paleta: szarości + czerwień jako jedyny kolor.
+/* Paleta: szarości + czerwień jako jedyny kolor. Czerwień tylko dla marki (logo, etykiety sekcji, aktywna zakładka),
+   przycisków zapisu i reklamy/clickbaitu; zaznaczenie (filtry, przełączniki, dni) zawsze w kolorze tekstu.
    Layout: jedna kolumna do czytania (~42rem) + szeroka "taśma" osi czasu odcinka w nagłówku */
 :root {
   --paper: #f4f4f4;
@@ -82,7 +83,7 @@ header { padding-block: 3.5rem 2.5rem; display: grid; gap: 1.25rem; }
   padding: 1.25rem 1.25rem 1rem; display: grid; gap: 0.9rem;
 }
 .tape-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1rem; align-items: baseline; }
-.tape-head h3 { font-size: 1rem; }
+.tape-head h2 { font-size: 1rem; font-weight: 500; }
 .track { position: relative; padding-top: 2.1rem; }
 .blocks { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 3px; }
 .blk { height: 2.6rem; border-radius: 3px; background: var(--content); opacity: 0.85; }
@@ -205,8 +206,9 @@ header.page h1 { font-size: clamp(2rem, 6vw, 2.8rem); }
 
 /* ---------- odcinki ---------- */
 .filters { display: flex; flex-wrap: wrap; gap: 0.4rem; }
-.chip { font: inherit; font-size: 0.88rem; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 0.3rem 0.8rem; cursor: pointer; }
-.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--paper); }
+/* jeden wygląd zaznaczenia na całej stronie: filtry (Odcinki, Trendy) i przełącznik widoku */
+.chip { font: inherit; font-size: 0.88rem; font-weight: 600; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 0.45rem 0.95rem; min-height: 2.5rem; cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
 .chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .episodes { display: grid; gap: 1rem; }
 .ep { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1.1rem; display: grid; gap: 0.45rem; }
@@ -249,23 +251,18 @@ header.page h1 { font-size: clamp(2rem, 6vw, 2.8rem); }
 .red { color: var(--ad); }
 main section > .label { color: var(--ad); }
 .steps li::before { border-color: var(--ad); color: var(--ad); }
-.btn.js-signup { background: var(--ad); color: #fff; }
 .btn-ghost { color: var(--ad); box-shadow: inset 0 0 0 1.5px var(--ad); }
 
 /* linki w kolorze tekstu: podkreślenie z odstępem */
 a { text-underline-offset: 0.15em; }
-.channels input { accent-color: var(--ad); }
 .seg-trochę { color: var(--ink); }  /* czytelna liczba na jasnej szarości */
 
-/* ---------- W skrócie: czerwone akcenty ---------- */
-.sk-arrow { color: var(--ad); font-size: 0.85rem; }
-.sk-title:hover { color: var(--ad); text-decoration-color: var(--ad); }
-.sk-answer b { color: var(--ad); }
-.chip[aria-pressed="true"] { background: var(--ad); border-color: var(--ad); color: #fff; }
+/* ---------- W skrócie ---------- */
+.sk-arrow { color: var(--muted); font-size: 0.85rem; }
 
 /* Twórcy: nazwa kanału prowadzi do jego odcinków */
 .cr-link { color: var(--ink); text-decoration: none; }
-.cr-link:hover { color: var(--ad); text-decoration: underline; }
+.cr-link:hover { text-decoration: underline; }
 
 /* ---------- przyciski ---------- */
 .btn-primary { background: var(--ad); color: #fff; }
@@ -284,7 +281,7 @@ section[id] { scroll-margin-top: 4.5rem; }
 /* ---------- przełącznik widoku w Odcinkach ---------- */
 .toolbar { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; }
 .view-toggle { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--surface); }
-.view-toggle button { font: inherit; font-size: 0.92rem; font-weight: 600; border: 0; background: none; color: var(--muted); padding: 0.4rem 0.9rem; cursor: pointer; }
+.view-toggle button { font: inherit; font-size: 0.92rem; font-weight: 600; border: 0; background: none; color: var(--muted); padding: 0.4rem 0.95rem; min-height: 2.5rem; cursor: pointer; }
 .view-toggle button + button { border-left: 1px solid var(--line); }
 .view-toggle button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
 .view-toggle button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
@@ -297,17 +294,16 @@ section[id] { scroll-margin-top: 4.5rem; }
 /* ---------- telefon: menu i filtry w jednym rzędzie, przewijane w bok ---------- */
 .tabs-in { position: relative; }
 @media (max-width: 600px) {
-  .tabs-in, .filters {
+  .tabs-in {
     flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
     mask-image: linear-gradient(to right, #000 calc(100% - 2rem), transparent);
     -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 2rem), transparent);
   }
-  .tabs-in::-webkit-scrollbar, .filters::-webkit-scrollbar { display: none; }
+  .tabs-in::-webkit-scrollbar { display: none; }
   .tabs-in { gap: 1.1rem; padding-right: 2rem; }
   .tabs a { white-space: nowrap; flex: none; }
-  .tabs .brand { margin-right: 0.25rem; }
-  .filters { position: relative; padding-right: 2rem; padding-bottom: 2px; }
-  .chip { white-space: nowrap; flex: none; }
+  /* logo przyklejone z lewej: zakładki przewijają się pod nim, logo nigdy nie jest ucięte */
+  .tabs .brand { margin-right: 0; padding-right: 0.6rem; position: sticky; left: 0; z-index: 1; background: var(--paper); box-shadow: 0.6rem 0 0.6rem var(--paper); }
 }
 
 /* ---------- dni wysyłki ---------- */
@@ -319,14 +315,14 @@ section[id] { scroll-margin-top: 4.5rem; }
   border: 1px solid var(--line); border-radius: 8px; background: var(--surface);
   font-family: var(--f-mono); font-size: 0.9rem; font-weight: 600; color: var(--muted);
 }
-.day input:checked + span { background: var(--ad); border-color: var(--ad); color: #fff; }
+.day input:checked + span { background: var(--ink); border-color: var(--ink); color: var(--paper); }
 .day input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 /* ---------- Zapis: kanały i dni zwinięte, widać samo podsumowanie wyboru ---------- */
 .pick-summary { font-family: var(--f-display); font-size: 1.15rem; font-weight: 500; }
 .pick > summary {
   list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 0.45rem;
-  font-weight: 600; color: var(--ad); padding-block: 0.2rem;
+  font-weight: 600; color: var(--accent); padding-block: 0.2rem;
 }
 .pick > summary::-webkit-details-marker { display: none; }
 .pick > summary::before {
@@ -373,3 +369,26 @@ section[id] { scroll-margin-top: 4.5rem; }
 .wk-q { font-weight: 600; margin: 0; }
 .wk-topic { display: grid; gap: 0.4rem; padding-left: 0.9rem; border-left: 3px solid var(--ad); }
 .wk-voices { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.35rem; }
+
+/* ---------- Odcinki: lista kanałów na telefonie ---------- */
+.filter-select { display: none; align-items: center; gap: 0.5rem; font-weight: 600; font-size: 0.92rem; }
+.filter-select select { font: inherit; font-weight: 400; min-height: 2.5rem; max-width: 15rem; padding: 0.3rem 0.6rem; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); }
+/* Odcinki: 14 przycisków kanałów nie mieści się na telefonie, zamiast nich lista rozwijana (po regułach ogólnych) */
+@media (max-width: 600px) {
+  #filters { display: none; }
+  .filter-select { display: flex; }
+}
+
+/* ---------- Odcinki: zachęta do zapisu po pierwszym tygodniu ---------- */
+.cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 1rem; margin-block: 1rem 0.5rem;
+  padding: 1rem 1.1rem; background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--ad); border-radius: 10px; }
+.cta p { flex: 1 1 16rem; font-weight: 600; }
+
+/* ---------- Zapis: formularz ---------- */
+.field { display: grid; gap: 0.3rem; font-weight: 600; }
+.field .hint { font-weight: 400; }
+.field input { font: inherit; font-weight: 400; min-height: 2.75rem; padding: 0.5rem 0.75rem; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink); width: 100%; max-width: 26rem; }
+.field input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }  /* pułapka na boty */
+#signup-status.ok { color: var(--ink); font-weight: 600; }
+#signup-status.err { color: var(--ad); }

@@ -23,11 +23,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
-<link rel="stylesheet" href="style.css?v=202612031500">
+<link rel="stylesheet" href="style.css?v=202612251200">
 </head>
 <body>
 <nav class="tabs" aria-label="Zakładki"><div class="wide tabs-in"><a class="brand" href="./">Samo Sedno</a><a href="./">O projekcie</a><a href="odcinki.html">Odcinki</a><a href="trendy.html">Trendy</a><a href="testy-ab.html">Testy A/B</a><a href="tworcy.html" aria-current="page">Twórcy</a></div></nav>
-<script>{const t=document.querySelector(".tabs-in"),a=t.querySelector("[aria-current]");if(a&&t.scrollWidth>t.clientWidth)t.scrollLeft=a.offsetLeft-(t.clientWidth-a.offsetWidth)/2;}</script>
+<script src="site.js?v=202612251200"></script>
 <div class="wrap">
   <header class="page">
     <h1>Twórcy</h1>
@@ -56,15 +56,14 @@
 </div>
 
 <div class="wrap">
-  <footer>Samo Sedno · Podcast Digest · <a href="mailto:podcast-digest@novvicki.pl">podcast-digest@novvicki.pl</a> · <a href="https://www.facebook.com/sedno.podcast.digest" rel="noopener">Facebook</a> · <a href="feed.xml">RSS</a><span id="visits" hidden> · Odwiedziny: <b></b></span></footer>
+  <footer>Samo Sedno · <a href="./#zapis">Zapisz się na mail</a> · <a href="mailto:podcast-digest@novvicki.pl">podcast-digest@novvicki.pl</a> · <a href="https://www.facebook.com/sedno.podcast.digest" rel="noopener">Facebook</a> · <a href="feed.xml">RSS</a><span id="visits" hidden> · Odwiedziny: <b></b></span></footer>
 </div>
 <script>
 (async () => {
   const box = document.getElementById("creators"), updated = document.getElementById("creators-updated");
-  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
-  const day = iso => new Date(iso).toLocaleDateString("pl-PL", { day: "2-digit", month: "2-digit" });
+  const { el, plural, day } = SS;
   const mmss = s => Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
-  const odc = n => n === 1 ? "odcinek" : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? "odcinki" : "odcinków";
+  const odc = n => plural(n, "odcinek", "odcinki", "odcinków");
   const MIN_RATED = 5;  // od ilu ocenionych odcinków pokazywać procent
   const row = (label, ...content) => { const r = el("div", "cr-row"); r.append(el("span", "cr-label", label)); const v = el("span", "cr-val"); v.append(...content); r.append(v); return r; };
 
@@ -100,26 +99,12 @@
     box.textContent = "";
     if (!data.items.length) box.append(el("p", "tc-empty", "Brak danych."));
     [...data.items].sort((x, y) => x.channel.localeCompare(y.channel, "pl")).forEach(c => box.append(card(c)));
-    updated.textContent = "Ostatnia aktualizacja: " + new Date(data.updated).toLocaleString("pl-PL", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
+    updated.textContent = SS.updated(data.updated);
   } catch {
     box.textContent = "";
     box.append(el("p", "tc-empty", "Nie udało się wczytać statystyki. Odśwież stronę za chwilę."));
   }
 })();
-</script>
-<script src="https://novvicki.pl/api/web.js" async></script>
-<script>
-// Licznik wspólny dla stron novvicki.pl: web.js zgłasza wizytę do Splunka,
-// count.php zwraca łączną liczbę sesji tej strony (cache 1 minuta).
-fetch("https://novvicki.pl/api/count.php?host=" + location.hostname)
-  .then(r => r.ok ? r.json() : null)
-  .then(d => {
-    if (!d || !d.sessions) return;
-    const v = document.getElementById("visits");
-    v.querySelector("b").textContent = d.sessions.toLocaleString("pl-PL");
-    v.hidden = false;
-  })
-  .catch(() => {});
 </script>
 </body>
 </html>
