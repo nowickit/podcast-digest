@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T12:52:16+00:00",
+  "updated": "2026-12-25T14:53:07+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -3970,6 +3970,38 @@
       "description": "David Lisnard staje się istotnym graczem francuskiej prawicy i ma szansę pokonać Marine Le Pen w drugiej turze wyborów."
     },
     {
+      "name": "Relacje z Polską",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-11T14:07:32+00:00",
+      "last": "2026-12-21T05:00:20+00:00",
+      "items": [
+        {
+          "id": "ktVok4MnRQM",
+          "channel": "Kanał Otwarty",
+          "title": "21.12: Trump  grozi wycofaniem  wojsk z Korei Południowej, starcia w Izraelu, protest pracowników",
+          "published": "2026-12-21T05:00:20+00:00",
+          "claim": "Polska ponownie otworzyła ambasadę w Syrii po czternastu latach przerwy",
+          "t": "9:00",
+          "url": "https://podcast-digest.novvicki.pl/o/ktVok4MnRQM?t=540&s=site&k=moment"
+        },
+        {
+          "id": "OaJUvtFzXYk",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Wstrząs polityczny w Izraelu. Bójki w Kensecie. Natanjahu odchodzi, ale czy zatonie?",
+          "published": "2026-12-11T14:07:32+00:00",
+          "claim": "Współpraca z Polską może być utrudniona przez powiązania Yaira Lapida z lewicą",
+          "t": "44:52",
+          "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=2692&s=site&k=moment"
+        }
+      ],
+      "hype": 5,
+      "impact": 8,
+      "description": "Polska wznowiła działalność ambasady w Syrii po czternastu latach. Jednocześnie powiązania Yaira Lapida z lewicą mogą utrudnić współpracę z Polską."
+    },
+    {
       "name": "Teorie spiskowe",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
@@ -4743,38 +4775,6 @@
       "hype": 5,
       "impact": 8,
       "description": "Kolebka Słowian znajdowała się między Wisłą a Dnieprem. Badania genetyczne potwierdzają obecność ich przodków na ziemiach polskich od III wieku."
-    },
-    {
-      "name": "Relacje z Polską",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 1,
-      "first": "2026-12-11T14:07:32+00:00",
-      "last": "2026-12-21T05:00:20+00:00",
-      "items": [
-        {
-          "id": "ktVok4MnRQM",
-          "channel": "Kanał Otwarty",
-          "title": "21.12: Trump  grozi wycofaniem  wojsk z Korei Południowej, starcia w Izraelu, protest pracowników",
-          "published": "2026-12-21T05:00:20+00:00",
-          "claim": "Polska ponownie otworzyła ambasadę w Syrii po czternastu latach przerwy",
-          "t": "9:00",
-          "url": "https://podcast-digest.novvicki.pl/o/ktVok4MnRQM?t=540&s=site&k=moment"
-        },
-        {
-          "id": "OaJUvtFzXYk",
-          "channel": "Kanał Otwarty",
-          "title": "Paweł Rakowski: Wstrząs polityczny w Izraelu. Bójki w Kensecie. Natanjahu odchodzi, ale czy zatonie?",
-          "published": "2026-12-11T14:07:32+00:00",
-          "claim": "Współpraca z Polską może być utrudniona przez powiązania Yaira Lapida z lewicą",
-          "t": "44:52",
-          "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=2692&s=site&k=moment"
-        }
-      ],
-      "hype": 5,
-      "impact": 8,
-      "description": "Polska wznowiła działalność ambasady w Syrii po czternastu latach. Jednocześnie powiązania Yaira Lapida z lewicą mogą utrudnić współpracę z Polską."
     },
     {
       "name": "Wymiana jeńców",
