@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T09:27:39+00:00",
+  "updated": "2026-12-26T18:50:57+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -3083,6 +3083,47 @@
       "description": "Wellness obejmuje dążenie do zdrowia w longevity, dyscyplinę treningową w odchudzaniu oraz komercjalizację nawyków na TikToku. Odcinki różnią się podejściem od zdrowia jako celu biologicznego po symbol statusu."
     },
     {
+      "name": "Polityka we Francji",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 3,
+      "channels": 2,
+      "first": "2026-12-11T07:00:10+00:00",
+      "last": "2026-12-26T17:57:03+00:00",
+      "items": [
+        {
+          "id": "lHGjsj_5lf0",
+          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+          "title": "6 wydarzeń, które zatrzęsą giełdą w 2027 roku. Przygotuj swój portfel!",
+          "published": "2026-12-26T17:57:03+00:00",
+          "claim": "Wybory we Francji mogą zwiększyć premię za ryzyko polityczne.",
+          "t": "6:05",
+          "url": "https://podcast-digest.novvicki.pl/o/lHGjsj_5lf0?t=365&s=site&k=moment"
+        },
+        {
+          "id": "OqhTJnKP8uw",
+          "channel": "Kanał Otwarty",
+          "title": "Nowy rywal Marine Le Pen. Kim jest David Lisnard, który chce zmienić Francję? Jędrzej Bielecki",
+          "published": "2026-12-14T12:38:54+00:00",
+          "claim": "David Lisnard jest kandydatem mającym szansę pokonać Marine Le Pen w drugiej turze wyborów",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/OqhTJnKP8uw?t=72&s=site&k=start"
+        },
+        {
+          "id": "-C6Oysa6ZiU",
+          "channel": "Kanał Otwarty",
+          "title": "Francuz, który od 30 lat mieszka w Polsce. Co go urzekło? Oliver Bault, Kamila Baranowska",
+          "published": "2026-12-11T07:00:10+00:00",
+          "claim": "David Lisnard staje się nowym istotnym graczem francuskiej prawicy",
+          "t": "2:04",
+          "url": "https://podcast-digest.novvicki.pl/o/-C6Oysa6ZiU?t=124&s=site&k=moment"
+        }
+      ],
+      "hype": 7,
+      "impact": 15,
+      "description": "Wybory we Francji mogą zwiększyć premię za ryzyko polityczne. David Lisnard jest istotnym graczem prawicy z szansą na pokonanie Marine Le Pen w drugiej turze."
+    },
+    {
       "name": "Postrzeganie Polaków",
       "world": "Historia",
       "ring": "NOW",
@@ -3763,38 +3804,6 @@
       "description": "Podcasty wskazują na patriotyzm i poczucie obowiązku w sytuacjach ekstremalnych oraz określają górną granicę ofiar powstania na 100 tysięcy."
     },
     {
-      "name": "Psychologia ustalania cen",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NOW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-11-23T16:48:51+00:00",
-      "last": "2026-11-26T18:00:29+00:00",
-      "items": [
-        {
-          "id": "TvlsJ0155RE",
-          "channel": "TERAZ WP",
-          "title": "Jak wygląda proces ustalania cen w firmach? | Maciej Kraus | TERAZ Korościel #9",
-          "published": "2026-11-26T18:00:29+00:00",
-          "claim": "Wartość towaru jest kreowana w głowie klienta poprzez emocje i sztuczne punkty odniesienia",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=91&s=site&k=start"
-        },
-        {
-          "id": "DdPoXVdCOj0",
-          "channel": "Marcin Iwuć",
-          "title": "Jak nie dać się nabrać na promocje? 5 sposobów",
-          "published": "2026-11-23T16:48:51+00:00",
-          "claim": "Historia cen w serwisie Ceneo pozwala uniknąć sztucznych podwyżek przed Black Friday",
-          "t": "9:55",
-          "url": "https://podcast-digest.novvicki.pl/o/DdPoXVdCOj0?t=595&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 15,
-      "description": "Firmy opierają ceny na psychologii konsumenta i percepcji wartości. Historia cen w serwisie Ceneo pomaga wykryć sztuczne podwyżki przed Black Friday."
-    },
-    {
       "name": "Rosyjska ideologia",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
@@ -4051,38 +4060,6 @@
       "description": "Podcasty wskazują na zmuszanie Polaków do pracy w Rzeszy oraz sytuację, w której ojciec Janiny uniknął aresztowania podczas łapanki dzięki blefowi."
     },
     {
-      "name": "Polityka we Francji",
-      "world": "Geopolityka i wojna",
-      "ring": "NOW",
-      "episodes": 2,
-      "channels": 1,
-      "first": "2026-12-11T07:00:10+00:00",
-      "last": "2026-12-14T12:38:54+00:00",
-      "items": [
-        {
-          "id": "OqhTJnKP8uw",
-          "channel": "Kanał Otwarty",
-          "title": "Nowy rywal Marine Le Pen. Kim jest David Lisnard, który chce zmienić Francję? Jędrzej Bielecki",
-          "published": "2026-12-14T12:38:54+00:00",
-          "claim": "David Lisnard jest kandydatem mającym szansę pokonać Marine Le Pen w drugiej turze wyborów",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/OqhTJnKP8uw?t=72&s=site&k=start"
-        },
-        {
-          "id": "-C6Oysa6ZiU",
-          "channel": "Kanał Otwarty",
-          "title": "Francuz, który od 30 lat mieszka w Polsce. Co go urzekło? Oliver Bault, Kamila Baranowska",
-          "published": "2026-12-11T07:00:10+00:00",
-          "claim": "David Lisnard staje się nowym istotnym graczem francuskiej prawicy",
-          "t": "2:04",
-          "url": "https://podcast-digest.novvicki.pl/o/-C6Oysa6ZiU?t=124&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": "David Lisnard staje się istotnym graczem francuskiej prawicy i ma szansę pokonać Marine Le Pen w drugiej turze wyborów."
-    },
-    {
       "name": "Teorie spiskowe",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
@@ -4269,6 +4246,56 @@
       "description": "Bezpieczeństwo państw bałtyckich wiąże się z zagrożeniem atakiem Rosji przez Łotwę oraz prorosyjskimi sympatiami w Dyneburgu. Polska deklaruje wsparcie militarne dla Litwy, podczas gdy pojawiają się obawy przed działaniami zielonych ludzików i powstaniem Narewskiej Republiki Ludowej."
     },
     {
+      "name": "Wybory 2027",
+      "world": "Polityka w Polsce",
+      "ring": "NEW",
+      "episodes": 4,
+      "channels": 3,
+      "first": "2026-12-15T13:06:42+00:00",
+      "last": "2026-12-26T17:57:03+00:00",
+      "items": [
+        {
+          "id": "lHGjsj_5lf0",
+          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+          "title": "6 wydarzeń, które zatrzęsą giełdą w 2027 roku. Przygotuj swój portfel!",
+          "published": "2026-12-26T17:57:03+00:00",
+          "claim": "Niepewność przed wyborami w Polsce uderzy w duże spółki z WIG20.",
+          "t": "17:38",
+          "url": "https://podcast-digest.novvicki.pl/o/lHGjsj_5lf0?t=1058&s=site&k=moment"
+        },
+        {
+          "id": "6xEb7hQ0NNQ",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk, bigos i polityka. Rok 2026 okiem  Marka Jakubiaka",
+          "published": "2026-12-22T16:00:08+00:00",
+          "claim": "Brak stabilnego rządu doprowadzi do przyspieszonych wyborów wygranych przez prawicę.",
+          "t": "30:08",
+          "url": "https://podcast-digest.novvicki.pl/o/6xEb7hQ0NNQ?t=1808&s=site&k=moment"
+        },
+        {
+          "id": "k7pn3oR9HKg",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk wzmocnił się w 2026. To także zasługa Karola Nawrockiego, który mobilizował wyborców KO",
+          "published": "2026-12-16T11:23:36+00:00",
+          "claim": "Utrzymuje się duopol PO i PiS mimo pojawienia się nowych graczy",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=159&s=site&k=start"
+        },
+        {
+          "id": "BUf9S7rJyxc",
+          "channel": "TERAZ WP",
+          "title": "Analiza wariantów roku wyborczego. Dlaczego PiS nie zyskuje? I prof. Antoni Dudek I TERAZ Wyżga #12",
+          "published": "2026-12-15T13:06:42+00:00",
+          "claim": "Donald Tusk i Jarosław Kaczyński mogą obaj zostać przegranymi wyborów w 2027 roku",
+          "t": "1:37",
+          "url": "https://podcast-digest.novvicki.pl/o/BUf9S7rJyxc?t=97&s=site&k=moment"
+        }
+      ],
+      "hype": 9,
+      "impact": 23,
+      "description": "Wybory 2027 wiążą się z niepewnością dla spółek WIG20 oraz potencjalną porażką Tuska i Kaczyńskiego. Pojawiają się rozbieżne opinie o zwycięstwie prawicy w razie przyspieszonych wyborów oraz trwałości duopolu PO i PiS."
+    },
+    {
       "name": "Jerzy Owsiak",
       "world": "Polityka w Polsce",
       "ring": "NEW",
@@ -4317,47 +4344,6 @@
       "hype": 9,
       "impact": 8,
       "description": "Postać Jerzego Owsiaka budzi skrajne emocje, od uznania go za bohatera filantropii po oskarżenia o bycie politykiem manipulującym wizerunkiem. Pojawia się informacja o jego rezygnacji z kierowania WOŚP z powodu hejtu w internecie."
-    },
-    {
-      "name": "Wybory 2027",
-      "world": "Polityka w Polsce",
-      "ring": "NEW",
-      "episodes": 3,
-      "channels": 2,
-      "first": "2026-12-15T13:06:42+00:00",
-      "last": "2026-12-22T16:00:08+00:00",
-      "items": [
-        {
-          "id": "6xEb7hQ0NNQ",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk, bigos i polityka. Rok 2026 okiem  Marka Jakubiaka",
-          "published": "2026-12-22T16:00:08+00:00",
-          "claim": "Brak stabilnego rządu doprowadzi do przyspieszonych wyborów wygranych przez prawicę.",
-          "t": "30:08",
-          "url": "https://podcast-digest.novvicki.pl/o/6xEb7hQ0NNQ?t=1808&s=site&k=moment"
-        },
-        {
-          "id": "k7pn3oR9HKg",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk wzmocnił się w 2026. To także zasługa Karola Nawrockiego, który mobilizował wyborców KO",
-          "published": "2026-12-16T11:23:36+00:00",
-          "claim": "Utrzymuje się duopol PO i PiS mimo pojawienia się nowych graczy",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=159&s=site&k=start"
-        },
-        {
-          "id": "BUf9S7rJyxc",
-          "channel": "TERAZ WP",
-          "title": "Analiza wariantów roku wyborczego. Dlaczego PiS nie zyskuje? I prof. Antoni Dudek I TERAZ Wyżga #12",
-          "published": "2026-12-15T13:06:42+00:00",
-          "claim": "Donald Tusk i Jarosław Kaczyński mogą obaj zostać przegranymi wyborów w 2027 roku",
-          "t": "1:37",
-          "url": "https://podcast-digest.novvicki.pl/o/BUf9S7rJyxc?t=97&s=site&k=moment"
-        }
-      ],
-      "hype": 7,
-      "impact": 15,
-      "description": "Podcasty wskazują na możliwe zwycięstwo prawicy przy braku stabilnego rządu oraz szansę na przegraną Tuska i Kaczyńskiego. Pojawia się kwestia utrzymania duopolu PO i PiS mimo nowych graczy."
     },
     {
       "name": "Działalność WOŚP",

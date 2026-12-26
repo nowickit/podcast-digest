@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-26T17:41:37+00:00",
+  "updated": "2026-12-26T18:50:57+00:00",
   "items": [
+    {
+      "id": "lHGjsj_5lf0",
+      "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+      "title": "6 wydarzeń, które zatrzęsą giełdą w 2027 roku. Przygotuj swój portfel!",
+      "duration": 1230,
+      "url": "https://podcast-digest.novvicki.pl/o/lHGjsj_5lf0?s=site&k=start",
+      "start": "2:46",
+      "start_s": 166,
+      "start_url": "https://podcast-digest.novvicki.pl/o/lHGjsj_5lf0?t=166&s=site&k=start",
+      "summary": "Odcinek analizuje sześć kluczowych wydarzeń w 2027 roku, które mogą wpłynąć na zmienność giełdową. Autor wskazuje na ryzyka polityczne w Europie i Polsce oraz potencjalne debiuty giełdowe. Głównym wnioskiem jest sugestia, aby w 2027 roku mocniej stawiać na rynek USA niż na Polskę.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura używają sensacyjnego języka, ale odcinek faktycznie omawia sześć konkretnych wydarzeń.",
+      "thumbnail_text": "ZAPISZ TE DATY! WTEDY GIEŁDA SPADNIE?",
+      "thumbnail_answer": "Raczej tak: autor przewiduje zwiększoną zmienność i możliwe korekty w dniach tych wydarzeń, traktuje je jednak jako okazje inwestycyjne.",
+      "thumbnail_t": "0:00",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/lHGjsj_5lf0?s=site&k=thumb",
+      "published": "2026-12-26T17:57:03+00:00",
+      "highlights": [
+        {
+          "t": "2:46",
+          "url": "https://podcast-digest.novvicki.pl/o/lHGjsj_5lf0?t=166&s=site&k=moment",
+          "topic": "Fed może zakończyć podwyżki stóp wcześniej niż zapowiada.",
+          "replayed": false
+        },
+        {
+          "t": "6:05",
+          "url": "https://podcast-digest.novvicki.pl/o/lHGjsj_5lf0?t=365&s=site&k=moment",
+          "topic": "Wybory we Francji mogą zwiększyć premię za ryzyko polityczne.",
+          "replayed": false
+        },
+        {
+          "t": "14:09",
+          "url": "https://podcast-digest.novvicki.pl/o/lHGjsj_5lf0?t=849&s=site&k=moment",
+          "topic": "Debiut OpenAI może najpierw zabrać płynność z rynku AI.",
+          "replayed": false
+        },
+        {
+          "t": "17:38",
+          "url": "https://podcast-digest.novvicki.pl/o/lHGjsj_5lf0?t=1058&s=site&k=moment",
+          "topic": "Niepewność przed wyborami w Polsce uderzy w duże spółki z WIG20.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "aaqhG1hWs5A",
       "channel": "Kanał Otwarty",
