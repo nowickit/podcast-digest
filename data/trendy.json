@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T20:07:23+00:00",
+  "updated": "2026-12-26T09:27:39+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -424,11 +424,20 @@
       "name": "Sztuczna inteligencja",
       "world": "Nauka i technologia",
       "ring": "NOW",
-      "episodes": 24,
+      "episodes": 25,
       "channels": 7,
       "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-25T18:00:10+00:00",
+      "last": "2026-12-26T07:00:22+00:00",
       "items": [
+        {
+          "id": "aaqhG1hWs5A",
+          "channel": "Kanał Otwarty",
+          "title": "Polski lekarz podbił Dolinę Krzemową. Teraz chce zmienić medycynę dzięki AI",
+          "published": "2026-12-26T07:00:22+00:00",
+          "claim": "AI może odciążyć lekarzy z biurokracji i zrewolucjonizować diagnostykę",
+          "t": "20:18",
+          "url": "https://podcast-digest.novvicki.pl/o/aaqhG1hWs5A?t=1218&s=site&k=moment"
+        },
         {
           "id": "gL1Lm03lFq8",
           "channel": "Strategy&Future",
@@ -646,9 +655,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 53,
+      "hype": 56,
       "impact": 54,
-      "description": "Sztuczna inteligencja przyspiesza odkrycia naukowe i matematyczne, ale budzi obawy o relacje międzyludzkie, wyniki uczniów oraz błędne rozumienie intencji. Wątki różnią się podejściem od geopolitycznych ograniczeń Chin po wizje kwantowego umysłu."
+      "description": "Sztuczna inteligencja przyspiesza odkrycia naukowe i medyczne, lecz budzi obawy o relacje międzyludzkie, wyniki uczniów oraz błędne rozumienie intencji. Wątki różnią się od optymizmu w diagnostyce i matematyce po kwestie ograniczeń politycznych i zagrożeń społecznych."
     },
     {
       "name": "Obronność Polski",
@@ -4913,6 +4922,29 @@
       "description": "Praca aktora w Polsce wymaga odwagi oraz odporności psychofizycznej. Kluczowe w tej profesji są jednocześnie wrażliwość i nieśmiałość."
     },
     {
+      "name": "Amerykański system zdrowia",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-26T07:00:22+00:00",
+      "last": "2026-12-26T07:00:22+00:00",
+      "items": [
+        {
+          "id": "aaqhG1hWs5A",
+          "channel": "Kanał Otwarty",
+          "title": "Polski lekarz podbił Dolinę Krzemową. Teraz chce zmienić medycynę dzięki AI",
+          "published": "2026-12-26T07:00:22+00:00",
+          "claim": "System zdrowia w USA jest pofragmentowany i bardzo drogi dla pacjentów",
+          "t": "40:09",
+          "url": "https://podcast-digest.novvicki.pl/o/aaqhG1hWs5A?t=2409&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Dekadencja w internecie",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
@@ -5205,29 +5237,6 @@
           "claim": "Prokrastynacja połączona z konsumpcją treści internetowych niszczy potencjał człowieka",
           "t": "21:15",
           "url": "https://podcast-digest.novvicki.pl/o/p6X6v_5NI0U?t=1275&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Prześladowania chrześcijan w Syrii",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-23T16:00:10+00:00",
-      "last": "2026-12-23T16:00:10+00:00",
-      "items": [
-        {
-          "id": "16BqO6QqUwE",
-          "channel": "Kanał Otwarty",
-          "title": "Z 4000 pielgrzymów zostało 50. Co stało się z Betlejem? Ksiądz Jan Żelazny o dramacie mieszkańców",
-          "published": "2026-12-23T16:00:10+00:00",
-          "claim": "Populacja chrześcijan w Syrii spadła z 20% do około 2 lub 3%",
-          "t": "23:25",
-          "url": "https://podcast-digest.novvicki.pl/o/16BqO6QqUwE?t=1405&s=site&k=moment"
         }
       ],
       "hype": 2,

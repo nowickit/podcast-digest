@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-25T21:08:49+00:00",
+  "updated": "2026-12-26T09:27:39+00:00",
   "items": [
+    {
+      "id": "aaqhG1hWs5A",
+      "channel": "Kanał Otwarty",
+      "title": "Polski lekarz podbił Dolinę Krzemową. Teraz chce zmienić medycynę dzięki AI",
+      "duration": 5686,
+      "url": "https://podcast-digest.novvicki.pl/o/aaqhG1hWs5A?s=site&k=start",
+      "start": "2:25",
+      "start_s": 145,
+      "start_url": "https://podcast-digest.novvicki.pl/o/aaqhG1hWs5A?t=145&s=site&k=start",
+      "summary": "Rozmowa z Michałem Nedoszytką, kardiologiem i programistą, który przeniósł się do Doliny Krzemowej po sukcesie w hackathonie firmy Anthropic. Gość opowiada o pracy w firmie Abridge i potencjale AI w odciążaniu lekarzy z biurokracji. Najważniejszym wnioskiem jest teza, że sztuczna inteligencja może przywrócić lekarzom czas dla pacjenta i zrewolucjonizować diagnostykę.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura używają sensacyjnego sformułowania o podboju, ale odcinek faktycznie opisuje spektakularny sukces zawodowy gościa w USA.",
+      "thumbnail_text": "POLAK PODBIŁ DOLINĘ KRZEMOWĄ",
+      "thumbnail_answer": "Michał Nedoszytka, polski kardiolog i programista, zajął trzecie miejsce w hackathonie firmy Anthropic spośród 13 tysięcy projektów. Dzięki temu sukcesowi oraz pracy w firmie Abridge stał się rozpoznawalnym specjalistą w amerykańskiej branży technologicznej.",
+      "thumbnail_t": "2:07",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/aaqhG1hWs5A?t=127&s=site&k=thumb",
+      "published": "2026-12-26T07:00:22+00:00",
+      "highlights": [
+        {
+          "t": "4:12",
+          "url": "https://podcast-digest.novvicki.pl/o/aaqhG1hWs5A?t=252&s=site&k=moment",
+          "topic": "Zajął trzecie miejsce w hackathonie Anthropic spośród 13 tysięcy zgłoszeń.",
+          "replayed": false
+        },
+        {
+          "t": "20:18",
+          "url": "https://podcast-digest.novvicki.pl/o/aaqhG1hWs5A?t=1218&s=site&k=moment",
+          "topic": "Pracuje w firmie Abridge rozwijającej systemy inteligencji klinicznej dla lekarzy.",
+          "replayed": false
+        },
+        {
+          "t": "40:09",
+          "url": "https://podcast-digest.novvicki.pl/o/aaqhG1hWs5A?t=2409&s=site&k=moment",
+          "topic": "Amerykański system zdrowia jest pofragmentowany i bardzo drogi dla pacjentów.",
+          "replayed": false
+        },
+        {
+          "t": "59:27",
+          "url": "https://podcast-digest.novvicki.pl/o/aaqhG1hWs5A?t=3567&s=site&k=moment",
+          "topic": "AI w radiologii zwiększyło zapotrzebowanie na lekarzy przez nowe metody diagnostyczne.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "HhUaJj9bXU4",
       "channel": "TERAZ WP",
