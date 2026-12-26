@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T09:27:39+00:00",
+  "updated": "2026-12-26T17:41:37+00:00",
   "items": [
     {
       "id": "aaqhG1hWs5A",
@@ -1554,6 +1554,53 @@
           "t": "34:18",
           "url": "https://podcast-digest.novvicki.pl/o/pb9s2MJ98Gs?t=2058&s=site&k=moment",
           "topic": "Unia Europejska nadal wykazuje ogromną zależność od importu paliw kopalnych.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "G50V-pfpGsk",
+      "channel": "Kanał Otwarty",
+      "title": "Jak Niemcy stały się potęgą? Bismarck, narodziny II Rzeszy i konsekwencje dla Polski - Prof. Grala",
+      "duration": 4230,
+      "url": "https://podcast-digest.novvicki.pl/o/G50V-pfpGsk?s=site&k=start",
+      "start": "2:27",
+      "start_s": 147,
+      "start_url": "https://podcast-digest.novvicki.pl/o/G50V-pfpGsk?t=147&s=site&k=start",
+      "summary": "Odcinek opisuje drogę Prus od roli lennika Rzeczypospolitej do stworzenia II Rzeszy w 1871 roku. Kluczowym wnioskiem jest to, że potęga Niemiec została zbudowana na modernizacji państwa, skutecznej dyplomacji Bismarcka oraz zwycięskich wojnach z Austrią i Francją.",
+      "title_answer": "Prusy osiągnęły potęgę dzięki modernizacji administracji i armii, zwycięstwu nad Austrią w 1866 roku oraz pokonaniu Francji w 1871 roku. Głównym architektem tego procesu był kanclerz Otto von Bismarck.",
+      "title_answer_t": "17:14",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/G50V-pfpGsk?t=1034&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie opisują treść odcinka.",
+      "thumbnail_text": "NARODZINY POTĘGI NIEMIEC",
+      "thumbnail_answer": "Potęga Niemiec narodziła się 18 stycznia 1871 roku w Sali Lustrzanej Pałacu Wersalskiego, gdzie Wilhelm I został ogłoszony cesarzem II Rzeszy. Proces ten poprzedziły reformy wewnętrzne Prus oraz wyeliminowanie rywalizacji z Austrią i Francją.",
+      "thumbnail_t": "50:30",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/G50V-pfpGsk?t=3030&s=site&k=thumb",
+      "published": "2026-12-21T10:37:52+00:00",
+      "highlights": [
+        {
+          "t": "17:26",
+          "url": "https://podcast-digest.novvicki.pl/o/G50V-pfpGsk?t=1046&s=site&k=moment",
+          "topic": "Otto von Bismarck zmodernizował Prusy i pokonał Austrię w 1866 roku",
+          "replayed": false
+        },
+        {
+          "t": "23:33",
+          "url": "https://podcast-digest.novvicki.pl/o/G50V-pfpGsk?t=1413&s=site&k=moment",
+          "topic": "Bismarck sprowokował wojnę z Francją poprzez sfałszowanie depeszy emskiej",
+          "replayed": false
+        },
+        {
+          "t": "50:47",
+          "url": "https://podcast-digest.novvicki.pl/o/G50V-pfpGsk?t=3047&s=site&k=moment",
+          "topic": "Wilhelm I został ogłoszony cesarzem II Rzeszy w Pałacu Wersalskim",
+          "replayed": false
+        },
+        {
+          "t": "1:07:29",
+          "url": "https://podcast-digest.novvicki.pl/o/G50V-pfpGsk?t=4049&s=site&k=moment",
+          "topic": "Zjednoczenie Niemiec doprowadziło do germanizacji Polaków i powstania wielkopolskiego",
           "replayed": false
         }
       ]
