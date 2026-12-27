@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T10:02:21+00:00",
+  "updated": "2026-12-27T12:19:56+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -212,22 +212,22 @@
     },
     {
       "channel": "TERAZ WP",
-      "episodes": 33,
-      "rated": 33,
+      "episodes": 34,
+      "rated": 34,
       "clickbait": {
         "nie": 15,
-        "trochę": 14,
+        "trochę": 15,
         "tak": 4
       },
-      "tracked": 33,
+      "tracked": 34,
       "title_changed": 11,
-      "thumb_tracked": 32,
+      "thumb_tracked": 33,
       "thumb_changed": 4,
       "direct_starts": 11,
-      "last_published": "2026-12-25T18:00:11+00:00",
-      "clickbait_index": 33,
+      "last_published": "2026-12-27T11:00:14+00:00",
+      "clickbait_index": 34,
       "avg_start_s": 73,
-      "avg_duration_s": 4681
+      "avg_duration_s": 4664
     },
     {
       "channel": "This is IT",

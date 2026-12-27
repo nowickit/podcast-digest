@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T10:02:21+00:00",
+  "updated": "2026-12-27T12:19:56+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1602,11 +1602,20 @@
       "name": "Ekonomia Polski",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
-      "episodes": 9,
+      "episodes": 10,
       "channels": 3,
       "first": "2026-11-26T18:00:29+00:00",
-      "last": "2026-12-25T16:00:00+00:00",
+      "last": "2026-12-27T11:00:14+00:00",
       "items": [
+        {
+          "id": "PFejiaqdjhc",
+          "channel": "TERAZ WP",
+          "title": "Czy Polska musiała sięgnąć dna? I prof. Antoni Dudek I TERAZ Wyżga #13",
+          "published": "2026-12-27T11:00:14+00:00",
+          "claim": "W 1989 roku Polska była bankrutem z długiem ponad 40 miliardów dolarów",
+          "t": "2:37",
+          "url": "https://podcast-digest.novvicki.pl/o/PFejiaqdjhc?t=157&s=site&k=moment"
+        },
         {
           "id": "KL7Db0zJBjk",
           "channel": "Kanał Otwarty",
@@ -1689,9 +1698,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
         }
       ],
-      "hype": 20,
+      "hype": 22,
       "impact": 23,
-      "description": "Polska odnosi sukcesy gospodarcze i budzi międzynarodowy podziw, co wiąże się ze wzrostem eksportu i wysoką pozycją w rankingu światowym. Równocześnie wskazano na problemy w postaci deficytu budżetowego oraz handlowego z Chinami."
+      "description": "Podcasty wskazują na ogromny skok cywilizacyjny i uznanie międzynarodowe Polski jako 21. gospodarki świata. Zwracają uwagę na kontrasty między sukcesem gospodarczym a deficytem budżetowym oraz handlowym z Chinami."
     },
     {
       "name": "Obwód królewiecki",
@@ -5147,29 +5156,6 @@
       "description": ""
     },
     {
-      "name": "Modernizacja Wojska Polskiego",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-23T16:22:07+00:00",
-      "last": "2026-12-23T16:22:07+00:00",
-      "items": [
-        {
-          "id": "REIIAq9-n1c",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Czy Polska będzie gotowa na wojnę w 2030 roku?",
-          "published": "2026-12-23T16:22:07+00:00",
-          "claim": "Polska będzie posiadać jedną z największych flot nowoczesnych czołgów w NATO",
-          "t": "18:29",
-          "url": "https://podcast-digest.novvicki.pl/o/REIIAq9-n1c?t=1109&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Polityka w Niemczech",
       "world": "Geopolityka i wojna",
       "ring": "NEXT",
@@ -5216,6 +5202,29 @@
       "description": ""
     },
     {
+      "name": "Prywatyzacja w Polsce",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-27T11:00:14+00:00",
+      "last": "2026-12-27T11:00:14+00:00",
+      "items": [
+        {
+          "id": "PFejiaqdjhc",
+          "channel": "TERAZ WP",
+          "title": "Czy Polska musiała sięgnąć dna? I prof. Antoni Dudek I TERAZ Wyżga #13",
+          "published": "2026-12-27T11:00:14+00:00",
+          "claim": "Nomenklatura tworzyła spółki z kapitałem mieszanym do wypompowywania zysków z firm",
+          "t": "44:03",
+          "url": "https://podcast-digest.novvicki.pl/o/PFejiaqdjhc?t=2643&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Rekonstrukcja języka",
       "world": "Nauka i technologia",
       "ring": "NEXT",
@@ -5232,29 +5241,6 @@
           "claim": "Lingwistyka pozwala odtworzyć dawne struktury społeczne i wyobrażenia mityczne",
           "t": "30:44",
           "url": "https://podcast-digest.novvicki.pl/o/L5fzgnO84_g?t=1844&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Sytuacja chrześcijan w Betlejem",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-23T16:00:10+00:00",
-      "last": "2026-12-23T16:00:10+00:00",
-      "items": [
-        {
-          "id": "16BqO6QqUwE",
-          "channel": "Kanał Otwarty",
-          "title": "Z 4000 pielgrzymów zostało 50. Co stało się z Betlejem? Ksiądz Jan Żelazny o dramacie mieszkańców",
-          "published": "2026-12-23T16:00:10+00:00",
-          "claim": "Liczba odwiedzających Grotę Narodzenia spadła z 4000 do 40 lub 50 osób dziennie",
-          "t": "10:29",
-          "url": "https://podcast-digest.novvicki.pl/o/16BqO6QqUwE?t=629&s=site&k=moment"
         }
       ],
       "hype": 2,
@@ -5301,6 +5287,29 @@
           "claim": "Tereny nadczarnomorskie uznaje się za główną kolebkę Indoeuropejczyków",
           "t": "12:29",
           "url": "https://podcast-digest.novvicki.pl/o/L5fzgnO84_g?t=749&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Transformacja ustrojowa",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-27T11:00:14+00:00",
+      "last": "2026-12-27T11:00:14+00:00",
+      "items": [
+        {
+          "id": "PFejiaqdjhc",
+          "channel": "TERAZ WP",
+          "title": "Czy Polska musiała sięgnąć dna? I prof. Antoni Dudek I TERAZ Wyżga #13",
+          "published": "2026-12-27T11:00:14+00:00",
+          "claim": "Radykalny plan Balcerowicza był konieczny do stabilizacji kraju i przejścia na system rynkowy",
+          "t": "25:43",
+          "url": "https://podcast-digest.novvicki.pl/o/PFejiaqdjhc?t=1543&s=site&k=moment"
         }
       ],
       "hype": 2,

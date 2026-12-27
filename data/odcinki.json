@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-27T10:02:21+00:00",
+  "updated": "2026-12-27T12:19:56+00:00",
   "items": [
+    {
+      "id": "PFejiaqdjhc",
+      "channel": "TERAZ WP",
+      "title": "Czy Polska musiała sięgnąć dna? I prof. Antoni Dudek I TERAZ Wyżga #13",
+      "duration": 4101,
+      "url": "https://podcast-digest.novvicki.pl/o/PFejiaqdjhc?s=site&k=start",
+      "start": "1:07",
+      "start_s": 67,
+      "start_url": "https://podcast-digest.novvicki.pl/o/PFejiaqdjhc?t=67&s=site&k=start",
+      "summary": "Odcinek analizuje gospodarczą katastrofę Polski w 1989 roku oraz proces transformacji ustrojowej. Głównym wnioskiem jest teza, że radykalny plan Balcerowicza był konieczny do stabilizacji kraju i przejścia na system rynkowy, mimo wysokich kosztów społecznych.",
+      "title_answer": "Tak. W 1989 roku Polska była bankrutem, nie miała twardej waluty na leki ratujące życie i posiadała dług ponad 40 miliardów dolarów.",
+      "title_answer_t": "2:03",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/PFejiaqdjhc?t=123&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Napis na miniaturze używa wielkich liter i sugeruje ujawnienie tajemnicy, choć treść merytorycznie odpowiada na postawione pytanie.",
+      "thumbnail_text": "KTO NAPRAWDĘ ZAROBIŁ NA UPADKU PRL",
+      "thumbnail_answer": "Zyskali przedsiębiorcy z sektora prywatnego, firmy zagraniczne oraz tzw. nomenklatura, czyli dyrektorzy i działacze partyjni tworzący spółki z kapitałem mieszanym. Przykładem jest Jan Kulczyk, który otrzymał od ojca milion dolarów na rozpoczęcie działalności.",
+      "thumbnail_t": "39:11",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/PFejiaqdjhc?t=2351&s=site&k=thumb",
+      "published": "2026-12-27T11:00:14+00:00",
+      "highlights": [
+        {
+          "t": "2:37",
+          "url": "https://podcast-digest.novvicki.pl/o/PFejiaqdjhc?t=157&s=site&k=moment",
+          "topic": "Polska była bankrutem i nie miała waluty na leki ratujące życie",
+          "replayed": false
+        },
+        {
+          "t": "13:51",
+          "url": "https://podcast-digest.novvicki.pl/o/PFejiaqdjhc?t=831&s=site&k=moment",
+          "topic": "Ustawa Wilczka zniosła większość koncesji i wywołała eksplozję prywatnej przedsiębiorczości",
+          "replayed": false
+        },
+        {
+          "t": "25:43",
+          "url": "https://podcast-digest.novvicki.pl/o/PFejiaqdjhc?t=1543&s=site&k=moment",
+          "topic": "Balcerowicz wprowadził podatek popiwek w celu walki z hiperinflacją",
+          "replayed": false
+        },
+        {
+          "t": "44:03",
+          "url": "https://podcast-digest.novvicki.pl/o/PFejiaqdjhc?t=2643&s=site&k=moment",
+          "topic": "Nomenklatura tworzyła spółki z kapitałem mieszanym do wypompowywania zysków z firm",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "lHGjsj_5lf0",
       "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
