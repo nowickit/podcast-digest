@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T17:12:00+00:00",
+  "updated": "2026-12-27T18:22:40+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -424,11 +424,20 @@
       "name": "Sztuczna inteligencja",
       "world": "Nauka i technologia",
       "ring": "NOW",
-      "episodes": 26,
-      "channels": 7,
+      "episodes": 27,
+      "channels": 8,
       "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-26T07:00:22+00:00",
+      "last": "2026-12-27T17:45:05+00:00",
       "items": [
+        {
+          "id": "ytwu3MtUQ18",
+          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+          "title": "S&P500 na 10 000 punktów w 18 miesięcy? To mój scenariusz bazowy!",
+          "published": "2026-12-27T17:45:05+00:00",
+          "claim": "Boom AI różni się od bańki dot com realnym popytem na moc obliczeniową",
+          "t": "7:30",
+          "url": "https://podcast-digest.novvicki.pl/o/ytwu3MtUQ18?t=450&s=site&k=moment"
+        },
         {
           "id": "aaqhG1hWs5A",
           "channel": "Kanał Otwarty",
@@ -664,9 +673,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 58,
-      "impact": 54,
-      "description": "Sztuczna inteligencja oferuje przełomy w medycynie i nauce, lecz budzi obawy o relacje międzyludzkie, wyniki uczniów oraz bezpieczeństwo algorytmów. Wskazano na brak polskiej wizji rozwoju oraz amerykańskie ograniczenia eksportowe wobec Chin."
+      "hype": 60,
+      "impact": 62,
+      "description": "Sztuczna inteligencja wpływa na medycynę, naukę i gospodarkę, choć budzi obawy o relacje międzyludzkie oraz wyniki uczniów. Wskazano na różnice między boomem AI a bańką dot com oraz brak polskiej wizji rozwoju."
     },
     {
       "name": "Obronność NATO",
@@ -5090,29 +5099,6 @@
       "description": ""
     },
     {
-      "name": "Inflacja w USA",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-23T17:53:10+00:00",
-      "last": "2026-12-23T17:53:10+00:00",
-      "items": [
-        {
-          "id": "BqSEHnvSBfI",
-          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
-          "title": "Dolar ciągle rośnie, a ja już obstawiam jego spadek. Co dalej w 2027 roku?",
-          "published": "2026-12-23T17:53:10+00:00",
-          "claim": "Rynek wycenia inflację w USA na najbliższy rok na niecałe 1,6%",
-          "t": "7:12",
-          "url": "https://podcast-digest.novvicki.pl/o/BqSEHnvSBfI?t=432&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Józef Piłsudski",
       "world": "Historia",
       "ring": "NEXT",
@@ -5313,6 +5299,29 @@
           "claim": "Lingwistyka pozwala odtworzyć dawne struktury społeczne i wyobrażenia mityczne",
           "t": "30:44",
           "url": "https://podcast-digest.novvicki.pl/o/L5fzgnO84_g?t=1844&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "S&P 500",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-27T17:45:05+00:00",
+      "last": "2026-12-27T17:45:05+00:00",
+      "items": [
+        {
+          "id": "ytwu3MtUQ18",
+          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+          "title": "S&P500 na 10 000 punktów w 18 miesięcy? To mój scenariusz bazowy!",
+          "published": "2026-12-27T17:45:05+00:00",
+          "claim": "Indeks może osiągnąć 10 000 punktów w ciągu 18 do 24 miesięcy dzięki wzrostowi zysków spółek",
+          "t": "12:11",
+          "url": "https://podcast-digest.novvicki.pl/o/ytwu3MtUQ18?t=731&s=site&k=moment"
         }
       ],
       "hype": 2,

@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-27T17:12:00+00:00",
+  "updated": "2026-12-27T18:22:40+00:00",
   "items": [
+    {
+      "id": "ytwu3MtUQ18",
+      "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+      "title": "S&P500 na 10 000 punktów w 18 miesięcy? To mój scenariusz bazowy!",
+      "duration": 1033,
+      "url": "https://podcast-digest.novvicki.pl/o/ytwu3MtUQ18?s=site&k=start",
+      "start": "2:50",
+      "start_s": 170,
+      "start_url": "https://podcast-digest.novvicki.pl/o/ytwu3MtUQ18?t=170&s=site&k=start",
+      "summary": "Autor przedstawia scenariusz bazowy, w którym indeks S&P 500 osiąga 10 000 punktów w ciągu 18 do 24 miesięcy. Wzrost ten ma być możliwy bez bańki spekulacyjnej dzięki rekordowym zyskom spółek oraz poprawie marż poprzez szerokie wdrażanie AI.",
+      "title_answer": "Raczej tak: jest to możliwe przy średniej wycenie z dekady i wzroście marż spółek nietechnologicznych o jeden punkt procentowy.",
+      "title_answer_t": "13:31",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/ytwu3MtUQ18?t=811&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura zapowiadają konkretny scenariusz wzrostowy, który autor szczegółowo uzasadnia matematycznie w treści materiału.",
+      "thumbnail_text": "STRASZĄ BESSA JA WIDZĘ +40%",
+      "thumbnail_answer": "Autor odrzuca zapowiedzi bessy i przewiduje wzrosty, ponieważ rynek jest obecnie tańszy przy rekordowym wzroście zysków spółek.",
+      "thumbnail_t": "0:32",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/ytwu3MtUQ18?t=32&s=site&k=thumb",
+      "published": "2026-12-27T17:45:05+00:00",
+      "highlights": [
+        {
+          "t": "4:12",
+          "url": "https://podcast-digest.novvicki.pl/o/ytwu3MtUQ18?t=252&s=site&k=moment",
+          "topic": "Wskaźnik cena do zysku spadł z 22 do 17 mimo wzrostu indeksu",
+          "replayed": false
+        },
+        {
+          "t": "7:30",
+          "url": "https://podcast-digest.novvicki.pl/o/ytwu3MtUQ18?t=450&s=site&k=moment",
+          "topic": "Boom AI różni się od bańki dot-com realnym popytem na moc obliczeniową",
+          "replayed": false
+        },
+        {
+          "t": "12:11",
+          "url": "https://podcast-digest.novvicki.pl/o/ytwu3MtUQ18?t=731&s=site&k=moment",
+          "topic": "Poziom 10 000 punktów wynika z mnożnika 19 i zysków około 525 dolarów",
+          "replayed": false
+        },
+        {
+          "t": "15:40",
+          "url": "https://podcast-digest.novvicki.pl/o/ytwu3MtUQ18?t=940&s=site&k=moment",
+          "topic": "Hossy kończy zazwyczaj zaciskanie polityki monetarnej, recesja lub czarny łabędź",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "DC1px5N2-aY",
       "channel": "Kanał Otwarty",
