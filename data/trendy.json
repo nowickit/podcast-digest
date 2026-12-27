@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:19:56+00:00",
+  "updated": "2026-12-27T13:20:29+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -3575,6 +3575,38 @@
       "description": "Radio Naukowe wskazuje na dążenie gatunków do przetrwania w sieci współzależności, podczas gdy This is IT twierdzi, że medycyna i planowanie rodziny zatrzymały dobór naturalny."
     },
     {
+      "name": "Edukacja ekologiczna",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-13T12:57:25+00:00",
+      "last": "2026-12-17T11:49:13+00:00",
+      "items": [
+        {
+          "id": "Pojv1jS_3II",
+          "channel": "TERAZ WP",
+          "title": "Wolę gruchota niż superbrykę | Motobieda | TERAZ Korościel #12",
+          "published": "2026-12-17T11:49:13+00:00",
+          "claim": "Używanie starych przedmiotów jest lepsze dla planety niż produkcja nowych",
+          "t": "1:08:58",
+          "url": "https://podcast-digest.novvicki.pl/o/Pojv1jS_3II?t=4138&s=site&k=moment"
+        },
+        {
+          "id": "oWtT3G0WPyc",
+          "channel": "Radio Naukowe",
+          "title": "Fenomeny polskiej przyrody | dr Piotr Bernatowicz, Staszek Łubieński | Spotkanie autorskie",
+          "published": "2026-12-13T12:57:25+00:00",
+          "claim": "Wzorce osób cenionych i edukacja ekologiczna są skuteczniejsze niż zakazy",
+          "t": "42:31",
+          "url": "https://podcast-digest.novvicki.pl/o/oWtT3G0WPyc?t=2551&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 15,
+      "description": "Edukacja ekologiczna i wzorce osób cenionych są skuteczniejsze niż zakazy, a używanie starych przedmiotów sprzyja planecie bardziej niż produkcja nowych."
+    },
+    {
       "name": "Globalne łańcuchy wartości",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
@@ -4087,6 +4119,38 @@
       "description": "Teorie spiskowe wynikają z potrzeby kontroli i wyjaśnienia chaosu. W kontekście projektów ustaw pojawiają się zwolennicy niepotwierdzonej naukowo analizy bioenergetycznej."
     },
     {
+      "name": "Wymiana jeńców",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-13T12:46:38+00:00",
+      "last": "2026-12-17T09:49:55+00:00",
+      "items": [
+        {
+          "id": "uTBCgkoT8cU",
+          "channel": "HISTORIA REALNA",
+          "title": "Cena pokoju? Zeleński ustąpi w zamian za zakończenie wojny? — Piotr Zychowicz",
+          "published": "2026-12-17T09:49:55+00:00",
+          "claim": "Na granicy białorusko ukraińskiej przeprowadzono wymianę 2004 jeńców",
+          "t": "55:58",
+          "url": "https://podcast-digest.novvicki.pl/o/uTBCgkoT8cU?t=3358&s=site&k=moment"
+        },
+        {
+          "id": "t7i0FygoKPM",
+          "channel": "HISTORIA REALNA",
+          "title": "Ukraina w szoku! Krwawy atak dronów na cywilów. Trump załatwił rozejm? - Lachowski i Zychowicz",
+          "published": "2026-12-13T12:46:38+00:00",
+          "claim": "Odbyła się największa w historii wojny wymiana obejmująca 3404 osoby z obu stron",
+          "t": "28:31",
+          "url": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?t=1711&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": "Podcasty informują o wymianach jeńców na granicy białorusko ukraińskiej obejmującej 2004 osoby oraz o największej w historii wojny wymianie 3404 osób."
+    },
+    {
       "name": "Grupa G20",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -4421,38 +4485,6 @@
       "hype": 7,
       "impact": 8,
       "description": "Podcasty wskazują na wetowanie ustaw sankcyjnej i wyborczej oraz ułaskawienie siedmiu osób. Pojawia się opinia o pomaganiu Tuskowi poprzez budowanie polaryzacji i mobilizację wyborców."
-    },
-    {
-      "name": "Edukacja ekologiczna",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-12-13T12:57:25+00:00",
-      "last": "2026-12-17T11:49:13+00:00",
-      "items": [
-        {
-          "id": "Pojv1jS_3II",
-          "channel": "TERAZ WP",
-          "title": "Wolę gruchota niż superbrykę | Motobieda | TERAZ Korościel #12",
-          "published": "2026-12-17T11:49:13+00:00",
-          "claim": "Używanie starych przedmiotów jest lepsze dla planety niż produkcja nowych",
-          "t": "1:08:58",
-          "url": "https://podcast-digest.novvicki.pl/o/Pojv1jS_3II?t=4138&s=site&k=moment"
-        },
-        {
-          "id": "oWtT3G0WPyc",
-          "channel": "Radio Naukowe",
-          "title": "Fenomeny polskiej przyrody | dr Piotr Bernatowicz, Staszek Łubieński | Spotkanie autorskie",
-          "published": "2026-12-13T12:57:25+00:00",
-          "claim": "Wzorce osób cenionych i edukacja ekologiczna są skuteczniejsze niż zakazy",
-          "t": "42:31",
-          "url": "https://podcast-digest.novvicki.pl/o/oWtT3G0WPyc?t=2551&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 15,
-      "description": "Edukacja ekologiczna i wzorce osób cenionych są skuteczniejsze niż zakazy, a używanie starych przedmiotów sprzyja planecie bardziej niż produkcja nowych."
     },
     {
       "name": "Potencjał militarny Polski",
@@ -4837,38 +4869,6 @@
       "hype": 4,
       "impact": 8,
       "description": "Kolebka Słowian znajdowała się między Wisłą a Dnieprem. Badania genetyczne potwierdzają obecność ich przodków na ziemiach polskich od III wieku."
-    },
-    {
-      "name": "Wymiana jeńców",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 1,
-      "first": "2026-12-13T12:46:38+00:00",
-      "last": "2026-12-17T09:49:55+00:00",
-      "items": [
-        {
-          "id": "uTBCgkoT8cU",
-          "channel": "HISTORIA REALNA",
-          "title": "Cena pokoju? Zeleński ustąpi w zamian za zakończenie wojny? — Piotr Zychowicz",
-          "published": "2026-12-17T09:49:55+00:00",
-          "claim": "Na granicy białorusko ukraińskiej przeprowadzono wymianę 2004 jeńców",
-          "t": "55:58",
-          "url": "https://podcast-digest.novvicki.pl/o/uTBCgkoT8cU?t=3358&s=site&k=moment"
-        },
-        {
-          "id": "t7i0FygoKPM",
-          "channel": "HISTORIA REALNA",
-          "title": "Ukraina w szoku! Krwawy atak dronów na cywilów. Trump załatwił rozejm? - Lachowski i Zychowicz",
-          "published": "2026-12-13T12:46:38+00:00",
-          "claim": "Odbyła się największa w historii wojny wymiana obejmująca 3404 osoby z obu stron",
-          "t": "28:31",
-          "url": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?t=1711&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": "Podcasty informują o wymianach jeńców na granicy białorusko ukraińskiej obejmującej 2004 osoby oraz o największej w historii wojny wymianie 3404 osób."
     },
     {
       "name": "Zawód aktora",
