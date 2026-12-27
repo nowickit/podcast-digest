@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T14:34:27+00:00",
+  "updated": "2026-12-27T17:12:00+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1513,6 +1513,119 @@
       "description": "Rosja prowadzi w Polsce cyberataki, działania dywersyjne oraz sabotaże, w tym planowane podpalenie magazynu w Gdańsku i ataki na Orlen oraz Tauron. Podcasty wskazują na wloty dronów, tunele dla imigrantów oraz potencjalną eskalację w 2027 roku i sabotaże w serbskiej fabryce."
     },
     {
+      "name": "Ekonomia Polski",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 11,
+      "channels": 3,
+      "first": "2026-11-26T18:00:29+00:00",
+      "last": "2026-12-27T16:00:02+00:00",
+      "items": [
+        {
+          "id": "DC1px5N2-aY",
+          "channel": "Kanał Otwarty",
+          "title": "Rosjanin o sile Polski: Putin popełniłby poważny błąd - Denis Salnikow",
+          "published": "2026-12-27T16:00:02+00:00",
+          "claim": "Polska bardziej wspiera przedsiębiorczość i inicjatywę niż kraje Europy Zachodniej",
+          "t": "3:45",
+          "url": "https://podcast-digest.novvicki.pl/o/DC1px5N2-aY?t=225&s=site&k=moment"
+        },
+        {
+          "id": "PFejiaqdjhc",
+          "channel": "TERAZ WP",
+          "title": "Czy Polska musiała sięgnąć dna? I prof. Antoni Dudek I TERAZ Wyżga #13",
+          "published": "2026-12-27T11:00:14+00:00",
+          "claim": "W 1989 roku Polska była bankrutem z długiem ponad 40 miliardów dolarów",
+          "t": "2:37",
+          "url": "https://podcast-digest.novvicki.pl/o/PFejiaqdjhc?t=157&s=site&k=moment"
+        },
+        {
+          "id": "KL7Db0zJBjk",
+          "channel": "Kanał Otwarty",
+          "title": "Czesi stawiają na Polskę! Niemcy przestają być wzorem - Maciej Ruczaj",
+          "published": "2026-12-25T16:00:00+00:00",
+          "claim": "Czesi podziwiają polski cud gospodarczy oraz rozwój sieci autostrad",
+          "t": "3:12",
+          "url": "https://podcast-digest.novvicki.pl/o/KL7Db0zJBjk?t=192&s=site&k=moment"
+        },
+        {
+          "id": "2G9vv9X1bQ8",
+          "channel": "Kanał Otwarty",
+          "title": "Prof. Andrew Michta: Polska zrobiła ogromny skok. Teraz musi zbudować silne państwo",
+          "published": "2026-12-24T16:00:38+00:00",
+          "claim": "Polska dokonała ogromnego skoku cywilizacyjnego, który budzi fascynację Amerykanów",
+          "t": "1:19",
+          "url": "https://podcast-digest.novvicki.pl/o/2G9vv9X1bQ8?t=79&s=site&k=moment"
+        },
+        {
+          "id": "UGRSRmF380w",
+          "channel": "Kanał Otwarty",
+          "title": "Cztery lata przy najważniejszym stole. Co Polska zyskała na G20? Igor Janke, Grzegorz Ślubowski",
+          "published": "2026-12-17T07:00:26+00:00",
+          "claim": "Wzrost polskiej gospodarki został podkreślony podczas wystąpienia Karola Nawrockiego",
+          "t": "2:08",
+          "url": "https://podcast-digest.novvicki.pl/o/UGRSRmF380w?t=128&s=site&k=moment"
+        },
+        {
+          "id": "IM_LcXg2PPY",
+          "channel": "Kanał Otwarty",
+          "title": "16.12: Prezydent ostrzega, Ukraińcy ewakuują miejscowości,208 miliardów złotych deficytu budżetowego",
+          "published": "2026-12-16T05:00:30+00:00",
+          "claim": "Deficyt budżetowy do listopada wyniósł około 208,7 miliarda złotych",
+          "t": "5:42",
+          "url": "https://podcast-digest.novvicki.pl/o/IM_LcXg2PPY?t=342&s=site&k=moment"
+        },
+        {
+          "id": "s8o_ODqQ6yk",
+          "channel": "Kanał Otwarty",
+          "title": "Andrew Michta: Polska na G20 dzięki USA. Co zyskamy na zaproszeniu Trumpa? LIVE",
+          "published": "2026-12-14T14:02:47+00:00",
+          "claim": "Polska jest 21. gospodarką świata i zyskała dzięki temu uznanie międzynarodowe",
+          "t": "2:27",
+          "url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=147&s=site&k=moment"
+        },
+        {
+          "id": "2fwvlP3oyxo",
+          "channel": "Kanał Otwarty",
+          "title": "Wielkie deklaracje, mało konkretów? Radosław Pyffel o wizycie Tuska w Pekinie",
+          "published": "2026-12-09T10:29:58+00:00",
+          "claim": "Deficyt handlowy Polski z Chinami wynosi około 1 do 20",
+          "t": "6:59",
+          "url": "https://podcast-digest.novvicki.pl/o/2fwvlP3oyxo?t=419&s=site&k=moment"
+        },
+        {
+          "id": "VzbXFKYKM84",
+          "channel": "Kanał Otwarty",
+          "title": "Niemcy mają się czego obawiać? Polski multimilioner o nadchodzącym przełomie - Tomasz Karwatka",
+          "published": "2026-12-09T08:20:24+00:00",
+          "claim": "Polskie firmy technologiczne rejestrują się w USA ze względu na dostęp do największego rynku i inwestorów",
+          "t": "9:05",
+          "url": "https://podcast-digest.novvicki.pl/o/VzbXFKYKM84?t=545&s=site&k=moment"
+        },
+        {
+          "id": "u_Ou800KyOg",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Bogatsi niż Japonia? Ekonomia Polandmaxxingu",
+          "published": "2026-11-27T10:22:34+00:00",
+          "claim": "Eksport Polski wzrósł dziesięciokrotnie dzięki integracji z UE i inwestycjom",
+          "t": "21:48",
+          "url": "https://podcast-digest.novvicki.pl/o/u_Ou800KyOg?t=1308&s=site&k=moment"
+        },
+        {
+          "id": "TvlsJ0155RE",
+          "channel": "TERAZ WP",
+          "title": "Jak wygląda proces ustalania cen w firmach? | Maciej Kraus | TERAZ Korościel #9",
+          "published": "2026-11-26T18:00:29+00:00",
+          "claim": "W polskim e-commerce tylko 33% produktów faktycznie potaniało w Black Friday",
+          "t": "21:13",
+          "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
+        }
+      ],
+      "hype": 24,
+      "impact": 23,
+      "description": "Polska odnotowała ogromny skok cywilizacyjny i wzrost gospodarczy budzący uznanie międzynarodowe, choć zmaga się z deficytem budżetowym oraz handlowym z Chinami. Podcasty wskazują na kontrast między bankructwem z 1989 roku a obecną pozycją 21. gospodarki świata."
+    },
+    {
       "name": "Relacje USA i Rosji",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
@@ -1617,108 +1730,108 @@
       "description": "Podcasty wskazują na dążenia USA do resetu relacji z Rosją i zawieszenia broni, co może zagrażać interesom Polski i Ukrainy. Wspólnym wątkiem jest współpraca USA z Rosją w celu osłabienia wpływów Chin."
     },
     {
-      "name": "Ekonomia Polski",
-      "world": "Gospodarka i pieniądze",
+      "name": "Rosyjska propaganda",
+      "world": "Geopolityka i wojna",
       "ring": "NOW",
       "episodes": 10,
       "channels": 3,
-      "first": "2026-11-26T18:00:29+00:00",
-      "last": "2026-12-27T11:00:14+00:00",
+      "first": "2026-11-29T18:02:08+00:00",
+      "last": "2026-12-27T16:00:02+00:00",
       "items": [
         {
-          "id": "PFejiaqdjhc",
+          "id": "DC1px5N2-aY",
+          "channel": "Kanał Otwarty",
+          "title": "Rosjanin o sile Polski: Putin popełniłby poważny błąd - Denis Salnikow",
+          "published": "2026-12-27T16:00:02+00:00",
+          "claim": "Rosyjskie farmy trolli celowo podsycały napięcia między Polakami a Ukraińcami w sieci",
+          "t": "30:31",
+          "url": "https://podcast-digest.novvicki.pl/o/DC1px5N2-aY?t=1831&s=site&k=moment"
+        },
+        {
+          "id": "Uc7QxUI-VN4",
+          "channel": "Kanał Otwarty",
+          "title": "Narwa - pierwszy cel rosyjskiej agresji na NATO? - Misja Bałtyk",
+          "published": "2026-12-24T07:00:24+00:00",
+          "claim": "Rosjanie postawili na swoim brzegu czołg strzelający ślepymi nabojami",
+          "t": "13:15",
+          "url": "https://podcast-digest.novvicki.pl/o/Uc7QxUI-VN4?t=795&s=site&k=moment"
+        },
+        {
+          "id": "Na0qtYgJRK0",
+          "channel": "Kanał Otwarty",
+          "title": "Rosja bez Bożego Narodzenia? Putin zastąpił Boga sowiecką tradycją? Denis Salnikov o świętach",
+          "published": "2026-12-22T09:39:13+00:00",
+          "claim": "Orędzie Putina ogląda od 60 do 65 milionów Rosjan",
+          "t": "17:11",
+          "url": "https://podcast-digest.novvicki.pl/o/Na0qtYgJRK0?t=1031&s=site&k=moment"
+        },
+        {
+          "id": "eLdeLf8coFg",
+          "channel": "Kanał Otwarty",
+          "title": "Płk. Piotr Lewandowski: Rosja ogłosiła zdobycie 8000 km². Rzeczywisty bilans to tylko 83 km²",
+          "published": "2026-12-17T15:49:31+00:00",
+          "claim": "Rosyjskie mapy przekłamują postępy terytorialne o 15 do 20 kilometrów",
+          "t": "3:10",
+          "url": "https://podcast-digest.novvicki.pl/o/eLdeLf8coFg?t=190&s=site&k=moment"
+        },
+        {
+          "id": "eAgA_h01VR0",
+          "channel": "Kanał Otwarty",
+          "title": "Cztery godziny Putina. Co naprawdę powiedział Rosjanom? Denis Salnikow, Igor Janke",
+          "published": "2026-12-14T07:00:09+00:00",
+          "claim": "Reżim utrzymuje kontrolę nad społeczeństwem poprzez propagandę i obarczanie winą lokalnych urzędników",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/eAgA_h01VR0?t=123&s=site&k=start"
+        },
+        {
+          "id": "S7c8b5YZY0k",
+          "channel": "Kanał Otwarty",
+          "title": "Berezyna 1812. Wielka klęska Napoleona czy genialne zwycięstwo? Prof. Hieronim Grala",
+          "published": "2026-12-12T16:00:08+00:00",
+          "claim": "Rosja wykorzystała Berezynę w propagandzie jako symbol ostatecznej klęski najeźdźcy",
+          "t": "57:08",
+          "url": "https://podcast-digest.novvicki.pl/o/S7c8b5YZY0k?t=3428&s=site&k=moment"
+        },
+        {
+          "id": "KV4q3Y0nR7I",
           "channel": "TERAZ WP",
-          "title": "Czy Polska musiała sięgnąć dna? I prof. Antoni Dudek I TERAZ Wyżga #13",
-          "published": "2026-12-27T11:00:14+00:00",
-          "claim": "W 1989 roku Polska była bankrutem z długiem ponad 40 miliardów dolarów",
-          "t": "2:37",
-          "url": "https://podcast-digest.novvicki.pl/o/PFejiaqdjhc?t=157&s=site&k=moment"
+          "title": "Trzy miliony pytań do Putina i telefony od narodu. Jak Rosja podsumowuje rok? | Anna Maria Dyner",
+          "published": "2026-12-11T07:00:30+00:00",
+          "claim": "Bezpośrednia linia z obywatelami służy budowaniu wizerunku troskliwego prezydenta",
+          "t": "12:41",
+          "url": "https://podcast-digest.novvicki.pl/o/KV4q3Y0nR7I?t=761&s=site&k=moment"
         },
         {
-          "id": "KL7Db0zJBjk",
+          "id": "zYtuaeDMPi0",
           "channel": "Kanał Otwarty",
-          "title": "Czesi stawiają na Polskę! Niemcy przestają być wzorem - Maciej Ruczaj",
-          "published": "2026-12-25T16:00:00+00:00",
-          "claim": "Czesi podziwiają polski cud gospodarczy oraz rozwój sieci autostrad",
-          "t": "3:12",
-          "url": "https://podcast-digest.novvicki.pl/o/KL7Db0zJBjk?t=192&s=site&k=moment"
+          "title": "Rosjanie chcą wracać do domu? Putin ma coraz większy problem - Sadłowski, Pieczyński",
+          "published": "2026-12-09T07:00:08+00:00",
+          "claim": "Władze Rosji mogą tolerować kontrolowaną krytykę armii jako formę szczepionki",
+          "t": "10:38",
+          "url": "https://podcast-digest.novvicki.pl/o/zYtuaeDMPi0?t=638&s=site&k=moment"
         },
         {
-          "id": "2G9vv9X1bQ8",
+          "id": "lqziT4vNIBE",
           "channel": "Kanał Otwarty",
-          "title": "Prof. Andrew Michta: Polska zrobiła ogromny skok. Teraz musi zbudować silne państwo",
-          "published": "2026-12-24T16:00:38+00:00",
-          "claim": "Polska dokonała ogromnego skoku cywilizacyjnego, który budzi fascynację Amerykanów",
-          "t": "1:19",
-          "url": "https://podcast-digest.novvicki.pl/o/2G9vv9X1bQ8?t=79&s=site&k=moment"
+          "title": "Kreml straszy wojną z NATO. Denis Salnikow ujawnia mechanizm rosyjskiej propagandy",
+          "published": "2026-12-04T16:00:06+00:00",
+          "claim": "Kreml stosuje fałszywe stenogramy rozmów liderów zachodnich w operacjach informacyjnych",
+          "t": "1:06",
+          "url": "https://podcast-digest.novvicki.pl/o/lqziT4vNIBE?t=66&s=site&k=start"
         },
         {
-          "id": "UGRSRmF380w",
-          "channel": "Kanał Otwarty",
-          "title": "Cztery lata przy najważniejszym stole. Co Polska zyskała na G20? Igor Janke, Grzegorz Ślubowski",
-          "published": "2026-12-17T07:00:26+00:00",
-          "claim": "Wzrost polskiej gospodarki został podkreślony podczas wystąpienia Karola Nawrockiego",
-          "t": "2:08",
-          "url": "https://podcast-digest.novvicki.pl/o/UGRSRmF380w?t=128&s=site&k=moment"
-        },
-        {
-          "id": "IM_LcXg2PPY",
-          "channel": "Kanał Otwarty",
-          "title": "16.12: Prezydent ostrzega, Ukraińcy ewakuują miejscowości,208 miliardów złotych deficytu budżetowego",
-          "published": "2026-12-16T05:00:30+00:00",
-          "claim": "Deficyt budżetowy do listopada wyniósł około 208,7 miliarda złotych",
-          "t": "5:42",
-          "url": "https://podcast-digest.novvicki.pl/o/IM_LcXg2PPY?t=342&s=site&k=moment"
-        },
-        {
-          "id": "s8o_ODqQ6yk",
-          "channel": "Kanał Otwarty",
-          "title": "Andrew Michta: Polska na G20 dzięki USA. Co zyskamy na zaproszeniu Trumpa? LIVE",
-          "published": "2026-12-14T14:02:47+00:00",
-          "claim": "Polska jest 21. gospodarką świata i zyskała dzięki temu uznanie międzynarodowe",
-          "t": "2:27",
-          "url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=147&s=site&k=moment"
-        },
-        {
-          "id": "2fwvlP3oyxo",
-          "channel": "Kanał Otwarty",
-          "title": "Wielkie deklaracje, mało konkretów? Radosław Pyffel o wizycie Tuska w Pekinie",
-          "published": "2026-12-09T10:29:58+00:00",
-          "claim": "Deficyt handlowy Polski z Chinami wynosi około 1 do 20",
-          "t": "6:59",
-          "url": "https://podcast-digest.novvicki.pl/o/2fwvlP3oyxo?t=419&s=site&k=moment"
-        },
-        {
-          "id": "VzbXFKYKM84",
-          "channel": "Kanał Otwarty",
-          "title": "Niemcy mają się czego obawiać? Polski multimilioner o nadchodzącym przełomie - Tomasz Karwatka",
-          "published": "2026-12-09T08:20:24+00:00",
-          "claim": "Polskie firmy technologiczne rejestrują się w USA ze względu na dostęp do największego rynku i inwestorów",
-          "t": "9:05",
-          "url": "https://podcast-digest.novvicki.pl/o/VzbXFKYKM84?t=545&s=site&k=moment"
-        },
-        {
-          "id": "u_Ou800KyOg",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Bogatsi niż Japonia? Ekonomia Polandmaxxingu",
-          "published": "2026-11-27T10:22:34+00:00",
-          "claim": "Eksport Polski wzrósł dziesięciokrotnie dzięki integracji z UE i inwestycjom",
-          "t": "21:48",
-          "url": "https://podcast-digest.novvicki.pl/o/u_Ou800KyOg?t=1308&s=site&k=moment"
-        },
-        {
-          "id": "TvlsJ0155RE",
-          "channel": "TERAZ WP",
-          "title": "Jak wygląda proces ustalania cen w firmach? | Maciej Kraus | TERAZ Korościel #9",
-          "published": "2026-11-26T18:00:29+00:00",
-          "claim": "W polskim e-commerce tylko 33% produktów faktycznie potaniało w Black Friday",
-          "t": "21:13",
-          "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
+          "id": "u9IWJdiJErw",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Rosja szykuje się na NATO? Czy powinniśmy niszczyć wrogie rakiety? mjr Michał Fiszer i M. Lachowski",
+          "published": "2026-11-29T18:02:08+00:00",
+          "claim": "Rosja stosuje dezinformację w celu destabilizacji Polski",
+          "t": "36:13",
+          "url": "https://podcast-digest.novvicki.pl/o/u9IWJdiJErw?t=2173&s=site&k=moment"
         }
       ],
       "hype": 22,
       "impact": 23,
-      "description": "Podcasty wskazują na ogromny skok cywilizacyjny i uznanie międzynarodowe Polski jako 21. gospodarki świata. Zwracają uwagę na kontrasty między sukcesem gospodarczym a deficytem budżetowym oraz handlowym z Chinami."
+      "description": "Rosyjska propaganda służy kontroli społeczeństwa, budowaniu wizerunku prezydenta oraz manipulowaniu faktami terytorialnymi i relacjami polsko ukraińskimi. Wykorzystuje do tego farmy trolli, przekłamane mapy oraz kontrolowaną krytykę armii."
     },
     {
       "name": "Obwód królewiecki",
@@ -1814,101 +1927,6 @@
       "hype": 20,
       "impact": 23,
       "description": "Obwód królewiecki jest przedstawiany jako miejsce koncentracji wojsk i potencjalnego rozmieszczenia broni jądrowej w celu nacisku na NATO. Pojawiają się opinie o jego roli jako narzędzia hybrydowego, logistycznego ciężaru lub przyszłej możliwości włączenia do Polski."
-    },
-    {
-      "name": "Rosyjska propaganda",
-      "world": "Geopolityka i wojna",
-      "ring": "NOW",
-      "episodes": 9,
-      "channels": 3,
-      "first": "2026-11-29T18:02:08+00:00",
-      "last": "2026-12-24T07:00:24+00:00",
-      "items": [
-        {
-          "id": "Uc7QxUI-VN4",
-          "channel": "Kanał Otwarty",
-          "title": "Narwa - pierwszy cel rosyjskiej agresji na NATO? - Misja Bałtyk",
-          "published": "2026-12-24T07:00:24+00:00",
-          "claim": "Rosjanie postawili na swoim brzegu czołg strzelający ślepymi nabojami",
-          "t": "13:15",
-          "url": "https://podcast-digest.novvicki.pl/o/Uc7QxUI-VN4?t=795&s=site&k=moment"
-        },
-        {
-          "id": "Na0qtYgJRK0",
-          "channel": "Kanał Otwarty",
-          "title": "Rosja bez Bożego Narodzenia? Putin zastąpił Boga sowiecką tradycją? Denis Salnikov o świętach",
-          "published": "2026-12-22T09:39:13+00:00",
-          "claim": "Orędzie Putina ogląda od 60 do 65 milionów Rosjan",
-          "t": "17:11",
-          "url": "https://podcast-digest.novvicki.pl/o/Na0qtYgJRK0?t=1031&s=site&k=moment"
-        },
-        {
-          "id": "eLdeLf8coFg",
-          "channel": "Kanał Otwarty",
-          "title": "Płk. Piotr Lewandowski: Rosja ogłosiła zdobycie 8000 km². Rzeczywisty bilans to tylko 83 km²",
-          "published": "2026-12-17T15:49:31+00:00",
-          "claim": "Rosyjskie mapy przekłamują postępy terytorialne o 15 do 20 kilometrów",
-          "t": "3:10",
-          "url": "https://podcast-digest.novvicki.pl/o/eLdeLf8coFg?t=190&s=site&k=moment"
-        },
-        {
-          "id": "eAgA_h01VR0",
-          "channel": "Kanał Otwarty",
-          "title": "Cztery godziny Putina. Co naprawdę powiedział Rosjanom? Denis Salnikow, Igor Janke",
-          "published": "2026-12-14T07:00:09+00:00",
-          "claim": "Reżim utrzymuje kontrolę nad społeczeństwem poprzez propagandę i obarczanie winą lokalnych urzędników",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/eAgA_h01VR0?t=123&s=site&k=start"
-        },
-        {
-          "id": "S7c8b5YZY0k",
-          "channel": "Kanał Otwarty",
-          "title": "Berezyna 1812. Wielka klęska Napoleona czy genialne zwycięstwo? Prof. Hieronim Grala",
-          "published": "2026-12-12T16:00:08+00:00",
-          "claim": "Rosja wykorzystała Berezynę w propagandzie jako symbol ostatecznej klęski najeźdźcy",
-          "t": "57:08",
-          "url": "https://podcast-digest.novvicki.pl/o/S7c8b5YZY0k?t=3428&s=site&k=moment"
-        },
-        {
-          "id": "KV4q3Y0nR7I",
-          "channel": "TERAZ WP",
-          "title": "Trzy miliony pytań do Putina i telefony od narodu. Jak Rosja podsumowuje rok? | Anna Maria Dyner",
-          "published": "2026-12-11T07:00:30+00:00",
-          "claim": "Bezpośrednia linia z obywatelami służy budowaniu wizerunku troskliwego prezydenta",
-          "t": "12:41",
-          "url": "https://podcast-digest.novvicki.pl/o/KV4q3Y0nR7I?t=761&s=site&k=moment"
-        },
-        {
-          "id": "zYtuaeDMPi0",
-          "channel": "Kanał Otwarty",
-          "title": "Rosjanie chcą wracać do domu? Putin ma coraz większy problem - Sadłowski, Pieczyński",
-          "published": "2026-12-09T07:00:08+00:00",
-          "claim": "Władze Rosji mogą tolerować kontrolowaną krytykę armii jako formę szczepionki",
-          "t": "10:38",
-          "url": "https://podcast-digest.novvicki.pl/o/zYtuaeDMPi0?t=638&s=site&k=moment"
-        },
-        {
-          "id": "lqziT4vNIBE",
-          "channel": "Kanał Otwarty",
-          "title": "Kreml straszy wojną z NATO. Denis Salnikow ujawnia mechanizm rosyjskiej propagandy",
-          "published": "2026-12-04T16:00:06+00:00",
-          "claim": "Kreml stosuje fałszywe stenogramy rozmów liderów zachodnich w operacjach informacyjnych",
-          "t": "1:06",
-          "url": "https://podcast-digest.novvicki.pl/o/lqziT4vNIBE?t=66&s=site&k=start"
-        },
-        {
-          "id": "u9IWJdiJErw",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "Rosja szykuje się na NATO? Czy powinniśmy niszczyć wrogie rakiety? mjr Michał Fiszer i M. Lachowski",
-          "published": "2026-11-29T18:02:08+00:00",
-          "claim": "Rosja stosuje dezinformację w celu destabilizacji Polski",
-          "t": "36:13",
-          "url": "https://podcast-digest.novvicki.pl/o/u9IWJdiJErw?t=2173&s=site&k=moment"
-        }
-      ],
-      "hype": 20,
-      "impact": 23,
-      "description": "Rosyjska propaganda opiera się na manipulowaniu mapami, fałszywych stenogramach i budowaniu wizerunku prezydenta poprzez bezpośrednie linie z obywatelami. Reżim kontroluje społeczeństwo propagandą, wykorzystując symbole historyczne oraz kontrolowaną krytykę armii."
     },
     {
       "name": "Strategia inwestycyjna",
@@ -2228,6 +2246,74 @@
       "description": "Oszczędzanie wymaga konkretnych celów z datą oraz nawyku odkładania środków przed zakupami. Podkreślono ryzyko trzymania gotówki przez lata oraz korzyści z tanich kont maklerskich i analizy kosztu jednego użycia produktu."
     },
     {
+      "name": "Relacje damsko męskie",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NOW",
+      "episodes": 6,
+      "channels": 3,
+      "first": "2026-12-07T17:00:20+00:00",
+      "last": "2026-12-27T15:57:39+00:00",
+      "items": [
+        {
+          "id": "yeUU1Cq1DPw",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#621 Co Znaczy Być Dobrym w Łóżku? Czego Potrzebuję Mężczyzna Poza Seksem? - Ameera Ibrahim",
+          "published": "2026-12-27T15:57:39+00:00",
+          "claim": "Satysfakcjonujący seks wynika z głębokiej więzi emocjonalnej i otwartości na potrzeby partnera",
+          "t": "1:29:40",
+          "url": "https://podcast-digest.novvicki.pl/o/yeUU1Cq1DPw?t=5380&s=site&k=moment"
+        },
+        {
+          "id": "p6X6v_5NI0U",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "Choroba, która trawi współczesny świat (i jak z niej wyjść)",
+          "published": "2026-12-24T07:59:34+00:00",
+          "claim": "Badania CBOS wskazują, że 86% Polaków potępia zdradę w związku",
+          "t": "31:01",
+          "url": "https://podcast-digest.novvicki.pl/o/p6X6v_5NI0U?t=1861&s=site&k=moment"
+        },
+        {
+          "id": "OO_8qxx8JLU",
+          "channel": "Czasem czuły, czasem barbarzyńca",
+          "title": "Dlaczego mężczyźni boją się konfliktów z kobietami?",
+          "published": "2026-12-21T17:00:10+00:00",
+          "claim": "Unikanie różnic zdań w imię spokoju niszczy bliskość i prowadzi do utraty autonomii",
+          "t": "5:42",
+          "url": "https://podcast-digest.novvicki.pl/o/OO_8qxx8JLU?t=342&s=site&k=moment"
+        },
+        {
+          "id": "hZ38qCoHlq4",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#620 Jak Matka Robi z Syna Nieudacznika? Dlaczego Czekasz, Aż On Się Domyśli? - Agnieszka Kozak",
+          "published": "2026-12-20T15:57:42+00:00",
+          "claim": "Kobiety często nie komunikują potrzeb wprost, oczekując że partner się ich domyśli",
+          "t": "43:06",
+          "url": "https://podcast-digest.novvicki.pl/o/hZ38qCoHlq4?t=2586&s=site&k=moment"
+        },
+        {
+          "id": "iywHPoM16o4",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#618 Czego Mężczyzna Boi Się w Łóżku? Jak Mieć Lepszy Seks w Związku? - Patrycja Wonatowska",
+          "published": "2026-12-13T15:57:22+00:00",
+          "claim": "Satysfakcja z życia intymnego wynika z otwartości i traktowania seksu jako wspólnej zabawy",
+          "t": "46:26",
+          "url": "https://podcast-digest.novvicki.pl/o/iywHPoM16o4?t=2786&s=site&k=moment"
+        },
+        {
+          "id": "FCz1lCXJC3U",
+          "channel": "Czasem czuły, czasem barbarzyńca",
+          "title": "Czy kobiety naprawdę chcą wrażliwych mężczyzn? Socjolożka o relacjach damsko-męskich",
+          "published": "2026-12-07T17:00:20+00:00",
+          "claim": "Współczesne relacje są w stanie anomii z powodu braku jasnych zasad",
+          "t": "2:03",
+          "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=123&s=site&k=moment"
+        }
+      ],
+      "hype": 13,
+      "impact": 23,
+      "description": "Satysfakcja w relacjach wynika z otwartości i więzi emocjonalnej, podczas gdy brak jasnych zasad oraz unikanie konfliktów niszczą bliskość. Podkreślono problem niedopowiedzeń kobiet oraz powszechne potępienie zdrady."
+    },
+    {
       "name": "Męskość",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
@@ -2287,6 +2373,65 @@
       "description": "Męskość jest definiowana jako status oparty na sile, pieniądzach, racjonalności i stabilności, choć pojawiają się też wątki dyskryminacji systemowej oraz lęków seksualnych. Różnice widać w podejściu do red pillu i toksyczności Andrew Tate w kontraście do kwestii biologicznych i prawnych."
     },
     {
+      "name": "Emocje mężczyzn",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NOW",
+      "episodes": 5,
+      "channels": 3,
+      "first": "2026-11-23T18:35:02+00:00",
+      "last": "2026-12-27T15:57:39+00:00",
+      "items": [
+        {
+          "id": "yeUU1Cq1DPw",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#621 Co Znaczy Być Dobrym w Łóżku? Czego Potrzebuję Mężczyzna Poza Seksem? - Ameera Ibrahim",
+          "published": "2026-12-27T15:57:39+00:00",
+          "claim": "Mężczyźni potrzebują opieki emocjonalnej oraz bliskości fizycznej niezwiązanej z seksem",
+          "t": "8:39",
+          "url": "https://podcast-digest.novvicki.pl/o/yeUU1Cq1DPw?t=519&s=site&k=moment"
+        },
+        {
+          "id": "OO_8qxx8JLU",
+          "channel": "Czasem czuły, czasem barbarzyńca",
+          "title": "Dlaczego mężczyźni boją się konfliktów z kobietami?",
+          "published": "2026-12-21T17:00:10+00:00",
+          "claim": "Lęk przed konfliktami może wynikać z doświadczeń z dzieciństwa lub braku umiejętności komunikacyjnych",
+          "t": "2:04",
+          "url": "https://podcast-digest.novvicki.pl/o/OO_8qxx8JLU?t=124&s=site&k=moment"
+        },
+        {
+          "id": "2bpzonNJG4s",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#614 Kto Pokocha Mężczyznę, Który Jest Słaby? Jak Stworzyć Coś Śmiesznego? - Piotr Latała",
+          "published": "2026-11-29T15:58:30+00:00",
+          "claim": "Mężczyźni mają trudności z wyrażaniem swoich emocji",
+          "t": "21:15",
+          "url": "https://podcast-digest.novvicki.pl/o/2bpzonNJG4s?t=1275&s=site&k=moment"
+        },
+        {
+          "id": "u8cq86zEHdo",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "Kobiety NIE POTRZEBUJĄ JUŻ MĘŻCZYZN i nikogo nie powinno to dziwić.",
+          "published": "2026-11-26T18:04:57+00:00",
+          "claim": "Mężczyźni są zagubieni przez zmiany w rolach społecznych",
+          "t": "15:00",
+          "url": "https://podcast-digest.novvicki.pl/o/u8cq86zEHdo?t=900&s=site&k=moment"
+        },
+        {
+          "id": "qIwuc4ZSCTo",
+          "channel": "Czasem czuły, czasem barbarzyńca",
+          "title": "Dlaczego mężczyzna staje się więźniem (nie)swojego życia. Rafał Pniewski i Jacek Masłowski",
+          "published": "2026-11-23T18:35:02+00:00",
+          "claim": "Mężczyźni często żyją projektem innych zamiast własnym życiem i nie rozpoznają swoich potrzeb",
+          "t": "4:15",
+          "url": "https://podcast-digest.novvicki.pl/o/qIwuc4ZSCTo?t=255&s=site&k=moment"
+        }
+      ],
+      "hype": 11,
+      "impact": 23,
+      "description": "Mężczyźni mają trudności z wyrażaniem emocji, potrzebują bliskości i opieki, a zmiany ról społecznych oraz cudze oczekiwania budzą w nich zagubienie. Podcasty wskazują na różne źródła problemów, od doświadczeń z dzieciństwa po brak umiejętności komunikacyjnych."
+    },
+    {
       "name": "Postrzeganie Rosji",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
@@ -2344,65 +2489,6 @@
       "hype": 11,
       "impact": 23,
       "description": "Podcasty przedstawiają Rosję jako agresora stosującego taktykę salami oraz agentów jednorazowych, przy czym wskazują na możliwość jej konwencjonalnej porażki. Pojawiają się analizy krytyczne wobec mitu dobrych Rosjan oraz kontrowersyjne opinie o państwie jako agresorze."
-    },
-    {
-      "name": "Relacje damsko męskie",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NOW",
-      "episodes": 5,
-      "channels": 3,
-      "first": "2026-12-07T17:00:20+00:00",
-      "last": "2026-12-24T07:59:34+00:00",
-      "items": [
-        {
-          "id": "p6X6v_5NI0U",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "Choroba, która trawi współczesny świat (i jak z niej wyjść)",
-          "published": "2026-12-24T07:59:34+00:00",
-          "claim": "Badania CBOS wskazują, że 86% Polaków potępia zdradę w związku",
-          "t": "31:01",
-          "url": "https://podcast-digest.novvicki.pl/o/p6X6v_5NI0U?t=1861&s=site&k=moment"
-        },
-        {
-          "id": "OO_8qxx8JLU",
-          "channel": "Czasem czuły, czasem barbarzyńca",
-          "title": "Dlaczego mężczyźni boją się konfliktów z kobietami?",
-          "published": "2026-12-21T17:00:10+00:00",
-          "claim": "Unikanie różnic zdań w imię spokoju niszczy bliskość i prowadzi do utraty autonomii",
-          "t": "5:42",
-          "url": "https://podcast-digest.novvicki.pl/o/OO_8qxx8JLU?t=342&s=site&k=moment"
-        },
-        {
-          "id": "hZ38qCoHlq4",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#620 Jak Matka Robi z Syna Nieudacznika? Dlaczego Czekasz, Aż On Się Domyśli? - Agnieszka Kozak",
-          "published": "2026-12-20T15:57:42+00:00",
-          "claim": "Kobiety często nie komunikują potrzeb wprost, oczekując że partner się ich domyśli",
-          "t": "43:06",
-          "url": "https://podcast-digest.novvicki.pl/o/hZ38qCoHlq4?t=2586&s=site&k=moment"
-        },
-        {
-          "id": "iywHPoM16o4",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#618 Czego Mężczyzna Boi Się w Łóżku? Jak Mieć Lepszy Seks w Związku? - Patrycja Wonatowska",
-          "published": "2026-12-13T15:57:22+00:00",
-          "claim": "Satysfakcja z życia intymnego wynika z otwartości i traktowania seksu jako wspólnej zabawy",
-          "t": "46:26",
-          "url": "https://podcast-digest.novvicki.pl/o/iywHPoM16o4?t=2786&s=site&k=moment"
-        },
-        {
-          "id": "FCz1lCXJC3U",
-          "channel": "Czasem czuły, czasem barbarzyńca",
-          "title": "Czy kobiety naprawdę chcą wrażliwych mężczyzn? Socjolożka o relacjach damsko-męskich",
-          "published": "2026-12-07T17:00:20+00:00",
-          "claim": "Współczesne relacje są w stanie anomii z powodu braku jasnych zasad",
-          "t": "2:03",
-          "url": "https://podcast-digest.novvicki.pl/o/FCz1lCXJC3U?t=123&s=site&k=moment"
-        }
-      ],
-      "hype": 11,
-      "impact": 23,
-      "description": "Podcasty wskazują na problem braku jasnych zasad, unikania konfliktów oraz niedopowiedzeń w komunikacji potrzeb. Podkreślają rolę otwartości w sferze intymnej oraz powszechne potępienie zdrady."
     },
     {
       "name": "Ceny energii",
@@ -2621,56 +2707,6 @@
       "hype": 9,
       "impact": 31,
       "description": "Podcasty wskazują na ogromne straty Rosji, wymieniając ubytek 3,2 miliona ludności oraz śmierć 65 procent mężczyzn w wieku 18 do 24 lat. Zgadzają się co do wysokiej liczby poległych żołnierzy, szacując ją na ponad 700 tysięcy lub dokładnie 720 000 do września 2026 roku."
-    },
-    {
-      "name": "Emocje mężczyzn",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NOW",
-      "episodes": 4,
-      "channels": 3,
-      "first": "2026-11-23T18:35:02+00:00",
-      "last": "2026-12-21T17:00:10+00:00",
-      "items": [
-        {
-          "id": "OO_8qxx8JLU",
-          "channel": "Czasem czuły, czasem barbarzyńca",
-          "title": "Dlaczego mężczyźni boją się konfliktów z kobietami?",
-          "published": "2026-12-21T17:00:10+00:00",
-          "claim": "Lęk przed konfliktami może wynikać z doświadczeń z dzieciństwa lub braku umiejętności komunikacyjnych",
-          "t": "2:04",
-          "url": "https://podcast-digest.novvicki.pl/o/OO_8qxx8JLU?t=124&s=site&k=moment"
-        },
-        {
-          "id": "2bpzonNJG4s",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#614 Kto Pokocha Mężczyznę, Który Jest Słaby? Jak Stworzyć Coś Śmiesznego? - Piotr Latała",
-          "published": "2026-11-29T15:58:30+00:00",
-          "claim": "Mężczyźni mają trudności z wyrażaniem swoich emocji",
-          "t": "21:15",
-          "url": "https://podcast-digest.novvicki.pl/o/2bpzonNJG4s?t=1275&s=site&k=moment"
-        },
-        {
-          "id": "u8cq86zEHdo",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "Kobiety NIE POTRZEBUJĄ JUŻ MĘŻCZYZN i nikogo nie powinno to dziwić.",
-          "published": "2026-11-26T18:04:57+00:00",
-          "claim": "Mężczyźni są zagubieni przez zmiany w rolach społecznych",
-          "t": "15:00",
-          "url": "https://podcast-digest.novvicki.pl/o/u8cq86zEHdo?t=900&s=site&k=moment"
-        },
-        {
-          "id": "qIwuc4ZSCTo",
-          "channel": "Czasem czuły, czasem barbarzyńca",
-          "title": "Dlaczego mężczyzna staje się więźniem (nie)swojego życia. Rafał Pniewski i Jacek Masłowski",
-          "published": "2026-11-23T18:35:02+00:00",
-          "claim": "Mężczyźni często żyją projektem innych zamiast własnym życiem i nie rozpoznają swoich potrzeb",
-          "t": "4:15",
-          "url": "https://podcast-digest.novvicki.pl/o/qIwuc4ZSCTo?t=255&s=site&k=moment"
-        }
-      ],
-      "hype": 9,
-      "impact": 23,
-      "description": "Mężczyźni mają trudności z wyrażaniem emocji, nie rozpoznają swoich potrzeb i czują zagubienie przez zmiany ról społecznych. Lęk przed konfliktami może wynikać z dzieciństwa lub braku umiejętności komunikacyjnych."
     },
     {
       "name": "Ofiary II wojny światowej",
@@ -4423,6 +4459,47 @@
       "description": "Postać Jerzego Owsiaka budzi skrajne emocje, od uznania go za bohatera filantropii po oskarżenia o bycie politykiem manipulującym wizerunkiem. Pojawia się informacja o jego rezygnacji z kierowania WOŚP z powodu hejtu w internecie."
     },
     {
+      "name": "Potencjał militarny Polski",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 3,
+      "channels": 2,
+      "first": "2026-12-23T16:22:07+00:00",
+      "last": "2026-12-27T16:00:02+00:00",
+      "items": [
+        {
+          "id": "DC1px5N2-aY",
+          "channel": "Kanał Otwarty",
+          "title": "Rosjanin o sile Polski: Putin popełniłby poważny błąd - Denis Salnikow",
+          "published": "2026-12-27T16:00:02+00:00",
+          "claim": "Budowa największej armii w Europie sprawia że Polska jest trudnym celem dla Putina",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/DC1px5N2-aY?t=107&s=site&k=start"
+        },
+        {
+          "id": "2G9vv9X1bQ8",
+          "channel": "Kanał Otwarty",
+          "title": "Prof. Andrew Michta: Polska zrobiła ogromny skok. Teraz musi zbudować silne państwo",
+          "published": "2026-12-24T16:00:38+00:00",
+          "claim": "Polska musi posiadać rezerwę na ponad milionową armię w czasie kryzysu",
+          "t": "1:01:15",
+          "url": "https://podcast-digest.novvicki.pl/o/2G9vv9X1bQ8?t=3675&s=site&k=moment"
+        },
+        {
+          "id": "REIIAq9-n1c",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Czy Polska będzie gotowa na wojnę w 2030 roku?",
+          "published": "2026-12-23T16:22:07+00:00",
+          "claim": "Kraj dąży do osiągnięcia potencjału pół miliona żołnierzy do 2039 roku",
+          "t": "32:34",
+          "url": "https://podcast-digest.novvicki.pl/o/REIIAq9-n1c?t=1954&s=site&k=moment"
+        }
+      ],
+      "hype": 7,
+      "impact": 15,
+      "description": "Polska dąży do budowy silnej armii, która ma być trudnym celem dla Putina. Podcasty różnią się w kwestii liczebności wojska, wskazując na cele od pół miliona żołnierzy do rezerwy przekraczającej milion."
+    },
+    {
       "name": "Cyberataki na infrastrukturę",
       "world": "Nauka i technologia",
       "ring": "NEW",
@@ -4544,38 +4621,6 @@
       "hype": 7,
       "impact": 8,
       "description": "Podcasty wskazują na wetowanie ustaw sankcyjnej i wyborczej oraz ułaskawienie siedmiu osób. Pojawia się opinia o pomaganiu Tuskowi poprzez budowanie polaryzacji i mobilizację wyborców."
-    },
-    {
-      "name": "Potencjał militarny Polski",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-12-23T16:22:07+00:00",
-      "last": "2026-12-24T16:00:38+00:00",
-      "items": [
-        {
-          "id": "2G9vv9X1bQ8",
-          "channel": "Kanał Otwarty",
-          "title": "Prof. Andrew Michta: Polska zrobiła ogromny skok. Teraz musi zbudować silne państwo",
-          "published": "2026-12-24T16:00:38+00:00",
-          "claim": "Polska musi posiadać rezerwę na ponad milionową armię w czasie kryzysu",
-          "t": "1:01:15",
-          "url": "https://podcast-digest.novvicki.pl/o/2G9vv9X1bQ8?t=3675&s=site&k=moment"
-        },
-        {
-          "id": "REIIAq9-n1c",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Czy Polska będzie gotowa na wojnę w 2030 roku?",
-          "published": "2026-12-23T16:22:07+00:00",
-          "claim": "Kraj dąży do osiągnięcia potencjału pół miliona żołnierzy do 2039 roku",
-          "t": "32:34",
-          "url": "https://podcast-digest.novvicki.pl/o/REIIAq9-n1c?t=1954&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 15,
-      "description": "Podcasty wskazują na potrzebę zwiększenia potencjału militarnego Polski. Różnią się w kwestii liczebności armii, wskazując odpowiednio na rezerwę ponad miliona żołnierzy oraz cel pół miliona do 2039 roku."
     },
     {
       "name": "Psychologia sukcesu",
