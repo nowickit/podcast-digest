@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T18:50:57+00:00",
+  "updated": "2026-12-27T10:02:21+00:00",
   "items": [
     {
       "id": "lHGjsj_5lf0",
@@ -845,6 +845,53 @@
           "t": "28:11",
           "url": "https://podcast-digest.novvicki.pl/o/XU6nHeYCGE8?t=1691&s=site&k=moment",
           "topic": "Wykorzystanie robotów naziemnych do ewakuacji rannych z pierwszej linii",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "ckq4Hm9DY8o",
+      "channel": "Kanał Otwarty",
+      "title": "Jacek Bartosiak i Radosław Pyffel: Co czeka Polskę w 2027 roku? USA tracą kontrolę nad światem?",
+      "duration": 4051,
+      "url": "https://podcast-digest.novvicki.pl/o/ckq4Hm9DY8o?s=site&k=start",
+      "start": "3:57",
+      "start_s": 237,
+      "start_url": "https://podcast-digest.novvicki.pl/o/ckq4Hm9DY8o?t=237&s=site&k=start",
+      "summary": "Goście analizują upadek amerykańskiej hegemonii i wzrost potęgi Chin w kontekście bezpieczeństwa Europy. Najważniejszym wnioskiem jest konieczność budowy przez Polskę własnej podmiotowości strategicznej w nadchodzącym wielobiegunowym świecie.",
+      "title_answer": "Raczej tak: w 2027 roku Polskę może czekać intensyfikacja wojny hybrydowej i konieczność samodzielnego zarządzania eskalacją. USA tracą kontrolę, ponieważ przechodzą w tryb offshore balansingu i utracili przemysłową zdolność do utrzymania globalnej dominacji.",
+      "title_answer_t": "1:04:06",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/ckq4Hm9DY8o?t=3846&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura sugerują konkretne odpowiedzi na temat 2027 roku, podczas gdy goście przedstawiają jedynie niepewne scenariusze i tendencje.",
+      "thumbnail_text": "2027: POLSKA SAMA?",
+      "thumbnail_answer": "Raczej tak: USA dążą do europeizacji NATO i przerzucenia odpowiedzialności za bezpieczeństwo na państwa europejskie.",
+      "thumbnail_t": "16:23",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/ckq4Hm9DY8o?t=983&s=site&k=thumb",
+      "published": "2026-12-23T12:50:17+00:00",
+      "highlights": [
+        {
+          "t": "3:57",
+          "url": "https://podcast-digest.novvicki.pl/o/ckq4Hm9DY8o?t=237&s=site&k=moment",
+          "topic": "Amerykańska hegemonia słabnie w obliczu dynamicznej rywalizacji z Chinami.",
+          "replayed": false
+        },
+        {
+          "t": "9:27",
+          "url": "https://podcast-digest.novvicki.pl/o/ckq4Hm9DY8o?t=567&s=site&k=moment",
+          "topic": "USA nie posiadają przemysłu zdolnego do utrzymania globalnej dominacji wojskowej.",
+          "replayed": false
+        },
+        {
+          "t": "16:23",
+          "url": "https://podcast-digest.novvicki.pl/o/ckq4Hm9DY8o?t=983&s=site&k=moment",
+          "topic": "USA dążą do europeizacji NATO i przerzucenia kosztów obrony na Europę.",
+          "replayed": false
+        },
+        {
+          "t": "27:03",
+          "url": "https://podcast-digest.novvicki.pl/o/ckq4Hm9DY8o?t=1623&s=site&k=moment",
+          "topic": "Polska nie posiada wizji rozwoju w obliczu rewolucji sztucznej inteligencji.",
           "replayed": false
         }
       ]

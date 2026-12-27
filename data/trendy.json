@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T07:51:05+00:00",
+  "updated": "2026-12-27T10:02:21+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -424,7 +424,7 @@
       "name": "Sztuczna inteligencja",
       "world": "Nauka i technologia",
       "ring": "NOW",
-      "episodes": 25,
+      "episodes": 26,
       "channels": 7,
       "first": "2026-11-17T15:20:25+00:00",
       "last": "2026-12-26T07:00:22+00:00",
@@ -455,6 +455,15 @@
           "claim": "Sztuczna inteligencja może prowadzić do ucieczki od rzeczywistych relacji międzyludzkich.",
           "t": "36:00",
           "url": "https://podcast-digest.novvicki.pl/o/P2bvCdTREmU?t=2160&s=site&k=moment"
+        },
+        {
+          "id": "ckq4Hm9DY8o",
+          "channel": "Kanał Otwarty",
+          "title": "Jacek Bartosiak i Radosław Pyffel: Co czeka Polskę w 2027 roku? USA tracą kontrolę nad światem?",
+          "published": "2026-12-23T12:50:17+00:00",
+          "claim": "Polska nie posiada wizji rozwoju w obliczu rewolucji sztucznej inteligencji",
+          "t": "27:03",
+          "url": "https://podcast-digest.novvicki.pl/o/ckq4Hm9DY8o?t=1623&s=site&k=moment"
         },
         {
           "id": "J5Qh1GHqwrY",
@@ -655,9 +664,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 56,
+      "hype": 58,
       "impact": 54,
-      "description": "Sztuczna inteligencja przyspiesza odkrycia naukowe i medyczne, lecz budzi obawy o relacje międzyludzkie, wyniki uczniów oraz błędne rozumienie intencji. Wątki różnią się od optymizmu w diagnostyce i matematyce po kwestie ograniczeń politycznych i zagrożeń społecznych."
+      "description": "Sztuczna inteligencja oferuje przełomy w medycynie i nauce, lecz budzi obawy o relacje międzyludzkie, wyniki uczniów oraz bezpieczeństwo algorytmów. Wskazano na brak polskiej wizji rozwoju oraz amerykańskie ograniczenia eksportowe wobec Chin."
     },
     {
       "name": "Obronność Polski",
@@ -875,11 +884,20 @@
       "name": "Obronność NATO",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 21,
+      "episodes": 22,
       "channels": 4,
       "first": "2026-11-26T20:30:49+00:00",
-      "last": "2026-12-23T11:49:50+00:00",
+      "last": "2026-12-23T12:50:17+00:00",
       "items": [
+        {
+          "id": "ckq4Hm9DY8o",
+          "channel": "Kanał Otwarty",
+          "title": "Jacek Bartosiak i Radosław Pyffel: Co czeka Polskę w 2027 roku? USA tracą kontrolę nad światem?",
+          "published": "2026-12-23T12:50:17+00:00",
+          "claim": "USA dążą do europeizacji NATO i przerzucenia kosztów obrony na państwa europejskie",
+          "t": "16:23",
+          "url": "https://podcast-digest.novvicki.pl/o/ckq4Hm9DY8o?t=983&s=site&k=moment"
+        },
         {
           "id": "mIY3peKNOxU",
           "channel": "TERAZ WP",
@@ -1070,9 +1088,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 47,
+      "hype": 49,
       "impact": 31,
-      "description": "Podcasty wskazują na braki w gotowości sił NATO oraz polityczne i operacyjne ograniczenia w zwalczaniu rosyjskich pocisków i zagrożeń hybrydowych. Podkreślają potencjał niszczycielski uderzeń powietrznych przy jednoczesnym unikaniu eskalacji i przerzucaniu odpowiedzialności na Europę."
+      "description": "Podcasty wskazują na dążenie USA do przerzucenia kosztów obrony na Europę oraz braki w gotowości sił i woli politycznej w działaniach operacyjnych. Podkreślają również niechęć sojuszników do pomocy w walce z zagrożeniami hybrydowymi i unikanie eskalacji."
     },
     {
       "name": "Relacje USA i Polski",
