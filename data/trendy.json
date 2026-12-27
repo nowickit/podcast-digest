@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T18:50:57+00:00",
+  "updated": "2026-12-27T07:51:05+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -3738,38 +3738,6 @@
       "hype": 4,
       "impact": 15,
       "description": "Podcasty wskazują na przekazanie 50 milionów dolarów pomocy dla Ukrainy, lecz jednocześnie zauważają sukcesywny spadek finansowania pomocy humanitarnej dla Ukrainy i innych krajów."
-    },
-    {
-      "name": "Populizm językowy",
-      "world": "Polityka w Polsce",
-      "ring": "NOW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-11-24T20:39:45+00:00",
-      "last": "2026-11-27T07:30:32+00:00",
-      "items": [
-        {
-          "id": "M8UDd0pjnFQ",
-          "channel": "This is IT",
-          "title": "„Choć słowa „Pani ministra” nigdy nie zaakceptuję”. Językowy roast na Kaweckim | Jerzy Bralczyk",
-          "published": "2026-11-27T07:30:32+00:00",
-          "claim": "Populizm językowy jest pojęciem nieprecyzyjnym",
-          "t": "29:53",
-          "url": "https://podcast-digest.novvicki.pl/o/M8UDd0pjnFQ?t=1793&s=site&k=moment"
-        },
-        {
-          "id": "jEGoF2gxePM",
-          "channel": "TERAZ WP",
-          "title": "Czy wojna na prawicy zadecyduje o wyniku wyborów 2027?  I prof. Antoni Dudek I TERAZ Wyżga#9",
-          "published": "2026-11-24T20:39:45+00:00",
-          "claim": "Politycy doprowadzili do zniszczenia pojęć politycznych w Polsce",
-          "t": "8:52",
-          "url": "https://podcast-digest.novvicki.pl/o/jEGoF2gxePM?t=532&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 15,
-      "description": "Populizm językowy jest określany jako pojęcie nieprecyzyjne. Jednocześnie wskazuje się na zniszczenie pojęć politycznych w Polsce przez polityków."
     },
     {
       "name": "Powstanie warszawskie",
