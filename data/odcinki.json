@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-27T12:19:56+00:00",
+  "updated": "2026-12-27T14:34:27+00:00",
   "items": [
+    {
+      "id": "FNyp_5696GA",
+      "channel": "Kanał Otwarty",
+      "title": "Kolejny rosyjski dron spadł w Święta w Lubelskiem. Igor Janke pokazuje skalę ataków na Polskę.",
+      "duration": 1494,
+      "url": "https://podcast-digest.novvicki.pl/o/FNyp_5696GA?s=site&k=start",
+      "start": "1:09",
+      "start_s": 69,
+      "start_url": "https://podcast-digest.novvicki.pl/o/FNyp_5696GA?t=69&s=site&k=start",
+      "summary": "Igor Janke analizuje rosyjskie incydenty w Polsce od 2022 roku, w tym ataki dronów, rakiet, podpalenia i cyberataki. Głównym wnioskiem jest teza, że Polska jest najczęściej atakowanym krajem NATO i znajduje się w fazie zero wojny.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura mają sensacyjną formę, ale treść potwierdza skalę opisanych ataków.",
+      "thumbnail_text": "KOLEJNY ATAK NA POLSKĘ",
+      "thumbnail_answer": "Rosja regularnie atakuje Polskę poprzez wloty dronów i rakiet, podpalenia oraz cyberataki na infrastrukturę krytyczną.",
+      "thumbnail_t": "0:01",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/FNyp_5696GA?t=1&s=site&k=thumb",
+      "published": "2026-12-27T14:00:05+00:00",
+      "highlights": [
+        {
+          "t": "0:01",
+          "url": "https://podcast-digest.novvicki.pl/o/FNyp_5696GA?t=1&s=site&k=moment",
+          "topic": "Rosyjski dron spadł pod Hrubieszowem w drugi dzień świąt.",
+          "replayed": false
+        },
+        {
+          "t": "6:17",
+          "url": "https://podcast-digest.novvicki.pl/o/FNyp_5696GA?t=377&s=site&k=moment",
+          "topic": "Rosyjskie służby stały za podpaleniem marketu Obi i hali Marywilskiej.",
+          "replayed": false
+        },
+        {
+          "t": "12:03",
+          "url": "https://podcast-digest.novvicki.pl/o/FNyp_5696GA?t=723&s=site&k=moment",
+          "topic": "Hakerzy atakowali stacje uzdatniania wody i polskie elektrociepłownie.",
+          "replayed": false
+        },
+        {
+          "t": "20:18",
+          "url": "https://podcast-digest.novvicki.pl/o/FNyp_5696GA?t=1218&s=site&k=moment",
+          "topic": "Polska jest najczęściej atakowanym krajem NATO z 28 przypadkami sabotażu.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "PFejiaqdjhc",
       "channel": "TERAZ WP",
