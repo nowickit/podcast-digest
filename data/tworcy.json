@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T18:22:40+00:00",
+  "updated": "2026-12-28T09:03:30+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -60,22 +60,22 @@
     },
     {
       "channel": "Kanał Otwarty",
-      "episodes": 76,
-      "rated": 76,
+      "episodes": 78,
+      "rated": 78,
       "clickbait": {
-        "nie": 48,
+        "nie": 50,
         "trochę": 26,
         "tak": 2
       },
-      "tracked": 76,
+      "tracked": 78,
       "title_changed": 4,
-      "thumb_tracked": 76,
+      "thumb_tracked": 78,
       "thumb_changed": 2,
       "direct_starts": 0,
-      "last_published": "2026-12-27T16:00:02+00:00",
-      "clickbait_index": 20,
-      "avg_start_s": 92,
-      "avg_duration_s": 2631
+      "last_published": "2026-12-28T07:00:32+00:00",
+      "clickbait_index": 19,
+      "avg_start_s": 91,
+      "avg_duration_s": 2600
     },
     {
       "channel": "Marcin Iwuć",
@@ -231,22 +231,22 @@
     },
     {
       "channel": "This is IT",
-      "episodes": 7,
-      "rated": 7,
+      "episodes": 8,
+      "rated": 8,
       "clickbait": {
         "nie": 2,
-        "trochę": 3,
+        "trochę": 4,
         "tak": 2
       },
-      "tracked": 10,
+      "tracked": 11,
       "title_changed": 1,
-      "thumb_tracked": 10,
+      "thumb_tracked": 11,
       "thumb_changed": 1,
-      "direct_starts": 4,
-      "last_published": "2026-12-21T07:30:37+00:00",
+      "direct_starts": 5,
+      "last_published": "2026-12-28T07:30:19+00:00",
       "clickbait_index": 50,
-      "avg_start_s": 48,
-      "avg_duration_s": 2859
+      "avg_start_s": 42,
+      "avg_duration_s": 2612
     }
   ]
 }

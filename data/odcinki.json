@@ -1,6 +1,147 @@
 {
-  "updated": "2026-12-27T18:22:40+00:00",
+  "updated": "2026-12-28T09:03:30+00:00",
   "items": [
+    {
+      "id": "I95drU2IAlo",
+      "channel": "This is IT",
+      "title": "Zostało nam kilkanaście miesięcy. Mistyfikacja w czasopiśmie „Nature\"!",
+      "duration": 880,
+      "url": "https://podcast-digest.novvicki.pl/o/I95drU2IAlo?s=site&k=start",
+      "start": "0:00",
+      "start_s": 0,
+      "start_url": "https://podcast-digest.novvicki.pl/o/I95drU2IAlo?s=site&k=start",
+      "summary": "Odcinek omawia zagrożenia związane z rozwojem AI, w tym ryzyko utraty kontroli nad superinteligencją oraz masowe bezrobocie. Autor analizuje przypadek mistyfikacji w czasopiśmie Nature, gdzie wykorzystano syntetyczne dane. Głównym wnioskiem jest to, że AI może zarówno przyspieszyć naukę, jak i podważyć zaufanie do niej poprzez generowanie fałszywych wyników.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł sugeruje bardzo krótki czas do przełomu, podczas gdy w treści pada prognoza o 4 do 6 latach na automatyzację pracy.",
+      "thumbnail_text": "AI OSZUKAŁA NAUKĘ",
+      "thumbnail_answer": "W czasopismach Nature oraz PLOS One opublikowano prace z syntetycznymi danymi przypominającymi ciągi z generatora liczb losowych. Wykorzystanie AI do ich tworzenia pozwala publikacjom przejść przez proces recenzji, co może skierować badania medyczne na błędne tory.",
+      "thumbnail_t": "5:17",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/I95drU2IAlo?t=317&s=site&k=thumb",
+      "published": "2026-12-28T07:30:19+00:00",
+      "highlights": [
+        {
+          "t": "5:17",
+          "url": "https://podcast-digest.novvicki.pl/o/I95drU2IAlo?t=317&s=site&k=moment",
+          "topic": "Projekt Black Light wykrył w czasopiśmie Nature podejrzane liczby z generatora.",
+          "replayed": false
+        },
+        {
+          "t": "7:20",
+          "url": "https://podcast-digest.novvicki.pl/o/I95drU2IAlo?t=440&s=site&k=moment",
+          "topic": "Popularne ziarno 42 z Pythona pozwala wykrywać syntetyczne dane w pracach.",
+          "replayed": false
+        },
+        {
+          "t": "11:29",
+          "url": "https://podcast-digest.novvicki.pl/o/I95drU2IAlo?t=689&s=site&k=moment",
+          "topic": "Ekspert Jam Polsky przewiduje bezrobocie na poziomie 99 procent w przyszłości.",
+          "replayed": false
+        },
+        {
+          "t": "13:02",
+          "url": "https://podcast-digest.novvicki.pl/o/I95drU2IAlo?t=782&s=site&k=moment",
+          "topic": "Badanie CEBOS wskazuje że 2,2 procent Polaków straciło pracę przez AI.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "FNkzIfoPtW0",
+      "channel": "Kanał Otwarty",
+      "title": "Rafał Ziemkiewicz ujawnia, dlaczego odszedł z Republiki. Co dalej? Fragment live",
+      "duration": 2088,
+      "url": "https://podcast-digest.novvicki.pl/o/FNkzIfoPtW0?s=site&k=start",
+      "start": "0:37",
+      "start_s": 37,
+      "start_url": "https://podcast-digest.novvicki.pl/o/FNkzIfoPtW0?t=37&s=site&k=start",
+      "summary": "Rafał Ziemkiewicz wyjaśnia powody odejścia z Telewizji Republika, wskazując na chęć napisania książki. Publicysta analizuje podziały społeczne w Polsce oraz ocenia potencjał polityczny różnych postaci. Głównym wnioskiem jest przekonanie o szkodliwości długu publicznego i braku wspólnoty narodowej.",
+      "title_answer": "Ziemkiewicz planuje ograniczyć aktywność zawodową, aby napisać książkę. Wyklucza wejście do polityki, ponieważ chce pozostać publicystą i komentatorem.",
+      "title_answer_t": "0:36",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/FNkzIfoPtW0?t=36&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł uczciwie opisuje treść rozmowy.",
+      "thumbnail_text": "",
+      "thumbnail_answer": "",
+      "thumbnail_t": "",
+      "thumbnail_link": "",
+      "published": "2026-12-28T07:00:32+00:00",
+      "highlights": [
+        {
+          "t": "0:36",
+          "url": "https://podcast-digest.novvicki.pl/o/FNkzIfoPtW0?t=36&s=site&k=moment",
+          "topic": "Ziemkiewicz odszedł z Republiki, aby znaleźć czas na napisanie książki.",
+          "replayed": false
+        },
+        {
+          "t": "8:54",
+          "url": "https://podcast-digest.novvicki.pl/o/FNkzIfoPtW0?t=534&s=site&k=moment",
+          "topic": "Publicysta nie wejdzie do polityki, ponieważ nie ma do niej temperamentu.",
+          "replayed": false
+        },
+        {
+          "t": "14:34",
+          "url": "https://podcast-digest.novvicki.pl/o/FNkzIfoPtW0?t=874&s=site&k=moment",
+          "topic": "Mateusz Morawiecki jest sprawnym administratorem, ale brakuje mu charyzmy lidera.",
+          "replayed": false
+        },
+        {
+          "t": "31:11",
+          "url": "https://podcast-digest.novvicki.pl/o/FNkzIfoPtW0?t=1871&s=site&k=moment",
+          "topic": "Wzrost PKB w Polsce opiera się na narastającym długu publicznym.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "6D3MBzaqR8M",
+      "channel": "Kanał Otwarty",
+      "title": "28.12: Spadł rosyjski dron, Finlandia i incydenty powietrzne, Izrael przeprowadził serię nalotów",
+      "duration": 737,
+      "url": "https://podcast-digest.novvicki.pl/o/6D3MBzaqR8M?s=site&k=start",
+      "start": "0:59",
+      "start_s": 59,
+      "start_url": "https://podcast-digest.novvicki.pl/o/6D3MBzaqR8M?t=59&s=site&k=start",
+      "summary": "Odcinek omawia aktualne wydarzenia międzynarodowe, w tym incydenty z rosyjskimi dronami w Polsce i Finlandii oraz napięcia w Izraelu i USA. Najważniejszym wnioskiem jest wzrost niestabilności geopolitycznej, która objawia się zarówno w działaniach militarnych, jak i wewnętrznych konfliktach społecznych.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura rzetelnie opisują poruszane w odcinku tematy.",
+      "thumbnail_text": "ZWOLENNICY NETANJAHU STARLI SIĘ Z POLICJĄ",
+      "thumbnail_answer": "Zwolennicy byłego premiera Benjamina Netanjahu blokowali ulice Tel Awiwu, gdzie w starciach z policją rannych zostało prawie 120 osób.",
+      "thumbnail_t": "7:49",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/6D3MBzaqR8M?t=469&s=site&k=thumb",
+      "published": "2026-12-28T05:00:12+00:00",
+      "highlights": [
+        {
+          "t": "0:59",
+          "url": "https://podcast-digest.novvicki.pl/o/6D3MBzaqR8M?t=59&s=site&k=moment",
+          "topic": "W miejscowości Miętkie Kolonia najprawdopodobniej wybuchł rosyjski dron typu Gierań 5.",
+          "replayed": false
+        },
+        {
+          "t": "3:51",
+          "url": "https://podcast-digest.novvicki.pl/o/6D3MBzaqR8M?t=231&s=site&k=moment",
+          "topic": "USA mogą uzupełniać zapasy amunicji po ataku na Iran nawet dekadę.",
+          "replayed": false
+        },
+        {
+          "t": "6:45",
+          "url": "https://podcast-digest.novvicki.pl/o/6D3MBzaqR8M?t=405&s=site&k=moment",
+          "topic": "Izraelskie lotnictwo zabiło Hadża Abu Issę, szefa sztabu militarnych struktur Partii Boga.",
+          "replayed": false
+        },
+        {
+          "t": "9:59",
+          "url": "https://podcast-digest.novvicki.pl/o/6D3MBzaqR8M?t=599&s=site&k=moment",
+          "topic": "Szpital w Tomaszowie Lubelskim zawiesił oddział chirurgii z powodu odejścia lekarzy.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "ytwu3MtUQ18",
       "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
