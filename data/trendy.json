@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T18:22:40+00:00",
+  "updated": "2026-12-28T05:56:23+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1737,6 +1737,110 @@
       "hype": 22,
       "impact": 31,
       "description": "Podcasty wskazują na dążenia USA do resetu relacji z Rosją i zawieszenia broni, co może zagrażać interesom Polski i Ukrainy. Wspólnym wątkiem jest współpraca USA z Rosją w celu osłabienia wpływów Chin."
+    },
+    {
+      "name": "Grupa G20",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 10,
+      "channels": 3,
+      "first": "2026-12-14T05:00:02+00:00",
+      "last": "2026-12-21T07:00:07+00:00",
+      "items": [
+        {
+          "id": "I-UIdqZeU4s",
+          "channel": "Kanał Otwarty",
+          "title": "Trump, Chiny, Izrael i AfD. Cztery wydarzenia, które mogą poruszyć rynki",
+          "published": "2026-12-21T07:00:07+00:00",
+          "claim": "Udział w G20 przyniósł Polsce prestiż oraz dostęp do najważniejszych graczy",
+          "t": "3:18",
+          "url": "https://podcast-digest.novvicki.pl/o/I-UIdqZeU4s?t=198&s=site&k=moment"
+        },
+        {
+          "id": "t7Ife4qD4VM",
+          "channel": "Strategy&Future",
+          "title": "Jacek Bartosiak & Albert Świdziński o przebiegu G20 | Strategy&Future",
+          "published": "2026-12-18T15:07:07+00:00",
+          "claim": "Europa nie jest centrum świata i nie ma wpływu na komunikaty końcowe szczytu",
+          "t": "2:43",
+          "url": "https://podcast-digest.novvicki.pl/o/t7Ife4qD4VM?t=163&s=site&k=moment"
+        },
+        {
+          "id": "o8nAS8jqEPo",
+          "channel": "Kanał Otwarty",
+          "title": "Rosja blokuje Polskę w G20. Prof. Andrew Michta o wielkiej grze Trumpa - fragment live",
+          "published": "2026-12-17T12:00:26+00:00",
+          "claim": "Polska jest 21. gospodarką świata i przewyższa dwa kraje z G20",
+          "t": "2:41",
+          "url": "https://podcast-digest.novvicki.pl/o/o8nAS8jqEPo?t=161&s=site&k=moment"
+        },
+        {
+          "id": "UGRSRmF380w",
+          "channel": "Kanał Otwarty",
+          "title": "Cztery lata przy najważniejszym stole. Co Polska zyskała na G20? Igor Janke, Grzegorz Ślubowski",
+          "published": "2026-12-17T07:00:26+00:00",
+          "claim": "Obecność Polski na szczycie G20 pozwoliła na budowanie relacji z liderami takimi jak Donald Trump i Xi Jinping",
+          "t": "3:39",
+          "url": "https://podcast-digest.novvicki.pl/o/UGRSRmF380w?t=219&s=site&k=moment"
+        },
+        {
+          "id": "lZ7BDAO6le0",
+          "channel": "HISTORIA REALNA",
+          "title": "Spotkanie z Trumpem! Czy możemy ufać USA? Podsumowanie szczytu G20 - Krzysztof Rak i Piotr Zychowicz",
+          "published": "2026-12-16T18:07:09+00:00",
+          "claim": "Polska po raz pierwszy uczestniczyła w szczycie G20",
+          "t": "7:49",
+          "url": "https://podcast-digest.novvicki.pl/o/lZ7BDAO6le0?t=469&s=site&k=moment"
+        },
+        {
+          "id": "IM_LcXg2PPY",
+          "channel": "Kanał Otwarty",
+          "title": "16.12: Prezydent ostrzega, Ukraińcy ewakuują miejscowości,208 miliardów złotych deficytu budżetowego",
+          "published": "2026-12-16T05:00:30+00:00",
+          "claim": "Prezydent Nawrocki ostrzegł przed wykorzystywaniem energetyki jako broni",
+          "t": "1:20",
+          "url": "https://podcast-digest.novvicki.pl/o/IM_LcXg2PPY?t=80&s=site&k=moment"
+        },
+        {
+          "id": "onUlhmVnh7E",
+          "channel": "HISTORIA REALNA",
+          "title": "Nawrocki u Trumpa! Przemówienie Putina. Ławrow na bankiecie. Kulisy G20 — Piotr Zychowicz",
+          "published": "2026-12-15T09:54:24+00:00",
+          "claim": "Polska po raz pierwszy uczestniczyła w szczycie G20 dzięki przekroczeniu biliona dolarów PKB",
+          "t": "21:00",
+          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=1260&s=site&k=moment"
+        },
+        {
+          "id": "s8o_ODqQ6yk",
+          "channel": "Kanał Otwarty",
+          "title": "Andrew Michta: Polska na G20 dzięki USA. Co zyskamy na zaproszeniu Trumpa? LIVE",
+          "published": "2026-12-14T14:02:47+00:00",
+          "claim": "Polska uczestniczy w szczycie, podczas gdy Władimir Putin łączy się z nim tylko przez wideokonferencję",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=112&s=site&k=start"
+        },
+        {
+          "id": "-tkUOrVLWxs",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk wrócił z Chin. Co Polska naprawdę na tym zyska? Paweł Blajer, Grzegorz Ślubowski",
+          "published": "2026-12-14T12:00:07+00:00",
+          "claim": "Udział Polski w szczycie G20 stanowi nobilitację i wejście do wyższej ligi",
+          "t": "22:23",
+          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=1343&s=site&k=moment"
+        },
+        {
+          "id": "tr1QnwOxuLk",
+          "channel": "Kanał Otwarty",
+          "title": "14.12: Prezydent Nawrocki krytykuje Komisję Europejską, część państw grupy G-20 przeciwko Polsce",
+          "published": "2026-12-14T05:00:02+00:00",
+          "claim": "Państwa BRICS sprzeciwiają się przyjęciu Polski do grupy G20",
+          "t": "3:11",
+          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
+        }
+      ],
+      "hype": 22,
+      "impact": 23,
+      "description": "Podcasty wskazują na pierwszy udział Polski w G20 dzięki przekroczeniu biliona dolarów PKB oraz korzyści w postaci prestiżu i relacji z liderami. Pojawia się jednak opinia o braku wpływu Europy na komunikaty końcowe szczytu."
     },
     {
       "name": "Rosyjska propaganda",
@@ -4212,110 +4316,6 @@
       "hype": 4,
       "impact": 8,
       "description": "Podcasty informują o wymianach jeńców na granicy białorusko ukraińskiej obejmującej 2004 osoby oraz o największej w historii wojny wymianie 3404 osób."
-    },
-    {
-      "name": "Grupa G20",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 10,
-      "channels": 3,
-      "first": "2026-12-14T05:00:02+00:00",
-      "last": "2026-12-21T07:00:07+00:00",
-      "items": [
-        {
-          "id": "I-UIdqZeU4s",
-          "channel": "Kanał Otwarty",
-          "title": "Trump, Chiny, Izrael i AfD. Cztery wydarzenia, które mogą poruszyć rynki",
-          "published": "2026-12-21T07:00:07+00:00",
-          "claim": "Udział w G20 przyniósł Polsce prestiż oraz dostęp do najważniejszych graczy",
-          "t": "3:18",
-          "url": "https://podcast-digest.novvicki.pl/o/I-UIdqZeU4s?t=198&s=site&k=moment"
-        },
-        {
-          "id": "t7Ife4qD4VM",
-          "channel": "Strategy&Future",
-          "title": "Jacek Bartosiak & Albert Świdziński o przebiegu G20 | Strategy&Future",
-          "published": "2026-12-18T15:07:07+00:00",
-          "claim": "Europa nie jest centrum świata i nie ma wpływu na komunikaty końcowe szczytu",
-          "t": "2:43",
-          "url": "https://podcast-digest.novvicki.pl/o/t7Ife4qD4VM?t=163&s=site&k=moment"
-        },
-        {
-          "id": "o8nAS8jqEPo",
-          "channel": "Kanał Otwarty",
-          "title": "Rosja blokuje Polskę w G20. Prof. Andrew Michta o wielkiej grze Trumpa - fragment live",
-          "published": "2026-12-17T12:00:26+00:00",
-          "claim": "Polska jest 21. gospodarką świata i przewyższa dwa kraje z G20",
-          "t": "2:41",
-          "url": "https://podcast-digest.novvicki.pl/o/o8nAS8jqEPo?t=161&s=site&k=moment"
-        },
-        {
-          "id": "UGRSRmF380w",
-          "channel": "Kanał Otwarty",
-          "title": "Cztery lata przy najważniejszym stole. Co Polska zyskała na G20? Igor Janke, Grzegorz Ślubowski",
-          "published": "2026-12-17T07:00:26+00:00",
-          "claim": "Obecność Polski na szczycie G20 pozwoliła na budowanie relacji z liderami takimi jak Donald Trump i Xi Jinping",
-          "t": "3:39",
-          "url": "https://podcast-digest.novvicki.pl/o/UGRSRmF380w?t=219&s=site&k=moment"
-        },
-        {
-          "id": "lZ7BDAO6le0",
-          "channel": "HISTORIA REALNA",
-          "title": "Spotkanie z Trumpem! Czy możemy ufać USA? Podsumowanie szczytu G20 - Krzysztof Rak i Piotr Zychowicz",
-          "published": "2026-12-16T18:07:09+00:00",
-          "claim": "Polska po raz pierwszy uczestniczyła w szczycie G20",
-          "t": "7:49",
-          "url": "https://podcast-digest.novvicki.pl/o/lZ7BDAO6le0?t=469&s=site&k=moment"
-        },
-        {
-          "id": "IM_LcXg2PPY",
-          "channel": "Kanał Otwarty",
-          "title": "16.12: Prezydent ostrzega, Ukraińcy ewakuują miejscowości,208 miliardów złotych deficytu budżetowego",
-          "published": "2026-12-16T05:00:30+00:00",
-          "claim": "Prezydent Nawrocki ostrzegł przed wykorzystywaniem energetyki jako broni",
-          "t": "1:20",
-          "url": "https://podcast-digest.novvicki.pl/o/IM_LcXg2PPY?t=80&s=site&k=moment"
-        },
-        {
-          "id": "onUlhmVnh7E",
-          "channel": "HISTORIA REALNA",
-          "title": "Nawrocki u Trumpa! Przemówienie Putina. Ławrow na bankiecie. Kulisy G20 — Piotr Zychowicz",
-          "published": "2026-12-15T09:54:24+00:00",
-          "claim": "Polska po raz pierwszy uczestniczyła w szczycie G20 dzięki przekroczeniu biliona dolarów PKB",
-          "t": "21:00",
-          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=1260&s=site&k=moment"
-        },
-        {
-          "id": "s8o_ODqQ6yk",
-          "channel": "Kanał Otwarty",
-          "title": "Andrew Michta: Polska na G20 dzięki USA. Co zyskamy na zaproszeniu Trumpa? LIVE",
-          "published": "2026-12-14T14:02:47+00:00",
-          "claim": "Polska uczestniczy w szczycie, podczas gdy Władimir Putin łączy się z nim tylko przez wideokonferencję",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/s8o_ODqQ6yk?t=112&s=site&k=start"
-        },
-        {
-          "id": "-tkUOrVLWxs",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk wrócił z Chin. Co Polska naprawdę na tym zyska? Paweł Blajer, Grzegorz Ślubowski",
-          "published": "2026-12-14T12:00:07+00:00",
-          "claim": "Udział Polski w szczycie G20 stanowi nobilitację i wejście do wyższej ligi",
-          "t": "22:23",
-          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=1343&s=site&k=moment"
-        },
-        {
-          "id": "tr1QnwOxuLk",
-          "channel": "Kanał Otwarty",
-          "title": "14.12: Prezydent Nawrocki krytykuje Komisję Europejską, część państw grupy G-20 przeciwko Polsce",
-          "published": "2026-12-14T05:00:02+00:00",
-          "claim": "Państwa BRICS sprzeciwiają się przyjęciu Polski do grupy G20",
-          "t": "3:11",
-          "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
-        }
-      ],
-      "hype": 22,
-      "impact": 23,
-      "description": "Podcasty wskazują na pierwszy udział Polski w G20 dzięki przekroczeniu biliona dolarów PKB oraz korzyści w postaci prestiżu i relacji z liderami. Pojawia się jednak opinia o braku wpływu Europy na komunikaty końcowe szczytu."
     },
     {
       "name": "Bezpieczeństwo państw bałtyckich",
