@@ -1,6 +1,382 @@
 {
-  "updated": "2026-12-28T09:03:30+00:00",
+  "updated": "2026-12-29T02:24:23+00:00",
   "items": [
+    {
+      "id": "6Dilv8OZ7_k",
+      "channel": "Mateusz Lachowski - Korespondent PL",
+      "title": "USA zaatakowały Kubę. Trump rozpoczą kolejną wojnę? Dlaczego uderzył? Raport M. Lachowskiego.",
+      "duration": 3290,
+      "url": "https://podcast-digest.novvicki.pl/o/6Dilv8OZ7_k?s=site&k=start",
+      "start": "0:01",
+      "start_s": 1,
+      "start_url": "https://podcast-digest.novvicki.pl/o/6Dilv8OZ7_k?t=1&s=site&k=start",
+      "summary": "Donald Trump przeprowadził precyzyjny atak lotniczy na Kubę w celu zniszczenia rzekomego programu dronów bojowych. Autor analizuje reakcje międzynarodowe oraz sugeruje, że uderzenie może być próbą odwrócenia uwagi od problemów prezydenta w Iranie.",
+      "title_answer": "Trump uderzył w Kubę, aby zlikwidować tajny program dronów bojowych i pocisków zagrażających Stanom Zjednoczonym oraz bazie w Guantanamo.",
+      "title_answer_t": "9:31",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/6Dilv8OZ7_k?t=571&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura używają sensacyjnych sformułowań o nowej wojnie, podczas gdy odcinek opisuje pojedynczą operację lotniczą.",
+      "thumbnail_text": "USA ZAATAKOWAŁY KUBĘ. NOWA WOJNA TRUMPA?",
+      "thumbnail_answer": "USA zaatakowały Kubę, wykorzystując cztery myśliwce F-35 i 32 bomby kierowane. Jest to największa eskalacja od czasu inwazji w Zatoce Świń.",
+      "thumbnail_t": "0:01",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/6Dilv8OZ7_k?t=1&s=site&k=thumb",
+      "published": "2026-12-28T19:29:09+00:00",
+      "highlights": [
+        {
+          "t": "0:01",
+          "url": "https://podcast-digest.novvicki.pl/o/6Dilv8OZ7_k?t=1&s=site&k=moment",
+          "topic": "USA przeprowadziły atak na Kubę przy użyciu myśliwców F-35",
+          "replayed": false
+        },
+        {
+          "t": "9:31",
+          "url": "https://podcast-digest.novvicki.pl/o/6Dilv8OZ7_k?t=571&s=site&k=moment",
+          "topic": "Trump uzasadnił atak chęcią likwidacji programu kubańskich dronów bojowych",
+          "replayed": false
+        },
+        {
+          "t": "16:16",
+          "url": "https://podcast-digest.novvicki.pl/o/6Dilv8OZ7_k?t=976&s=site&k=moment",
+          "topic": "Kolejny dron spadł w Polsce w pobliżu Hrubieszowa",
+          "replayed": false
+        },
+        {
+          "t": "18:20",
+          "url": "https://podcast-digest.novvicki.pl/o/6Dilv8OZ7_k?t=1100&s=site&k=moment",
+          "topic": "Finlandia zestrzeliła pocisk manewrujący nad swoim niezamieszkanym terytorium",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "1dglFduDOoA",
+      "channel": "HISTORIA REALNA",
+      "title": "Nowa wojna Trumpa! Kuba zaatakuje Florydę? Polska (znowu) nie zestrzeliła drona! Budzisz i Zychowicz",
+      "duration": 5013,
+      "url": "https://podcast-digest.novvicki.pl/o/1dglFduDOoA?s=site&k=start",
+      "start": "5:13",
+      "start_s": 313,
+      "start_url": "https://podcast-digest.novvicki.pl/o/1dglFduDOoA?t=313&s=site&k=start",
+      "summary": "Odcinek analizuje amerykański atak na Kubę oraz strategię Donalda Trumpa dotyczącą przejęcia kontroli nad aktywami na wyspie. Gość omawia również niewydolność polskiej obrony przeciwlotniczej w porównaniu do Finlandii. Najważniejszym wnioskiem jest brak samodzielnych zdolności obronnych Polski i nadmierna zależność od wsparcia USA.",
+      "title_answer": "Raczej nie: baza Guantanamo jest dobrze przygotowana, a w pobliżu stacjonuje 3000 marines.",
+      "title_answer_t": "9:27",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/1dglFduDOoA?t=567&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł używa sensacyjnych sformułowań o nowej wojnie, choć w rzeczywistości mowa o ograniczonym ataku.",
+      "thumbnail_text": "DLACZEGO TRUMP UDERZYŁ NA KUBĘ?",
+      "thumbnail_answer": "Atak wymierzony był w port w Hawanie oraz fabrykę dronów z Rosji i Iranu. Celem było zmiękczenie stanowiska reżimu.",
+      "thumbnail_t": "6:15",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/1dglFduDOoA?t=375&s=site&k=thumb",
+      "published": "2026-12-28T19:00:09+00:00",
+      "highlights": [
+        {
+          "t": "6:15",
+          "url": "https://podcast-digest.novvicki.pl/o/1dglFduDOoA?t=375&s=site&k=moment",
+          "topic": "Trump zaatakował port w Hawanie i fabrykę dronów z Rosji i Iranu.",
+          "replayed": false
+        },
+        {
+          "t": "16:15",
+          "url": "https://podcast-digest.novvicki.pl/o/1dglFduDOoA?t=975&s=site&k=moment",
+          "topic": "Nowa doktryna Donro zakłada budowę systemu bezpieczeństwa w formie cebuli.",
+          "replayed": false
+        },
+        {
+          "t": "34:27",
+          "url": "https://podcast-digest.novvicki.pl/o/1dglFduDOoA?t=2067&s=site&k=moment",
+          "topic": "Polska nie posiada sprawnego systemu wymiany informacji z Ukrainą o dronach.",
+          "replayed": false
+        },
+        {
+          "t": "57:24",
+          "url": "https://podcast-digest.novvicki.pl/o/1dglFduDOoA?t=3444&s=site&k=moment",
+          "topic": "Rosja planuje wyszkolić 300 000 operatorów systemów bezzałogowych do 2028 roku.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "5x2pFIMe53Q",
+      "channel": "Nie wiem, ale się dowiem!",
+      "title": "Jak ZAŚCIANEK EUROPY stał się RAJEM NA ZIEMII?",
+      "duration": 2336,
+      "url": "https://podcast-digest.novvicki.pl/o/5x2pFIMe53Q?s=site&k=start",
+      "start": "2:05",
+      "start_s": 125,
+      "start_url": "https://podcast-digest.novvicki.pl/o/5x2pFIMe53Q?t=125&s=site&k=start",
+      "summary": "Odcinek analizuje przyczyny obecnego zachwytu obcokrajowców nad Polską oraz sukces gospodarczy kraju. Głównym wnioskiem jest stwierdzenie, że sukces opiera się na funduszach unijnych i uniknięciu błędów Zachodu, ale wymaga przejścia na model innowacyjny.",
+      "title_answer": "Polska rozwinęła się dzięki wzrostowi PKB, cyfryzacji oraz uniknięciu błędów Zachodu w polityce migracyjnej i energetycznej. Kluczowe wsparcie zapewniły fundusze z Unii Europejskiej, z których kraj zyskał netto 174 miliardy euro.",
+      "title_answer_t": "15:31",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/5x2pFIMe53Q?t=931&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł używa sensacyjnego określenia raj na ziemi, podczas gdy treść wskazuje na liczne problemy społeczne i gospodarcze.",
+      "thumbnail_text": "CUDOWNY CIEMNOGRÓD",
+      "thumbnail_answer": "Określenie to odnosi się do Polski, która z postkomunistycznego zaścianka stała się nowoczesnym krajem. Obcokrajowcy podziwiają przede wszystkim bezpieczeństwo, czystość oraz rozwiązania takie jak BLIK i paczkomaty.",
+      "thumbnail_t": "0:00",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/5x2pFIMe53Q?s=site&k=thumb",
+      "published": "2026-12-28T18:32:45+00:00",
+      "highlights": [
+        {
+          "t": "2:06",
+          "url": "https://podcast-digest.novvicki.pl/o/5x2pFIMe53Q?t=126&s=site&k=moment",
+          "topic": "Zagraniczni influencerzy chwalą Polskę za bezpieczeństwo, czystość i niskie koszty życia.",
+          "replayed": false
+        },
+        {
+          "t": "13:10",
+          "url": "https://podcast-digest.novvicki.pl/o/5x2pFIMe53Q?t=790&s=site&k=moment",
+          "topic": "Polska uczestniczyła w szczycie G20 jako jedna z największych gospodarek świata.",
+          "replayed": false
+        },
+        {
+          "t": "18:07",
+          "url": "https://podcast-digest.novvicki.pl/o/5x2pFIMe53Q?t=1087&s=site&k=moment",
+          "topic": "Polska uniknęła uzależnienia od rosyjskiego gazu dzięki terminalowi LNG i Baltic Pipe.",
+          "replayed": false
+        },
+        {
+          "t": "24:22",
+          "url": "https://podcast-digest.novvicki.pl/o/5x2pFIMe53Q?t=1462&s=site&k=moment",
+          "topic": "Polska zyskała z Unii Europejskiej netto 174 miliardy euro.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "yc_JU1jQ0us",
+      "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+      "title": "Wykres S&P 500 Was okłamuje! Po czym naprawdę poznam bessę?",
+      "duration": 1169,
+      "url": "https://podcast-digest.novvicki.pl/o/yc_JU1jQ0us?s=site&k=start",
+      "start": "2:46",
+      "start_s": 166,
+      "start_url": "https://podcast-digest.novvicki.pl/o/yc_JU1jQ0us?t=166&s=site&k=start",
+      "summary": "Odcinek wyjaśnia, dlaczego sam wykres S&P 500 jest niewystarczający do oceny stanu rynku. Autor wskazuje trzy kluczowe sygnały: szerokość rynku, mechanikę sprzedaży oraz rynek długu, co pozwala odróżnić przejściową korektę od prawdziwej bessy.",
+      "title_answer": "Bessę rozpoznaje się po fundamentalnym pogorszeniu warunków: rosnących spreadach obligacji śmieciowych, zaostrzaniu warunków kredytowych przez banki według ankiet Fed oraz spadających prognozach zysków spółek.",
+      "title_answer_t": "17:33",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/yc_JU1jQ0us?t=1053&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura używają sensacyjnych sformułowań, ale treść merytorycznie odpowiada na postawione pytania.",
+      "thumbnail_text": "KIEDY KONIEC HOSSY? WYKRES POKAŻE TO OSTATNI!",
+      "thumbnail_answer": "Koniec hossy zapowiada zazwyczaj rozbieżność między rosnącym indeksem a spadającą linią wzrostów i spadków, która może wystąpić średnio 30 tygodni przed szczytem.",
+      "thumbnail_t": "3:38",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/yc_JU1jQ0us?t=218&s=site&k=thumb",
+      "published": "2026-12-28T18:01:28+00:00",
+      "highlights": [
+        {
+          "t": "3:45",
+          "url": "https://podcast-digest.novvicki.pl/o/yc_JU1jQ0us?t=225&s=site&k=moment",
+          "topic": "Linia wzrostów i spadków może wyprzedzić szczyt indeksu o 30 tygodni.",
+          "replayed": false
+        },
+        {
+          "t": "7:24",
+          "url": "https://podcast-digest.novvicki.pl/o/yc_JU1jQ0us?t=444&s=site&k=moment",
+          "topic": "Mechaniczna panika wynika z dźwigni funduszy i zabezpieczeń dealerów opcji.",
+          "replayed": false
+        },
+        {
+          "t": "13:57",
+          "url": "https://podcast-digest.novvicki.pl/o/yc_JU1jQ0us?t=837&s=site&k=moment",
+          "topic": "Rosnące spredy obligacji śmieciowych sygnalizują nieufność rynku do firm.",
+          "replayed": false
+        },
+        {
+          "t": "17:38",
+          "url": "https://podcast-digest.novvicki.pl/o/yc_JU1jQ0us?t=1058&s=site&k=moment",
+          "topic": "Prawdziwa bessa zaczyna się od wzrostu spreadów i cięć kredytowych.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "qjZwDnFdFGo",
+      "channel": "TERAZ WP",
+      "title": "Jaka jest prawda o biblijnych słowach Jezusa? I Terlikowski, Wiśniewski I Teraz Debata #13",
+      "duration": 5134,
+      "url": "https://podcast-digest.novvicki.pl/o/qjZwDnFdFGo?s=site&k=start",
+      "start": "1:34",
+      "start_s": 94,
+      "start_url": "https://podcast-digest.novvicki.pl/o/qjZwDnFdFGo?t=94&s=site&k=start",
+      "summary": "Rozmowa dotyczy historycznego rozwoju wczesnego chrześcijaństwa oraz procesu powstawania biblijnych przekazów i dogmatów. Głównym wnioskiem jest to, że obraz Jezusa i struktura Kościoła ewoluowały poprzez dynamiczną interpretację, adaptację kulturową oraz wpływy polityczne.",
+      "title_answer": "Trudno oddzielić autentyczne słowa Jezusa od późniejszych interpretacji, ponieważ Ewangelie nie są biografiami, lecz teologicznymi opowieściami. Do weryfikacji autentyczności stosuje się kryteria prawdopodobieństwa, wielu niezależnych źródeł, kłopotliwości oraz oryginalności.",
+      "title_answer_t": "32:26",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/qjZwDnFdFGo?t=1946&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Napis na miniaturze sugeruje podanie daty końca świata, podczas gdy odcinek analizuje jedynie historyczne oczekiwania na to wydarzenie.",
+      "thumbnail_text": "KIEDY SKOŃCZY SIĘ ŚWIAT?",
+      "thumbnail_answer": "Nie podano daty, lecz Jezus i pierwsi chrześcijanie oczekiwali rychłego nadejścia królestwa niebieskiego jeszcze za życia swojego pokolenia.",
+      "thumbnail_t": "2:05",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/qjZwDnFdFGo?t=125&s=site&k=thumb",
+      "published": "2026-12-28T18:00:24+00:00",
+      "highlights": [
+        {
+          "t": "32:26",
+          "url": "https://podcast-digest.novvicki.pl/o/qjZwDnFdFGo?t=1946&s=site&k=moment",
+          "topic": "Autentyczność słów Jezusa ocenia się przez kryteria prawdopodobieństwa i kłopotliwości.",
+          "replayed": false
+        },
+        {
+          "t": "24:06",
+          "url": "https://podcast-digest.novvicki.pl/o/qjZwDnFdFGo?t=1446&s=site&k=moment",
+          "topic": "Greckie słowo ekklesia oznaczało pierwotnie zgromadzenie, a nie budynek kościoła.",
+          "replayed": false
+        },
+        {
+          "t": "38:10",
+          "url": "https://podcast-digest.novvicki.pl/o/qjZwDnFdFGo?t=2290&s=site&k=moment",
+          "topic": "Dogmaty chrześcijańskie powstawały w procesie reinterpretacji i wykorzystywania filozofii greckiej.",
+          "replayed": false
+        },
+        {
+          "t": "1:16:29",
+          "url": "https://podcast-digest.novvicki.pl/o/qjZwDnFdFGo?t=4589&s=site&k=moment",
+          "topic": "Przekonanie o bóstwie Jezusa rozwijało się stopniowo od listów Pawła do Jana.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "Lp5dLUPvfKU",
+      "channel": "Czasem czuły, czasem barbarzyńca",
+      "title": "Mężczyzna Sukcesu. A co jeśli nigdy nie będziesz bogaty?",
+      "duration": 1407,
+      "url": "https://podcast-digest.novvicki.pl/o/Lp5dLUPvfKU?s=site&k=start",
+      "start": "0:00",
+      "start_s": 0,
+      "start_url": "https://podcast-digest.novvicki.pl/o/Lp5dLUPvfKU?s=site&k=start",
+      "summary": "Odcinek analizuje współczesną presję finansową i społeczną wywieraną na mężczyznach. Głównym wnioskiem jest to, że sukces nie musi oznaczać bogactwa, lecz może polegać na relacjach, zdrowiu psychicznym i rozwoju charakteru.",
+      "title_answer": "Możesz prowadzić spełnione życie, definiując sukces według własnych kryteriów, na przykład poprzez relacje, zdrowie psychiczne lub rozwój charakteru.",
+      "title_answer_t": "16:09",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/Lp5dLUPvfKU?t=969&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Miniatura używa dramatycznego pytania, ale treść odnosi się do poczucia porażki w kontekście braku sukcesu materialnego.",
+      "thumbnail_text": "CZY PRZEGRAŁEŚ ŻYCIE?",
+      "thumbnail_answer": "Nie. Brak bogactwa nie oznacza przegranej, ponieważ wartość życia zależy od charakteru, relacji i wewnętrznego spokoju.",
+      "thumbnail_t": "3:39",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/Lp5dLUPvfKU?t=219&s=site&k=thumb",
+      "published": "2026-12-28T17:00:34+00:00",
+      "highlights": [
+        {
+          "t": "1:36",
+          "url": "https://podcast-digest.novvicki.pl/o/Lp5dLUPvfKU?t=96&s=site&k=moment",
+          "topic": "Współczesne oczekiwania wobec mężczyzn wykraczają poza rolę żywiciela rodziny",
+          "replayed": false
+        },
+        {
+          "t": "7:18",
+          "url": "https://podcast-digest.novvicki.pl/o/Lp5dLUPvfKU?t=438&s=site&k=moment",
+          "topic": "Adaptacja hedoniczna sprawia, że przedmioty marzeń szybko stają się zwyczajne",
+          "replayed": false
+        },
+        {
+          "t": "11:30",
+          "url": "https://podcast-digest.novvicki.pl/o/Lp5dLUPvfKU?t=690&s=site&k=moment",
+          "topic": "Arystoteles definiował szczęście jako pomyślne życie poprzez rozwój własnych zdolności",
+          "replayed": false
+        },
+        {
+          "t": "16:09",
+          "url": "https://podcast-digest.novvicki.pl/o/Lp5dLUPvfKU?t=969&s=site&k=moment",
+          "topic": "Sukces może oznaczać odzyskanie zdrowia, trzeźwość lub dobre relacje rodzinne",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "KUMzc1psBno",
+      "channel": "Kanał Otwarty",
+      "title": "Trump uderzył w Hawanę. Czy to początek końca komunistycznej Kuby? Tomasz Surdel",
+      "duration": 3584,
+      "url": "https://podcast-digest.novvicki.pl/o/KUMzc1psBno?s=site&k=start",
+      "start": "0:51",
+      "start_s": 51,
+      "start_url": "https://podcast-digest.novvicki.pl/o/KUMzc1psBno?t=51&s=site&k=start",
+      "summary": "Odcinek analizuje amerykańskie ataki na cele wojskowe na Kubie oraz cele polityczne Donalda Trumpa i Marco Rubio. Gość wyjaśnia strukturę władzy na wyspie i dramatyczną sytuację gospodarczą mieszkańców. Najważniejszym wnioskiem jest teza, że zmiana reżimu będzie długotrwałym procesem z powodu braku jednej osoby sprawującej władzę.",
+      "title_answer": "Raczej tak: amerykańska presja i ataki mogą doprowadzić do pęknięć w reżimie lub buntu pałacowego, jednak proces ten będzie długotrwały.",
+      "title_answer_t": "56:19",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/KUMzc1psBno?t=3379&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura używają sensacyjnych sformułowań, ale odcinek faktycznie dotyczy tych wydarzeń.",
+      "thumbnail_text": "ATAK USA NA KUBĘ",
+      "thumbnail_answer": "Stany Zjednoczone zbombardowały port w Hawanie oraz fabrykę lub skład dronów. W wyniku ataku jedna osoba została ranna.",
+      "thumbnail_t": "0:42",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/KUMzc1psBno?t=42&s=site&k=thumb",
+      "published": "2026-12-28T16:00:09+00:00",
+      "highlights": [
+        {
+          "t": "0:51",
+          "url": "https://podcast-digest.novvicki.pl/o/KUMzc1psBno?t=51&s=site&k=moment",
+          "topic": "Amerykanie zbombardowali port w Hawanie oraz fabrykę lub skład dronów.",
+          "replayed": false
+        },
+        {
+          "t": "12:25",
+          "url": "https://podcast-digest.novvicki.pl/o/KUMzc1psBno?t=745&s=site&k=moment",
+          "topic": "Władza na Kubie przypomina hydrę: nie ma jednego kluczowego lidera.",
+          "replayed": false
+        },
+        {
+          "t": "17:07",
+          "url": "https://podcast-digest.novvicki.pl/o/KUMzc1psBno?t=1027&s=site&k=moment",
+          "topic": "Szpitale i szkoły są zamykane z powodu braku energii elektrycznej.",
+          "replayed": false
+        },
+        {
+          "t": "43:02",
+          "url": "https://podcast-digest.novvicki.pl/o/KUMzc1psBno?t=2582&s=site&k=moment",
+          "topic": "Kuba posiada strategiczne złoża kobaltu oraz niklu.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "jeUeiiz2h58",
+      "channel": "HISTORIA REALNA",
+      "title": "Bomby na Hawanę! Dlaczego Trump to zrobił? Reżim upadnie? — Piotr Zychowicz LIVE",
+      "duration": 6506,
+      "url": "https://podcast-digest.novvicki.pl/o/jeUeiiz2h58?s=site&k=start",
+      "start": "5:22",
+      "start_s": 322,
+      "start_url": "https://podcast-digest.novvicki.pl/o/jeUeiiz2h58?t=322&s=site&k=start",
+      "summary": "Odcinek analizuje amerykańskie uderzenia na kubańskie cele militarne oraz niepowodzenia Polski w zestrzeliwaniu rosyjskich obiektów latających. Głównym wnioskiem jest stwierdzenie, że USA i Rosja stosują identyczną logikę mocarstw w zarządzaniu swoimi strefami wpływów.",
+      "title_answer": "Trump zaatakował Kubę, aby zniszczyć ofensywny program dronów i rakiet zagrażający bezpieczeństwu USA. Autor przewiduje zachwianie reżimu lub militarny odwet Kuby.",
+      "title_answer_t": "12:09",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/jeUeiiz2h58?t=729&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura są sensacyjne, ale treść odpowiada na postawione w nich pytania.",
+      "thumbnail_text": "NOWA WOJNA!? TRUMP ZAATAKOWAŁ KUBĘ!",
+      "thumbnail_answer": "USA przeprowadziły 32 precyzyjne uderzenia na cele militarne i stocznię w Hawanie.",
+      "thumbnail_t": "0:37",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/jeUeiiz2h58?t=37&s=site&k=thumb",
+      "published": "2026-12-28T08:52:32+00:00",
+      "highlights": [
+        {
+          "t": "5:53",
+          "url": "https://podcast-digest.novvicki.pl/o/jeUeiiz2h58?t=353&s=site&k=moment",
+          "topic": "USA przeprowadziły 32 precyzyjne uderzenia na kubańskie obiekty wojskowe i stocznię",
+          "replayed": false
+        },
+        {
+          "t": "15:17",
+          "url": "https://podcast-digest.novvicki.pl/o/jeUeiiz2h58?t=917&s=site&k=moment",
+          "topic": "USA i Rosja działają w tej samej logice mocarstw i stref wpływów",
+          "replayed": false
+        },
+        {
+          "t": "34:04",
+          "url": "https://podcast-digest.novvicki.pl/o/jeUeiiz2h58?t=2044&s=site&k=moment",
+          "topic": "Fińskie myśliwce F-18 Hornet skutecznie zestrzeliły rosyjski pocisk manewrujący Ch-101",
+          "replayed": false
+        },
+        {
+          "t": "39:15",
+          "url": "https://podcast-digest.novvicki.pl/o/jeUeiiz2h58?t=2355&s=site&k=moment",
+          "topic": "Rosyjski dron Gierań-5 rozbił się na terytorium Polski w miejscowości Mietkie kolonia",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "I95drU2IAlo",
       "channel": "This is IT",

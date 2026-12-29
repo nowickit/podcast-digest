@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-28T11:11:36+00:00",
+  "updated": "2026-12-29T02:24:23+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
-      "episodes": 6,
-      "rated": 6,
+      "episodes": 7,
+      "rated": 7,
       "clickbait": {
         "nie": 4,
-        "trochę": 2,
+        "trochę": 3,
         "tak": 0
       },
-      "tracked": 9,
+      "tracked": 10,
       "title_changed": 0,
-      "thumb_tracked": 8,
+      "thumb_tracked": 9,
       "thumb_changed": 0,
-      "direct_starts": 1,
-      "last_published": "2026-12-21T17:00:10+00:00",
-      "clickbait_index": 17,
-      "avg_start_s": 40,
-      "avg_duration_s": 2576
+      "direct_starts": 2,
+      "last_published": "2026-12-28T17:00:34+00:00",
+      "clickbait_index": 21,
+      "avg_start_s": 34,
+      "avg_duration_s": 2409
     },
     {
       "channel": "Good Times Bad Times Polska",
@@ -41,41 +41,41 @@
     },
     {
       "channel": "HISTORIA REALNA",
-      "episodes": 31,
-      "rated": 31,
+      "episodes": 33,
+      "rated": 33,
       "clickbait": {
         "nie": 3,
-        "trochę": 23,
+        "trochę": 25,
         "tak": 5
       },
-      "tracked": 35,
+      "tracked": 36,
       "title_changed": 0,
-      "thumb_tracked": 35,
+      "thumb_tracked": 36,
       "thumb_changed": 0,
       "direct_starts": 3,
-      "last_published": "2026-12-23T09:21:52+00:00",
+      "last_published": "2026-12-28T19:00:09+00:00",
       "clickbait_index": 53,
-      "avg_start_s": 170,
-      "avg_duration_s": 4982
+      "avg_start_s": 179,
+      "avg_duration_s": 5029
     },
     {
       "channel": "Kanał Otwarty",
-      "episodes": 78,
-      "rated": 78,
+      "episodes": 79,
+      "rated": 79,
       "clickbait": {
         "nie": 50,
-        "trochę": 26,
+        "trochę": 27,
         "tak": 2
       },
-      "tracked": 78,
+      "tracked": 79,
       "title_changed": 4,
-      "thumb_tracked": 78,
+      "thumb_tracked": 79,
       "thumb_changed": 3,
       "direct_starts": 0,
-      "last_published": "2026-12-28T07:00:32+00:00",
-      "clickbait_index": 19,
-      "avg_start_s": 91,
-      "avg_duration_s": 2600
+      "last_published": "2026-12-28T16:00:09+00:00",
+      "clickbait_index": 20,
+      "avg_start_s": 90,
+      "avg_duration_s": 2612
     },
     {
       "channel": "Marcin Iwuć",
@@ -98,60 +98,60 @@
     },
     {
       "channel": "Mateusz Lachowski - Korespondent PL",
-      "episodes": 8,
-      "rated": 8,
+      "episodes": 9,
+      "rated": 9,
       "clickbait": {
         "nie": 3,
-        "trochę": 4,
+        "trochę": 5,
         "tak": 1
       },
-      "tracked": 13,
-      "title_changed": 2,
-      "thumb_tracked": 13,
+      "tracked": 14,
+      "title_changed": 3,
+      "thumb_tracked": 14,
       "thumb_changed": 4,
-      "direct_starts": 2,
-      "last_published": "2026-12-23T14:54:19+00:00",
-      "clickbait_index": 38,
-      "avg_start_s": 84,
-      "avg_duration_s": 4510
+      "direct_starts": 3,
+      "last_published": "2026-12-28T19:29:09+00:00",
+      "clickbait_index": 39,
+      "avg_start_s": 75,
+      "avg_duration_s": 4374
     },
     {
       "channel": "Nie wiem, ale się dowiem!",
-      "episodes": 16,
-      "rated": 16,
+      "episodes": 17,
+      "rated": 17,
       "clickbait": {
         "nie": 1,
-        "trochę": 12,
+        "trochę": 13,
         "tak": 3
       },
-      "tracked": 17,
+      "tracked": 18,
       "title_changed": 5,
-      "thumb_tracked": 16,
+      "thumb_tracked": 17,
       "thumb_changed": 0,
       "direct_starts": 1,
-      "last_published": "2026-12-24T07:59:34+00:00",
+      "last_published": "2026-12-28T18:32:45+00:00",
       "clickbait_index": 56,
-      "avg_start_s": 130,
-      "avg_duration_s": 2258
+      "avg_start_s": 129,
+      "avg_duration_s": 2262
     },
     {
       "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
-      "episodes": 5,
-      "rated": 5,
+      "episodes": 6,
+      "rated": 6,
       "clickbait": {
         "nie": 2,
-        "trochę": 3,
+        "trochę": 4,
         "tak": 0
       },
-      "tracked": 12,
+      "tracked": 13,
       "title_changed": 0,
-      "thumb_tracked": 12,
+      "thumb_tracked": 13,
       "thumb_changed": 0,
       "direct_starts": 0,
-      "last_published": "2026-12-27T17:45:05+00:00",
-      "clickbait_index": 30,
-      "avg_start_s": 173,
-      "avg_duration_s": 1194
+      "last_published": "2026-12-28T18:01:28+00:00",
+      "clickbait_index": 33,
+      "avg_start_s": 172,
+      "avg_duration_s": 1190
     },
     {
       "channel": "Przemek Górczyk Podcast",
@@ -212,22 +212,22 @@
     },
     {
       "channel": "TERAZ WP",
-      "episodes": 34,
-      "rated": 34,
+      "episodes": 35,
+      "rated": 35,
       "clickbait": {
         "nie": 15,
-        "trochę": 15,
+        "trochę": 16,
         "tak": 4
       },
-      "tracked": 34,
+      "tracked": 35,
       "title_changed": 11,
-      "thumb_tracked": 33,
+      "thumb_tracked": 34,
       "thumb_changed": 4,
       "direct_starts": 11,
-      "last_published": "2026-12-27T11:00:14+00:00",
+      "last_published": "2026-12-28T18:00:24+00:00",
       "clickbait_index": 34,
-      "avg_start_s": 73,
-      "avg_duration_s": 4664
+      "avg_start_s": 74,
+      "avg_duration_s": 4678
     },
     {
       "channel": "This is IT",
