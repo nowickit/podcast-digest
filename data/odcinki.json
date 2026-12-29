@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T20:42:04+00:00",
+  "updated": "2026-12-29T22:56:01+00:00",
   "items": [
     {
       "id": "544j94DxaMM",
@@ -185,6 +185,100 @@
           "t": "1:02:15",
           "url": "https://podcast-digest.novvicki.pl/o/sgyQUl7UeqI?t=3735&s=site&k=moment",
           "topic": "Modele AI zgłosiły dowody dotyczące 167 letniej hipotezy Riemanna.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "3DRM3fU9x2c",
+      "channel": "HISTORIA REALNA",
+      "title": "Ściema Trumpa! Drony Kuby nie zagrażały USA? Dlaczego Putin nie dzwoni do Polski? - Piotr Zychowicz",
+      "duration": 7106,
+      "url": "https://podcast-digest.novvicki.pl/o/3DRM3fU9x2c?s=site&k=start",
+      "start": "0:11",
+      "start_s": 11,
+      "start_url": "https://podcast-digest.novvicki.pl/o/3DRM3fU9x2c?t=11&s=site&k=start",
+      "summary": "Odcinek analizuje amerykański atak na Kubę, którego oficjalny powód w postaci zagrożenia dronami uznano za fałszywy. Autor omawia relacje Putina z Finlandią i Polską oraz przyczyny braku bezpośredniej komunikacji Kremla z Warszawą. Głównym wnioskiem jest to, że mocarstwa realizują swoje interesy geopolityczne w ramach stref wpływów, często stosując preteksty.",
+      "title_answer": "Drony z Kuby były prymitywnymi zabawkami i nie stanowiły realnego zagrożenia dla USA. Putin nie dzwoni do Polski, ponieważ uważa ją za niesuwerennego wasala Stanów Zjednoczonych.",
+      "title_answer_t": "10:31",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/3DRM3fU9x2c?t=631&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł jest sensacyjny, ale treść odpowiada na zawarte w nim pytania.",
+      "thumbnail_text": "PUTIN PRZEPROSIŁ FINLANDIĘ? FAŁSZYWY PRETEKST ATAKU NA KUBĘ!?",
+      "thumbnail_answer": "Tak, Putin rozmawiał z prezydentem Finlandii i wyraził ubolewanie z powodu wlotu rakiety Ch-101. Atak na Kubę oparto na fałszywym pretekście, gdyż rzeczywistymi powodami były bazy wywiadowcze Chin i Rosji oraz interesy gospodarcze.",
+      "thumbnail_t": "1:01:05",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/3DRM3fU9x2c?t=3665&s=site&k=thumb",
+      "published": "2026-12-29T15:03:27+00:00",
+      "highlights": [
+        {
+          "t": "10:31",
+          "url": "https://podcast-digest.novvicki.pl/o/3DRM3fU9x2c?t=631&s=site&k=moment",
+          "topic": "Drony z Kuby to tanie modele z AliExpress i nie zagrażały USA",
+          "replayed": false
+        },
+        {
+          "t": "21:57",
+          "url": "https://podcast-digest.novvicki.pl/o/3DRM3fU9x2c?t=1317&s=site&k=moment",
+          "topic": "Prawdziwym powodem ataku na Kubę są bazy wywiadowcze Chin i Rosji",
+          "replayed": false
+        },
+        {
+          "t": "1:01:05",
+          "url": "https://podcast-digest.novvicki.pl/o/3DRM3fU9x2c?t=3665&s=site&k=moment",
+          "topic": "Putin wyraził ubolewanie wobec Finlandii za wlot rakiety Ch-101",
+          "replayed": false
+        },
+        {
+          "t": "1:17:08",
+          "url": "https://podcast-digest.novvicki.pl/o/3DRM3fU9x2c?t=4628&s=site&k=moment",
+          "topic": "Premier Tusk posiada dowody na rosyjskie pochodzenie drona typu Gerań 5K",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "vYjV7z9vb1g",
+      "channel": "Mateusz Lachowski - Korespondent PL",
+      "title": "Putin testuje NATO. Czy Rosja może zaatakować kraje bałtyckie? płk Piotr Lewandowski i M. Lachowski",
+      "duration": 6426,
+      "url": "https://podcast-digest.novvicki.pl/o/vYjV7z9vb1g?s=site&k=start",
+      "start": "2:33",
+      "start_s": 153,
+      "start_url": "https://podcast-digest.novvicki.pl/o/vYjV7z9vb1g?t=153&s=site&k=start",
+      "summary": "Odcinek analizuje sytuację na froncie ukraińskim pod koniec 2026 roku oraz skutki amerykańskiego ataku na Kubę. Najważniejszym wnioskiem jest stwierdzenie, że rosyjska ofensywa lądowa w 2026 roku zakończyła się ogromnymi stratami i minimalnymi zdobyczami terytorialnymi.",
+      "title_answer": "Raczej tak: atak USA na Kubę tworzy niebezpieczną narrację, którą Rosja może wykorzystać do uzasadnienia uderzeń prewencyjnych w fabryki dronów w Estonii, Finlandii lub Polsce.",
+      "title_answer_t": "20:17",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/vYjV7z9vb1g?t=1217&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł sugeruje szeroką analizę ataku na kraje bałtyckie, a odcinek skupia się na ryzyku uderzeń prewencyjnych w fabryki dronów.",
+      "thumbnail_text": "",
+      "thumbnail_answer": "",
+      "thumbnail_t": "",
+      "thumbnail_link": "",
+      "published": "2026-12-29T10:50:37+00:00",
+      "highlights": [
+        {
+          "t": "20:17",
+          "url": "https://podcast-digest.novvicki.pl/o/vYjV7z9vb1g?t=1217&s=site&k=moment",
+          "topic": "Atak USA na Kubę może uzasadnić rosyjskie uderzenia prewencyjne w fabryki dronów",
+          "replayed": false
+        },
+        {
+          "t": "41:14",
+          "url": "https://podcast-digest.novvicki.pl/o/vYjV7z9vb1g?t=2474&s=site&k=moment",
+          "topic": "Rosyjska operacja lądowa w 2026 roku była najgorsza od czterech lat",
+          "replayed": false
+        },
+        {
+          "t": "1:04:50",
+          "url": "https://podcast-digest.novvicki.pl/o/vYjV7z9vb1g?t=3890&s=site&k=moment",
+          "topic": "Netto Rosjanie zajęli w 2026 roku około 100 kilkunastu kilometrów",
+          "replayed": false
+        },
+        {
+          "t": "1:33:42",
+          "url": "https://podcast-digest.novvicki.pl/o/vYjV7z9vb1g?t=5622&s=site&k=moment",
+          "topic": "Łączne straty Rosjan szacuje się na 700 do 800 tysięcy osób",
           "replayed": false
         }
       ]

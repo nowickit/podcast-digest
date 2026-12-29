@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T20:42:04+00:00",
+  "updated": "2026-12-29T22:56:01+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -41,11 +41,11 @@
     },
     {
       "channel": "HISTORIA REALNA",
-      "episodes": 33,
-      "rated": 33,
+      "episodes": 34,
+      "rated": 34,
       "clickbait": {
         "nie": 3,
-        "trochę": 25,
+        "trochę": 26,
         "tak": 5
       },
       "tracked": 37,
@@ -53,10 +53,10 @@
       "thumb_tracked": 37,
       "thumb_changed": 0,
       "direct_starts": 3,
-      "last_published": "2026-12-28T19:00:09+00:00",
+      "last_published": "2026-12-29T15:03:27+00:00",
       "clickbait_index": 53,
-      "avg_start_s": 179,
-      "avg_duration_s": 5029
+      "avg_start_s": 174,
+      "avg_duration_s": 5090
     },
     {
       "channel": "Kanał Otwarty",
@@ -98,22 +98,22 @@
     },
     {
       "channel": "Mateusz Lachowski - Korespondent PL",
-      "episodes": 9,
-      "rated": 9,
+      "episodes": 10,
+      "rated": 10,
       "clickbait": {
         "nie": 3,
-        "trochę": 5,
+        "trochę": 6,
         "tak": 1
       },
       "tracked": 15,
       "title_changed": 5,
       "thumb_tracked": 15,
-      "thumb_changed": 4,
+      "thumb_changed": 5,
       "direct_starts": 3,
-      "last_published": "2026-12-28T19:29:09+00:00",
-      "clickbait_index": 39,
-      "avg_start_s": 75,
-      "avg_duration_s": 4374
+      "last_published": "2026-12-29T10:50:37+00:00",
+      "clickbait_index": 40,
+      "avg_start_s": 83,
+      "avg_duration_s": 4580
     },
     {
       "channel": "Nie wiem, ale się dowiem!",
