@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-29T14:00:42+00:00",
+  "updated": "2026-12-29T17:13:04+00:00",
   "items": [
+    {
+      "id": "sgyQUl7UeqI",
+      "channel": "Good Times Bad Times Polska",
+      "title": "Synteza Świata A.D. 2027",
+      "duration": 4031,
+      "url": "https://podcast-digest.novvicki.pl/o/sgyQUl7UeqI?s=site&k=start",
+      "start": "0:51",
+      "start_s": 51,
+      "start_url": "https://podcast-digest.novvicki.pl/o/sgyQUl7UeqI?t=51&s=site&k=start",
+      "summary": "Odcinek analizuje sytuację geopolityczną i technologiczną świata w 2027 roku, skupiając się na kluczowych konfliktach oraz upadku Pax Americana. Głównym wnioskiem jest teza, że ludzkość wchodzi w okres ogromnej niestabilności, której towarzyszy wykładniczy wzrost możliwości dzięki sztucznej inteligencji.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie opisują treść materiału.",
+      "thumbnail_text": "STAN ŚWIATA 2027",
+      "thumbnail_answer": "Świat pogrążył się w permanentnym chaosie po upadku Pax Americana, czego przejawem są liczne konflikty w Ukrainie, Iranie, Jemenie i Wenezueli. Jednocześnie rewolucja sztucznej inteligencji gwałtownie zwiększa możliwości cywilizacji.",
+      "thumbnail_t": "0:01",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/sgyQUl7UeqI?t=1&s=site&k=thumb",
+      "published": "2026-12-29T15:45:41+00:00",
+      "highlights": [
+        {
+          "t": "8:07",
+          "url": "https://podcast-digest.novvicki.pl/o/sgyQUl7UeqI?t=487&s=site&k=moment",
+          "topic": "Rosja straciła ponad 700 000 żołnierzy w wojnie na Ukrainie.",
+          "replayed": false
+        },
+        {
+          "t": "14:49",
+          "url": "https://podcast-digest.novvicki.pl/o/sgyQUl7UeqI?t=889&s=site&k=moment",
+          "topic": "Donald Trump i Benjamin Netanjahu przeprowadzili atak na Teheran.",
+          "replayed": false
+        },
+        {
+          "t": "27:51",
+          "url": "https://podcast-digest.novvicki.pl/o/sgyQUl7UeqI?t=1671&s=site&k=moment",
+          "topic": "Amerykanie uwięzili Nicolasa Maduro w Nowym Jorku po operacji wojskowej.",
+          "replayed": false
+        },
+        {
+          "t": "1:02:15",
+          "url": "https://podcast-digest.novvicki.pl/o/sgyQUl7UeqI?t=3735&s=site&k=moment",
+          "topic": "Modele AI zgłosiły dowody dotyczące 167 letniej hipotezy Riemanna.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "T2NDwbb45ak",
       "channel": "Kanał Otwarty",

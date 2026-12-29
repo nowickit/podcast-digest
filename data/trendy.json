@@ -1,15 +1,24 @@
 {
-  "updated": "2026-12-29T14:00:42+00:00",
+  "updated": "2026-12-29T17:13:04+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 45,
+      "episodes": 46,
       "channels": 6,
       "first": "2026-11-14T00:00:00+00:00",
-      "last": "2026-12-23T14:54:19+00:00",
+      "last": "2026-12-29T15:45:41+00:00",
       "items": [
+        {
+          "id": "sgyQUl7UeqI",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Synteza Świata A.D. 2027",
+          "published": "2026-12-29T15:45:41+00:00",
+          "claim": "Rosja straciła w tym konflikcie ponad 700 000 żołnierzy",
+          "t": "8:07",
+          "url": "https://podcast-digest.novvicki.pl/o/sgyQUl7UeqI?t=487&s=site&k=moment"
+        },
         {
           "id": "XU6nHeYCGE8",
           "channel": "Mateusz Lachowski - Korespondent PL",
@@ -418,17 +427,26 @@
       ],
       "hype": 100,
       "impact": 46,
-      "description": "Podcasty analizują techniczne aspekty walk, takie jak użycie dronów FPV, rakiet FP7 czy Neptun, oraz przebieg działań w Donbasie i na Krymie. Pojawiają się prognozy o braku końca wojny w przyszłym roku i możliwości przekształcenia jej w konflikt zamrożony."
+      "description": "Podcasty wskazują na straty Rosji, użycie dronów FPV oraz ataków rakietowych obu stron, w tym ukraińskich rakiet FP7 i Neptun. Pojawiają się analizy dotyczące paraliżu logistyki w Donbasie oraz potencjalnego przekształcenia konfliktu w zamrożoną wojnę."
     },
     {
       "name": "Sztuczna inteligencja",
       "world": "Nauka i technologia",
       "ring": "NOW",
-      "episodes": 28,
+      "episodes": 29,
       "channels": 8,
       "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-28T07:30:19+00:00",
+      "last": "2026-12-29T15:45:41+00:00",
       "items": [
+        {
+          "id": "sgyQUl7UeqI",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Synteza Świata A.D. 2027",
+          "published": "2026-12-29T15:45:41+00:00",
+          "claim": "Modele AI dostarczyły dowodów dotyczących 167 letniej hipotezy Riemanna",
+          "t": "1:02:15",
+          "url": "https://podcast-digest.novvicki.pl/o/sgyQUl7UeqI?t=3735&s=site&k=moment"
+        },
         {
           "id": "I95drU2IAlo",
           "channel": "This is IT",
@@ -682,9 +700,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 62,
+      "hype": 63,
       "impact": 62,
-      "description": "Sztuczna inteligencja budzi nadzieje na usprawnienie diagnostyki i biurokracji medycznej, lecz budzi obawy o zaufanie do nauki, relacje międzyludzkie i wyniki uczniów. Wskazano na różnice między boomem AI a bańką dot com oraz na brak polskiej wizji rozwoju i ograniczenia eksportu akceleratorów do Chin."
+      "description": "Sztuczna inteligencja wpływa na naukę, medycynę i gospodarkę, oferując przełomy w matematyce i diagnostyce, ale budząc obawy o fałszywe dane i relacje międzyludzkie. Opinie różnią się w ocenie wpływu AI na zaufanie do nauki oraz kwestie geopolityczne i brak wizji rozwoju w Polsce."
     },
     {
       "name": "Obronność Polski",
@@ -912,7 +930,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 53,
+      "hype": 52,
       "impact": 46,
       "description": "Podcasty wskazują na braki w systemach przeciwlotniczych i wymianie informacji o dronach oraz potrzebę budowy autonomii militarnej i współpracy regionalnej. Pojawiają się postulaty zwiększenia liczby samolotów natowskich i zakupy pojazdów Goblin."
     },
@@ -1133,7 +1151,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 51,
+      "hype": 50,
       "impact": 31,
       "description": "Podcasty wskazują na dążenie USA do przerzucenia kosztów obrony na Europę oraz problemy z gotowością sił i walką z zagrożeniami hybrydowymi w Polsce. Wspominają o potencjale niszczenia sił rosyjskich przy jednoczesnym braku woli politycznej do zestrzeliwania pocisków nad Ukrainą."
     },
@@ -1422,7 +1440,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
         }
       ],
-      "hype": 31,
+      "hype": 30,
       "impact": 38,
       "description": "Rosja prowadzi w Polsce działania dywersyjne, sabotażowe i cyberataki na systemy Orlenu oraz Taurona. Podcasty wskazują na wloty dronów, podpalenia i tunele dla imigrantów, a także przewidują prowokacje dronowe w 2027 roku."
     },
@@ -1553,7 +1571,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/uWqHHtTzKO8?t=1864&s=site&k=moment"
         }
       ],
-      "hype": 29,
+      "hype": 28,
       "impact": 38,
       "description": "Podcasty wskazują na ogromny deficyt handlowy Polski oraz uzależnienie Europy od chińskich surowców. Pojawiają się sprzeczne opinie o odcięciu technologicznym, które jedni uznają za konieczne dla bezpieczeństwa, a inni za impuls do rozwoju Chin."
     },
@@ -1675,7 +1693,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
         }
       ],
-      "hype": 27,
+      "hype": 26,
       "impact": 31,
       "description": "Podcasty wskazują na ogromny skok cywilizacyjny, wzrost gospodarczy i zyski z Unii Europejskiej, podkreślając międzynarodowe uznanie Polski. Zwracają uwagę na kontrast między bankructwem w 1989 roku a obecną pozycją 21. gospodarki świata przy jednoczesnym deficycie budżetowym."
     },
@@ -2376,7 +2394,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?s=site&k=start"
         }
       ],
-      "hype": 18,
+      "hype": 17,
       "impact": 31,
       "description": "Rekomendowana jest dywersyfikacja portfela poprzez akcje, obligacje i złoto, co ogranicza spadki w kryzysie. Podkreślono znaczenie dyscypliny w utrzymaniu strategii oraz długoterminowe inwestowanie w niedoszacowane spółki."
     },
@@ -4965,6 +4983,38 @@
       "hype": 7,
       "impact": 8,
       "description": "Podcasty wskazują na wetowanie ustaw sankcyjnej i wyborczej oraz ułaskawienie siedmiu osób. Pojawia się opinia o pomaganiu Tuskowi poprzez budowanie polaryzacji i mobilizację wyborców."
+    },
+    {
+      "name": "Amerykańska hegemonia",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-23T12:50:17+00:00",
+      "last": "2026-12-29T15:45:41+00:00",
+      "items": [
+        {
+          "id": "sgyQUl7UeqI",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Synteza Świata A.D. 2027",
+          "published": "2026-12-29T15:45:41+00:00",
+          "claim": "Świat pogrążył się w chaosie po upadku Pax Americana",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/sgyQUl7UeqI?t=51&s=site&k=start"
+        },
+        {
+          "id": "ckq4Hm9DY8o",
+          "channel": "Kanał Otwarty",
+          "title": "Jacek Bartosiak i Radosław Pyffel: Co czeka Polskę w 2027 roku? USA tracą kontrolę nad światem?",
+          "published": "2026-12-23T12:50:17+00:00",
+          "claim": "USA tracą kontrolę nad światem przez brak przemysłu zdolnego do utrzymania dominacji wojskowej",
+          "t": "9:27",
+          "url": "https://podcast-digest.novvicki.pl/o/ckq4Hm9DY8o?t=567&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 15,
+      "description": "Podcasty zgadzają się co do utraty dominacji USA. Good Times Bad Times Polska wskazuje na chaos po upadku Pax Americana, a Kanał Otwarty przyczynia go do braku przemysłu wspierającego armię."
     },
     {
       "name": "Relacje z rodzicami",
