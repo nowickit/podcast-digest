@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-29T02:24:23+00:00",
+  "updated": "2026-12-29T09:43:24+00:00",
   "items": [
+    {
+      "id": "T2NDwbb45ak",
+      "channel": "Kanał Otwarty",
+      "title": "29.12: Wybory w Serbii, Słowacja a Rosja, Putin kontra Polska, USA atakuje Kubę, Trump vs Fed",
+      "duration": 747,
+      "url": "https://podcast-digest.novvicki.pl/o/T2NDwbb45ak?s=site&k=start",
+      "start": "0:54",
+      "start_s": 54,
+      "start_url": "https://podcast-digest.novvicki.pl/o/T2NDwbb45ak?t=54&s=site&k=start",
+      "summary": "Odcinek przedstawia przegląd aktualnych wydarzeń międzynarodowych, w tym atak USA na Kubę oraz oskarżenia Putina wobec Polski. Najważniejszym wnioskiem jest narastająca niestabilność w relacjach globalnych i gospodarczych, czego przykładem są napięcia na linii USA:Kuba oraz Trump:Fed.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura rzetelnie zapowiadają poruszane tematy, jednak forma napisu na miniaturze jest krzykliwa.",
+      "thumbnail_text": "PUTIN ZARZUCIŁ POLSCE KŁAMSTWO",
+      "thumbnail_answer": "Władimir Putin twierdzi, że rosyjski dron nie mógł wlecieć w polską przestrzeń powietrzną, ponieważ uderzył w cel na Ukrainie.",
+      "thumbnail_t": "3:11",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/T2NDwbb45ak?t=191&s=site&k=thumb",
+      "published": "2026-12-29T05:00:28+00:00",
+      "highlights": [
+        {
+          "t": "0:54",
+          "url": "https://podcast-digest.novvicki.pl/o/T2NDwbb45ak?t=54&s=site&k=moment",
+          "topic": "USA zaatakowały cele wojskowe na Kubie, co doprowadziło do zerwania stosunków dyplomatycznych.",
+          "replayed": false
+        },
+        {
+          "t": "4:44",
+          "url": "https://podcast-digest.novvicki.pl/o/T2NDwbb45ak?t=284&s=site&k=moment",
+          "topic": "Robert Fico proponuje wznowienie rozmów między Rosją a Unią Europejską.",
+          "replayed": false
+        },
+        {
+          "t": "6:00",
+          "url": "https://podcast-digest.novvicki.pl/o/T2NDwbb45ak?t=360&s=site&k=moment",
+          "topic": "Donald Trump uważa Rezerwę Federalną za największego wroga amerykańskiej gospodarki.",
+          "replayed": false
+        },
+        {
+          "t": "7:52",
+          "url": "https://podcast-digest.novvicki.pl/o/T2NDwbb45ak?t=472&s=site&k=moment",
+          "topic": "Radomir Saičić wygrał wybory prezydenckie w Serbii przy bardzo niskiej frekwencji.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "6Dilv8OZ7_k",
       "channel": "Mateusz Lachowski - Korespondent PL",
@@ -326,6 +373,53 @@
           "t": "43:02",
           "url": "https://podcast-digest.novvicki.pl/o/KUMzc1psBno?t=2582&s=site&k=moment",
           "topic": "Kuba posiada strategiczne złoża kobaltu oraz niklu.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "os7CryscrDA",
+      "channel": "Kanał Otwarty",
+      "title": "My nie siedzimy przy stole. My jesteśmy na stole!  Ziemkiewicz i Sadura o Polsce",
+      "duration": 4445,
+      "url": "https://podcast-digest.novvicki.pl/o/os7CryscrDA?s=site&k=start",
+      "start": "1:14",
+      "start_s": 74,
+      "start_url": "https://podcast-digest.novvicki.pl/o/os7CryscrDA?t=74&s=site&k=start",
+      "summary": "Rozmówcy analizują skutki amerykańskiego ataku na Kubę oraz powrót doktryny Monroe w kontekście rywalizacji USA i Chin. Głównym wnioskiem jest stwierdzenie, że Polska często brakuje podmiotowości i jest traktowana jako narzędzie w grach wielkich mocarstw.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura stosują sensacyjne metafory, ale treść odcinka bezpośrednio odnosi się do tych tez.",
+      "thumbnail_text": "POLSKA TYLKO PIONKIEM?",
+      "thumbnail_answer": "Raczej tak: Polska jest określana jako pionek z ambicjami w wielkiej grze mocarstw, który często służy do realizacji interesów innych państw.",
+      "thumbnail_t": "1:10:25",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/os7CryscrDA?t=4225&s=site&k=thumb",
+      "published": "2026-12-28T14:08:00+00:00",
+      "highlights": [
+        {
+          "t": "1:10",
+          "url": "https://podcast-digest.novvicki.pl/o/os7CryscrDA?t=70&s=site&k=moment",
+          "topic": "Atak USA na Kubę oznacza powrót do doktryny Monroe.",
+          "replayed": false
+        },
+        {
+          "t": "10:02",
+          "url": "https://podcast-digest.novvicki.pl/o/os7CryscrDA?t=602&s=site&k=moment",
+          "topic": "Chiny dążą do zostania jedynym biegunem władzy na świecie.",
+          "replayed": false
+        },
+        {
+          "t": "18:50",
+          "url": "https://podcast-digest.novvicki.pl/o/os7CryscrDA?t=1130&s=site&k=moment",
+          "topic": "Polska nie ma pełnej podmiotowości i jest traktowana jako przedmiot gry.",
+          "replayed": false
+        },
+        {
+          "t": "32:25",
+          "url": "https://podcast-digest.novvicki.pl/o/os7CryscrDA?t=1945&s=site&k=moment",
+          "topic": "Polska ma strategiczne znaczenie jako miejsce przepływów z północy na południe.",
           "replayed": false
         }
       ]
