@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T03:25:53+00:00",
+  "updated": "2026-12-29T07:57:44+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -4302,6 +4302,38 @@
       "description": "Ukraina mierzy się z kryzysem ekonomicznym oraz ryzykiem destabilizacji walutowej. Finanse publiczne kraju zależą od pomocy ekonomicznej Unii Europejskiej."
     },
     {
+      "name": "Fizyka i matematyka",
+      "world": "Nauka i technologia",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-15T07:30:05+00:00",
+      "last": "2026-12-21T07:30:37+00:00",
+      "items": [
+        {
+          "id": "J5Qh1GHqwrY",
+          "channel": "This is IT",
+          "title": "„Kwantowa AI może w najbliższym czasie wywrócić stół” | Paul Davies, Nagroda Templetona",
+          "published": "2026-12-21T07:30:37+00:00",
+          "claim": "Największą tajemnicą nauki jest kwantowanie grawitacji i połączenie dwóch filarów fizyki",
+          "t": "48:14",
+          "url": "https://podcast-digest.novvicki.pl/o/J5Qh1GHqwrY?t=2894&s=site&k=moment"
+        },
+        {
+          "id": "-If2VgjiPyE",
+          "channel": "This is IT",
+          "title": "4 dni temu odebrał Nobla. Dziś mówi nam o AI i Teorii Wszystkiego | prof. Francis Halzen",
+          "published": "2026-12-15T07:30:05+00:00",
+          "claim": "Fizyka wymaga eksperymentów i aparatury, podczas gdy matematyka jest przedsięwzięciem intelektualnym",
+          "t": "2:10",
+          "url": "https://podcast-digest.novvicki.pl/o/-If2VgjiPyE?t=130&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": "Kwantowanie grawitacji i połączenie filarów fizyki stanowią największą tajemnicę nauki. Fizyka opiera się na eksperymentach i aparaturze, a matematyka jest przedsięwzięciem intelektualnym."
+    },
+    {
       "name": "Impulsywne zakupy",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
@@ -5043,38 +5075,6 @@
       "hype": 4,
       "impact": 8,
       "description": "Donald Tusk jest postrzegany jako największy zwycięzca roku dzięki odzyskaniu kontroli w koalicji. Jednocześnie jego rządy są oceniane jako trzy stracone lata dla Polski."
-    },
-    {
-      "name": "Fizyka i matematyka",
-      "world": "Nauka i technologia",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 1,
-      "first": "2026-12-15T07:30:05+00:00",
-      "last": "2026-12-21T07:30:37+00:00",
-      "items": [
-        {
-          "id": "J5Qh1GHqwrY",
-          "channel": "This is IT",
-          "title": "„Kwantowa AI może w najbliższym czasie wywrócić stół” | Paul Davies, Nagroda Templetona",
-          "published": "2026-12-21T07:30:37+00:00",
-          "claim": "Największą tajemnicą nauki jest kwantowanie grawitacji i połączenie dwóch filarów fizyki",
-          "t": "48:14",
-          "url": "https://podcast-digest.novvicki.pl/o/J5Qh1GHqwrY?t=2894&s=site&k=moment"
-        },
-        {
-          "id": "-If2VgjiPyE",
-          "channel": "This is IT",
-          "title": "4 dni temu odebrał Nobla. Dziś mówi nam o AI i Teorii Wszystkiego | prof. Francis Halzen",
-          "published": "2026-12-15T07:30:05+00:00",
-          "claim": "Fizyka wymaga eksperymentów i aparatury, podczas gdy matematyka jest przedsięwzięciem intelektualnym",
-          "t": "2:10",
-          "url": "https://podcast-digest.novvicki.pl/o/-If2VgjiPyE?t=130&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": "Kwantowanie grawitacji i połączenie filarów fizyki stanowią największą tajemnicę nauki. Fizyka opiera się na eksperymentach i aparaturze, a matematyka jest przedsięwzięciem intelektualnym."
     },
     {
       "name": "Fundacja Marty Nawrockiej",
