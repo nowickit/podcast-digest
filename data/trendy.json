@@ -1,15 +1,24 @@
 {
-  "updated": "2026-12-29T17:13:04+00:00",
+  "updated": "2026-12-29T20:42:04+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 46,
+      "episodes": 47,
       "channels": 6,
       "first": "2026-11-14T00:00:00+00:00",
-      "last": "2026-12-29T15:45:41+00:00",
+      "last": "2026-12-29T16:00:10+00:00",
       "items": [
+        {
+          "id": "IUdb6MmKIVM",
+          "channel": "Kanał Otwarty",
+          "title": "Płk Piotr Lewandowski podsumowuje 2026: Rosja nie radzi sobie z Ukrainą, USA z Iranem",
+          "published": "2026-12-29T16:00:10+00:00",
+          "claim": "Rosja ponosi ogromne straty i nie osiąga celów strategicznych w Ukrainie",
+          "t": "1:03:37",
+          "url": "https://podcast-digest.novvicki.pl/o/IUdb6MmKIVM?t=3817&s=site&k=moment"
+        },
         {
           "id": "sgyQUl7UeqI",
           "channel": "Good Times Bad Times Polska",
@@ -427,7 +436,7 @@
       ],
       "hype": 100,
       "impact": 46,
-      "description": "Podcasty wskazują na straty Rosji, użycie dronów FPV oraz ataków rakietowych obu stron, w tym ukraińskich rakiet FP7 i Neptun. Pojawiają się analizy dotyczące paraliżu logistyki w Donbasie oraz potencjalnego przekształcenia konfliktu w zamrożoną wojnę."
+      "description": "Podcasty wskazują na ogromne straty Rosji i trudności w osiąganiu celów strategicznych, przy jednoczesnym wykorzystaniu dronów i rakiet H 22. Pojawiają się informacje o ukraińskich atakach rakietą FP7 oraz rafineriami, a także analiza możliwości zamrożenia konfliktu."
     },
     {
       "name": "Sztuczna inteligencja",
@@ -700,7 +709,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 63,
+      "hype": 62,
       "impact": 62,
       "description": "Sztuczna inteligencja wpływa na naukę, medycynę i gospodarkę, oferując przełomy w matematyce i diagnostyce, ale budząc obawy o fałszywe dane i relacje międzyludzkie. Opinie różnią się w ocenie wpływu AI na zaufanie do nauki oraz kwestie geopolityczne i brak wizji rozwoju w Polsce."
     },
@@ -930,7 +939,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 52,
+      "hype": 51,
       "impact": 46,
       "description": "Podcasty wskazują na braki w systemach przeciwlotniczych i wymianie informacji o dronach oraz potrzebę budowy autonomii militarnej i współpracy regionalnej. Pojawiają się postulaty zwiększenia liczby samolotów natowskich i zakupy pojazdów Goblin."
     },
@@ -1151,7 +1160,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 50,
+      "hype": 49,
       "impact": 31,
       "description": "Podcasty wskazują na dążenie USA do przerzucenia kosztów obrony na Europę oraz problemy z gotowością sił i walką z zagrożeniami hybrydowymi w Polsce. Wspominają o potencjale niszczenia sił rosyjskich przy jednoczesnym braku woli politycznej do zestrzeliwania pocisków nad Ukrainą."
     },
@@ -1300,7 +1309,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/xSbjU2KOPWg?t=1092&s=site&k=moment"
         }
       ],
-      "hype": 33,
+      "hype": 32,
       "impact": 23,
       "description": "Podcasty skupiają się na obecności wojskowej USA w Polsce, różniąc się w ocenie jej wpływu na suwerenność i skuteczność odstraszania Rosji. Wspólnie wskazują na kwestie budowy stałej bazy oraz rolę relacji z Donaldem Trumpem."
     },
@@ -1806,7 +1815,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
         }
       ],
-      "hype": 24,
+      "hype": 23,
       "impact": 31,
       "description": "Podcasty wskazują na udział Polski w szczycie G20 jako źródło prestiżu i relacji z liderami dzięki przekroczeniu biliona dolarów PKB. Pojawia się jednak opinia o braku wpływu Europy na komunikaty końcowe szczytu."
     },
@@ -1919,9 +1928,113 @@
           "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=947&s=site&k=moment"
         }
       ],
-      "hype": 24,
+      "hype": 23,
       "impact": 31,
       "description": "Podcasty wskazują na dążenie USA do nowego ładu bezpieczeństwa i resetu relacji z Rosją, co może zagrażać interesom Polski i Ukrainy. Wspominają o logice mocarstw, polityce równoważenia sił przeciwko Chinom oraz negocjacjach Trumpa w sprawie zawieszenia broni."
+    },
+    {
+      "name": "Polityka Izraela",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 10,
+      "channels": 3,
+      "first": "2026-12-11T08:56:09+00:00",
+      "last": "2026-12-29T16:00:10+00:00",
+      "items": [
+        {
+          "id": "IUdb6MmKIVM",
+          "channel": "Kanał Otwarty",
+          "title": "Płk Piotr Lewandowski podsumowuje 2026: Rosja nie radzi sobie z Ukrainą, USA z Iranem",
+          "published": "2026-12-29T16:00:10+00:00",
+          "claim": "Izrael stosuje militarnie skuteczną lecz politycznie nieskuteczną taktykę spalonej ziemi w Libanie",
+          "t": "2:07",
+          "url": "https://podcast-digest.novvicki.pl/o/IUdb6MmKIVM?t=127&s=site&k=moment"
+        },
+        {
+          "id": "6D3MBzaqR8M",
+          "channel": "Kanał Otwarty",
+          "title": "28.12: Spadł rosyjski dron, Finlandia i incydenty powietrzne, Izrael przeprowadził serię nalotów",
+          "published": "2026-12-28T05:00:12+00:00",
+          "claim": "Izraelskie lotnictwo zabiło Hadża Abu Issę, szefa sztabu militarnych struktur Partii Boga",
+          "t": "6:45",
+          "url": "https://podcast-digest.novvicki.pl/o/6D3MBzaqR8M?t=405&s=site&k=moment"
+        },
+        {
+          "id": "I-UIdqZeU4s",
+          "channel": "Kanał Otwarty",
+          "title": "Trump, Chiny, Izrael i AfD. Cztery wydarzenia, które mogą poruszyć rynki",
+          "published": "2026-12-21T07:00:07+00:00",
+          "claim": "Nowy rząd Gadi Eisenkota może zatrzymać wojnę z Iranem i obniżyć ceny ropy",
+          "t": "25:24",
+          "url": "https://podcast-digest.novvicki.pl/o/I-UIdqZeU4s?t=1524&s=site&k=moment"
+        },
+        {
+          "id": "ktVok4MnRQM",
+          "channel": "Kanał Otwarty",
+          "title": "21.12: Trump  grozi wycofaniem  wojsk z Korei Południowej, starcia w Izraelu, protest pracowników",
+          "published": "2026-12-21T05:00:20+00:00",
+          "claim": "Kongresmeni USA krytykują plan wysłania broni do Izraela za 6 miliardów dolarów",
+          "t": "5:46",
+          "url": "https://podcast-digest.novvicki.pl/o/ktVok4MnRQM?t=346&s=site&k=moment"
+        },
+        {
+          "id": "XD0LerYqkCs",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
+          "published": "2026-12-18T14:48:49+00:00",
+          "claim": "Nowy rząd Izraela to koalicja sprzeczności obejmująca Arabów oraz ortodoksów",
+          "t": "11:07",
+          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=667&s=site&k=moment"
+        },
+        {
+          "id": "8i8X1JZ_-nI",
+          "channel": "Kanał Otwarty",
+          "title": "15.12: Rosja zapowiada zawieszenie broni, wojsko będzie ochraniać polskie fabryki amunicji",
+          "published": "2026-12-15T05:00:39+00:00",
+          "claim": "Izrael powołał komisję śledczą do zbadania ataku Hamasu z 2023 roku",
+          "t": "7:20",
+          "url": "https://podcast-digest.novvicki.pl/o/8i8X1JZ_-nI?t=440&s=site&k=moment"
+        },
+        {
+          "id": "-tkUOrVLWxs",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk wrócił z Chin. Co Polska naprawdę na tym zyska? Paweł Blajer, Grzegorz Ślubowski",
+          "published": "2026-12-14T12:00:07+00:00",
+          "claim": "Nowy rząd w Izraelu może dążyć do wygaszenia wojny z Iranem",
+          "t": "33:13",
+          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=1993&s=site&k=moment"
+        },
+        {
+          "id": "eWDPAELYq_0",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Trump ogłosił noworoczne zawieszenie broni. Nowy rząd w Izraelu. Raport Mateusza Lachowskiego.",
+          "published": "2026-12-12T12:48:51+00:00",
+          "claim": "Gadi Eisenkot został premierem w nowym rządzie Izraela",
+          "t": "27:55",
+          "url": "https://podcast-digest.novvicki.pl/o/eWDPAELYq_0?t=1675&s=site&k=moment"
+        },
+        {
+          "id": "OaJUvtFzXYk",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Wstrząs polityczny w Izraelu. Bójki w Kensecie. Natanjahu odchodzi, ale czy zatonie?",
+          "published": "2026-12-11T14:07:32+00:00",
+          "claim": "Benjamin Netanjahu stracił władzę po głosowaniu w Knesecie a nowym premierem został Gadi Eisenkot",
+          "t": "2:46",
+          "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=166&s=site&k=moment"
+        },
+        {
+          "id": "x1vzCrxAwU0",
+          "channel": "HISTORIA REALNA",
+          "title": "Tuż przy Polsce! 40,000 żołnierzy Rosji w Królewcu! Co szykuje Putin? - Piotr Zychowicz",
+          "published": "2026-12-11T08:56:09+00:00",
+          "claim": "Eisenkot został nowym premierem Izraela po zakończeniu epoki Benjamina Netanjahu",
+          "t": "27:09",
+          "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=1629&s=site&k=moment"
+        }
+      ],
+      "hype": 21,
+      "impact": 23,
+      "description": "Podcasty informują o nowym rządzie Gadi Eisenkota, który może dążyć do wygaszenia wojny z Iranem. Omówiono militarną taktykę w Libanie, eliminację szefa sztabu Partii Boga oraz krytykę USA dotyczącą dostaw broni."
     },
     {
       "name": "Rosyjska propaganda",
@@ -2023,7 +2136,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/u9IWJdiJErw?t=2173&s=site&k=moment"
         }
       ],
-      "hype": 22,
+      "hype": 21,
       "impact": 23,
       "description": "Rosyjska propaganda służy kontroli społeczeństwa, budowaniu wizerunku prezydenta oraz manipulowaniu faktami terytorialnymi i relacjami polsko ukraińskimi. Wykorzystuje do tego farmy trolli, przekłamane mapy oraz kontrolowaną krytykę armii."
     },
@@ -2118,7 +2231,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=2737&s=site&k=moment"
         }
       ],
-      "hype": 20,
+      "hype": 19,
       "impact": 46,
       "description": "Podcasty wskazują na niską przestępczość i czystość Polski, co potwierdzają zagraniczni influencerzy oraz Donald Trump. Jednocześnie pojawiają się doniesienia o sabotażu torów, braku odporności państwa na kryzysy oraz potrzebie poprawy bezpieczeństwa na drogach."
     },
@@ -2213,104 +2326,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=910&s=site&k=moment"
         }
       ],
-      "hype": 20,
+      "hype": 19,
       "impact": 23,
       "description": "Obwód królewiecki jest przedstawiany jako miejsce koncentracji wojsk i potencjalnego rozmieszczenia broni jądrowej w celu nacisku na NATO. Pojawiają się opinie o jego roli jako narzędzia hybrydowego, logistycznego ciężaru lub przyszłej możliwości włączenia do Polski."
-    },
-    {
-      "name": "Polityka Izraela",
-      "world": "Geopolityka i wojna",
-      "ring": "NOW",
-      "episodes": 9,
-      "channels": 3,
-      "first": "2026-12-11T08:56:09+00:00",
-      "last": "2026-12-28T05:00:12+00:00",
-      "items": [
-        {
-          "id": "6D3MBzaqR8M",
-          "channel": "Kanał Otwarty",
-          "title": "28.12: Spadł rosyjski dron, Finlandia i incydenty powietrzne, Izrael przeprowadził serię nalotów",
-          "published": "2026-12-28T05:00:12+00:00",
-          "claim": "Izraelskie lotnictwo zabiło Hadża Abu Issę, szefa sztabu militarnych struktur Partii Boga",
-          "t": "6:45",
-          "url": "https://podcast-digest.novvicki.pl/o/6D3MBzaqR8M?t=405&s=site&k=moment"
-        },
-        {
-          "id": "I-UIdqZeU4s",
-          "channel": "Kanał Otwarty",
-          "title": "Trump, Chiny, Izrael i AfD. Cztery wydarzenia, które mogą poruszyć rynki",
-          "published": "2026-12-21T07:00:07+00:00",
-          "claim": "Nowy rząd Gadi Eisenkota może zatrzymać wojnę z Iranem i obniżyć ceny ropy",
-          "t": "25:24",
-          "url": "https://podcast-digest.novvicki.pl/o/I-UIdqZeU4s?t=1524&s=site&k=moment"
-        },
-        {
-          "id": "ktVok4MnRQM",
-          "channel": "Kanał Otwarty",
-          "title": "21.12: Trump  grozi wycofaniem  wojsk z Korei Południowej, starcia w Izraelu, protest pracowników",
-          "published": "2026-12-21T05:00:20+00:00",
-          "claim": "Kongresmeni USA krytykują plan wysłania broni do Izraela za 6 miliardów dolarów",
-          "t": "5:46",
-          "url": "https://podcast-digest.novvicki.pl/o/ktVok4MnRQM?t=346&s=site&k=moment"
-        },
-        {
-          "id": "XD0LerYqkCs",
-          "channel": "Kanał Otwarty",
-          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
-          "published": "2026-12-18T14:48:49+00:00",
-          "claim": "Nowy rząd Izraela to koalicja sprzeczności obejmująca Arabów oraz ortodoksów",
-          "t": "11:07",
-          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=667&s=site&k=moment"
-        },
-        {
-          "id": "8i8X1JZ_-nI",
-          "channel": "Kanał Otwarty",
-          "title": "15.12: Rosja zapowiada zawieszenie broni, wojsko będzie ochraniać polskie fabryki amunicji",
-          "published": "2026-12-15T05:00:39+00:00",
-          "claim": "Izrael powołał komisję śledczą do zbadania ataku Hamasu z 2023 roku",
-          "t": "7:20",
-          "url": "https://podcast-digest.novvicki.pl/o/8i8X1JZ_-nI?t=440&s=site&k=moment"
-        },
-        {
-          "id": "-tkUOrVLWxs",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk wrócił z Chin. Co Polska naprawdę na tym zyska? Paweł Blajer, Grzegorz Ślubowski",
-          "published": "2026-12-14T12:00:07+00:00",
-          "claim": "Nowy rząd w Izraelu może dążyć do wygaszenia wojny z Iranem",
-          "t": "33:13",
-          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=1993&s=site&k=moment"
-        },
-        {
-          "id": "eWDPAELYq_0",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "Trump ogłosił noworoczne zawieszenie broni. Nowy rząd w Izraelu. Raport Mateusza Lachowskiego.",
-          "published": "2026-12-12T12:48:51+00:00",
-          "claim": "Gadi Eisenkot został premierem w nowym rządzie Izraela",
-          "t": "27:55",
-          "url": "https://podcast-digest.novvicki.pl/o/eWDPAELYq_0?t=1675&s=site&k=moment"
-        },
-        {
-          "id": "OaJUvtFzXYk",
-          "channel": "Kanał Otwarty",
-          "title": "Paweł Rakowski: Wstrząs polityczny w Izraelu. Bójki w Kensecie. Natanjahu odchodzi, ale czy zatonie?",
-          "published": "2026-12-11T14:07:32+00:00",
-          "claim": "Benjamin Netanjahu stracił władzę po głosowaniu w Knesecie a nowym premierem został Gadi Eisenkot",
-          "t": "2:46",
-          "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=166&s=site&k=moment"
-        },
-        {
-          "id": "x1vzCrxAwU0",
-          "channel": "HISTORIA REALNA",
-          "title": "Tuż przy Polsce! 40,000 żołnierzy Rosji w Królewcu! Co szykuje Putin? - Piotr Zychowicz",
-          "published": "2026-12-11T08:56:09+00:00",
-          "claim": "Eisenkot został nowym premierem Izraela po zakończeniu epoki Benjamina Netanjahu",
-          "t": "27:09",
-          "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=1629&s=site&k=moment"
-        }
-      ],
-      "hype": 20,
-      "impact": 23,
-      "description": "Gadi Eisenkot został nowym premierem Izraela po utracie władzy przez Benjamina Netanjahu. Nowy rząd dąży do wygaszenia wojny z Iranem i składa się z koalicji Arabów oraz ortodoksów."
     },
     {
       "name": "Strategia inwestycyjna",
@@ -3066,6 +3084,56 @@
       "description": "Rosja przeznacza ogromne środki na zbrojenia i planuje budżety pod przyszłe konflikty, jednak wojna generuje braki paliw oraz koszty mogące doprowadzić do bankructwa."
     },
     {
+      "name": "Kryzys mieszkaniowy w Polsce",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 4,
+      "channels": 4,
+      "first": "2026-12-06T13:47:44+00:00",
+      "last": "2026-12-29T18:00:31+00:00",
+      "items": [
+        {
+          "id": "544j94DxaMM",
+          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+          "title": "Mieszkania zawsze drożeją? Pokażę Wam największe bessy na rynku nieruchomości!",
+          "published": "2026-12-29T18:00:31+00:00",
+          "claim": "Ceny nieruchomości w Warszawie realnie wciąż są poniżej szczytu z 2007 roku",
+          "t": "16:31",
+          "url": "https://podcast-digest.novvicki.pl/o/544j94DxaMM?t=991&s=site&k=moment"
+        },
+        {
+          "id": "ZujhLlpcfhg",
+          "channel": "TERAZ WP",
+          "title": "Korzenie odwiecznej wojny o mieszkania | TERAZ Modzelewski #3",
+          "published": "2026-12-13T13:00:25+00:00",
+          "claim": "Program bezpieczny kredyt 2% doprowadził do wzrostu cen mieszkań",
+          "t": "9:21",
+          "url": "https://podcast-digest.novvicki.pl/o/ZujhLlpcfhg?t=561&s=site&k=moment"
+        },
+        {
+          "id": "myo0-XcMdkY",
+          "channel": "Marcin Iwuć",
+          "title": "Kupujesz mieszkanie od dewelopera? Możesz stracić oszczędności życia!",
+          "published": "2026-12-10T16:50:30+00:00",
+          "claim": "Kupno mieszkania od dewelopera wiąże się z ryzykiem utraty środków przez niedoskonałe mechanizmy ochronne",
+          "t": "1:46",
+          "url": "https://podcast-digest.novvicki.pl/o/myo0-XcMdkY?t=106&s=site&k=moment"
+        },
+        {
+          "id": "gvvp3d1Sby8",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "''Normalne mieszkanie'' to dla nich SZCZYT MARZEŃ. Młodzi ludzie BĘDĄ MIESZKAĆ W KURNIKACH",
+          "published": "2026-12-06T13:47:44+00:00",
+          "claim": "Blisko dwie trzecie transakcji mieszkaniowych odbywa się z celów inwestycyjnych",
+          "t": "21:04",
+          "url": "https://podcast-digest.novvicki.pl/o/gvvp3d1Sby8?t=1264&s=site&k=moment"
+        }
+      ],
+      "hype": 9,
+      "impact": 31,
+      "description": "Podcasty wskazują na wpływ programu bezpieczny kredyt 2% na wzrost cen oraz ryzyka przy zakupach od deweloperów. Zwracają uwagę na inwestycyjny charakter większości transakcji i fakt, że ceny w Warszawie są niższe niż w 2007 roku."
+    },
+    {
       "name": "Straty demograficzne Rosji",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
@@ -3402,50 +3470,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/4rZwGmuGtvg?t=1790&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 23,
       "description": "Podcasty analizują perspektywy Ukrainy w NATO i UE, wpływ gospodarki na politykę powojenną oraz dostarczanie dronów i szkoleń dla malijskich rebeliantów. Każdy odcinek skupia się na innym aspekcie geopolityki."
-    },
-    {
-      "name": "Kryzys mieszkaniowy w Polsce",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NOW",
-      "episodes": 3,
-      "channels": 3,
-      "first": "2026-12-06T13:47:44+00:00",
-      "last": "2026-12-13T13:00:25+00:00",
-      "items": [
-        {
-          "id": "ZujhLlpcfhg",
-          "channel": "TERAZ WP",
-          "title": "Korzenie odwiecznej wojny o mieszkania | TERAZ Modzelewski #3",
-          "published": "2026-12-13T13:00:25+00:00",
-          "claim": "Program bezpieczny kredyt 2% doprowadził do wzrostu cen mieszkań",
-          "t": "9:21",
-          "url": "https://podcast-digest.novvicki.pl/o/ZujhLlpcfhg?t=561&s=site&k=moment"
-        },
-        {
-          "id": "myo0-XcMdkY",
-          "channel": "Marcin Iwuć",
-          "title": "Kupujesz mieszkanie od dewelopera? Możesz stracić oszczędności życia!",
-          "published": "2026-12-10T16:50:30+00:00",
-          "claim": "Kupno mieszkania od dewelopera wiąże się z ryzykiem utraty środków przez niedoskonałe mechanizmy ochronne",
-          "t": "1:46",
-          "url": "https://podcast-digest.novvicki.pl/o/myo0-XcMdkY?t=106&s=site&k=moment"
-        },
-        {
-          "id": "gvvp3d1Sby8",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "''Normalne mieszkanie'' to dla nich SZCZYT MARZEŃ. Młodzi ludzie BĘDĄ MIESZKAĆ W KURNIKACH",
-          "published": "2026-12-06T13:47:44+00:00",
-          "claim": "Blisko dwie trzecie transakcji mieszkaniowych odbywa się z celów inwestycyjnych",
-          "t": "21:04",
-          "url": "https://podcast-digest.novvicki.pl/o/gvvp3d1Sby8?t=1264&s=site&k=moment"
-        }
-      ],
-      "hype": 7,
-      "impact": 23,
-      "description": "Kryzys mieszkaniowy wiąże się ze wzrostem cen przez program bezpieczny kredyt 2%, ryzykiem utraty środków przy zakupach od dewelopera oraz dominacją celów inwestycyjnych w transakcjach."
     },
     {
       "name": "Relacje polsko ukraińskie",
@@ -3484,7 +3511,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/lmjLBDDTOR0?t=1935&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 23,
       "description": "Relacje polsko ukraińskie charakteryzują się zmęczeniem społecznym, napięciami historycznymi oraz traktowaniem Polski jako przydatnego sojusznika. Podcasty różnią się w ocenie przyczyn i charakteru tych relacji, wskazując na aspekty psychologiczne, polityczne i dziejowe."
     },
@@ -3525,7 +3552,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/884tQHr1G9E?t=1405&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 23,
       "description": "Wellness obejmuje dążenie do zdrowia w longevity, dyscyplinę treningową w odchudzaniu oraz komercjalizację nawyków na TikToku. Odcinki różnią się podejściem od zdrowia jako celu biologicznego po symbol statusu."
     },
@@ -3566,7 +3593,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/KSLVAWs-EHE?t=2187&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 15,
       "description": "Podcasty wskazują na obawę przed globalnym kryzysem zadłużenia oraz konkretne problemy Polski i Francji. Zgadzają się co do istnienia problemu długu publicznego, różniąc się zakresem analizy od lokalnej po globalną."
     },
@@ -3607,7 +3634,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/-C6Oysa6ZiU?t=124&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 15,
       "description": "Wybory we Francji mogą zwiększyć premię za ryzyko polityczne. David Lisnard jest istotnym graczem prawicy z szansą na pokonanie Marine Le Pen w drugiej turze."
     },
@@ -3648,7 +3675,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Kdbn-79RC4o?t=2015&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 15,
       "description": "Chińczycy widzą w Polakach pracowitych ludzi, a niemieccy generałowie uznawali ich za mężnych przeciwników. Jednocześnie Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu."
     },
@@ -3689,7 +3716,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/aBv37GvtgsY?t=1028&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 15,
       "description": "Rosyjski sektor paliwowy odnotował straty rzędu 23 miliardów dolarów oraz spadek przetwórstwa o 45 procent przez ataki na rafinerie. Gazprom Neft i Rosneft wprowadziły ograniczenia sprzedaży paliw."
     },
@@ -3730,7 +3757,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/jEGoF2gxePM?t=184&s=site&k=start"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 15,
       "description": "Podcasty wskazują na dążenie Tuska do władzy, orientację europejską oraz polityczny deal z Kaczyńskim w 2020 roku. Pojawia się też informacja o jego problemach z płynnością języka angielskiego w Chinach."
     },
@@ -3771,7 +3798,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/jEGoF2gxePM?t=3162&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 15,
       "description": "Podcasty wskazują na trwający od 2015 roku kryzys Trybunału Konstytucyjnego oraz omawiają jego rozwiązanie. Pojawia się również bezpodstawna sugestia Daniela Olbrychskiego o spożyciu alkoholu przez Karola Nawrockiego przed wejściem do instytucji."
     },
@@ -3812,7 +3839,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=417&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": "AfD dąży do zwiększenia roli Bismarcka w nauczaniu historii. Większość Niemców uważa że ich przodkowie nie byli sprawcami zbrodni."
     },
@@ -3853,7 +3880,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Cj79hBwCxUE?t=82&s=site&k=start"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": "Omówiono zniesienie limitu kadencji dla włodarzy, porozumienie PSL z Konfederacją i Rozwojem Plus oraz propozycję wyboru sędziów TK przez włodarzy gmin."
     },
@@ -3894,7 +3921,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=2692&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": "Polska jest postrzegana jako największy sojusznik Czech i wznawia obecność dyplomatyczną w Syrii. Jednocześnie wskazuje się na możliwe utrudnienia we współpracy z powodu powiązań Yaira Lapida z lewicą."
     },
@@ -4689,6 +4716,56 @@
       "description": "Bezpieczeństwo państw bałtyckich wiąże się z zagrożeniem atakiem Rosji przez Łotwę oraz prorosyjskimi sympatiami w Dyneburgu. Polska deklaruje wsparcie militarne dla Litwy, podczas gdy pojawiają się obawy przed działaniami zielonych ludzików i powstaniem Narewskiej Republiki Ludowej."
     },
     {
+      "name": "Relacje USA i Iranu",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 4,
+      "channels": 3,
+      "first": "2026-12-18T14:48:49+00:00",
+      "last": "2026-12-29T16:00:10+00:00",
+      "items": [
+        {
+          "id": "IUdb6MmKIVM",
+          "channel": "Kanał Otwarty",
+          "title": "Płk Piotr Lewandowski podsumowuje 2026: Rosja nie radzi sobie z Ukrainą, USA z Iranem",
+          "published": "2026-12-29T16:00:10+00:00",
+          "claim": "Strategia bez wysyłania żołnierzy na ziemię uniemożliwiła USA pokonanie Iranu",
+          "t": "26:43",
+          "url": "https://podcast-digest.novvicki.pl/o/IUdb6MmKIVM?t=1603&s=site&k=moment"
+        },
+        {
+          "id": "6Dilv8OZ7_k",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "USA zaatakowały Kubę. Trump rozpoczą kolejną wojnę? Dlaczego uderzył? Raport M. Lachowskiego.",
+          "published": "2026-12-28T19:29:09+00:00",
+          "claim": "Atak na Kubę może być próbą odwrócenia uwagi od problemów prezydenta w Iranie",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/6Dilv8OZ7_k?s=site&k=start"
+        },
+        {
+          "id": "p8zbqFnjg7M",
+          "channel": "HISTORIA REALNA",
+          "title": "Prognoza na 2027! Czy Rosja zaatakuje? Królewiec będzie polski? - Jacek Bartosiak i Piotr Zychowicz",
+          "published": "2026-12-23T09:19:43+00:00",
+          "claim": "Wojna z Iranem obnażyła brak zdolności USA do projekcji siły",
+          "t": "40:07",
+          "url": "https://podcast-digest.novvicki.pl/o/p8zbqFnjg7M?t=2407&s=site&k=moment"
+        },
+        {
+          "id": "XD0LerYqkCs",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
+          "published": "2026-12-18T14:48:49+00:00",
+          "claim": "Rozwój Bliskiego Wschodu zależy od osiągnięcia porozumienia między USA a Iranem",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=86&s=site&k=start"
+        }
+      ],
+      "hype": 9,
+      "impact": 23,
+      "description": "Podcasty wskazują na brak zdolności USA do projekcji siły i pokonania Iranu bez wysyłania żołnierzy. Pojawiają się opinie o konieczności porozumienia dla rozwoju regionu oraz o próbach odwrócenia uwagi od problemów prezydenta w Iranie."
+    },
+    {
       "name": "Jerzy Owsiak",
       "world": "Polityka w Polsce",
       "ring": "NEW",
@@ -4775,50 +4852,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/AzjB9phKE58?t=649&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 23,
       "description": "Sukces bywa definiowany przez relacje i zdrowie zamiast bogactwa, a jego osiąganie wymaga zmiany tożsamości i małych działań. Zwrócono uwagę na przecenianie szybkich zysków finansowych przez heurystykę dostępności."
-    },
-    {
-      "name": "Relacje USA i Iranu",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 3,
-      "channels": 3,
-      "first": "2026-12-18T14:48:49+00:00",
-      "last": "2026-12-28T19:29:09+00:00",
-      "items": [
-        {
-          "id": "6Dilv8OZ7_k",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "USA zaatakowały Kubę. Trump rozpoczą kolejną wojnę? Dlaczego uderzył? Raport M. Lachowskiego.",
-          "published": "2026-12-28T19:29:09+00:00",
-          "claim": "Atak na Kubę może być próbą odwrócenia uwagi od problemów prezydenta w Iranie",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/6Dilv8OZ7_k?s=site&k=start"
-        },
-        {
-          "id": "p8zbqFnjg7M",
-          "channel": "HISTORIA REALNA",
-          "title": "Prognoza na 2027! Czy Rosja zaatakuje? Królewiec będzie polski? - Jacek Bartosiak i Piotr Zychowicz",
-          "published": "2026-12-23T09:19:43+00:00",
-          "claim": "Wojna z Iranem obnażyła brak zdolności USA do projekcji siły",
-          "t": "40:07",
-          "url": "https://podcast-digest.novvicki.pl/o/p8zbqFnjg7M?t=2407&s=site&k=moment"
-        },
-        {
-          "id": "XD0LerYqkCs",
-          "channel": "Kanał Otwarty",
-          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
-          "published": "2026-12-18T14:48:49+00:00",
-          "claim": "Rozwój Bliskiego Wschodu zależy od osiągnięcia porozumienia między USA a Iranem",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=86&s=site&k=start"
-        }
-      ],
-      "hype": 7,
-      "impact": 23,
-      "description": "Podcasty wskazują na brak zdolności USA do projekcji siły oraz wpływ relacji USA i Iranu na rozwój Bliskiego Wschodu. Pojawia się też teza o próbie odwrócenia uwagi od problemów prezydenta w Iranie poprzez atak na Kubę."
     },
     {
       "name": "Potencjał militarny Polski",
@@ -4857,7 +4893,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/REIIAq9-n1c?t=1954&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 15,
       "description": "Polska dąży do budowy silnej armii, która ma być trudnym celem dla Putina. Podcasty różnią się w kwestii liczebności wojska, wskazując na cele od pół miliona żołnierzy do rezerwy przekraczającej milion."
     },
@@ -4898,7 +4934,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/swgvFwFCTEU?t=157&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": "Cyberataki obejmują polskie elektrociepłownie, stacje uzdatniania wody oraz bazy danych klientów. KNF ostrzega dodatkowo przed wykorzystaniem AI w atakach na banki."
     },
@@ -4939,7 +4975,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/FqvrouWPgK8?t=534&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": "Jerzy Owsiak stworzył biznes charytatywny łączący widowisko z lansem. Fundacja zebrała ponad 3 miliardy złotych."
     },
@@ -4980,7 +5016,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=788&s=site&k=moment"
         }
       ],
-      "hype": 7,
+      "hype": 6,
       "impact": 8,
       "description": "Podcasty wskazują na wetowanie ustaw sankcyjnej i wyborczej oraz ułaskawienie siedmiu osób. Pojawia się opinia o pomaganiu Tuskowi poprzez budowanie polaryzacji i mobilizację wyborców."
     },
@@ -5047,6 +5083,38 @@
       "hype": 4,
       "impact": 15,
       "description": "Nadmierna opieka matki buduje bierność i zależność syna, natomiast w innym przypadku występuje decyzja o nieotwieraniu listu od ojca."
+    },
+    {
+      "name": "Sytuacja w Iraku",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-18T14:48:49+00:00",
+      "last": "2026-12-29T18:00:06+00:00",
+      "items": [
+        {
+          "id": "bQgregednz8",
+          "channel": "TERAZ WP",
+          "title": "Operator GROM o misji w Iraku i Afganistanie || Mjr rez. Krzysztof Puwalski I TERAZ Wyżga #14",
+          "published": "2026-12-29T18:00:06+00:00",
+          "claim": "Major Puwalski uratował generała Tyszkiewicza przed atakiem przeciwników w Iraku.",
+          "t": "12:31",
+          "url": "https://podcast-digest.novvicki.pl/o/bQgregednz8?t=751&s=site&k=moment"
+        },
+        {
+          "id": "XD0LerYqkCs",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
+          "published": "2026-12-18T14:48:49+00:00",
+          "claim": "W Iraku trwa proces rozbrajania trzech brygad katajeb Hezbollah",
+          "t": "44:54",
+          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=2694&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 15,
+      "description": "Podcasty informują o ratowaniu generała Tyszkiewicza przez majora Puwalskiego oraz o procesie rozbrajania trzech brygad katajeb Hezbollah. Materiały nie wykazują punktów wspólnych ani różnic w przekazie."
     },
     {
       "name": "Zarządzanie ryzykiem",
@@ -5273,6 +5341,38 @@
       "description": "Indeks S&P 500 może osiągnąć 10 000 punktów w ciągu 18 do 24 miesięcy dzięki zyskom spółek. Linia wzrostów i spadków może wyprzedzić szczyt indeksu o 30 tygodni."
     },
     {
+      "name": "Sygnały bessy",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-28T18:01:28+00:00",
+      "last": "2026-12-29T18:00:31+00:00",
+      "items": [
+        {
+          "id": "544j94DxaMM",
+          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+          "title": "Mieszkania zawsze drożeją? Pokażę Wam największe bessy na rynku nieruchomości!",
+          "published": "2026-12-29T18:00:31+00:00",
+          "claim": "Ceny nieruchomości w Japonii są realnie o 36% niższe niż w 1991 roku",
+          "t": "3:36",
+          "url": "https://podcast-digest.novvicki.pl/o/544j94DxaMM?t=216&s=site&k=moment"
+        },
+        {
+          "id": "yc_JU1jQ0us",
+          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+          "title": "Wykres S&P 500 Was okłamuje! Po czym naprawdę poznam bessę?",
+          "published": "2026-12-28T18:01:28+00:00",
+          "claim": "Bessę rozpoznaje się po rosnących spreadach obligacji śmieciowych i cięciach kredytowych",
+          "t": "17:38",
+          "url": "https://podcast-digest.novvicki.pl/o/yc_JU1jQ0us?t=1058&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": "Sygnały bessy obejmują rosnące spready obligacji śmieciowych oraz cięcia kredytowe. W kontekście Japonii ceny nieruchomości są realnie o 36% niższe niż w 1991 roku."
+    },
+    {
       "name": "Zawód aktora",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEW",
@@ -5374,6 +5474,29 @@
       "description": ""
     },
     {
+      "name": "Bessy na rynku nieruchomości",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-29T18:00:31+00:00",
+      "last": "2026-12-29T18:00:31+00:00",
+      "items": [
+        {
+          "id": "544j94DxaMM",
+          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+          "title": "Mieszkania zawsze drożeją? Pokażę Wam największe bessy na rynku nieruchomości!",
+          "published": "2026-12-29T18:00:31+00:00",
+          "claim": "W Hongkongu ceny mieszkań w ciągu sześciu lat straciły 65% wartości",
+          "t": "12:42",
+          "url": "https://podcast-digest.novvicki.pl/o/544j94DxaMM?t=762&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Dogmaty chrześcijańskie",
       "world": "Historia",
       "ring": "NEXT",
@@ -5420,52 +5543,6 @@
       "description": ""
     },
     {
-      "name": "Germania Slavica",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-25T12:00:32+00:00",
-      "last": "2026-12-25T12:00:32+00:00",
-      "items": [
-        {
-          "id": "FWvjMN8FxIY",
-          "channel": "Kanał Otwarty",
-          "title": "Jak Słowianie opanowali pół Europy w 200 lat? - prof. Gościwit Malinowski",
-          "published": "2026-12-25T12:00:32+00:00",
-          "claim": "Berlin stanowił w pewnym czasie centrum słowiańszczyzny",
-          "t": "23:07",
-          "url": "https://podcast-digest.novvicki.pl/o/FWvjMN8FxIY?t=1387&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Józef Piłsudski",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-25T07:00:34+00:00",
-      "last": "2026-12-25T07:00:34+00:00",
-      "items": [
-        {
-          "id": "Vv16WtGyoow",
-          "channel": "Kanał Otwarty",
-          "title": "Rosyjskie miasto wewnątrz NATO? Byliśmy w Dyneburgu - Misja Bałtyk",
-          "published": "2026-12-25T07:00:34+00:00",
-          "claim": "Piłsudski oddał miasto Łotwie w celu budowy sojuszy",
-          "t": "30:50",
-          "url": "https://podcast-digest.novvicki.pl/o/Vv16WtGyoow?t=1850&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Kult Stalina",
       "world": "Historia",
       "ring": "NEXT",
@@ -5505,6 +5582,29 @@
           "claim": "USA wymuszają na sojusznikach stosowanie amerykańskich regulacji eksportowych pod groźbą sankcji",
           "t": "4:56",
           "url": "https://podcast-digest.novvicki.pl/o/gL1Lm03lFq8?t=296&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Odporność narodu",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-29T18:00:06+00:00",
+      "last": "2026-12-29T18:00:06+00:00",
+      "items": [
+        {
+          "id": "bQgregednz8",
+          "channel": "TERAZ WP",
+          "title": "Operator GROM o misji w Iraku i Afganistanie || Mjr rez. Krzysztof Puwalski I TERAZ Wyżga #14",
+          "published": "2026-12-29T18:00:06+00:00",
+          "claim": "Odporność narodu buduje się poprzez przygotowanie psychiczne i wspólnoty.",
+          "t": "52:05",
+          "url": "https://podcast-digest.novvicki.pl/o/bQgregednz8?t=3125&s=site&k=moment"
         }
       ],
       "hype": 2,
@@ -5604,22 +5704,22 @@
       "description": ""
     },
     {
-      "name": "Sygnały bessy",
-      "world": "Gospodarka i pieniądze",
+      "name": "Siły specjalne",
+      "world": "Geopolityka i wojna",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-28T18:01:28+00:00",
-      "last": "2026-12-28T18:01:28+00:00",
+      "first": "2026-12-29T18:00:06+00:00",
+      "last": "2026-12-29T18:00:06+00:00",
       "items": [
         {
-          "id": "yc_JU1jQ0us",
-          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
-          "title": "Wykres S&P 500 Was okłamuje! Po czym naprawdę poznam bessę?",
-          "published": "2026-12-28T18:01:28+00:00",
-          "claim": "Bessę rozpoznaje się po rosnących spreadach obligacji śmieciowych i cięciach kredytowych",
-          "t": "17:38",
-          "url": "https://podcast-digest.novvicki.pl/o/yc_JU1jQ0us?t=1058&s=site&k=moment"
+          "id": "bQgregednz8",
+          "channel": "TERAZ WP",
+          "title": "Operator GROM o misji w Iraku i Afganistanie || Mjr rez. Krzysztof Puwalski I TERAZ Wyżga #14",
+          "published": "2026-12-29T18:00:06+00:00",
+          "claim": "W siłach specjalnych przyjście na czas jest traktowane jako spóźnienie.",
+          "t": "16:52",
+          "url": "https://podcast-digest.novvicki.pl/o/bQgregednz8?t=1012&s=site&k=moment"
         }
       ],
       "hype": 2,
