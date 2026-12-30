@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T09:54:43+00:00",
+  "updated": "2026-12-30T12:01:18+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -3839,6 +3839,47 @@
       "description": "Podcasty wskazują na trwający od 2015 roku kryzys Trybunału Konstytucyjnego oraz omawiają jego rozwiązanie. Pojawia się również bezpodstawna sugestia Daniela Olbrychskiego o spożyciu alkoholu przez Karola Nawrockiego przed wejściem do instytucji."
     },
     {
+      "name": "Karol Nawrocki",
+      "world": "Polityka w Polsce",
+      "ring": "NOW",
+      "episodes": 3,
+      "channels": 1,
+      "first": "2026-12-16T11:23:36+00:00",
+      "last": "2026-12-23T05:00:23+00:00",
+      "items": [
+        {
+          "id": "c0utNxgN1q0",
+          "channel": "Kanał Otwarty",
+          "title": "23.12: Ceny gazu zamrożone, prezydent wetuje, wojska USA w pobliżu Kuby, gwarancje dla Ukrainy",
+          "published": "2026-12-23T05:00:23+00:00",
+          "claim": "Prezydent zawetował ustawę sankcyjną oraz nowelizację kodeksu wyborczego",
+          "t": "2:39",
+          "url": "https://podcast-digest.novvicki.pl/o/c0utNxgN1q0?t=159&s=site&k=moment"
+        },
+        {
+          "id": "PIQ7M4GMlT4",
+          "channel": "Kanał Otwarty",
+          "title": "Giertych i Stonoga w sprawie Nawrockiego. Co jest faktem, a co oskarżeniem? Kamila Baranowska",
+          "published": "2026-12-21T16:00:31+00:00",
+          "claim": "Prezydent ułaskawił siedem osób z ponad 1700 złożonych wniosków",
+          "t": "8:55",
+          "url": "https://podcast-digest.novvicki.pl/o/PIQ7M4GMlT4?t=535&s=site&k=moment"
+        },
+        {
+          "id": "k7pn3oR9HKg",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk wzmocnił się w 2026. To także zasługa Karola Nawrockiego, który mobilizował wyborców KO",
+          "published": "2026-12-16T11:23:36+00:00",
+          "claim": "Pomaga Tuskowi poprzez budowanie polaryzacji i mobilizację wyborców",
+          "t": "13:08",
+          "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=788&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 8,
+      "description": "Podcasty wskazują na wetowanie ustaw sankcyjnej i wyborczej oraz ułaskawienie siedmiu osób. Pojawia się opinia o pomaganiu Tuskowi poprzez budowanie polaryzacji i mobilizację wyborców."
+    },
+    {
       "name": "Niemiecka pamięć historyczna",
       "world": "Historia",
       "ring": "NOW",
@@ -4408,6 +4449,38 @@
       "hype": 4,
       "impact": 15,
       "description": "Media analizują rozbieżność między wizerunkiem a rzeczywistością, wskazując na kreowanie fałszywej zamożności przez gwiazdy oraz brak realnego wpływu na debatę publiczną mimo popularności."
+    },
+    {
+      "name": "Donald Tusk",
+      "world": "Polityka w Polsce",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-16T11:23:36+00:00",
+      "last": "2026-12-22T16:00:08+00:00",
+      "items": [
+        {
+          "id": "6xEb7hQ0NNQ",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk, bigos i polityka. Rok 2026 okiem  Marka Jakubiaka",
+          "published": "2026-12-22T16:00:08+00:00",
+          "claim": "Rządy Donalda Tuska są oceniane jako trzy stracone lata dla Polski.",
+          "t": "8:18",
+          "url": "https://podcast-digest.novvicki.pl/o/6xEb7hQ0NNQ?t=498&s=site&k=moment"
+        },
+        {
+          "id": "k7pn3oR9HKg",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk wzmocnił się w 2026. To także zasługa Karola Nawrockiego, który mobilizował wyborców KO",
+          "published": "2026-12-16T11:23:36+00:00",
+          "claim": "Jest największym zwycięzcą roku dzięki odzyskaniu kontroli w koalicji",
+          "t": "3:15",
+          "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=195&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": "Donald Tusk jest postrzegany jako największy zwycięzca roku dzięki odzyskaniu kontroli w koalicji. Jednocześnie jego rządy są oceniane jako trzy stracone lata dla Polski."
     },
     {
       "name": "Ekonomia Ukrainy",
@@ -5043,47 +5116,6 @@
       "description": "Jerzy Owsiak stworzył biznes charytatywny łączący widowisko z lansem. Fundacja zebrała ponad 3 miliardy złotych."
     },
     {
-      "name": "Karol Nawrocki",
-      "world": "Polityka w Polsce",
-      "ring": "NEW",
-      "episodes": 3,
-      "channels": 1,
-      "first": "2026-12-16T11:23:36+00:00",
-      "last": "2026-12-23T05:00:23+00:00",
-      "items": [
-        {
-          "id": "c0utNxgN1q0",
-          "channel": "Kanał Otwarty",
-          "title": "23.12: Ceny gazu zamrożone, prezydent wetuje, wojska USA w pobliżu Kuby, gwarancje dla Ukrainy",
-          "published": "2026-12-23T05:00:23+00:00",
-          "claim": "Prezydent zawetował ustawę sankcyjną oraz nowelizację kodeksu wyborczego",
-          "t": "2:39",
-          "url": "https://podcast-digest.novvicki.pl/o/c0utNxgN1q0?t=159&s=site&k=moment"
-        },
-        {
-          "id": "PIQ7M4GMlT4",
-          "channel": "Kanał Otwarty",
-          "title": "Giertych i Stonoga w sprawie Nawrockiego. Co jest faktem, a co oskarżeniem? Kamila Baranowska",
-          "published": "2026-12-21T16:00:31+00:00",
-          "claim": "Prezydent ułaskawił siedem osób z ponad 1700 złożonych wniosków",
-          "t": "8:55",
-          "url": "https://podcast-digest.novvicki.pl/o/PIQ7M4GMlT4?t=535&s=site&k=moment"
-        },
-        {
-          "id": "k7pn3oR9HKg",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk wzmocnił się w 2026. To także zasługa Karola Nawrockiego, który mobilizował wyborców KO",
-          "published": "2026-12-16T11:23:36+00:00",
-          "claim": "Pomaga Tuskowi poprzez budowanie polaryzacji i mobilizację wyborców",
-          "t": "13:08",
-          "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=788&s=site&k=moment"
-        }
-      ],
-      "hype": 6,
-      "impact": 8,
-      "description": "Podcasty wskazują na wetowanie ustaw sankcyjnej i wyborczej oraz ułaskawienie siedmiu osób. Pojawia się opinia o pomaganiu Tuskowi poprzez budowanie polaryzacji i mobilizację wyborców."
-    },
-    {
       "name": "Amerykańska hegemonia",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -5274,38 +5306,6 @@
       "hype": 4,
       "impact": 8,
       "description": "Bogusław Chrabota w Kanale Otwartym opowiada się za całkowitym końcem anonimowości w sieci i wskazuje na konieczność jej zakończenia."
-    },
-    {
-      "name": "Donald Tusk",
-      "world": "Polityka w Polsce",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 1,
-      "first": "2026-12-16T11:23:36+00:00",
-      "last": "2026-12-22T16:00:08+00:00",
-      "items": [
-        {
-          "id": "6xEb7hQ0NNQ",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk, bigos i polityka. Rok 2026 okiem  Marka Jakubiaka",
-          "published": "2026-12-22T16:00:08+00:00",
-          "claim": "Rządy Donalda Tuska są oceniane jako trzy stracone lata dla Polski.",
-          "t": "8:18",
-          "url": "https://podcast-digest.novvicki.pl/o/6xEb7hQ0NNQ?t=498&s=site&k=moment"
-        },
-        {
-          "id": "k7pn3oR9HKg",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk wzmocnił się w 2026. To także zasługa Karola Nawrockiego, który mobilizował wyborców KO",
-          "published": "2026-12-16T11:23:36+00:00",
-          "claim": "Jest największym zwycięzcą roku dzięki odzyskaniu kontroli w koalicji",
-          "t": "3:15",
-          "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=195&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": "Donald Tusk jest postrzegany jako największy zwycięzca roku dzięki odzyskaniu kontroli w koalicji. Jednocześnie jego rządy są oceniane jako trzy stracone lata dla Polski."
     },
     {
       "name": "Fundacja Marty Nawrockiej",
