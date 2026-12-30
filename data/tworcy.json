@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T17:31:34+00:00",
+  "updated": "2026-12-30T20:07:55+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -70,7 +70,7 @@
       "tracked": 87,
       "title_changed": 4,
       "thumb_tracked": 87,
-      "thumb_changed": 3,
+      "thumb_changed": 4,
       "direct_starts": 0,
       "last_published": "2026-12-30T16:00:09+00:00",
       "clickbait_index": 20,
@@ -136,22 +136,22 @@
     },
     {
       "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
-      "episodes": 7,
-      "rated": 7,
+      "episodes": 8,
+      "rated": 8,
       "clickbait": {
         "nie": 3,
-        "trochę": 4,
+        "trochę": 5,
         "tak": 0
       },
-      "tracked": 14,
+      "tracked": 15,
       "title_changed": 0,
-      "thumb_tracked": 14,
+      "thumb_tracked": 15,
       "thumb_changed": 0,
       "direct_starts": 0,
-      "last_published": "2026-12-29T18:00:31+00:00",
-      "clickbait_index": 29,
-      "avg_start_s": 170,
-      "avg_duration_s": 1184
+      "last_published": "2026-12-30T17:59:43+00:00",
+      "clickbait_index": 31,
+      "avg_start_s": 169,
+      "avg_duration_s": 1204
     },
     {
       "channel": "Przemek Górczyk Podcast",
@@ -212,22 +212,22 @@
     },
     {
       "channel": "TERAZ WP",
-      "episodes": 37,
-      "rated": 37,
+      "episodes": 38,
+      "rated": 38,
       "clickbait": {
-        "nie": 15,
+        "nie": 16,
         "trochę": 18,
         "tak": 4
       },
-      "tracked": 37,
+      "tracked": 38,
       "title_changed": 11,
-      "thumb_tracked": 36,
+      "thumb_tracked": 37,
       "thumb_changed": 5,
       "direct_starts": 13,
-      "last_published": "2026-12-30T14:00:14+00:00",
-      "clickbait_index": 35,
+      "last_published": "2026-12-30T18:00:06+00:00",
+      "clickbait_index": 34,
       "avg_start_s": 70,
-      "avg_duration_s": 4564
+      "avg_duration_s": 4571
     },
     {
       "channel": "This is IT",

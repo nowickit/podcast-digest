@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T17:31:34+00:00",
+  "updated": "2026-12-30T20:07:55+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -460,11 +460,20 @@
       "name": "Sztuczna inteligencja",
       "world": "Nauka i technologia",
       "ring": "NOW",
-      "episodes": 29,
+      "episodes": 30,
       "channels": 8,
       "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-29T15:45:41+00:00",
+      "last": "2026-12-30T17:59:43+00:00",
       "items": [
+        {
+          "id": "A1fFKsfVCSk",
+          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+          "title": "Uran najdroższy w historii, a spółki uranowe straciły połowę wartości. Kto tu się myli?",
+          "published": "2026-12-30T17:59:43+00:00",
+          "claim": "Spółki uranowe traciły na wartości przez błędne zaklasyfikowanie ich do koszyka inwestycji w AI",
+          "t": "4:38",
+          "url": "https://podcast-digest.novvicki.pl/o/A1fFKsfVCSk?t=278&s=site&k=moment"
+        },
         {
           "id": "sgyQUl7UeqI",
           "channel": "Good Times Bad Times Polska",
@@ -727,9 +736,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 59,
+      "hype": 61,
       "impact": 62,
-      "description": "Sztuczna inteligencja wpływa na naukę, medycynę i gospodarkę, oferując przełomy w matematyce i diagnostyce, ale budząc obawy o fałszywe dane i relacje międzyludzkie. Opinie różnią się w ocenie wpływu AI na zaufanie do nauki oraz kwestie geopolityczne i brak wizji rozwoju w Polsce."
+      "description": "AI wpływa na naukę, medycynę i finanse, budząc nadzieje na postęp oraz obawy o zaufanie do danych i relacje międzyludzkie. Wskazano na różnice między boomem AI a bańką dot com oraz brak polskiej wizji rozwoju."
     },
     {
       "name": "Obronność Polski",
@@ -1978,6 +1987,110 @@
       "description": "Podcasty wskazują na udział Polski w szczycie G20 jako źródło prestiżu i relacji z liderami dzięki przekroczeniu biliona dolarów PKB. Pojawia się jednak opinia o braku wpływu Europy na komunikaty końcowe szczytu."
     },
     {
+      "name": "Bezpieczeństwo w Polsce",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NOW",
+      "episodes": 10,
+      "channels": 6,
+      "first": "2026-11-22T15:57:17+00:00",
+      "last": "2026-12-30T18:00:06+00:00",
+      "items": [
+        {
+          "id": "iPBMj9RJU84",
+          "channel": "TERAZ WP",
+          "title": "Fotoradary są bardziej efektywne niż policjant z \"suszarką\" | Łukasz Zboralski | TERAZ Korościel #14",
+          "published": "2026-12-30T18:00:06+00:00",
+          "claim": "Automatyzacja nadzoru drogowego jest skuteczniejsza od patroli policji",
+          "t": "26:49",
+          "url": "https://podcast-digest.novvicki.pl/o/iPBMj9RJU84?t=1609&s=site&k=moment"
+        },
+        {
+          "id": "5x2pFIMe53Q",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "Jak ZAŚCIANEK EUROPY stał się RAJEM NA ZIEMII?",
+          "published": "2026-12-28T18:32:45+00:00",
+          "claim": "Zagraniczni influencerzy chwalą Polskę za bezpieczeństwo i czystość",
+          "t": "2:06",
+          "url": "https://podcast-digest.novvicki.pl/o/5x2pFIMe53Q?t=126&s=site&k=moment"
+        },
+        {
+          "id": "6D3MBzaqR8M",
+          "channel": "Kanał Otwarty",
+          "title": "28.12: Spadł rosyjski dron, Finlandia i incydenty powietrzne, Izrael przeprowadził serię nalotów",
+          "published": "2026-12-28T05:00:12+00:00",
+          "claim": "Szpital w Tomaszowie Lubelskim zawiesił oddział chirurgii z powodu odejścia lekarzy",
+          "t": "9:59",
+          "url": "https://podcast-digest.novvicki.pl/o/6D3MBzaqR8M?t=599&s=site&k=moment"
+        },
+        {
+          "id": "x1vzCrxAwU0",
+          "channel": "HISTORIA REALNA",
+          "title": "Tuż przy Polsce! 40,000 żołnierzy Rosji w Królewcu! Co szykuje Putin? - Piotr Zychowicz",
+          "published": "2026-12-11T08:56:09+00:00",
+          "claim": "Donald Trump chwali Polskę za bardzo niski poziom przestępczości",
+          "t": "40:15",
+          "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=2415&s=site&k=moment"
+        },
+        {
+          "id": "-C6Oysa6ZiU",
+          "channel": "Kanał Otwarty",
+          "title": "Francuz, który od 30 lat mieszka w Polsce. Co go urzekło? Oliver Bault, Kamila Baranowska",
+          "published": "2026-12-11T07:00:10+00:00",
+          "claim": "Polska jest postrzegana jako kraj bezpieczniejszy i czystszy od Francji",
+          "t": "44:10",
+          "url": "https://podcast-digest.novvicki.pl/o/-C6Oysa6ZiU?t=2650&s=site&k=moment"
+        },
+        {
+          "id": "AqHUAwdxISU",
+          "channel": "TERAZ WP",
+          "title": "Rosyjskie rakiety, policja i specjalsi. Polska zdała test odporności? | Płk Lewandowski | TERAZ WP",
+          "published": "2026-12-02T18:00:38+00:00",
+          "claim": "Analiza zamachu w Krakowie wskazuje na brak pełnej odporności państwa na kryzysy",
+          "t": "3:10",
+          "url": "https://podcast-digest.novvicki.pl/o/AqHUAwdxISU?t=190&s=site&k=moment"
+        },
+        {
+          "id": "u_Ou800KyOg",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Bogatsi niż Japonia? Ekonomia Polandmaxxingu",
+          "published": "2026-11-27T10:22:34+00:00",
+          "claim": "W Polsce odnotowuje się niską liczbę przestępstw w porównaniu z Europą",
+          "t": "43:41",
+          "url": "https://podcast-digest.novvicki.pl/o/u_Ou800KyOg?t=2621&s=site&k=moment"
+        },
+        {
+          "id": "Fai2OxdPswY",
+          "channel": "TERAZ WP",
+          "title": "\"Łowca Fotoradarów\" vs Jan Śpiewak o odcinkowym pomiarze prędkości i drogowych szaleńcach | TERAZ WP",
+          "published": "2026-11-25T21:05:27+00:00",
+          "claim": "Polska potrzebuje zmiany mentalności kierowców aby poprawić bezpieczeństwo na drogach",
+          "t": "1:02:18",
+          "url": "https://podcast-digest.novvicki.pl/o/Fai2OxdPswY?t=3738&s=site&k=moment"
+        },
+        {
+          "id": "USQeWw2BTzI",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Jak Rosja prowadzi wojnę (hybrydową) przeciwko Europie.",
+          "published": "2026-11-24T15:00:31+00:00",
+          "claim": "W Polsce doszło do sabotażu torów kolejowych z użyciem ładunku C4",
+          "t": "30:08",
+          "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=1808&s=site&k=moment"
+        },
+        {
+          "id": "Ci_FxPH7MTc",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#612 Fakty i Mity o Polskiej Elektrowni Jądrowej, Budowa Elektrowni w Polsce - Zbigniew Wiegner",
+          "published": "2026-11-22T15:57:17+00:00",
+          "claim": "Reaktor AP1000 posiada system pasywnego chłodzenia działający przez 72 godziny",
+          "t": "45:37",
+          "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=2737&s=site&k=moment"
+        }
+      ],
+      "hype": 20,
+      "impact": 46,
+      "description": "Podcasty wskazują na niską przestępczość i wysoką czystość Polski, co potwierdzają zagraniczni influencerzy oraz Donald Trump. Pojawiają się jednak problemy z odpornością państwa na kryzysy, braki kadrowe w szpitalach oraz potrzeba poprawy bezpieczeństwa na drogach."
+    },
+    {
       "name": "Polityka Izraela",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
@@ -2184,101 +2297,6 @@
       "hype": 20,
       "impact": 23,
       "description": "Rosyjska propaganda służy kontroli społeczeństwa, budowaniu wizerunku prezydenta oraz manipulowaniu faktami terytorialnymi i relacjami polsko ukraińskimi. Wykorzystuje do tego farmy trolli, przekłamane mapy oraz kontrolowaną krytykę armii."
-    },
-    {
-      "name": "Bezpieczeństwo w Polsce",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NOW",
-      "episodes": 9,
-      "channels": 6,
-      "first": "2026-11-22T15:57:17+00:00",
-      "last": "2026-12-28T18:32:45+00:00",
-      "items": [
-        {
-          "id": "5x2pFIMe53Q",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "Jak ZAŚCIANEK EUROPY stał się RAJEM NA ZIEMII?",
-          "published": "2026-12-28T18:32:45+00:00",
-          "claim": "Zagraniczni influencerzy chwalą Polskę za bezpieczeństwo i czystość",
-          "t": "2:06",
-          "url": "https://podcast-digest.novvicki.pl/o/5x2pFIMe53Q?t=126&s=site&k=moment"
-        },
-        {
-          "id": "6D3MBzaqR8M",
-          "channel": "Kanał Otwarty",
-          "title": "28.12: Spadł rosyjski dron, Finlandia i incydenty powietrzne, Izrael przeprowadził serię nalotów",
-          "published": "2026-12-28T05:00:12+00:00",
-          "claim": "Szpital w Tomaszowie Lubelskim zawiesił oddział chirurgii z powodu odejścia lekarzy",
-          "t": "9:59",
-          "url": "https://podcast-digest.novvicki.pl/o/6D3MBzaqR8M?t=599&s=site&k=moment"
-        },
-        {
-          "id": "x1vzCrxAwU0",
-          "channel": "HISTORIA REALNA",
-          "title": "Tuż przy Polsce! 40,000 żołnierzy Rosji w Królewcu! Co szykuje Putin? - Piotr Zychowicz",
-          "published": "2026-12-11T08:56:09+00:00",
-          "claim": "Donald Trump chwali Polskę za bardzo niski poziom przestępczości",
-          "t": "40:15",
-          "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=2415&s=site&k=moment"
-        },
-        {
-          "id": "-C6Oysa6ZiU",
-          "channel": "Kanał Otwarty",
-          "title": "Francuz, który od 30 lat mieszka w Polsce. Co go urzekło? Oliver Bault, Kamila Baranowska",
-          "published": "2026-12-11T07:00:10+00:00",
-          "claim": "Polska jest postrzegana jako kraj bezpieczniejszy i czystszy od Francji",
-          "t": "44:10",
-          "url": "https://podcast-digest.novvicki.pl/o/-C6Oysa6ZiU?t=2650&s=site&k=moment"
-        },
-        {
-          "id": "AqHUAwdxISU",
-          "channel": "TERAZ WP",
-          "title": "Rosyjskie rakiety, policja i specjalsi. Polska zdała test odporności? | Płk Lewandowski | TERAZ WP",
-          "published": "2026-12-02T18:00:38+00:00",
-          "claim": "Analiza zamachu w Krakowie wskazuje na brak pełnej odporności państwa na kryzysy",
-          "t": "3:10",
-          "url": "https://podcast-digest.novvicki.pl/o/AqHUAwdxISU?t=190&s=site&k=moment"
-        },
-        {
-          "id": "u_Ou800KyOg",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Bogatsi niż Japonia? Ekonomia Polandmaxxingu",
-          "published": "2026-11-27T10:22:34+00:00",
-          "claim": "W Polsce odnotowuje się niską liczbę przestępstw w porównaniu z Europą",
-          "t": "43:41",
-          "url": "https://podcast-digest.novvicki.pl/o/u_Ou800KyOg?t=2621&s=site&k=moment"
-        },
-        {
-          "id": "Fai2OxdPswY",
-          "channel": "TERAZ WP",
-          "title": "\"Łowca Fotoradarów\" vs Jan Śpiewak o odcinkowym pomiarze prędkości i drogowych szaleńcach | TERAZ WP",
-          "published": "2026-11-25T21:05:27+00:00",
-          "claim": "Polska potrzebuje zmiany mentalności kierowców aby poprawić bezpieczeństwo na drogach",
-          "t": "1:02:18",
-          "url": "https://podcast-digest.novvicki.pl/o/Fai2OxdPswY?t=3738&s=site&k=moment"
-        },
-        {
-          "id": "USQeWw2BTzI",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Jak Rosja prowadzi wojnę (hybrydową) przeciwko Europie.",
-          "published": "2026-11-24T15:00:31+00:00",
-          "claim": "W Polsce doszło do sabotażu torów kolejowych z użyciem ładunku C4",
-          "t": "30:08",
-          "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=1808&s=site&k=moment"
-        },
-        {
-          "id": "Ci_FxPH7MTc",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#612 Fakty i Mity o Polskiej Elektrowni Jądrowej, Budowa Elektrowni w Polsce - Zbigniew Wiegner",
-          "published": "2026-11-22T15:57:17+00:00",
-          "claim": "Reaktor AP1000 posiada system pasywnego chłodzenia działający przez 72 godziny",
-          "t": "45:37",
-          "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=2737&s=site&k=moment"
-        }
-      ],
-      "hype": 18,
-      "impact": 46,
-      "description": "Podcasty wskazują na niską przestępczość i czystość Polski, co potwierdzają zagraniczni influencerzy oraz Donald Trump. Jednocześnie pojawiają się doniesienia o sabotażu torów, braku odporności państwa na kryzysy oraz potrzebie poprawy bezpieczeństwa na drogach."
     },
     {
       "name": "Obwód królewiecki",
@@ -5614,6 +5632,29 @@
       "description": ""
     },
     {
+      "name": "Bezpieczeństwo pieszych",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-30T18:00:06+00:00",
+      "last": "2026-12-30T18:00:06+00:00",
+      "items": [
+        {
+          "id": "iPBMj9RJU84",
+          "channel": "TERAZ WP",
+          "title": "Fotoradary są bardziej efektywne niż policjant z \"suszarką\" | Łukasz Zboralski | TERAZ Korościel #14",
+          "published": "2026-12-30T18:00:06+00:00",
+          "claim": "Zwiększenie prędkości z 50 na 60 km/h drastycznie obniża szanse przeżycia pieszego",
+          "t": "56:54",
+          "url": "https://podcast-digest.novvicki.pl/o/iPBMj9RJU84?t=3414&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Ceny paliw",
       "world": "Gospodarka i pieniądze",
       "ring": "NEXT",
@@ -5683,6 +5724,29 @@
       "description": ""
     },
     {
+      "name": "Hulajnogi elektryczne",
+      "world": "Nauka i technologia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-30T18:00:06+00:00",
+      "last": "2026-12-30T18:00:06+00:00",
+      "items": [
+        {
+          "id": "iPBMj9RJU84",
+          "channel": "TERAZ WP",
+          "title": "Fotoradary są bardziej efektywne niż policjant z \"suszarką\" | Łukasz Zboralski | TERAZ Korościel #14",
+          "published": "2026-12-30T18:00:06+00:00",
+          "claim": "Używanie hulajnóg elektrycznych przez dzieci jest niebezpieczne",
+          "t": "1:05:15",
+          "url": "https://podcast-digest.novvicki.pl/o/iPBMj9RJU84?t=3915&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Konfederacja",
       "world": "Polityka w Polsce",
       "ring": "NEXT",
@@ -5699,52 +5763,6 @@
           "claim": "Rozbieżności programowe i rywalizacja o mandaty mogą doprowadzić do rozpadu formacji po wyborach",
           "t": "8:34",
           "url": "https://podcast-digest.novvicki.pl/o/5JjCyiKnVrA?t=514&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Kult Stalina",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-25T18:00:11+00:00",
-      "last": "2026-12-25T18:00:11+00:00",
-      "items": [
-        {
-          "id": "HhUaJj9bXU4",
-          "channel": "TERAZ WP",
-          "title": "Dlaczego odeszła z \"Kabaretu Moralnego Niepokoju\" | Katarzyna Pakosińska | TERAZ Korościel #13",
-          "published": "2026-12-25T18:00:11+00:00",
-          "claim": "W Gruzji wciąż istnieje muzeum Stalina i kult jego osoby",
-          "t": "1:00:22",
-          "url": "https://podcast-digest.novvicki.pl/o/HhUaJj9bXU4?t=3622&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "MATCH Act",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-25T18:00:10+00:00",
-      "last": "2026-12-25T18:00:10+00:00",
-      "items": [
-        {
-          "id": "gL1Lm03lFq8",
-          "channel": "Strategy&Future",
-          "title": "O amerykańskiej ustawie MATCH Act | Jacek Bartosiak | Zespół S&F | Świdziński, Stefan",
-          "published": "2026-12-25T18:00:10+00:00",
-          "claim": "USA wymuszają na sojusznikach stosowanie amerykańskich regulacji eksportowych pod groźbą sankcji",
-          "t": "4:56",
-          "url": "https://podcast-digest.novvicki.pl/o/gL1Lm03lFq8?t=296&s=site&k=moment"
         }
       ],
       "hype": 2,
