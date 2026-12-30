@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-29T22:56:01+00:00",
+  "updated": "2026-12-30T09:54:43+00:00",
   "items": [
+    {
+      "id": "ZCAV2vb4WG0",
+      "channel": "Kanał Otwarty",
+      "title": "30.12: Szef ONZ potępił atak USA na Kubę, Włochy nie przekażą Ukrainie nowej broni, Hiszpania",
+      "duration": 752,
+      "url": "https://podcast-digest.novvicki.pl/o/ZCAV2vb4WG0?s=site&k=start",
+      "start": "0:56",
+      "start_s": 56,
+      "start_url": "https://podcast-digest.novvicki.pl/o/ZCAV2vb4WG0?t=56&s=site&k=start",
+      "summary": "Odcinek przedstawia przegląd aktualnych wydarzeń międzynarodowych, w tym potępienie ataku USA na Kubę przez szefa ONZ oraz ograniczenie pomocy militarnej Włoch dla Ukrainy. Najważniejszym wnioskiem jest analiza narastających napięć dyplomatycznych oraz problemów infrastrukturalnych w Kijowie i Gdańsku.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura rzetelnie opisują poruszane w odcinku tematy.",
+      "thumbnail_text": "MARSZ WEHRMACHTU W GDAŃSKIM TRAMWAIU",
+      "thumbnail_answer": "W gdańskim tramwaju zamiast kolęd puszczano wulgarne piosenki oraz marsz Wehrmachtu „Erika”, za co spółka Gdańskie Autobusy i Tramwaje przeprosiła i wszczęła postępowanie dyscyplinarne wobec pracowników.",
+      "thumbnail_t": "10:12",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/ZCAV2vb4WG0?t=612&s=site&k=thumb",
+      "published": "2026-12-30T05:00:26+00:00",
+      "highlights": [
+        {
+          "t": "0:57",
+          "url": "https://podcast-digest.novvicki.pl/o/ZCAV2vb4WG0?t=57&s=site&k=moment",
+          "topic": "Szef ONZ potępił atak USA na Kubę za złamanie prawa międzynarodowego.",
+          "replayed": false
+        },
+        {
+          "t": "3:23",
+          "url": "https://podcast-digest.novvicki.pl/o/ZCAV2vb4WG0?t=203&s=site&k=moment",
+          "topic": "Program ceny paliwa niżej potrwa do końca stycznia, lecz benzyna podrożeje.",
+          "replayed": false
+        },
+        {
+          "t": "4:36",
+          "url": "https://podcast-digest.novvicki.pl/o/ZCAV2vb4WG0?t=276&s=site&k=moment",
+          "topic": "Włochy nie przekażą Ukrainie nowej broni do czasu przyszłorocznych wyborów parlamentarnych.",
+          "replayed": false
+        },
+        {
+          "t": "10:32",
+          "url": "https://podcast-digest.novvicki.pl/o/ZCAV2vb4WG0?t=632&s=site&k=moment",
+          "topic": "Spółka Gdańskie Autobusy i Tramwaje ukarała pracowników za puszczanie marsza Wehrmachtu.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "544j94DxaMM",
       "channel": "Piotr Cymcyk - Merytorycznie o Finansach",

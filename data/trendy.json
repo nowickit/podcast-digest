@@ -1,15 +1,24 @@
 {
-  "updated": "2026-12-29T22:56:01+00:00",
+  "updated": "2026-12-30T09:54:43+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 48,
+      "episodes": 49,
       "channels": 6,
       "first": "2026-11-14T00:00:00+00:00",
-      "last": "2026-12-29T16:00:10+00:00",
+      "last": "2026-12-30T05:00:26+00:00",
       "items": [
+        {
+          "id": "ZCAV2vb4WG0",
+          "channel": "Kanał Otwarty",
+          "title": "30.12: Szef ONZ potępił atak USA na Kubę, Włochy nie przekażą Ukrainie nowej broni, Hiszpania",
+          "published": "2026-12-30T05:00:26+00:00",
+          "claim": "Włochy nie przekażą Ukrainie nowej broni do czasu przyszłorocznych wyborów parlamentarnych",
+          "t": "4:36",
+          "url": "https://podcast-digest.novvicki.pl/o/ZCAV2vb4WG0?t=276&s=site&k=moment"
+        },
         {
           "id": "IUdb6MmKIVM",
           "channel": "Kanał Otwarty",
@@ -445,7 +454,7 @@
       ],
       "hype": 100,
       "impact": 46,
-      "description": "Podcasty wskazują na ogromne straty Rosji i minimalne zdobycze terytorialne, podkreślając rolę dronów oraz rakiet w działaniach wojennych. Pojawiają się analizy dotyczące porażek w konkretnych kampaniach oraz potencjalnego przekształcenia konfliktu w zamrożoną wojnę."
+      "description": "Podcasty wskazują na ogromne straty Rosjan i minimalne zdobycze terytorialne przy jednoczesnym wykorzystaniu nowych technologii w atakach. Pojawiają się informacje o rakietach FP7 Ukrainy oraz ryzyku zamrożenia konfliktu."
     },
     {
       "name": "Sztuczna inteligencja",
@@ -718,7 +727,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 60,
+      "hype": 59,
       "impact": 62,
       "description": "Sztuczna inteligencja wpływa na naukę, medycynę i gospodarkę, oferując przełomy w matematyce i diagnostyce, ale budząc obawy o fałszywe dane i relacje międzyludzkie. Opinie różnią się w ocenie wpływu AI na zaufanie do nauki oraz kwestie geopolityczne i brak wizji rozwoju w Polsce."
     },
@@ -948,7 +957,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 50,
+      "hype": 49,
       "impact": 46,
       "description": "Podcasty wskazują na braki w systemach przeciwlotniczych i wymianie informacji o dronach oraz potrzebę budowy autonomii militarnej i współpracy regionalnej. Pojawiają się postulaty zwiększenia liczby samolotów natowskich i zakupy pojazdów Goblin."
     },
@@ -1169,7 +1178,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 48,
+      "hype": 47,
       "impact": 31,
       "description": "Podcasty wskazują na dążenie USA do przerzucenia kosztów obrony na Europę oraz problemy z gotowością sił i walką z zagrożeniami hybrydowymi w Polsce. Wspominają o potencjale niszczenia sił rosyjskich przy jednoczesnym braku woli politycznej do zestrzeliwania pocisków nad Ukrainą."
     },
@@ -1711,7 +1720,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
         }
       ],
-      "hype": 25,
+      "hype": 24,
       "impact": 31,
       "description": "Podcasty wskazują na ogromny skok cywilizacyjny, wzrost gospodarczy i zyski z Unii Europejskiej, podkreślając międzynarodowe uznanie Polski. Zwracają uwagę na kontrast między bankructwem w 1989 roku a obecną pozycją 21. gospodarki świata przy jednoczesnym deficycie budżetowym."
     },
@@ -1824,7 +1833,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
         }
       ],
-      "hype": 23,
+      "hype": 22,
       "impact": 31,
       "description": "Podcasty wskazują na udział Polski w szczycie G20 jako źródło prestiżu i relacji z liderami dzięki przekroczeniu biliona dolarów PKB. Pojawia się jednak opinia o braku wpływu Europy na komunikaty końcowe szczytu."
     },
@@ -1937,7 +1946,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=947&s=site&k=moment"
         }
       ],
-      "hype": 23,
+      "hype": 22,
       "impact": 31,
       "description": "Podcasty wskazują na dążenie USA do nowego ładu bezpieczeństwa i resetu relacji z Rosją, co może zagrażać interesom Polski i Ukrainy. Wspominają o logice mocarstw, polityce równoważenia sił przeciwko Chinom oraz negocjacjach Trumpa w sprawie zawieszenia broni."
     },
@@ -2041,7 +2050,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=1629&s=site&k=moment"
         }
       ],
-      "hype": 21,
+      "hype": 20,
       "impact": 23,
       "description": "Podcasty informują o nowym rządzie Gadi Eisenkota, który może dążyć do wygaszenia wojny z Iranem. Omówiono militarną taktykę w Libanie, eliminację szefa sztabu Partii Boga oraz krytykę USA dotyczącą dostaw broni."
     },
@@ -2145,7 +2154,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/u9IWJdiJErw?t=2173&s=site&k=moment"
         }
       ],
-      "hype": 21,
+      "hype": 20,
       "impact": 23,
       "description": "Rosyjska propaganda służy kontroli społeczeństwa, budowaniu wizerunku prezydenta oraz manipulowaniu faktami terytorialnymi i relacjami polsko ukraińskimi. Wykorzystuje do tego farmy trolli, przekłamane mapy oraz kontrolowaną krytykę armii."
     },
@@ -2240,7 +2249,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=2737&s=site&k=moment"
         }
       ],
-      "hype": 19,
+      "hype": 18,
       "impact": 46,
       "description": "Podcasty wskazują na niską przestępczość i czystość Polski, co potwierdzają zagraniczni influencerzy oraz Donald Trump. Jednocześnie pojawiają się doniesienia o sabotażu torów, braku odporności państwa na kryzysy oraz potrzebie poprawy bezpieczeństwa na drogach."
     },
@@ -2335,7 +2344,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=910&s=site&k=moment"
         }
       ],
-      "hype": 19,
+      "hype": 18,
       "impact": 23,
       "description": "Obwód królewiecki jest przedstawiany jako miejsce koncentracji wojsk i potencjalnego rozmieszczenia broni jądrowej w celu nacisku na NATO. Pojawiają się opinie o jego roli jako narzędzia hybrydowego, logistycznego ciężaru lub przyszłej możliwości włączenia do Polski."
     },
@@ -2421,7 +2430,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?s=site&k=start"
         }
       ],
-      "hype": 17,
+      "hype": 16,
       "impact": 31,
       "description": "Rekomendowana jest dywersyfikacja portfela poprzez akcje, obligacje i złoto, co ogranicza spadki w kryzysie. Podkreślono znaczenie dyscypliny w utrzymaniu strategii oraz długoterminowe inwestowanie w niedoszacowane spółki."
     },
@@ -4628,11 +4637,20 @@
       "name": "Interwencja USA na Kubie",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
-      "episodes": 7,
+      "episodes": 8,
       "channels": 3,
       "first": "2026-12-18T09:46:30+00:00",
-      "last": "2026-12-29T15:03:27+00:00",
+      "last": "2026-12-30T05:00:26+00:00",
       "items": [
+        {
+          "id": "ZCAV2vb4WG0",
+          "channel": "Kanał Otwarty",
+          "title": "30.12: Szef ONZ potępił atak USA na Kubę, Włochy nie przekażą Ukrainie nowej broni, Hiszpania",
+          "published": "2026-12-30T05:00:26+00:00",
+          "claim": "Szef ONZ potępił atak USA na Kubę za złamanie prawa międzynarodowego",
+          "t": "0:57",
+          "url": "https://podcast-digest.novvicki.pl/o/ZCAV2vb4WG0?t=57&s=site&k=moment"
+        },
         {
           "id": "3DRM3fU9x2c",
           "channel": "HISTORIA REALNA",
@@ -4697,9 +4715,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/_IDJ68FtmXo?t=372&s=site&k=moment"
         }
       ],
-      "hype": 15,
+      "hype": 16,
       "impact": 23,
-      "description": "USA przeprowadziły ataki na cele wojskowe, port w Hawanie oraz fabrykę dronów. Podcasty różnią się w kwestii liczby uderzeń, użytego sprzętu oraz celu operacji, który obejmuje od niszczenia programów dronów po zmianę reżimu."
+      "description": "USA przeprowadziły ataki na cele wojskowe, port w Hawanie i fabrykę dronów, co potępił szef ONZ. Podcasty różnią się w kwestii motywacji, wskazując na fałszywy pretekst lub chęć zniszczenia programu dronów, oraz wspominają o przerzucie komandosów do Guantanamo."
     },
     {
       "name": "Bezpieczeństwo państw bałtyckich",
@@ -5574,6 +5592,29 @@
       "description": ""
     },
     {
+      "name": "Ceny paliw",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-30T05:00:26+00:00",
+      "last": "2026-12-30T05:00:26+00:00",
+      "items": [
+        {
+          "id": "ZCAV2vb4WG0",
+          "channel": "Kanał Otwarty",
+          "title": "30.12: Szef ONZ potępił atak USA na Kubę, Włochy nie przekażą Ukrainie nowej broni, Hiszpania",
+          "published": "2026-12-30T05:00:26+00:00",
+          "claim": "Program obniżania cen paliw potrwa do końca stycznia, ale benzyna podrożeje",
+          "t": "3:23",
+          "url": "https://podcast-digest.novvicki.pl/o/ZCAV2vb4WG0?t=203&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Dogmaty chrześcijańskie",
       "world": "Historia",
       "ring": "NEXT",
@@ -5613,29 +5654,6 @@
           "claim": "Atak USA na Kubę oznacza powrót do doktryny Monroe",
           "t": "1:10",
           "url": "https://podcast-digest.novvicki.pl/o/os7CryscrDA?t=70&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Germania Slavica",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-25T12:00:32+00:00",
-      "last": "2026-12-25T12:00:32+00:00",
-      "items": [
-        {
-          "id": "FWvjMN8FxIY",
-          "channel": "Kanał Otwarty",
-          "title": "Jak Słowianie opanowali pół Europy w 200 lat? - prof. Gościwit Malinowski",
-          "published": "2026-12-25T12:00:32+00:00",
-          "claim": "Berlin stanowił w pewnym czasie centrum słowiańszczyzny",
-          "t": "23:07",
-          "url": "https://podcast-digest.novvicki.pl/o/FWvjMN8FxIY?t=1387&s=site&k=moment"
         }
       ],
       "hype": 2,
