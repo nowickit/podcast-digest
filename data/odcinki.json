@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-30T14:44:11+00:00",
+  "updated": "2026-12-30T16:16:14+00:00",
   "items": [
+    {
+      "id": "GdDxGGgEpe0",
+      "channel": "TERAZ WP",
+      "title": "Czy w 2027 r. Rosja zaatakuje NATO? || Zbigniew Parafianowicz Teraz WP",
+      "duration": 1690,
+      "url": "https://podcast-digest.novvicki.pl/o/GdDxGGgEpe0?s=site&k=start",
+      "start": "0:04",
+      "start_s": 4,
+      "start_url": "https://podcast-digest.novvicki.pl/o/GdDxGGgEpe0?t=4&s=site&k=start",
+      "summary": "Odcinek analizuje scenariusze geopolityczne na 2027 rok i ocenia prawdopodobieństwo rosyjskiej agresji na NATO. Autor twierdzi, że Rosja nie ma sił na pełnoskalowy atak, dlatego skupi się na działaniach hybrydowych poniżej progu wojny.",
+      "title_answer": "Raczej nie: Rosjanie nie mają obecnie sił, aby zgromadzić oddziały wystarczająco duże do wywołania wojny w rozumieniu artykułu piątego przeciwko wschodniej flance NATO.",
+      "title_answer_t": "7:54",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/GdDxGGgEpe0?t=474&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł stawia pytanie, a miniatura zawiera sensacyjną tezę, którą autor opiera na opinii jednego oficera.",
+      "thumbnail_text": "DYWERSANCI W POLSCE JUŻ SĄ",
+      "thumbnail_answer": "Oficer jednej z polskich jednostek specjalnych uważa, że dywersanci, w tym przedstawiciele organizacji Czarne Rusy, najprawdopodobniej już znajdują się na terenie Polski.",
+      "thumbnail_t": "6:52",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/GdDxGGgEpe0?t=412&s=site&k=thumb",
+      "published": "2026-12-30T14:00:14+00:00",
+      "highlights": [
+        {
+          "t": "2:07",
+          "url": "https://podcast-digest.novvicki.pl/o/GdDxGGgEpe0?t=127&s=site&k=moment",
+          "topic": "Rosja dąży do działań hybrydowych określanych jako grillowanie szaszłyków.",
+          "replayed": false
+        },
+        {
+          "t": "12:20",
+          "url": "https://podcast-digest.novvicki.pl/o/GdDxGGgEpe0?t=740&s=site&k=moment",
+          "topic": "Obrona przeciwlotnicza jest obecnie najsłabszym ogniwem bezpieczeństwa Polski.",
+          "replayed": false
+        },
+        {
+          "t": "19:27",
+          "url": "https://podcast-digest.novvicki.pl/o/GdDxGGgEpe0?t=1167&s=site&k=moment",
+          "topic": "Jared Kushner daje Putinowi paliwo do negocjacji o nowej architekturze bezpieczeństwa.",
+          "replayed": false
+        },
+        {
+          "t": "26:43",
+          "url": "https://podcast-digest.novvicki.pl/o/GdDxGGgEpe0?t=1603&s=site&k=moment",
+          "topic": "Donald Trump prawdopodobnie ogłosi budowę bazy w Polsce, lecz nie zoperacjonalizuje jej.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "CvEnuwjOmDA",
       "channel": "Kanał Otwarty",
@@ -521,7 +568,7 @@
     {
       "id": "5x2pFIMe53Q",
       "channel": "Nie wiem, ale się dowiem!",
-      "title": "Jak ZAŚCIANEK EUROPY stał się RAJEM NA ZIEMII?",
+      "title": "''ZACOFANA POLSKA'' stała się MARZENIEM reszty świata - oto dlaczego.",
       "duration": 2336,
       "url": "https://podcast-digest.novvicki.pl/o/5x2pFIMe53Q?s=site&k=start",
       "start": "2:05",
@@ -538,6 +585,8 @@
       "thumbnail_t": "0:00",
       "thumbnail_link": "https://podcast-digest.novvicki.pl/o/5x2pFIMe53Q?s=site&k=thumb",
       "published": "2026-12-28T18:32:45+00:00",
+      "original_title": "Jak ZAŚCIANEK EUROPY stał się RAJEM NA ZIEMII?",
+      "title_changed": "2026-12-30T15:45:15+00:00",
       "highlights": [
         {
           "t": "2:06",

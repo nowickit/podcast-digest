@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T14:44:11+00:00",
+  "updated": "2026-12-30T16:16:14+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -735,11 +735,20 @@
       "name": "Obronność Polski",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 24,
+      "episodes": 25,
       "channels": 6,
       "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-28T19:00:09+00:00",
+      "last": "2026-12-30T14:00:14+00:00",
       "items": [
+        {
+          "id": "GdDxGGgEpe0",
+          "channel": "TERAZ WP",
+          "title": "Czy w 2027 r. Rosja zaatakuje NATO? || Zbigniew Parafianowicz Teraz WP",
+          "published": "2026-12-30T14:00:14+00:00",
+          "claim": "Obrona przeciwlotnicza jest obecnie najsłabszym ogniwem bezpieczeństwa Polski",
+          "t": "12:20",
+          "url": "https://podcast-digest.novvicki.pl/o/GdDxGGgEpe0?t=740&s=site&k=moment"
+        },
         {
           "id": "1dglFduDOoA",
           "channel": "HISTORIA REALNA",
@@ -957,9 +966,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 49,
+      "hype": 51,
       "impact": 46,
-      "description": "Podcasty wskazują na braki w systemach przeciwlotniczych i wymianie informacji o dronach oraz potrzebę budowy autonomii militarnej i współpracy regionalnej. Pojawiają się postulaty zwiększenia liczby samolotów natowskich i zakupy pojazdów Goblin."
+      "description": "Podcasty wskazują na braki w obronie przeciwlotniczej i systemach wymiany informacji o dronach. Pojawiają się postulaty budowy autonomii militarnej i regionalnej współpracy zamiast polegania wyłącznie na gwarancjach zewnętrznych."
     },
     {
       "name": "Obronność NATO",
@@ -1183,6 +1192,155 @@
       "description": "Podcasty wskazują na dążenie USA do przerzucenia kosztów obrony na Europę oraz problemy z gotowością sił i walką z zagrożeniami hybrydowymi w Polsce. Wspominają o potencjale niszczenia sił rosyjskich przy jednoczesnym braku woli politycznej do zestrzeliwania pocisków nad Ukrainą."
     },
     {
+      "name": "Wojna hybrydowa Rosji",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 15,
+      "channels": 5,
+      "first": "2026-11-24T15:00:31+00:00",
+      "last": "2026-12-30T14:00:14+00:00",
+      "items": [
+        {
+          "id": "GdDxGGgEpe0",
+          "channel": "TERAZ WP",
+          "title": "Czy w 2027 r. Rosja zaatakuje NATO? || Zbigniew Parafianowicz Teraz WP",
+          "published": "2026-12-30T14:00:14+00:00",
+          "claim": "Rosja skupi się na działaniach hybrydowych określanych jako grillowanie szaszłyków",
+          "t": "2:07",
+          "url": "https://podcast-digest.novvicki.pl/o/GdDxGGgEpe0?t=127&s=site&k=moment"
+        },
+        {
+          "id": "6D3MBzaqR8M",
+          "channel": "Kanał Otwarty",
+          "title": "28.12: Spadł rosyjski dron, Finlandia i incydenty powietrzne, Izrael przeprowadził serię nalotów",
+          "published": "2026-12-28T05:00:12+00:00",
+          "claim": "W miejscowości Miętkie Kolonia prawdopodobnie wybuchł rosyjski dron typu Gierań 5",
+          "t": "0:59",
+          "url": "https://podcast-digest.novvicki.pl/o/6D3MBzaqR8M?t=59&s=site&k=moment"
+        },
+        {
+          "id": "FNyp_5696GA",
+          "channel": "Kanał Otwarty",
+          "title": "Kolejny rosyjski dron spadł w Święta w Lubelskiem. Igor Janke pokazuje skalę ataków na Polskę.",
+          "published": "2026-12-27T14:00:05+00:00",
+          "claim": "Rosja regularnie atakuje Polskę poprzez wloty dronów, rakiet, podpalenia oraz cyberataki",
+          "t": "6:17",
+          "url": "https://podcast-digest.novvicki.pl/o/FNyp_5696GA?t=377&s=site&k=moment"
+        },
+        {
+          "id": "Vv16WtGyoow",
+          "channel": "Kanał Otwarty",
+          "title": "Rosyjskie miasto wewnątrz NATO? Byliśmy w Dyneburgu - Misja Bałtyk",
+          "published": "2026-12-25T07:00:34+00:00",
+          "claim": "Na granicy z Białorusią odkryto wybetonowany tunel dla nielegalnych imigrantów",
+          "t": "16:08",
+          "url": "https://podcast-digest.novvicki.pl/o/Vv16WtGyoow?t=968&s=site&k=moment"
+        },
+        {
+          "id": "p8zbqFnjg7M",
+          "channel": "HISTORIA REALNA",
+          "title": "Prognoza na 2027! Czy Rosja zaatakuje? Królewiec będzie polski? - Jacek Bartosiak i Piotr Zychowicz",
+          "published": "2026-12-23T09:19:43+00:00",
+          "claim": "Rosja może zastosować kontrolowaną eskalację i prowokacje dronowe w 2027 roku",
+          "t": "58:21",
+          "url": "https://podcast-digest.novvicki.pl/o/p8zbqFnjg7M?t=3501&s=site&k=moment"
+        },
+        {
+          "id": "VlIz4IuWJyQ",
+          "channel": "HISTORIA REALNA",
+          "title": "Polska zagrożona? Rakiety, sabotaż, Królewiec. Ukraina się załamie? - Piotr Lewandowski i Zychowicz",
+          "published": "2026-12-21T16:50:03+00:00",
+          "claim": "Rosja prowadzi w Polsce szerokie spektrum działań dywersyjnych, sabotażowych i hakerskich",
+          "t": "21:46",
+          "url": "https://podcast-digest.novvicki.pl/o/VlIz4IuWJyQ?t=1306&s=site&k=moment"
+        },
+        {
+          "id": "4U3CTleepCw",
+          "channel": "HISTORIA REALNA",
+          "title": "Krym odcięty od Rosji! Ukochany most Putina zniszczony. Miał być zamach w Gdańsku? — Piotr Zychowicz",
+          "published": "2026-12-21T08:31:33+00:00",
+          "claim": "Rosyjskie GRU planowało podpalenie magazynu opon w Gdańsku",
+          "t": "21:59",
+          "url": "https://podcast-digest.novvicki.pl/o/4U3CTleepCw?t=1319&s=site&k=moment"
+        },
+        {
+          "id": "swgvFwFCTEU",
+          "channel": "Kanał Otwarty",
+          "title": "Atak na Orlen. Wydanie specjalne",
+          "published": "2026-12-17T17:19:19+00:00",
+          "claim": "Ataki na systemy informatyczne Orlenu i Taurona pochodzą z Rosji",
+          "t": "0:31",
+          "url": "https://podcast-digest.novvicki.pl/o/swgvFwFCTEU?t=31&s=site&k=moment"
+        },
+        {
+          "id": "K3bmtM_oWhs",
+          "channel": "HISTORIA REALNA",
+          "title": "1,800 rannych! Gigantyczna eksplozja fabryki amunicji. Trump broni Putina! - Piotr Zychowicz",
+          "published": "2026-12-14T09:58:18+00:00",
+          "claim": "Rosyjskie służby mogły dokonać sabotażu w serbskiej fabryce Prvda Iskra w ramach kary za dostawy amunicji na Ukrainę",
+          "t": "6:50",
+          "url": "https://podcast-digest.novvicki.pl/o/K3bmtM_oWhs?t=410&s=site&k=moment"
+        },
+        {
+          "id": "eWDPAELYq_0",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Trump ogłosił noworoczne zawieszenie broni. Nowy rząd w Izraelu. Raport Mateusza Lachowskiego.",
+          "published": "2026-12-12T12:48:51+00:00",
+          "claim": "W serbskiej fabryce materiałów wybuchowych doszło do serii potężnych eksplozji",
+          "t": "20:04",
+          "url": "https://podcast-digest.novvicki.pl/o/eWDPAELYq_0?t=1204&s=site&k=moment"
+        },
+        {
+          "id": "qAUwLf80f6E",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Królewiec – rosyjska twierdza czy rosyjski ciężar?",
+          "published": "2026-12-11T17:35:20+00:00",
+          "claim": "Rosja nęka sąsiadów obwodu królewieckiego walką radioelektroniczną",
+          "t": "6:19",
+          "url": "https://podcast-digest.novvicki.pl/o/qAUwLf80f6E?t=379&s=site&k=moment"
+        },
+        {
+          "id": "HP412D2wqCQ",
+          "channel": "HISTORIA REALNA",
+          "title": "Rakiety Putina! NATO boi się eskalacji: Polsko radź sobie sama - Zbigniew Parafianowicz i Zychowicz",
+          "published": "2026-12-09T17:45:03+00:00",
+          "claim": "Rosjanie stosują koncepcję grillowania szaszłyków, aby przeciwnik nie zauważył momentu przegranej",
+          "t": "12:17",
+          "url": "https://podcast-digest.novvicki.pl/o/HP412D2wqCQ?t=737&s=site&k=moment"
+        },
+        {
+          "id": "I-6eTeN3b6Y",
+          "channel": "TERAZ WP",
+          "title": "Armia Putina odtwarza siły, gdzie uderzy po przerwie? Analiza mapy frontu | TERAZ Lewandowski",
+          "published": "2026-12-08T15:00:29+00:00",
+          "claim": "Ukraińskie drony morskie i powietrzne atakowały rosyjskie jednostki w Libii oraz na Bałtyku",
+          "t": "44:28",
+          "url": "https://podcast-digest.novvicki.pl/o/I-6eTeN3b6Y?t=2668&s=site&k=moment"
+        },
+        {
+          "id": "_kiGwypygoM",
+          "channel": "HISTORIA REALNA",
+          "title": "Rosja szykuje atak? Komandosi i samoloty. Napięcie na Bałtyku wzrasta! - Marek Budzisz i Zychowicz",
+          "published": "2026-12-07T15:55:59+00:00",
+          "claim": "Możliwe są ataki na statki oraz dywersje analogiczne do działań na Morzu Czarnym",
+          "t": "34:55",
+          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=2095&s=site&k=moment"
+        },
+        {
+          "id": "USQeWw2BTzI",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Jak Rosja prowadzi wojnę (hybrydową) przeciwko Europie.",
+          "published": "2026-11-24T15:00:31+00:00",
+          "claim": "Rosja prowadzi wojnę w cieniu wykorzystując sabotaż, cyberataki i dywersje przeciwko Europie",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
+        }
+      ],
+      "hype": 31,
+      "impact": 38,
+      "description": "Rosja prowadzi w Polsce szerokie działania hybrydowe obejmujące cyberataki na Orlen i Tauron, sabotaż, w tym planowane podpalenie magazynu w Gdańsku, oraz wloty dronów. Podcasty wskazują na konkretne incydenty i przewidują dalszą eskalację prowokacji dronowych w 2027 roku."
+    },
+    {
       "name": "Relacje USA i Polski",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
@@ -1330,146 +1488,6 @@
       "hype": 31,
       "impact": 23,
       "description": "Podcasty skupiają się na obecności wojskowej USA w Polsce, różniąc się w ocenie jej wpływu na suwerenność i skuteczność odstraszania Rosji. Wspólnie wskazują na kwestie budowy stałej bazy oraz rolę relacji z Donaldem Trumpem."
-    },
-    {
-      "name": "Wojna hybrydowa Rosji",
-      "world": "Geopolityka i wojna",
-      "ring": "NOW",
-      "episodes": 14,
-      "channels": 5,
-      "first": "2026-11-24T15:00:31+00:00",
-      "last": "2026-12-28T05:00:12+00:00",
-      "items": [
-        {
-          "id": "6D3MBzaqR8M",
-          "channel": "Kanał Otwarty",
-          "title": "28.12: Spadł rosyjski dron, Finlandia i incydenty powietrzne, Izrael przeprowadził serię nalotów",
-          "published": "2026-12-28T05:00:12+00:00",
-          "claim": "W miejscowości Miętkie Kolonia prawdopodobnie wybuchł rosyjski dron typu Gierań 5",
-          "t": "0:59",
-          "url": "https://podcast-digest.novvicki.pl/o/6D3MBzaqR8M?t=59&s=site&k=moment"
-        },
-        {
-          "id": "FNyp_5696GA",
-          "channel": "Kanał Otwarty",
-          "title": "Kolejny rosyjski dron spadł w Święta w Lubelskiem. Igor Janke pokazuje skalę ataków na Polskę.",
-          "published": "2026-12-27T14:00:05+00:00",
-          "claim": "Rosja regularnie atakuje Polskę poprzez wloty dronów, rakiet, podpalenia oraz cyberataki",
-          "t": "6:17",
-          "url": "https://podcast-digest.novvicki.pl/o/FNyp_5696GA?t=377&s=site&k=moment"
-        },
-        {
-          "id": "Vv16WtGyoow",
-          "channel": "Kanał Otwarty",
-          "title": "Rosyjskie miasto wewnątrz NATO? Byliśmy w Dyneburgu - Misja Bałtyk",
-          "published": "2026-12-25T07:00:34+00:00",
-          "claim": "Na granicy z Białorusią odkryto wybetonowany tunel dla nielegalnych imigrantów",
-          "t": "16:08",
-          "url": "https://podcast-digest.novvicki.pl/o/Vv16WtGyoow?t=968&s=site&k=moment"
-        },
-        {
-          "id": "p8zbqFnjg7M",
-          "channel": "HISTORIA REALNA",
-          "title": "Prognoza na 2027! Czy Rosja zaatakuje? Królewiec będzie polski? - Jacek Bartosiak i Piotr Zychowicz",
-          "published": "2026-12-23T09:19:43+00:00",
-          "claim": "Rosja może zastosować kontrolowaną eskalację i prowokacje dronowe w 2027 roku",
-          "t": "58:21",
-          "url": "https://podcast-digest.novvicki.pl/o/p8zbqFnjg7M?t=3501&s=site&k=moment"
-        },
-        {
-          "id": "VlIz4IuWJyQ",
-          "channel": "HISTORIA REALNA",
-          "title": "Polska zagrożona? Rakiety, sabotaż, Królewiec. Ukraina się załamie? - Piotr Lewandowski i Zychowicz",
-          "published": "2026-12-21T16:50:03+00:00",
-          "claim": "Rosja prowadzi w Polsce szerokie spektrum działań dywersyjnych, sabotażowych i hakerskich",
-          "t": "21:46",
-          "url": "https://podcast-digest.novvicki.pl/o/VlIz4IuWJyQ?t=1306&s=site&k=moment"
-        },
-        {
-          "id": "4U3CTleepCw",
-          "channel": "HISTORIA REALNA",
-          "title": "Krym odcięty od Rosji! Ukochany most Putina zniszczony. Miał być zamach w Gdańsku? — Piotr Zychowicz",
-          "published": "2026-12-21T08:31:33+00:00",
-          "claim": "Rosyjskie GRU planowało podpalenie magazynu opon w Gdańsku",
-          "t": "21:59",
-          "url": "https://podcast-digest.novvicki.pl/o/4U3CTleepCw?t=1319&s=site&k=moment"
-        },
-        {
-          "id": "swgvFwFCTEU",
-          "channel": "Kanał Otwarty",
-          "title": "Atak na Orlen. Wydanie specjalne",
-          "published": "2026-12-17T17:19:19+00:00",
-          "claim": "Ataki na systemy informatyczne Orlenu i Taurona pochodzą z Rosji",
-          "t": "0:31",
-          "url": "https://podcast-digest.novvicki.pl/o/swgvFwFCTEU?t=31&s=site&k=moment"
-        },
-        {
-          "id": "K3bmtM_oWhs",
-          "channel": "HISTORIA REALNA",
-          "title": "1,800 rannych! Gigantyczna eksplozja fabryki amunicji. Trump broni Putina! - Piotr Zychowicz",
-          "published": "2026-12-14T09:58:18+00:00",
-          "claim": "Rosyjskie służby mogły dokonać sabotażu w serbskiej fabryce Prvda Iskra w ramach kary za dostawy amunicji na Ukrainę",
-          "t": "6:50",
-          "url": "https://podcast-digest.novvicki.pl/o/K3bmtM_oWhs?t=410&s=site&k=moment"
-        },
-        {
-          "id": "eWDPAELYq_0",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "Trump ogłosił noworoczne zawieszenie broni. Nowy rząd w Izraelu. Raport Mateusza Lachowskiego.",
-          "published": "2026-12-12T12:48:51+00:00",
-          "claim": "W serbskiej fabryce materiałów wybuchowych doszło do serii potężnych eksplozji",
-          "t": "20:04",
-          "url": "https://podcast-digest.novvicki.pl/o/eWDPAELYq_0?t=1204&s=site&k=moment"
-        },
-        {
-          "id": "qAUwLf80f6E",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Królewiec – rosyjska twierdza czy rosyjski ciężar?",
-          "published": "2026-12-11T17:35:20+00:00",
-          "claim": "Rosja nęka sąsiadów obwodu królewieckiego walką radioelektroniczną",
-          "t": "6:19",
-          "url": "https://podcast-digest.novvicki.pl/o/qAUwLf80f6E?t=379&s=site&k=moment"
-        },
-        {
-          "id": "HP412D2wqCQ",
-          "channel": "HISTORIA REALNA",
-          "title": "Rakiety Putina! NATO boi się eskalacji: Polsko radź sobie sama - Zbigniew Parafianowicz i Zychowicz",
-          "published": "2026-12-09T17:45:03+00:00",
-          "claim": "Rosjanie stosują koncepcję grillowania szaszłyków, aby przeciwnik nie zauważył momentu przegranej",
-          "t": "12:17",
-          "url": "https://podcast-digest.novvicki.pl/o/HP412D2wqCQ?t=737&s=site&k=moment"
-        },
-        {
-          "id": "I-6eTeN3b6Y",
-          "channel": "TERAZ WP",
-          "title": "Armia Putina odtwarza siły, gdzie uderzy po przerwie? Analiza mapy frontu | TERAZ Lewandowski",
-          "published": "2026-12-08T15:00:29+00:00",
-          "claim": "Ukraińskie drony morskie i powietrzne atakowały rosyjskie jednostki w Libii oraz na Bałtyku",
-          "t": "44:28",
-          "url": "https://podcast-digest.novvicki.pl/o/I-6eTeN3b6Y?t=2668&s=site&k=moment"
-        },
-        {
-          "id": "_kiGwypygoM",
-          "channel": "HISTORIA REALNA",
-          "title": "Rosja szykuje atak? Komandosi i samoloty. Napięcie na Bałtyku wzrasta! - Marek Budzisz i Zychowicz",
-          "published": "2026-12-07T15:55:59+00:00",
-          "claim": "Możliwe są ataki na statki oraz dywersje analogiczne do działań na Morzu Czarnym",
-          "t": "34:55",
-          "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=2095&s=site&k=moment"
-        },
-        {
-          "id": "USQeWw2BTzI",
-          "channel": "Good Times Bad Times Polska",
-          "title": "Jak Rosja prowadzi wojnę (hybrydową) przeciwko Europie.",
-          "published": "2026-11-24T15:00:31+00:00",
-          "claim": "Rosja prowadzi wojnę w cieniu wykorzystując sabotaż, cyberataki i dywersje przeciwko Europie",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/USQeWw2BTzI?t=176&s=site&k=start"
-        }
-      ],
-      "hype": 29,
-      "impact": 38,
-      "description": "Rosja prowadzi w Polsce działania dywersyjne, sabotażowe i cyberataki na systemy Orlenu oraz Taurona. Podcasty wskazują na wloty dronów, podpalenia i tunele dla imigrantów, a także przewidują prowokacje dronowe w 2027 roku."
     },
     {
       "name": "Relacje z Chinami",
@@ -1725,6 +1743,128 @@
       "description": "Podcasty wskazują na ogromny skok cywilizacyjny, wzrost gospodarczy i zyski z Unii Europejskiej, podkreślając międzynarodowe uznanie Polski. Zwracają uwagę na kontrast między bankructwem w 1989 roku a obecną pozycją 21. gospodarki świata przy jednoczesnym deficycie budżetowym."
     },
     {
+      "name": "Relacje USA i Rosji",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 12,
+      "channels": 4,
+      "first": "2026-12-07T09:48:52+00:00",
+      "last": "2026-12-30T14:00:14+00:00",
+      "items": [
+        {
+          "id": "GdDxGGgEpe0",
+          "channel": "TERAZ WP",
+          "title": "Czy w 2027 r. Rosja zaatakuje NATO? || Zbigniew Parafianowicz Teraz WP",
+          "published": "2026-12-30T14:00:14+00:00",
+          "claim": "Jared Kushner daje Putinowi paliwo do negocjacji o nowej architekturze bezpieczeństwa",
+          "t": "19:27",
+          "url": "https://podcast-digest.novvicki.pl/o/GdDxGGgEpe0?t=1167&s=site&k=moment"
+        },
+        {
+          "id": "jeUeiiz2h58",
+          "channel": "HISTORIA REALNA",
+          "title": "Bomby na Hawanę! Dlaczego Trump to zrobił? Reżim upadnie? — Piotr Zychowicz LIVE",
+          "published": "2026-12-28T08:52:32+00:00",
+          "claim": "USA i Rosja stosują identyczną logikę mocarstw w zarządzaniu swoimi strefami wpływów",
+          "t": "15:17",
+          "url": "https://podcast-digest.novvicki.pl/o/jeUeiiz2h58?t=917&s=site&k=moment"
+        },
+        {
+          "id": "Ngu19oD1-ng",
+          "channel": "HISTORIA REALNA",
+          "title": "Polacy na Litwie! Czy to odstraszy Rosję? Ultimatum Kuschnera dla Europy!- Zychowicz LIVE ŚWIĄTECZNY",
+          "published": "2026-12-23T09:21:52+00:00",
+          "claim": "Jared Kushner uzależnia gwarancje dla Ukrainy od ustanowienia nowego ładu bezpieczeństwa z Rosją",
+          "t": "25:00",
+          "url": "https://podcast-digest.novvicki.pl/o/Ngu19oD1-ng?t=1500&s=site&k=moment"
+        },
+        {
+          "id": "dDDUuv0yE7Y",
+          "channel": "TERAZ WP",
+          "title": "Czy czeka nas \"nowa Jałta\" - o zbliżeniu Rosji i USA II Zychowicz, Parafianowicz II Teraz Debata #12",
+          "published": "2026-12-21T18:00:18+00:00",
+          "claim": "Zbliżenie USA i Rosji może przypominać nową Jałtę i zagrażać interesom Polski",
+          "t": "31:12",
+          "url": "https://podcast-digest.novvicki.pl/o/dDDUuv0yE7Y?t=1872&s=site&k=moment"
+        },
+        {
+          "id": "t7Ife4qD4VM",
+          "channel": "Strategy&Future",
+          "title": "Jacek Bartosiak & Albert Świdziński o przebiegu G20 | Strategy&Future",
+          "published": "2026-12-18T15:07:07+00:00",
+          "claim": "Stany Zjednoczone prowadzą politykę równoważenia sił i współpracują z Rosją przeciwko Chinom",
+          "t": "7:25",
+          "url": "https://podcast-digest.novvicki.pl/o/t7Ife4qD4VM?t=445&s=site&k=moment"
+        },
+        {
+          "id": "uTBCgkoT8cU",
+          "channel": "HISTORIA REALNA",
+          "title": "Cena pokoju? Zeleński ustąpi w zamian za zakończenie wojny? — Piotr Zychowicz",
+          "published": "2026-12-17T09:49:55+00:00",
+          "claim": "Istnieje ryzyko resetu relacji USA i Rosji kosztem Ukrainy oraz Polski",
+          "t": "15:49",
+          "url": "https://podcast-digest.novvicki.pl/o/uTBCgkoT8cU?t=949&s=site&k=moment"
+        },
+        {
+          "id": "lZ7BDAO6le0",
+          "channel": "HISTORIA REALNA",
+          "title": "Spotkanie z Trumpem! Czy możemy ufać USA? Podsumowanie szczytu G20 - Krzysztof Rak i Piotr Zychowicz",
+          "published": "2026-12-16T18:07:09+00:00",
+          "claim": "Donald Trump dąży do osłabienia związków łączących Pekin z Moskwą",
+          "t": "18:10",
+          "url": "https://podcast-digest.novvicki.pl/o/lZ7BDAO6le0?t=1090&s=site&k=moment"
+        },
+        {
+          "id": "onUlhmVnh7E",
+          "channel": "HISTORIA REALNA",
+          "title": "Nawrocki u Trumpa! Przemówienie Putina. Ławrow na bankiecie. Kulisy G20 — Piotr Zychowicz",
+          "published": "2026-12-15T09:54:24+00:00",
+          "claim": "Trump poinformował o zgodzie Putina na rozejm między 24 a 26 grudnia",
+          "t": "14:09",
+          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=849&s=site&k=moment"
+        },
+        {
+          "id": "t7i0FygoKPM",
+          "channel": "HISTORIA REALNA",
+          "title": "Ukraina w szoku! Krwawy atak dronów na cywilów. Trump załatwił rozejm? - Lachowski i Zychowicz",
+          "published": "2026-12-13T12:46:38+00:00",
+          "claim": "Donald Trump wynegocjował częściowe zawieszenie broni na Nowy Rok i święta prawosławne",
+          "t": "18:41",
+          "url": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?t=1121&s=site&k=moment"
+        },
+        {
+          "id": "U6YEqUROqB0",
+          "channel": "Kanał Otwarty",
+          "title": "Szef FBI w Moskwie. Co Amerykanie potajemnie ustalają z Rosją? ppłk rez. Maciej Korowaj",
+          "published": "2026-12-10T10:58:05+00:00",
+          "claim": "Wizyta szefa FBI w Moskwie mogła dotyczyć cyberbezpieczeństwa i wysłania sygnału do Chin",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/U6YEqUROqB0?t=68&s=site&k=start"
+        },
+        {
+          "id": "XtMrxqaQoQA",
+          "channel": "HISTORIA REALNA",
+          "title": "Wojna mocarstw? NATO porzuca Polskę? Tusk w Chinach. Gra Bartosiaka - Jacek Bartosiak i Zychowicz",
+          "published": "2026-12-10T08:45:22+00:00",
+          "claim": "Szef FBI odbył tajną wizytę w Moskwie",
+          "t": "6:47",
+          "url": "https://podcast-digest.novvicki.pl/o/XtMrxqaQoQA?t=407&s=site&k=moment"
+        },
+        {
+          "id": "1pqwbBRYAm4",
+          "channel": "HISTORIA REALNA",
+          "title": "Kolosalne straty! Co 4 minuty ginie Rosjanin! Tajemniczy lot z USA do Moskwy - Piotr Zychowicz",
+          "published": "2026-12-07T09:48:52+00:00",
+          "claim": "Amerykański rządowy samolot Boeing 757 wylądował w Moskwie na godzinę",
+          "t": "15:47",
+          "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=947&s=site&k=moment"
+        }
+      ],
+      "hype": 24,
+      "impact": 31,
+      "description": "Podcasty wskazują na dążenie USA do nowego ładu bezpieczeństwa z Rosją i ograniczania wpływów Chin, co może wiązać się z ryzykiem resetu relacji kosztem Polski i Ukrainy."
+    },
+    {
       "name": "Grupa G20",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
@@ -1836,119 +1976,6 @@
       "hype": 22,
       "impact": 31,
       "description": "Podcasty wskazują na udział Polski w szczycie G20 jako źródło prestiżu i relacji z liderami dzięki przekroczeniu biliona dolarów PKB. Pojawia się jednak opinia o braku wpływu Europy na komunikaty końcowe szczytu."
-    },
-    {
-      "name": "Relacje USA i Rosji",
-      "world": "Geopolityka i wojna",
-      "ring": "NOW",
-      "episodes": 11,
-      "channels": 4,
-      "first": "2026-12-07T09:48:52+00:00",
-      "last": "2026-12-28T08:52:32+00:00",
-      "items": [
-        {
-          "id": "jeUeiiz2h58",
-          "channel": "HISTORIA REALNA",
-          "title": "Bomby na Hawanę! Dlaczego Trump to zrobił? Reżim upadnie? — Piotr Zychowicz LIVE",
-          "published": "2026-12-28T08:52:32+00:00",
-          "claim": "USA i Rosja stosują identyczną logikę mocarstw w zarządzaniu swoimi strefami wpływów",
-          "t": "15:17",
-          "url": "https://podcast-digest.novvicki.pl/o/jeUeiiz2h58?t=917&s=site&k=moment"
-        },
-        {
-          "id": "Ngu19oD1-ng",
-          "channel": "HISTORIA REALNA",
-          "title": "Polacy na Litwie! Czy to odstraszy Rosję? Ultimatum Kuschnera dla Europy!- Zychowicz LIVE ŚWIĄTECZNY",
-          "published": "2026-12-23T09:21:52+00:00",
-          "claim": "Jared Kushner uzależnia gwarancje dla Ukrainy od ustanowienia nowego ładu bezpieczeństwa z Rosją",
-          "t": "25:00",
-          "url": "https://podcast-digest.novvicki.pl/o/Ngu19oD1-ng?t=1500&s=site&k=moment"
-        },
-        {
-          "id": "dDDUuv0yE7Y",
-          "channel": "TERAZ WP",
-          "title": "Czy czeka nas \"nowa Jałta\" - o zbliżeniu Rosji i USA II Zychowicz, Parafianowicz II Teraz Debata #12",
-          "published": "2026-12-21T18:00:18+00:00",
-          "claim": "Zbliżenie USA i Rosji może przypominać nową Jałtę i zagrażać interesom Polski",
-          "t": "31:12",
-          "url": "https://podcast-digest.novvicki.pl/o/dDDUuv0yE7Y?t=1872&s=site&k=moment"
-        },
-        {
-          "id": "t7Ife4qD4VM",
-          "channel": "Strategy&Future",
-          "title": "Jacek Bartosiak & Albert Świdziński o przebiegu G20 | Strategy&Future",
-          "published": "2026-12-18T15:07:07+00:00",
-          "claim": "Stany Zjednoczone prowadzą politykę równoważenia sił i współpracują z Rosją przeciwko Chinom",
-          "t": "7:25",
-          "url": "https://podcast-digest.novvicki.pl/o/t7Ife4qD4VM?t=445&s=site&k=moment"
-        },
-        {
-          "id": "uTBCgkoT8cU",
-          "channel": "HISTORIA REALNA",
-          "title": "Cena pokoju? Zeleński ustąpi w zamian za zakończenie wojny? — Piotr Zychowicz",
-          "published": "2026-12-17T09:49:55+00:00",
-          "claim": "Istnieje ryzyko resetu relacji USA i Rosji kosztem Ukrainy oraz Polski",
-          "t": "15:49",
-          "url": "https://podcast-digest.novvicki.pl/o/uTBCgkoT8cU?t=949&s=site&k=moment"
-        },
-        {
-          "id": "lZ7BDAO6le0",
-          "channel": "HISTORIA REALNA",
-          "title": "Spotkanie z Trumpem! Czy możemy ufać USA? Podsumowanie szczytu G20 - Krzysztof Rak i Piotr Zychowicz",
-          "published": "2026-12-16T18:07:09+00:00",
-          "claim": "Donald Trump dąży do osłabienia związków łączących Pekin z Moskwą",
-          "t": "18:10",
-          "url": "https://podcast-digest.novvicki.pl/o/lZ7BDAO6le0?t=1090&s=site&k=moment"
-        },
-        {
-          "id": "onUlhmVnh7E",
-          "channel": "HISTORIA REALNA",
-          "title": "Nawrocki u Trumpa! Przemówienie Putina. Ławrow na bankiecie. Kulisy G20 — Piotr Zychowicz",
-          "published": "2026-12-15T09:54:24+00:00",
-          "claim": "Trump poinformował o zgodzie Putina na rozejm między 24 a 26 grudnia",
-          "t": "14:09",
-          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=849&s=site&k=moment"
-        },
-        {
-          "id": "t7i0FygoKPM",
-          "channel": "HISTORIA REALNA",
-          "title": "Ukraina w szoku! Krwawy atak dronów na cywilów. Trump załatwił rozejm? - Lachowski i Zychowicz",
-          "published": "2026-12-13T12:46:38+00:00",
-          "claim": "Donald Trump wynegocjował częściowe zawieszenie broni na Nowy Rok i święta prawosławne",
-          "t": "18:41",
-          "url": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?t=1121&s=site&k=moment"
-        },
-        {
-          "id": "U6YEqUROqB0",
-          "channel": "Kanał Otwarty",
-          "title": "Szef FBI w Moskwie. Co Amerykanie potajemnie ustalają z Rosją? ppłk rez. Maciej Korowaj",
-          "published": "2026-12-10T10:58:05+00:00",
-          "claim": "Wizyta szefa FBI w Moskwie mogła dotyczyć cyberbezpieczeństwa i wysłania sygnału do Chin",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/U6YEqUROqB0?t=68&s=site&k=start"
-        },
-        {
-          "id": "XtMrxqaQoQA",
-          "channel": "HISTORIA REALNA",
-          "title": "Wojna mocarstw? NATO porzuca Polskę? Tusk w Chinach. Gra Bartosiaka - Jacek Bartosiak i Zychowicz",
-          "published": "2026-12-10T08:45:22+00:00",
-          "claim": "Szef FBI odbył tajną wizytę w Moskwie",
-          "t": "6:47",
-          "url": "https://podcast-digest.novvicki.pl/o/XtMrxqaQoQA?t=407&s=site&k=moment"
-        },
-        {
-          "id": "1pqwbBRYAm4",
-          "channel": "HISTORIA REALNA",
-          "title": "Kolosalne straty! Co 4 minuty ginie Rosjanin! Tajemniczy lot z USA do Moskwy - Piotr Zychowicz",
-          "published": "2026-12-07T09:48:52+00:00",
-          "claim": "Amerykański rządowy samolot Boeing 757 wylądował w Moskwie na godzinę",
-          "t": "15:47",
-          "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=947&s=site&k=moment"
-        }
-      ],
-      "hype": 22,
-      "impact": 31,
-      "description": "Podcasty wskazują na dążenie USA do nowego ładu bezpieczeństwa i resetu relacji z Rosją, co może zagrażać interesom Polski i Ukrainy. Wspominają o logice mocarstw, polityce równoważenia sił przeciwko Chinom oraz negocjacjach Trumpa w sprawie zawieszenia broni."
     },
     {
       "name": "Polityka Izraela",
