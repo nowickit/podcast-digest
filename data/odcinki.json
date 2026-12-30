@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-30T16:16:14+00:00",
+  "updated": "2026-12-30T17:31:34+00:00",
   "items": [
+    {
+      "id": "5JjCyiKnVrA",
+      "channel": "Kanał Otwarty",
+      "title": "Konfederacja się rozpadnie? O planach Mentzena i Bosaka - Tomasz Synowiec, Kamila Baranowska",
+      "duration": 3128,
+      "url": "https://podcast-digest.novvicki.pl/o/5JjCyiKnVrA?s=site&k=start",
+      "start": "0:52",
+      "start_s": 52,
+      "start_url": "https://podcast-digest.novvicki.pl/o/5JjCyiKnVrA?t=52&s=site&k=start",
+      "summary": "Odcinek podsumowuje wydarzenia polityczne 2026 roku i wskazuje głównych zwycięzców oraz przegranych na polskiej scenie. Najważniejszym wnioskiem jest stwierdzenie, że mimo licznych afer i rozłamów ogólny układ sił politycznych pozostał zbliżony do poprzedniego roku.",
+      "title_answer": "Raczej tak: rozbieżności programowe oraz rywalizacja o mandaty na listach wyborczych mogą doprowadzić do rozpadu formacji po wyborach.",
+      "title_answer_t": "32:21",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/5JjCyiKnVrA?t=1941&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura sugerują nieuchronny koniec Konfederacji, podczas gdy gość mówi o tym jako o prawdopodobnym scenariuszu zależnym od wyników wyborów.",
+      "thumbnail_text": "KONIEC WSPÓLNEJ KONFEDERACJI?",
+      "thumbnail_answer": "Raczej tak: różnice w strategiach negocjacyjnych Bosaka i Mentzena oraz walka o miejsca na listach mogą zakończyć wspólną działalność.",
+      "thumbnail_t": "28:37",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/5JjCyiKnVrA?t=1717&s=site&k=thumb",
+      "published": "2026-12-30T16:00:09+00:00",
+      "highlights": [
+        {
+          "t": "8:34",
+          "url": "https://podcast-digest.novvicki.pl/o/5JjCyiKnVrA?t=514&s=site&k=moment",
+          "topic": "Krzysztof Bosak i Grzegorz Braun są zwycięzcami dzięki stabilizacji poparcia.",
+          "replayed": false
+        },
+        {
+          "t": "18:41",
+          "url": "https://podcast-digest.novvicki.pl/o/5JjCyiKnVrA?t=1121&s=site&k=moment",
+          "topic": "Jarosław Kaczyński stracił jedność partii przez wyrzucenie Mateusza Morawieckiego.",
+          "replayed": false
+        },
+        {
+          "t": "21:07",
+          "url": "https://podcast-digest.novvicki.pl/o/5JjCyiKnVrA?t=1267&s=site&k=moment",
+          "topic": "Formacja Rozwój Plus Mateusza Morawieckiego niebezpiecznie zbliża się do progu wyborczego.",
+          "replayed": false
+        },
+        {
+          "t": "40:08",
+          "url": "https://podcast-digest.novvicki.pl/o/5JjCyiKnVrA?t=2408&s=site&k=moment",
+          "topic": "Prezydent Karol Nawrocki buduje zaufanie wyborców poprzez stosowanie konkretnych wet.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "GdDxGGgEpe0",
       "channel": "TERAZ WP",

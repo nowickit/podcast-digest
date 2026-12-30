@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T16:16:14+00:00",
+  "updated": "2026-12-30T17:31:34+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -3497,6 +3497,56 @@
       "description": "Tworzenie treści wiąże się z monetyzacją kontrowersji i upokarzaniem osób z niepełnosprawnością lub negatywnym wpływem TikToka na poczucie jakości życia. W kwestii sukcesu wskazuje się na wyższość charyzmy nad strategią."
     },
     {
+      "name": "Karol Nawrocki",
+      "world": "Polityka w Polsce",
+      "ring": "NOW",
+      "episodes": 4,
+      "channels": 1,
+      "first": "2026-12-16T11:23:36+00:00",
+      "last": "2026-12-30T16:00:09+00:00",
+      "items": [
+        {
+          "id": "5JjCyiKnVrA",
+          "channel": "Kanał Otwarty",
+          "title": "Konfederacja się rozpadnie? O planach Mentzena i Bosaka - Tomasz Synowiec, Kamila Baranowska",
+          "published": "2026-12-30T16:00:09+00:00",
+          "claim": "Prezydent buduje zaufanie wyborców poprzez stosowanie konkretnych wet",
+          "t": "40:08",
+          "url": "https://podcast-digest.novvicki.pl/o/5JjCyiKnVrA?t=2408&s=site&k=moment"
+        },
+        {
+          "id": "c0utNxgN1q0",
+          "channel": "Kanał Otwarty",
+          "title": "23.12: Ceny gazu zamrożone, prezydent wetuje, wojska USA w pobliżu Kuby, gwarancje dla Ukrainy",
+          "published": "2026-12-23T05:00:23+00:00",
+          "claim": "Prezydent zawetował ustawę sankcyjną oraz nowelizację kodeksu wyborczego",
+          "t": "2:39",
+          "url": "https://podcast-digest.novvicki.pl/o/c0utNxgN1q0?t=159&s=site&k=moment"
+        },
+        {
+          "id": "PIQ7M4GMlT4",
+          "channel": "Kanał Otwarty",
+          "title": "Giertych i Stonoga w sprawie Nawrockiego. Co jest faktem, a co oskarżeniem? Kamila Baranowska",
+          "published": "2026-12-21T16:00:31+00:00",
+          "claim": "Prezydent ułaskawił siedem osób z ponad 1700 złożonych wniosków",
+          "t": "8:55",
+          "url": "https://podcast-digest.novvicki.pl/o/PIQ7M4GMlT4?t=535&s=site&k=moment"
+        },
+        {
+          "id": "k7pn3oR9HKg",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk wzmocnił się w 2026. To także zasługa Karola Nawrockiego, który mobilizował wyborców KO",
+          "published": "2026-12-16T11:23:36+00:00",
+          "claim": "Pomaga Tuskowi poprzez budowanie polaryzacji i mobilizację wyborców",
+          "t": "13:08",
+          "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=788&s=site&k=moment"
+        }
+      ],
+      "hype": 8,
+      "impact": 8,
+      "description": "Karol Nawrocki buduje zaufanie wyborców poprzez konkretne weta, ułaskawienia oraz polaryzację pomagającą Tuskowi. Odcinki wskazują na wetowanie ustawy sankcyjnej i nowelizacji kodeksu wyborczego."
+    },
+    {
       "name": "Wpływy AfD",
       "world": "Polityka w Polsce",
       "ring": "NOW",
@@ -3873,47 +3923,6 @@
       "hype": 6,
       "impact": 15,
       "description": "Podcasty wskazują na trwający od 2015 roku kryzys Trybunału Konstytucyjnego oraz omawiają jego rozwiązanie. Pojawia się również bezpodstawna sugestia Daniela Olbrychskiego o spożyciu alkoholu przez Karola Nawrockiego przed wejściem do instytucji."
-    },
-    {
-      "name": "Karol Nawrocki",
-      "world": "Polityka w Polsce",
-      "ring": "NOW",
-      "episodes": 3,
-      "channels": 1,
-      "first": "2026-12-16T11:23:36+00:00",
-      "last": "2026-12-23T05:00:23+00:00",
-      "items": [
-        {
-          "id": "c0utNxgN1q0",
-          "channel": "Kanał Otwarty",
-          "title": "23.12: Ceny gazu zamrożone, prezydent wetuje, wojska USA w pobliżu Kuby, gwarancje dla Ukrainy",
-          "published": "2026-12-23T05:00:23+00:00",
-          "claim": "Prezydent zawetował ustawę sankcyjną oraz nowelizację kodeksu wyborczego",
-          "t": "2:39",
-          "url": "https://podcast-digest.novvicki.pl/o/c0utNxgN1q0?t=159&s=site&k=moment"
-        },
-        {
-          "id": "PIQ7M4GMlT4",
-          "channel": "Kanał Otwarty",
-          "title": "Giertych i Stonoga w sprawie Nawrockiego. Co jest faktem, a co oskarżeniem? Kamila Baranowska",
-          "published": "2026-12-21T16:00:31+00:00",
-          "claim": "Prezydent ułaskawił siedem osób z ponad 1700 złożonych wniosków",
-          "t": "8:55",
-          "url": "https://podcast-digest.novvicki.pl/o/PIQ7M4GMlT4?t=535&s=site&k=moment"
-        },
-        {
-          "id": "k7pn3oR9HKg",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk wzmocnił się w 2026. To także zasługa Karola Nawrockiego, który mobilizował wyborców KO",
-          "published": "2026-12-16T11:23:36+00:00",
-          "claim": "Pomaga Tuskowi poprzez budowanie polaryzacji i mobilizację wyborców",
-          "t": "13:08",
-          "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=788&s=site&k=moment"
-        }
-      ],
-      "hype": 6,
-      "impact": 8,
-      "description": "Podcasty wskazują na wetowanie ustaw sankcyjnej i wyborczej oraz ułaskawienie siedmiu osób. Pojawia się opinia o pomaganiu Tuskowi poprzez budowanie polaryzacji i mobilizację wyborców."
     },
     {
       "name": "Niemiecka pamięć historyczna",
@@ -4645,38 +4654,6 @@
       "hype": 4,
       "impact": 8,
       "description": "Impulsywne zakupy wynikają z mechanizmów dopaminy i strategii marketingowych. Darmowy kredyt zwiększa wydatki konsumenta oraz buduje przyzwyczajenie do długu."
-    },
-    {
-      "name": "Kryzys połowy życia",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NOW",
-      "episodes": 2,
-      "channels": 1,
-      "first": "2026-11-23T18:35:02+00:00",
-      "last": "2026-11-30T17:00:15+00:00",
-      "items": [
-        {
-          "id": "jv3UzFPNOEI",
-          "channel": "Czasem czuły, czasem barbarzyńca",
-          "title": "Co zrobić, gdy dawne cele tracą moc, a sukces przestaje cieszyć? O przejściu do drugiej połowy życia",
-          "published": "2026-11-30T17:00:15+00:00",
-          "claim": "Druga połowa życia wymaga przejścia od budowania tożsamości do skupienia na celu",
-          "t": "2:07",
-          "url": "https://podcast-digest.novvicki.pl/o/jv3UzFPNOEI?t=127&s=site&k=moment"
-        },
-        {
-          "id": "qIwuc4ZSCTo",
-          "channel": "Czasem czuły, czasem barbarzyńca",
-          "title": "Dlaczego mężczyzna staje się więźniem (nie)swojego życia. Rafał Pniewski i Jacek Masłowski",
-          "published": "2026-11-23T18:35:02+00:00",
-          "claim": "Ciągłe osiąganie sukcesów staje się pułapką udowadniania własnej wartości",
-          "t": "58:54",
-          "url": "https://podcast-digest.novvicki.pl/o/qIwuc4ZSCTo?t=3534&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": "Druga połowa życia wymaga przejścia od budowania tożsamości do skupienia na celu. Ciągłe osiąganie sukcesów może stać się pułapką udowadniania własnej wartości."
     },
     {
       "name": "Okupacja Polski",
@@ -5706,6 +5683,29 @@
       "description": ""
     },
     {
+      "name": "Konfederacja",
+      "world": "Polityka w Polsce",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-30T16:00:09+00:00",
+      "last": "2026-12-30T16:00:09+00:00",
+      "items": [
+        {
+          "id": "5JjCyiKnVrA",
+          "channel": "Kanał Otwarty",
+          "title": "Konfederacja się rozpadnie? O planach Mentzena i Bosaka - Tomasz Synowiec, Kamila Baranowska",
+          "published": "2026-12-30T16:00:09+00:00",
+          "claim": "Rozbieżności programowe i rywalizacja o mandaty mogą doprowadzić do rozpadu formacji po wyborach",
+          "t": "8:34",
+          "url": "https://podcast-digest.novvicki.pl/o/5JjCyiKnVrA?t=514&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Kult Stalina",
       "world": "Historia",
       "ring": "NEXT",
@@ -5752,6 +5752,29 @@
       "description": ""
     },
     {
+      "name": "Mateusz Morawiecki",
+      "world": "Polityka w Polsce",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-30T16:00:09+00:00",
+      "last": "2026-12-30T16:00:09+00:00",
+      "items": [
+        {
+          "id": "5JjCyiKnVrA",
+          "channel": "Kanał Otwarty",
+          "title": "Konfederacja się rozpadnie? O planach Mentzena i Bosaka - Tomasz Synowiec, Kamila Baranowska",
+          "published": "2026-12-30T16:00:09+00:00",
+          "claim": "Formacja Rozwój Plus zbliża się niebezpiecznie do progu wyborczego",
+          "t": "21:07",
+          "url": "https://podcast-digest.novvicki.pl/o/5JjCyiKnVrA?t=1267&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Odporność narodu",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NEXT",
@@ -5768,29 +5791,6 @@
           "claim": "Odporność narodu buduje się poprzez przygotowanie psychiczne i wspólnoty.",
           "t": "52:05",
           "url": "https://podcast-digest.novvicki.pl/o/bQgregednz8?t=3125&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Polityka w Niemczech",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-25T16:00:00+00:00",
-      "last": "2026-12-25T16:00:00+00:00",
-      "items": [
-        {
-          "id": "KL7Db0zJBjk",
-          "channel": "Kanał Otwarty",
-          "title": "Czesi stawiają na Polskę! Niemcy przestają być wzorem - Maciej Ruczaj",
-          "published": "2026-12-25T16:00:00+00:00",
-          "claim": "Polityka energetyczna i kryzys migracyjny obniżyły prestiż Berlina",
-          "t": "11:00",
-          "url": "https://podcast-digest.novvicki.pl/o/KL7Db0zJBjk?t=660&s=site&k=moment"
         }
       ],
       "hype": 2,
@@ -5883,29 +5883,6 @@
           "claim": "Brak energii elektrycznej powoduje zamykanie szkół i szpitali",
           "t": "17:07",
           "url": "https://podcast-digest.novvicki.pl/o/KUMzc1psBno?t=1027&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Słowiańska ekspansja",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-25T12:00:32+00:00",
-      "last": "2026-12-25T12:00:32+00:00",
-      "items": [
-        {
-          "id": "FWvjMN8FxIY",
-          "channel": "Kanał Otwarty",
-          "title": "Jak Słowianie opanowali pół Europy w 200 lat? - prof. Gościwit Malinowski",
-          "published": "2026-12-25T12:00:32+00:00",
-          "claim": "Słowianie zajęli dwie trzecie kontynentu między 550 a 750 rokiem",
-          "t": "2:07",
-          "url": "https://podcast-digest.novvicki.pl/o/FWvjMN8FxIY?t=127&s=site&k=moment"
         }
       ],
       "hype": 2,
