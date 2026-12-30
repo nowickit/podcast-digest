@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T12:01:18+00:00",
+  "updated": "2026-12-30T14:44:11+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -3370,6 +3370,56 @@
       "description": "Wybory 2027 wiążą się z niepewnością dla spółek WIG20 oraz potencjalną porażką Tuska i Kaczyńskiego. Pojawiają się rozbieżne opinie o zwycięstwie prawicy w razie przyspieszonych wyborów oraz trwałości duopolu PO i PiS."
     },
     {
+      "name": "Postrzeganie Polaków",
+      "world": "Historia",
+      "ring": "NOW",
+      "episodes": 4,
+      "channels": 2,
+      "first": "2026-12-06T11:21:43+00:00",
+      "last": "2026-12-30T12:00:05+00:00",
+      "items": [
+        {
+          "id": "CvEnuwjOmDA",
+          "channel": "Kanał Otwarty",
+          "title": "WOŚP to wielka platforma lansu. Rafał Ziemkiewicz krytykuje Owsiaka - fragment live",
+          "published": "2026-12-30T12:00:05+00:00",
+          "claim": "Polacy wykazują niedojrzałość społeczną oraz brak umiejętności kooperacji",
+          "t": "10:40",
+          "url": "https://podcast-digest.novvicki.pl/o/CvEnuwjOmDA?t=640&s=site&k=moment"
+        },
+        {
+          "id": "2fwvlP3oyxo",
+          "channel": "Kanał Otwarty",
+          "title": "Wielkie deklaracje, mało konkretów? Radosław Pyffel o wizycie Tuska w Pekinie",
+          "published": "2026-12-09T10:29:58+00:00",
+          "claim": "Chińczycy postrzegają Polaków jako ludzi pracowitych o wysokiej kulturze pracy",
+          "t": "26:34",
+          "url": "https://podcast-digest.novvicki.pl/o/2fwvlP3oyxo?t=1594&s=site&k=moment"
+        },
+        {
+          "id": "op4vKjzX2mI",
+          "channel": "Kanał Otwarty",
+          "title": "Alice Weidel i historia jej rodziny. Jak Niemcy opowiadają o II wojnie światowej? Dr Krzysztof Rak",
+          "published": "2026-12-07T14:53:01+00:00",
+          "claim": "Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu",
+          "t": "22:03",
+          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1323&s=site&k=moment"
+        },
+        {
+          "id": "Kdbn-79RC4o",
+          "channel": "HISTORIA REALNA",
+          "title": "Jak walczyli Polacy? Niemieccy żołnierze i generałowie o kampanii 1939 roku — Piotr Zychowicz",
+          "published": "2026-12-06T11:21:43+00:00",
+          "claim": "Niemieccy generałowie tacy jak Guderian uznawali Polaków za mężnych i uporczywych przeciwników",
+          "t": "33:35",
+          "url": "https://podcast-digest.novvicki.pl/o/Kdbn-79RC4o?t=2015&s=site&k=moment"
+        }
+      ],
+      "hype": 8,
+      "impact": 15,
+      "description": "Podcasty wskazują na sprzeczne oceny Polaków, od niedojrzałości społecznej po uznanie za pracowitych i mężnych przeciwników. Różnią się w opisie postrzegania Polaków przez Chińczyków, Niemców oraz w ocenie ich cech wewnętrznych."
+    },
+    {
       "name": "Tworzenie treści",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
@@ -3673,47 +3723,6 @@
       "hype": 6,
       "impact": 15,
       "description": "Wybory we Francji mogą zwiększyć premię za ryzyko polityczne. David Lisnard jest istotnym graczem prawicy z szansą na pokonanie Marine Le Pen w drugiej turze."
-    },
-    {
-      "name": "Postrzeganie Polaków",
-      "world": "Historia",
-      "ring": "NOW",
-      "episodes": 3,
-      "channels": 2,
-      "first": "2026-12-06T11:21:43+00:00",
-      "last": "2026-12-09T10:29:58+00:00",
-      "items": [
-        {
-          "id": "2fwvlP3oyxo",
-          "channel": "Kanał Otwarty",
-          "title": "Wielkie deklaracje, mało konkretów? Radosław Pyffel o wizycie Tuska w Pekinie",
-          "published": "2026-12-09T10:29:58+00:00",
-          "claim": "Chińczycy postrzegają Polaków jako ludzi pracowitych o wysokiej kulturze pracy",
-          "t": "26:34",
-          "url": "https://podcast-digest.novvicki.pl/o/2fwvlP3oyxo?t=1594&s=site&k=moment"
-        },
-        {
-          "id": "op4vKjzX2mI",
-          "channel": "Kanał Otwarty",
-          "title": "Alice Weidel i historia jej rodziny. Jak Niemcy opowiadają o II wojnie światowej? Dr Krzysztof Rak",
-          "published": "2026-12-07T14:53:01+00:00",
-          "claim": "Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu",
-          "t": "22:03",
-          "url": "https://podcast-digest.novvicki.pl/o/op4vKjzX2mI?t=1323&s=site&k=moment"
-        },
-        {
-          "id": "Kdbn-79RC4o",
-          "channel": "HISTORIA REALNA",
-          "title": "Jak walczyli Polacy? Niemieccy żołnierze i generałowie o kampanii 1939 roku — Piotr Zychowicz",
-          "published": "2026-12-06T11:21:43+00:00",
-          "claim": "Niemieccy generałowie tacy jak Guderian uznawali Polaków za mężnych i uporczywych przeciwników",
-          "t": "33:35",
-          "url": "https://podcast-digest.novvicki.pl/o/Kdbn-79RC4o?t=2015&s=site&k=moment"
-        }
-      ],
-      "hype": 6,
-      "impact": 15,
-      "description": "Chińczycy widzą w Polakach pracowitych ludzi, a niemieccy generałowie uznawali ich za mężnych przeciwników. Jednocześnie Polacy zostali wymazani z niemieckiej świadomości jako grupa ofiar nazizmu."
     },
     {
       "name": "Rosyjski sektor paliwowy",
@@ -4451,6 +4460,38 @@
       "description": "Media analizują rozbieżność między wizerunkiem a rzeczywistością, wskazując na kreowanie fałszywej zamożności przez gwiazdy oraz brak realnego wpływu na debatę publiczną mimo popularności."
     },
     {
+      "name": "Zarządzanie ryzykiem",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-16T12:41:27+00:00",
+      "last": "2026-12-24T17:57:25+00:00",
+      "items": [
+        {
+          "id": "j_47Xwb0NRg",
+          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+          "title": "Kiedy sprzedać akcje? 5 sygnałów, że Twoja inwestycja przestała mieć sens!",
+          "published": "2026-12-24T17:57:25+00:00",
+          "claim": "Elastyczność i przyznanie się do pomyłki chronią kapitał przed nieodwracalnymi stratami",
+          "t": "16:53",
+          "url": "https://podcast-digest.novvicki.pl/o/j_47Xwb0NRg?t=1013&s=site&k=moment"
+        },
+        {
+          "id": "StmS32MCyFU",
+          "channel": "Marcin Iwuć",
+          "title": "Masz strategię inwestycyjną? Sprawdź, czy nie jest najgorsza [NOWY KALKULATOR]",
+          "published": "2026-12-16T12:41:27+00:00",
+          "claim": "Analiza najgłębszych spadków pomaga określić realną granicę ryzyka inwestora",
+          "t": "19:55",
+          "url": "https://podcast-digest.novvicki.pl/o/StmS32MCyFU?t=1195&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 15,
+      "description": "Zarządzanie ryzykiem opiera się na elastyczności i analizie spadków w celu ochrony kapitału oraz określenia granic inwestora. Autorzy różnią się podejściem, wskazując odpowiednio na przyznanie się do błędu oraz badanie historycznych minimów."
+    },
+    {
       "name": "Donald Tusk",
       "world": "Polityka w Polsce",
       "ring": "NOW",
@@ -4902,6 +4943,56 @@
       "description": "Podcasty wskazują na brak zdolności USA do projekcji siły i pokonania Iranu bez wysyłania żołnierzy. Pojawiają się opinie o konieczności porozumienia dla rozwoju regionu oraz o próbach odwrócenia uwagi od problemów prezydenta w Iranie."
     },
     {
+      "name": "Działalność WOŚP",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEW",
+      "episodes": 4,
+      "channels": 1,
+      "first": "2026-12-17T21:20:33+00:00",
+      "last": "2026-12-30T12:00:05+00:00",
+      "items": [
+        {
+          "id": "CvEnuwjOmDA",
+          "channel": "Kanał Otwarty",
+          "title": "WOŚP to wielka platforma lansu. Rafał Ziemkiewicz krytykuje Owsiaka - fragment live",
+          "published": "2026-12-30T12:00:05+00:00",
+          "claim": "Ziemkiewicz ocenia WOŚP jako biznes charytatywny służący autopromocji celebrytów i sprzedaży poczucia bycia świetnym",
+          "t": "0:37",
+          "url": "https://podcast-digest.novvicki.pl/o/CvEnuwjOmDA?t=37&s=site&k=moment"
+        },
+        {
+          "id": "CSSAXkQnr1U",
+          "channel": "Kanał Otwarty",
+          "title": "Rafał Ziemkiewicz o Republice, odejściu Owsiaka i kontrowersjach wokół fundacji Pierwszej Damy -LIVE",
+          "published": "2026-12-21T12:29:49+00:00",
+          "claim": "Jerzy Owsiak stworzył biznes charytatywny łączący widowisko z lansem",
+          "t": "37:59",
+          "url": "https://podcast-digest.novvicki.pl/o/CSSAXkQnr1U?t=2279&s=site&k=moment"
+        },
+        {
+          "id": "FJg5wzXcSw4",
+          "channel": "Kanał Otwarty",
+          "title": "Warzecha kontra Chrabota. Jerzy Owsiak: polityk czy dobroczyńca? Zapis LIVE",
+          "published": "2026-12-18T19:00:23+00:00",
+          "claim": "Fundacja zebrała ponad 3 miliardy złotych",
+          "t": "7:58",
+          "url": "https://podcast-digest.novvicki.pl/o/FJg5wzXcSw4?t=478&s=site&k=moment"
+        },
+        {
+          "id": "FqvrouWPgK8",
+          "channel": "Kanał Otwarty",
+          "title": "Fenomen Owsiaka. Spięcie: Łukasz Warzecha-Bogusław Chrabota - LIVE",
+          "published": "2026-12-17T21:20:33+00:00",
+          "claim": "Fundacja zebrała ponad 3 miliardy złotych",
+          "t": "8:54",
+          "url": "https://podcast-digest.novvicki.pl/o/FqvrouWPgK8?t=534&s=site&k=moment"
+        }
+      ],
+      "hype": 8,
+      "impact": 8,
+      "description": "WOŚP jest opisywana jako biznes charytatywny służący autopromocji celebrytów i widowisku, który zebrał ponad 3 miliardy złotych."
+    },
+    {
       "name": "Jerzy Owsiak",
       "world": "Polityka w Polsce",
       "ring": "NEW",
@@ -5075,47 +5166,6 @@
       "description": "Cyberataki obejmują polskie elektrociepłownie, stacje uzdatniania wody oraz bazy danych klientów. KNF ostrzega dodatkowo przed wykorzystaniem AI w atakach na banki."
     },
     {
-      "name": "Działalność WOŚP",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEW",
-      "episodes": 3,
-      "channels": 1,
-      "first": "2026-12-17T21:20:33+00:00",
-      "last": "2026-12-21T12:29:49+00:00",
-      "items": [
-        {
-          "id": "CSSAXkQnr1U",
-          "channel": "Kanał Otwarty",
-          "title": "Rafał Ziemkiewicz o Republice, odejściu Owsiaka i kontrowersjach wokół fundacji Pierwszej Damy -LIVE",
-          "published": "2026-12-21T12:29:49+00:00",
-          "claim": "Jerzy Owsiak stworzył biznes charytatywny łączący widowisko z lansem",
-          "t": "37:59",
-          "url": "https://podcast-digest.novvicki.pl/o/CSSAXkQnr1U?t=2279&s=site&k=moment"
-        },
-        {
-          "id": "FJg5wzXcSw4",
-          "channel": "Kanał Otwarty",
-          "title": "Warzecha kontra Chrabota. Jerzy Owsiak: polityk czy dobroczyńca? Zapis LIVE",
-          "published": "2026-12-18T19:00:23+00:00",
-          "claim": "Fundacja zebrała ponad 3 miliardy złotych",
-          "t": "7:58",
-          "url": "https://podcast-digest.novvicki.pl/o/FJg5wzXcSw4?t=478&s=site&k=moment"
-        },
-        {
-          "id": "FqvrouWPgK8",
-          "channel": "Kanał Otwarty",
-          "title": "Fenomen Owsiaka. Spięcie: Łukasz Warzecha-Bogusław Chrabota - LIVE",
-          "published": "2026-12-17T21:20:33+00:00",
-          "claim": "Fundacja zebrała ponad 3 miliardy złotych",
-          "t": "8:54",
-          "url": "https://podcast-digest.novvicki.pl/o/FqvrouWPgK8?t=534&s=site&k=moment"
-        }
-      ],
-      "hype": 6,
-      "impact": 8,
-      "description": "Jerzy Owsiak stworzył biznes charytatywny łączący widowisko z lansem. Fundacja zebrała ponad 3 miliardy złotych."
-    },
-    {
       "name": "Amerykańska hegemonia",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -5242,38 +5292,6 @@
       "hype": 4,
       "impact": 15,
       "description": "Podcasty informują o ratowaniu generała Tyszkiewicza przez majora Puwalskiego oraz o procesie rozbrajania trzech brygad katajeb Hezbollah. Materiały nie wykazują punktów wspólnych ani różnic w przekazie."
-    },
-    {
-      "name": "Zarządzanie ryzykiem",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-12-16T12:41:27+00:00",
-      "last": "2026-12-24T17:57:25+00:00",
-      "items": [
-        {
-          "id": "j_47Xwb0NRg",
-          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
-          "title": "Kiedy sprzedać akcje? 5 sygnałów, że Twoja inwestycja przestała mieć sens!",
-          "published": "2026-12-24T17:57:25+00:00",
-          "claim": "Elastyczność i przyznanie się do pomyłki chronią kapitał przed nieodwracalnymi stratami",
-          "t": "16:53",
-          "url": "https://podcast-digest.novvicki.pl/o/j_47Xwb0NRg?t=1013&s=site&k=moment"
-        },
-        {
-          "id": "StmS32MCyFU",
-          "channel": "Marcin Iwuć",
-          "title": "Masz strategię inwestycyjną? Sprawdź, czy nie jest najgorsza [NOWY KALKULATOR]",
-          "published": "2026-12-16T12:41:27+00:00",
-          "claim": "Analiza najgłębszych spadków pomaga określić realną granicę ryzyka inwestora",
-          "t": "19:55",
-          "url": "https://podcast-digest.novvicki.pl/o/StmS32MCyFU?t=1195&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 15,
-      "description": "Zarządzanie ryzykiem opiera się na elastyczności i analizie spadków w celu ochrony kapitału oraz określenia granic inwestora. Autorzy różnią się podejściem, wskazując odpowiednio na przyznanie się do błędu oraz badanie historycznych minimów."
     },
     {
       "name": "Anonimowość w sieci",
