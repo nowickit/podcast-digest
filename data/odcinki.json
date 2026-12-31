@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T20:07:55+00:00",
+  "updated": "2026-12-31T00:45:56+00:00",
   "items": [
     {
       "id": "iPBMj9RJU84",
@@ -143,6 +143,53 @@
       ]
     },
     {
+      "id": "197Ujan7m-4",
+      "channel": "Kanał Otwarty",
+      "title": "Andrew Michta: Rozmowy o Ukrainie bez Polski? Trump atakuje Kubę a Rosja przetestuje NATO? LIVE",
+      "duration": 7325,
+      "url": "https://podcast-digest.novvicki.pl/o/197Ujan7m-4?s=site&k=start",
+      "start": "1:52",
+      "start_s": 112,
+      "start_url": "https://podcast-digest.novvicki.pl/o/197Ujan7m-4?t=112&s=site&k=start",
+      "summary": "Prof. Andrew Michta analizuje geopolityczne skutki działań Donalda Trumpa, w tym atak na Kubę oraz ryzyko transakcyjnego układu z Rosją. Ekspert ostrzega przed próbami testowania jedności NATO przez Putina w 2027 roku. Najważniejszym wnioskiem jest konieczność budowania przez Polskę regionalnych struktur bezpieczeństwa pod parasolem sojuszu.",
+      "title_answer": "Trump zaatakował Kubę, aby pokazać siłę i usunąć wpływy Chin oraz Rosji, która może przetestować jedność NATO w 2027 roku, na przykład poprzez atak na państwa bałtyckie. Rozmowy o Ukrainie bez Polski są możliwe w ramach transakcyjnego podejścia Trumpa, lecz trudne do zaakceptowania dla państw regionu.",
+      "title_answer_t": "2:32",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/197Ujan7m-4?t=152&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł uczciwie zapowiada tematy poruszane w rozmowie.",
+      "thumbnail_text": "",
+      "thumbnail_answer": "",
+      "thumbnail_t": "",
+      "thumbnail_link": "",
+      "published": "2026-12-30T14:20:00+00:00",
+      "highlights": [
+        {
+          "t": "2:32",
+          "url": "https://podcast-digest.novvicki.pl/o/197Ujan7m-4?t=152&s=site&k=moment",
+          "topic": "Trump zaatakował Kubę, by usunąć wpływy Chin i Rosji oraz pokazać siłę.",
+          "replayed": false
+        },
+        {
+          "t": "16:35",
+          "url": "https://podcast-digest.novvicki.pl/o/197Ujan7m-4?t=995&s=site&k=moment",
+          "topic": "Większość Amerykanów popiera obronę Europy w razie ataku Rosji.",
+          "replayed": false
+        },
+        {
+          "t": "1:14:58",
+          "url": "https://podcast-digest.novvicki.pl/o/197Ujan7m-4?t=4498&s=site&k=moment",
+          "topic": "Putin może przetestować spójność NATO w 2027 roku poprzez atak na Bałtyki.",
+          "replayed": false
+        },
+        {
+          "t": "1:38:25",
+          "url": "https://podcast-digest.novvicki.pl/o/197Ujan7m-4?t=5905&s=site&k=moment",
+          "topic": "Rosyjskie imperia historycznie fragmentują się po przegranych wojnach poza własnym terytorium.",
+          "replayed": false
+        }
+      ]
+    },
+    {
       "id": "GdDxGGgEpe0",
       "channel": "TERAZ WP",
       "title": "Czy w 2027 r. Rosja zaatakuje NATO? || Zbigniew Parafianowicz Teraz WP",
@@ -185,6 +232,53 @@
           "t": "26:43",
           "url": "https://podcast-digest.novvicki.pl/o/GdDxGGgEpe0?t=1603&s=site&k=moment",
           "topic": "Donald Trump prawdopodobnie ogłosi budowę bazy w Polsce, lecz nie zoperacjonalizuje jej.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "ibKbR-AsKrg",
+      "channel": "HISTORIA REALNA",
+      "title": "Atak na Mar-a-Lago? Izrael zachęcił Trumpa do uderzenia na Kubę?-Mariusz Borkowski i Piotr Zychowicz",
+      "duration": 4088,
+      "url": "https://podcast-digest.novvicki.pl/o/ibKbR-AsKrg?s=site&k=start",
+      "start": "3:18",
+      "start_s": 198,
+      "start_url": "https://podcast-digest.novvicki.pl/o/ibKbR-AsKrg?t=198&s=site&k=start",
+      "summary": "Odcinek analizuje doniesienia o irańskich dronach na Kubie i rolę izraelskiego wywiadu w manipulowaniu Donaldem Trumpem. Głównym wnioskiem jest teza, że informacje te były fałszywym pretekstem do realizacji interesów politycznych Netanjahu oraz ekonomicznych USA.",
+      "title_answer": "Nie doszło do ataku na Mar-a-Lago, lecz Trump twierdził, że rezydencja była zagrożona. Raczej tak: Mossad dostarczył Trumpowi informacje o dronach, aby nakłonić go do uderzenia na Iran i Kubę w celu ochrony politycznej Netanjahu.",
+      "title_answer_t": "3:36",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/ibKbR-AsKrg?t=216&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł sugeruje realny atak na Mar-a-Lago, podczas gdy odcinek wyjaśnia, że chodzi o niepotwierdzone twierdzenia Trumpa.",
+      "thumbnail_text": "IRAN DOSTARCZYŁ DRONY KUBIE?",
+      "thumbnail_answer": "Raczej nie: wywiad amerykański kontroluje statki płynące na Kubę, a zasięg irańskich dronów jest zbyt mały, by zagrozić Florydzie.",
+      "thumbnail_t": "3:36",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/ibKbR-AsKrg?t=216&s=site&k=thumb",
+      "published": "2026-12-30T12:30:38+00:00",
+      "highlights": [
+        {
+          "t": "4:07",
+          "url": "https://podcast-digest.novvicki.pl/o/ibKbR-AsKrg?t=247&s=site&k=moment",
+          "topic": "Mossad manipulował Trumpem, aby nakłonić go do ataku na Iran",
+          "replayed": false
+        },
+        {
+          "t": "15:40",
+          "url": "https://podcast-digest.novvicki.pl/o/ibKbR-AsKrg?t=940&s=site&k=moment",
+          "topic": "Netanjahu dąży do powrotu do władzy poprzez wywoływanie konfliktów",
+          "replayed": false
+        },
+        {
+          "t": "33:23",
+          "url": "https://podcast-digest.novvicki.pl/o/ibKbR-AsKrg?t=2003&s=site&k=moment",
+          "topic": "Atak na Kubę mógł być pretekstem do przejęcia jej gospodarki",
+          "replayed": false
+        },
+        {
+          "t": "52:11",
+          "url": "https://podcast-digest.novvicki.pl/o/ibKbR-AsKrg?t=3131&s=site&k=moment",
+          "topic": "W Strefie Gazy zidentyfikowano już 75 tysięcy ofiar śmiertelnych",
           "replayed": false
         }
       ]
