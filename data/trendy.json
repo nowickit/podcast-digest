@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T13:57:25+00:00",
+  "updated": "2026-12-31T14:58:14+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -3787,6 +3787,47 @@
       "description": "Podcasty analizują perspektywy Ukrainy w NATO i UE, wpływ gospodarki na politykę powojenną oraz dostarczanie dronów i szkoleń dla malijskich rebeliantów. Każdy odcinek skupia się na innym aspekcie geopolityki."
     },
     {
+      "name": "Psychologia sukcesu",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NOW",
+      "episodes": 3,
+      "channels": 3,
+      "first": "2026-12-17T14:50:15+00:00",
+      "last": "2026-12-28T17:00:34+00:00",
+      "items": [
+        {
+          "id": "Lp5dLUPvfKU",
+          "channel": "Czasem czuły, czasem barbarzyńca",
+          "title": "Mężczyzna Sukcesu. A co jeśli nigdy nie będziesz bogaty?",
+          "published": "2026-12-28T17:00:34+00:00",
+          "claim": "Sukces może być definiowany przez relacje, zdrowie psychiczne lub rozwój charakteru zamiast bogactwa",
+          "t": "16:09",
+          "url": "https://podcast-digest.novvicki.pl/o/Lp5dLUPvfKU?t=969&s=site&k=moment"
+        },
+        {
+          "id": "dHDWSOIt6OE",
+          "channel": "Marcin Iwuć",
+          "title": "Zanim zaczniesz 2027 rok, wypełnij TEN plik",
+          "published": "2026-12-21T16:49:01+00:00",
+          "claim": "Zmiana tożsamości i małe codzienne działania są skuteczniejsze niż postanowienia noworoczne",
+          "t": "1:33",
+          "url": "https://podcast-digest.novvicki.pl/o/dHDWSOIt6OE?t=93&s=site&k=moment"
+        },
+        {
+          "id": "AzjB9phKE58",
+          "channel": "Nie wiem, ale się dowiem!",
+          "title": "MILIONERZY z TikToka pokazują Ci CZYM JEST PRAWDZIWE ŻYCIE.",
+          "published": "2026-12-17T14:50:15+00:00",
+          "claim": "Heurystyka dostępności powoduje przecenianie częstotliwości szybkich sukcesów finansowych",
+          "t": "10:49",
+          "url": "https://podcast-digest.novvicki.pl/o/AzjB9phKE58?t=649&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 23,
+      "description": "Sukces bywa definiowany przez relacje i zdrowie zamiast bogactwa, a jego osiąganie wymaga zmiany tożsamości i małych działań. Zwrócono uwagę na przecenianie szybkich zysków finansowych przez heurystykę dostępności."
+    },
+    {
       "name": "Relacje polsko ukraińskie",
       "world": "Historia",
       "ring": "NOW",
@@ -5189,47 +5230,6 @@
       "hype": 8,
       "impact": 8,
       "description": "Postać Jerzego Owsiaka budzi skrajne emocje, od uznania go za bohatera filantropii po oskarżenia o bycie politykiem manipulującym wizerunkiem. Pojawia się informacja o jego rezygnacji z kierowania WOŚP z powodu hejtu w internecie."
-    },
-    {
-      "name": "Psychologia sukcesu",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEW",
-      "episodes": 3,
-      "channels": 3,
-      "first": "2026-12-17T14:50:15+00:00",
-      "last": "2026-12-28T17:00:34+00:00",
-      "items": [
-        {
-          "id": "Lp5dLUPvfKU",
-          "channel": "Czasem czuły, czasem barbarzyńca",
-          "title": "Mężczyzna Sukcesu. A co jeśli nigdy nie będziesz bogaty?",
-          "published": "2026-12-28T17:00:34+00:00",
-          "claim": "Sukces może być definiowany przez relacje, zdrowie psychiczne lub rozwój charakteru zamiast bogactwa",
-          "t": "16:09",
-          "url": "https://podcast-digest.novvicki.pl/o/Lp5dLUPvfKU?t=969&s=site&k=moment"
-        },
-        {
-          "id": "dHDWSOIt6OE",
-          "channel": "Marcin Iwuć",
-          "title": "Zanim zaczniesz 2027 rok, wypełnij TEN plik",
-          "published": "2026-12-21T16:49:01+00:00",
-          "claim": "Zmiana tożsamości i małe codzienne działania są skuteczniejsze niż postanowienia noworoczne",
-          "t": "1:33",
-          "url": "https://podcast-digest.novvicki.pl/o/dHDWSOIt6OE?t=93&s=site&k=moment"
-        },
-        {
-          "id": "AzjB9phKE58",
-          "channel": "Nie wiem, ale się dowiem!",
-          "title": "MILIONERZY z TikToka pokazują Ci CZYM JEST PRAWDZIWE ŻYCIE.",
-          "published": "2026-12-17T14:50:15+00:00",
-          "claim": "Heurystyka dostępności powoduje przecenianie częstotliwości szybkich sukcesów finansowych",
-          "t": "10:49",
-          "url": "https://podcast-digest.novvicki.pl/o/AzjB9phKE58?t=649&s=site&k=moment"
-        }
-      ],
-      "hype": 6,
-      "impact": 23,
-      "description": "Sukces bywa definiowany przez relacje i zdrowie zamiast bogactwa, a jego osiąganie wymaga zmiany tożsamości i małych działań. Zwrócono uwagę na przecenianie szybkich zysków finansowych przez heurystykę dostępności."
     },
     {
       "name": "Potencjał militarny Polski",
