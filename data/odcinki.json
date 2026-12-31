@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-31T13:57:25+00:00",
+  "updated": "2026-12-31T17:06:51+00:00",
   "items": [
+    {
+      "id": "Gpkf4mLJv5U",
+      "channel": "Kanał Otwarty",
+      "title": "Tak Polska szykuje granicę z Rosją na wojnę. Weszliśmy na Tarczę Wschód",
+      "duration": 1299,
+      "url": "https://podcast-digest.novvicki.pl/o/Gpkf4mLJv5U?s=site&k=start",
+      "start": "2:54",
+      "start_s": 174,
+      "start_url": "https://podcast-digest.novvicki.pl/o/Gpkf4mLJv5U?t=174&s=site&k=start",
+      "summary": "Odcinek prezentuje postępy prac nad projektem Tarcza Wschód na granicy polsko-rosyjskiej. Major Karol Frankowski wyjaśnia, że zapory inżynieryjne mają spowolnić przeciwnika i ukierunkować jego ruchy. Najważniejszym wnioskiem jest fakt, że system ten ma wzmocnić wschodnią flankę NATO.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie opisują treść materiału.",
+      "thumbnail_text": "TU ZATRZYMAMY ROSJAN?",
+      "thumbnail_answer": "Raczej nie: zapora nie ma na celu całkowitego zatrzymania przeciwnika, lecz spowolnienie go i zmuszenie do określonych działań.",
+      "thumbnail_t": "4:16",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/Gpkf4mLJv5U?t=256&s=site&k=thumb",
+      "published": "2026-12-31T16:00:14+00:00",
+      "highlights": [
+        {
+          "t": "2:43",
+          "url": "https://podcast-digest.novvicki.pl/o/Gpkf4mLJv5U?t=163&s=site&k=moment",
+          "topic": "Major Karol Frankowski wyjaśnia działanie rowów przeciwczołgowych oraz ciężkich jeży.",
+          "replayed": false
+        },
+        {
+          "t": "4:16",
+          "url": "https://podcast-digest.novvicki.pl/o/Gpkf4mLJv5U?t=256&s=site&k=moment",
+          "topic": "Systemy minowania narzutowego Baobab pozwalają na szybkie tworzenie pól minowych.",
+          "replayed": false
+        },
+        {
+          "t": "8:52",
+          "url": "https://podcast-digest.novvicki.pl/o/Gpkf4mLJv5U?t=532&s=site&k=moment",
+          "topic": "Do końca roku planowane jest wykonanie 200 km zapory inżynieryjnej.",
+          "replayed": false
+        },
+        {
+          "t": "17:52",
+          "url": "https://podcast-digest.novvicki.pl/o/Gpkf4mLJv5U?t=1072&s=site&k=moment",
+          "topic": "System Sans skutecznie niszczy bezzałogowe statki powietrzne przeciwnika.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "1ECUK-4cFok",
       "channel": "Radio Naukowe",

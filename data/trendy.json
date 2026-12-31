@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T14:58:14+00:00",
+  "updated": "2026-12-31T17:06:51+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -780,11 +780,20 @@
       "name": "Obronność Polski",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 25,
+      "episodes": 26,
       "channels": 6,
       "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-30T14:00:14+00:00",
+      "last": "2026-12-31T16:00:14+00:00",
       "items": [
+        {
+          "id": "Gpkf4mLJv5U",
+          "channel": "Kanał Otwarty",
+          "title": "Tak Polska szykuje granicę z Rosją na wojnę. Weszliśmy na Tarczę Wschód",
+          "published": "2026-12-31T16:00:14+00:00",
+          "claim": "Projekt Tarcza Wschód zakłada budowę 200 km zapory inżynieryjnej do końca roku",
+          "t": "8:52",
+          "url": "https://podcast-digest.novvicki.pl/o/Gpkf4mLJv5U?t=532&s=site&k=moment"
+        },
         {
           "id": "GdDxGGgEpe0",
           "channel": "TERAZ WP",
@@ -1011,9 +1020,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 49,
+      "hype": 51,
       "impact": 46,
-      "description": "Podcasty wskazują na braki w obronie przeciwlotniczej i systemach wymiany informacji o dronach. Pojawiają się postulaty budowy autonomii militarnej i regionalnej współpracy zamiast polegania wyłącznie na gwarancjach zewnętrznych."
+      "description": "Podcasty wskazują na braki w obronie przeciwlotniczej i systemach wymiany informacji o dronach oraz konieczność budowy zapory Tarcza Wschód. Pojawiają się postulaty zwiększenia autonomii militarnej i współpracy regionalnej przy jednoczesnym uznaniu zależności od wsparcia NATO w razie wojny."
     },
     {
       "name": "Obronność NATO",
@@ -4837,6 +4846,38 @@
       "description": "Podcasty wskazują na zmuszanie Polaków do pracy w Rzeszy oraz sytuację, w której ojciec Janiny uniknął aresztowania podczas łapanki dzięki blefowi."
     },
     {
+      "name": "Pochodzenie Słowian",
+      "world": "Historia",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-17T16:00:10+00:00",
+      "last": "2026-12-25T12:00:32+00:00",
+      "items": [
+        {
+          "id": "FWvjMN8FxIY",
+          "channel": "Kanał Otwarty",
+          "title": "Jak Słowianie opanowali pół Europy w 200 lat? - prof. Gościwit Malinowski",
+          "published": "2026-12-25T12:00:32+00:00",
+          "claim": "Kolebka Słowian znajdowała się na obszarze między Wisłą a Dnieprem",
+          "t": "5:19",
+          "url": "https://podcast-digest.novvicki.pl/o/FWvjMN8FxIY?t=319&s=site&k=moment"
+        },
+        {
+          "id": "us_qMswGbDw",
+          "channel": "Kanał Otwarty",
+          "title": "Prof. Gościwit Malinowski: Kto w starożytności żył na ziemiach polskich?",
+          "published": "2026-12-17T16:00:10+00:00",
+          "claim": "Badania genetyczne wskazują na obecność przodków Słowian na ziemiach polskich już w III wieku",
+          "t": "40:47",
+          "url": "https://podcast-digest.novvicki.pl/o/us_qMswGbDw?t=2447&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": "Kolebka Słowian znajdowała się między Wisłą a Dnieprem. Badania genetyczne potwierdzają obecność ich przodków na ziemiach polskich od III wieku."
+    },
+    {
       "name": "Teorie spiskowe",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
@@ -5346,6 +5387,38 @@
       "description": "Podcasty zgadzają się co do utraty dominacji USA. Good Times Bad Times Polska wskazuje na chaos po upadku Pax Americana, a Kanał Otwarty przyczynia go do braku przemysłu wspierającego armię."
     },
     {
+      "name": "Modernizacja Wojska Polskiego",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-23T16:22:07+00:00",
+      "last": "2026-12-31T16:00:14+00:00",
+      "items": [
+        {
+          "id": "Gpkf4mLJv5U",
+          "channel": "Kanał Otwarty",
+          "title": "Tak Polska szykuje granicę z Rosją na wojnę. Weszliśmy na Tarczę Wschód",
+          "published": "2026-12-31T16:00:14+00:00",
+          "claim": "Systemy minowania Baobab oraz system Sans do niszczenia dronów wzmacniają wschodnią flankę NATO",
+          "t": "4:16",
+          "url": "https://podcast-digest.novvicki.pl/o/Gpkf4mLJv5U?t=256&s=site&k=moment"
+        },
+        {
+          "id": "REIIAq9-n1c",
+          "channel": "Good Times Bad Times Polska",
+          "title": "Czy Polska będzie gotowa na wojnę w 2030 roku?",
+          "published": "2026-12-23T16:22:07+00:00",
+          "claim": "Polska będzie posiadać jedną z największych flot nowoczesnych czołgów w NATO",
+          "t": "18:29",
+          "url": "https://podcast-digest.novvicki.pl/o/REIIAq9-n1c?t=1109&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 15,
+      "description": "Modernizacja Wojska Polskiego obejmuje zakup nowoczesnych czołgów oraz systemów minowania Baobab i Sans do niszczenia dronów. Działania te mają na celu wzmocnienie wschodniej flanki NATO."
+    },
+    {
       "name": "Podmiotowość Polski",
       "world": "Polityka w Polsce",
       "ring": "NEW",
@@ -5568,38 +5641,6 @@
       "hype": 4,
       "impact": 8,
       "description": "Podcasty wskazują na odmowę udostępnienia danych darczyńców przez Adama Glapińskiego oraz potrzebę ujawniania darczyńców przez fundacje pierwszych dam dla zaufania publicznego."
-    },
-    {
-      "name": "Pochodzenie Słowian",
-      "world": "Historia",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 1,
-      "first": "2026-12-17T16:00:10+00:00",
-      "last": "2026-12-25T12:00:32+00:00",
-      "items": [
-        {
-          "id": "FWvjMN8FxIY",
-          "channel": "Kanał Otwarty",
-          "title": "Jak Słowianie opanowali pół Europy w 200 lat? - prof. Gościwit Malinowski",
-          "published": "2026-12-25T12:00:32+00:00",
-          "claim": "Kolebka Słowian znajdowała się na obszarze między Wisłą a Dnieprem",
-          "t": "5:19",
-          "url": "https://podcast-digest.novvicki.pl/o/FWvjMN8FxIY?t=319&s=site&k=moment"
-        },
-        {
-          "id": "us_qMswGbDw",
-          "channel": "Kanał Otwarty",
-          "title": "Prof. Gościwit Malinowski: Kto w starożytności żył na ziemiach polskich?",
-          "published": "2026-12-17T16:00:10+00:00",
-          "claim": "Badania genetyczne wskazują na obecność przodków Słowian na ziemiach polskich już w III wieku",
-          "t": "40:47",
-          "url": "https://podcast-digest.novvicki.pl/o/us_qMswGbDw?t=2447&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": "Kolebka Słowian znajdowała się między Wisłą a Dnieprem. Badania genetyczne potwierdzają obecność ich przodków na ziemiach polskich od III wieku."
     },
     {
       "name": "S&P 500",
