@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T17:06:51+00:00",
+  "updated": "2026-12-31T18:07:27+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -4083,6 +4083,47 @@
       "description": "Podcasty wskazują na trwający od 2015 roku kryzys Trybunału Konstytucyjnego oraz omawiają jego rozwiązanie. Pojawia się również bezpodstawna sugestia Daniela Olbrychskiego o spożyciu alkoholu przez Karola Nawrockiego przed wejściem do instytucji."
     },
     {
+      "name": "Cyberataki na infrastrukturę",
+      "world": "Nauka i technologia",
+      "ring": "NOW",
+      "episodes": 3,
+      "channels": 1,
+      "first": "2026-12-17T17:19:19+00:00",
+      "last": "2026-12-27T14:00:05+00:00",
+      "items": [
+        {
+          "id": "FNyp_5696GA",
+          "channel": "Kanał Otwarty",
+          "title": "Kolejny rosyjski dron spadł w Święta w Lubelskiem. Igor Janke pokazuje skalę ataków na Polskę.",
+          "published": "2026-12-27T14:00:05+00:00",
+          "claim": "Hakerzy atakowali polskie elektrociepłownie oraz stacje uzdatniania wody",
+          "t": "12:03",
+          "url": "https://podcast-digest.novvicki.pl/o/FNyp_5696GA?t=723&s=site&k=moment"
+        },
+        {
+          "id": "kmo2j7dMJnY",
+          "channel": "Kanał Otwarty",
+          "title": "22.12: Ukraina i islamiści w Mali, 7 ułaskawionych przez prezydenta Nawrockiego, fala cyberataków",
+          "published": "2026-12-22T05:00:30+00:00",
+          "claim": "KNF ostrzega przed nasileniem cyberataków na banki z wykorzystaniem AI",
+          "t": "10:21",
+          "url": "https://podcast-digest.novvicki.pl/o/kmo2j7dMJnY?t=621&s=site&k=moment"
+        },
+        {
+          "id": "swgvFwFCTEU",
+          "channel": "Kanał Otwarty",
+          "title": "Atak na Orlen. Wydanie specjalne",
+          "published": "2026-12-17T17:19:19+00:00",
+          "claim": "Hakerzy uderzyli w bazy danych klientów zamiast w fizyczne instalacje",
+          "t": "2:37",
+          "url": "https://podcast-digest.novvicki.pl/o/swgvFwFCTEU?t=157&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 8,
+      "description": "Cyberataki obejmują polskie elektrociepłownie, stacje uzdatniania wody oraz bazy danych klientów. KNF ostrzega dodatkowo przed wykorzystaniem AI w atakach na banki."
+    },
+    {
       "name": "Niemiecka pamięć historyczna",
       "world": "Historia",
       "ring": "NOW",
@@ -5312,47 +5353,6 @@
       "hype": 6,
       "impact": 15,
       "description": "Polska dąży do budowy silnej armii, która ma być trudnym celem dla Putina. Podcasty różnią się w kwestii liczebności wojska, wskazując na cele od pół miliona żołnierzy do rezerwy przekraczającej milion."
-    },
-    {
-      "name": "Cyberataki na infrastrukturę",
-      "world": "Nauka i technologia",
-      "ring": "NEW",
-      "episodes": 3,
-      "channels": 1,
-      "first": "2026-12-17T17:19:19+00:00",
-      "last": "2026-12-27T14:00:05+00:00",
-      "items": [
-        {
-          "id": "FNyp_5696GA",
-          "channel": "Kanał Otwarty",
-          "title": "Kolejny rosyjski dron spadł w Święta w Lubelskiem. Igor Janke pokazuje skalę ataków na Polskę.",
-          "published": "2026-12-27T14:00:05+00:00",
-          "claim": "Hakerzy atakowali polskie elektrociepłownie oraz stacje uzdatniania wody",
-          "t": "12:03",
-          "url": "https://podcast-digest.novvicki.pl/o/FNyp_5696GA?t=723&s=site&k=moment"
-        },
-        {
-          "id": "kmo2j7dMJnY",
-          "channel": "Kanał Otwarty",
-          "title": "22.12: Ukraina i islamiści w Mali, 7 ułaskawionych przez prezydenta Nawrockiego, fala cyberataków",
-          "published": "2026-12-22T05:00:30+00:00",
-          "claim": "KNF ostrzega przed nasileniem cyberataków na banki z wykorzystaniem AI",
-          "t": "10:21",
-          "url": "https://podcast-digest.novvicki.pl/o/kmo2j7dMJnY?t=621&s=site&k=moment"
-        },
-        {
-          "id": "swgvFwFCTEU",
-          "channel": "Kanał Otwarty",
-          "title": "Atak na Orlen. Wydanie specjalne",
-          "published": "2026-12-17T17:19:19+00:00",
-          "claim": "Hakerzy uderzyli w bazy danych klientów zamiast w fizyczne instalacje",
-          "t": "2:37",
-          "url": "https://podcast-digest.novvicki.pl/o/swgvFwFCTEU?t=157&s=site&k=moment"
-        }
-      ],
-      "hype": 6,
-      "impact": 8,
-      "description": "Cyberataki obejmują polskie elektrociepłownie, stacje uzdatniania wody oraz bazy danych klientów. KNF ostrzega dodatkowo przed wykorzystaniem AI w atakach na banki."
     },
     {
       "name": "Amerykańska hegemonia",
