@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T10:35:40+00:00",
+  "updated": "2026-12-31T13:57:25+00:00",
   "items": [
     {
       "id": "1ECUK-4cFok",
@@ -377,6 +377,53 @@
           "t": "26:43",
           "url": "https://podcast-digest.novvicki.pl/o/GdDxGGgEpe0?t=1603&s=site&k=moment",
           "topic": "Donald Trump prawdopodobnie ogłosi budowę bazy w Polsce, lecz nie zoperacjonalizuje jej.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "cSqepVyqO-4",
+      "channel": "Kanał Otwarty",
+      "title": "Trump przegrał, Xi Jinping wygrał? Prof. Hieronim Grala i dr Krzysztof Rak podsumowują 2026 rok",
+      "duration": 5353,
+      "url": "https://podcast-digest.novvicki.pl/o/cSqepVyqO-4?s=site&k=start",
+      "start": "1:07",
+      "start_s": 67,
+      "start_url": "https://podcast-digest.novvicki.pl/o/cSqepVyqO-4?t=67&s=site&k=start",
+      "summary": "Goście podsumowują sytuację geopolityczną 2026 roku, wskazując na kryzys przywództwa w Europie i USA oraz wzrost potęgi Chin. Najważniejszym wnioskiem jest marginalizacja Europy i Polski w nowym układzie sił mocarstw.",
+      "title_answer": "Raczej tak: Donald Trump jest określany jako polityczny trup po katastrofalnej przegranej w wyborach połówkowych, natomiast Xi Jinping wygrywa dzięki geoekonomicznej potędze Chin i konsolidacji władzy osobistej.",
+      "title_answer_t": "1:10",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/cSqepVyqO-4?t=70&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura odzwierciedlają główne tezy rozmowy o upadku wpływów Trumpa i pozycji Polski.",
+      "thumbnail_text": "GRAMY W III LIDZE",
+      "thumbnail_answer": "Polska na własne życzenie gra w trzeciej lidze zamiast w pierwszej z powodu wewnętrznych sporów elit i braku jednolitej polityki zagranicznej.",
+      "thumbnail_t": "1:10:58",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/cSqepVyqO-4?t=4258&s=site&k=thumb",
+      "published": "2026-12-30T12:39:48+00:00",
+      "highlights": [
+        {
+          "t": "15:16",
+          "url": "https://podcast-digest.novvicki.pl/o/cSqepVyqO-4?t=916&s=site&k=moment",
+          "topic": "Donald Trump przegrał wybory połówkowe w katastrofalnym stylu.",
+          "replayed": false
+        },
+        {
+          "t": "30:28",
+          "url": "https://podcast-digest.novvicki.pl/o/cSqepVyqO-4?t=1828&s=site&k=moment",
+          "topic": "Chiny mogą mieć problem z dziedziczeniem przywództwa po Xi Jinpingu.",
+          "replayed": false
+        },
+        {
+          "t": "43:21",
+          "url": "https://podcast-digest.novvicki.pl/o/cSqepVyqO-4?t=2601&s=site&k=moment",
+          "topic": "Wszystkie straty rosyjskie w wojnie na Ukrainie wyniosły 700 tysięcy osób.",
+          "replayed": false
+        },
+        {
+          "t": "1:20:11",
+          "url": "https://podcast-digest.novvicki.pl/o/cSqepVyqO-4?t=4811&s=site&k=moment",
+          "topic": "Sztuczna inteligencja może pozbawić pracy analityków finansowych oraz prawników.",
           "replayed": false
         }
       ]
