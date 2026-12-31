@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T08:11:48+00:00",
+  "updated": "2026-12-31T09:34:18+00:00",
   "items": [
     {
       "id": "1ECUK-4cFok",
@@ -44,6 +44,100 @@
           "t": "56:29",
           "url": "https://podcast-digest.novvicki.pl/o/1ECUK-4cFok?t=3389&s=site&k=moment",
           "topic": "Jesień 1939 roku przyniosła masowe mordy na pomorskich elitach.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "AWkpCRpzm8E",
+      "channel": "Kanał Otwarty",
+      "title": "Tusk może wygrać wybory i stracić władzę? Paradoks roku 2027 - komentarz Kamili Baranowskiej",
+      "duration": 1086,
+      "url": "https://podcast-digest.novvicki.pl/o/AWkpCRpzm8E?s=site&k=start",
+      "start": "0:49",
+      "start_s": 49,
+      "start_url": "https://podcast-digest.novvicki.pl/o/AWkpCRpzm8E?t=49&s=site&k=start",
+      "summary": "Odcinek analizuje sytuację polityczną koalicji rządzącej po 2026 roku. Donald Tusk umacnia swoją pozycję dzięki polaryzacji z prezydentem Karolem Nawrockim, podczas gdy jego koalicjanci tracą poparcie. Najważniejszym wnioskiem jest ryzyko, że przy samodzielnych startach partii koalicyjnych Tusk wygra wybory, ale nie stworzy rządu z powodu braku większości mandatowej.",
+      "title_answer": "Raczej tak: przy samodzielnych startach partii koalicyjnych obóz rządzący mógłby zdobyć zbyt mało mandatów do sformowania rządu, mimo zwycięstwa Koalicji Obywatelskiej w sondażach partyjnych.",
+      "title_answer_t": "16:14",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/AWkpCRpzm8E?t=974&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie zapowiadają analizę ryzyka utraty większości rządowej przez Donalda Tuska.",
+      "thumbnail_text": "TUSK ZOSTANIE SAM?",
+      "thumbnail_answer": "Raczej tak: koalicjanci Donalda Tuska, tacy jak PSL, Nowa Lewica i Polska 2050, tracą poparcie i mogą nie przekroczyć progu wyborczego.",
+      "thumbnail_t": "6:48",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/AWkpCRpzm8E?t=408&s=site&k=thumb",
+      "published": "2026-12-31T07:00:01+00:00",
+      "highlights": [
+        {
+          "t": "3:42",
+          "url": "https://podcast-digest.novvicki.pl/o/AWkpCRpzm8E?t=222&s=site&k=moment",
+          "topic": "Strategia Donalda Tuska polega na polaryzacji z prezydentem Karolem Nawrockim.",
+          "replayed": false
+        },
+        {
+          "t": "7:19",
+          "url": "https://podcast-digest.novvicki.pl/o/AWkpCRpzm8E?t=439&s=site&k=moment",
+          "topic": "PSL balansuje na granicy progu wyborczego i ma średnio 3,7% poparcia.",
+          "replayed": false
+        },
+        {
+          "t": "10:30",
+          "url": "https://podcast-digest.novvicki.pl/o/AWkpCRpzm8E?t=630&s=site&k=moment",
+          "topic": "Nowa Lewica walczy o przetrwanie i konkuruje z Partią Razem.",
+          "replayed": false
+        },
+        {
+          "t": "15:11",
+          "url": "https://podcast-digest.novvicki.pl/o/AWkpCRpzm8E?t=911&s=site&k=moment",
+          "topic": "Projekt Polska 2050 Szymona Hołowni ma obecnie poparcie rzędu 1,5%.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "h3dtXOPqq8M",
+      "channel": "Kanał Otwarty",
+      "title": "31.12: Trump przeliczył się na Kubie? Amerykański wywiad zaskakuje. Kolejne rozmowy Rosji z Ukrainą",
+      "duration": 748,
+      "url": "https://podcast-digest.novvicki.pl/o/h3dtXOPqq8M?s=site&k=start",
+      "start": "0:59",
+      "start_s": 59,
+      "start_url": "https://podcast-digest.novvicki.pl/o/h3dtXOPqq8M?t=59&s=site&k=start",
+      "summary": "Odcinek podsumowuje aktualne wydarzenia międzynarodowe i krajowe. Głównym wnioskiem jest stwierdzenie amerykańskiego wywiadu, że rząd Kuby pozostaje stabilny mimo presji Waszyngtonu.",
+      "title_answer": "Amerykański wywiad uważa, że presja ekonomiczna Donalda Trumpa nie osłabiła wpływów kubańskiego rządu i nie grozi mu upadek.",
+      "title_answer_t": "2:39",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/h3dtXOPqq8M?t=159&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura zapowiadają temat Kuby, który jest szczegółowo omówiony w materiale.",
+      "thumbnail_text": "KUBA NIE UPADNIE?",
+      "thumbnail_answer": "Raczej tak: służby wywiadowcze USA uważają, że władze na Kubie są silnie zakorzenione i nie są zagrożone upadkiem.",
+      "thumbnail_t": "2:39",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/h3dtXOPqq8M?t=159&s=site&k=thumb",
+      "published": "2026-12-31T05:00:22+00:00",
+      "highlights": [
+        {
+          "t": "1:07",
+          "url": "https://podcast-digest.novvicki.pl/o/h3dtXOPqq8M?t=67&s=site&k=moment",
+          "topic": "Negocjacje Rosji i Ukrainy mają odbyć się w styczniu w Abu Zabi.",
+          "replayed": false
+        },
+        {
+          "t": "4:29",
+          "url": "https://podcast-digest.novvicki.pl/o/h3dtXOPqq8M?t=269&s=site&k=moment",
+          "topic": "Zadłużenie polskich szpitali wzrosło o 21 procent do 33,5 miliarda złotych.",
+          "replayed": false
+        },
+        {
+          "t": "6:18",
+          "url": "https://podcast-digest.novvicki.pl/o/h3dtXOPqq8M?t=378&s=site&k=moment",
+          "topic": "Władysław Teofil Bartoszewski musi zwrócić 13 milionów złotych fundacji zbiorów.",
+          "replayed": false
+        },
+        {
+          "t": "10:21",
+          "url": "https://podcast-digest.novvicki.pl/o/h3dtXOPqq8M?t=621&s=site&k=moment",
+          "topic": "Francja mierzy się z falą cyberataków wspomaganych przez sztuczną inteligencję.",
           "replayed": false
         }
       ]
