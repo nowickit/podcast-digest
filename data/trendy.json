@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T19:17:13+00:00",
+  "updated": "2026-12-31T23:18:59+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -3714,6 +3714,106 @@
       "description": "Tworzenie treści wiąże się z monetyzacją kontrowersji i upokarzaniem osób z niepełnosprawnością lub negatywnym wpływem TikToka na poczucie jakości życia. W kwestii sukcesu wskazuje się na wyższość charyzmy nad strategią."
     },
     {
+      "name": "Działalność WOŚP",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NOW",
+      "episodes": 4,
+      "channels": 1,
+      "first": "2026-12-17T21:20:33+00:00",
+      "last": "2026-12-30T12:00:05+00:00",
+      "items": [
+        {
+          "id": "CvEnuwjOmDA",
+          "channel": "Kanał Otwarty",
+          "title": "WOŚP to wielka platforma lansu. Rafał Ziemkiewicz krytykuje Owsiaka - fragment live",
+          "published": "2026-12-30T12:00:05+00:00",
+          "claim": "Ziemkiewicz ocenia WOŚP jako biznes charytatywny służący autopromocji celebrytów i sprzedaży poczucia bycia świetnym",
+          "t": "0:37",
+          "url": "https://podcast-digest.novvicki.pl/o/CvEnuwjOmDA?t=37&s=site&k=moment"
+        },
+        {
+          "id": "CSSAXkQnr1U",
+          "channel": "Kanał Otwarty",
+          "title": "Rafał Ziemkiewicz o Republice, odejściu Owsiaka i kontrowersjach wokół fundacji Pierwszej Damy -LIVE",
+          "published": "2026-12-21T12:29:49+00:00",
+          "claim": "Jerzy Owsiak stworzył biznes charytatywny łączący widowisko z lansem",
+          "t": "37:59",
+          "url": "https://podcast-digest.novvicki.pl/o/CSSAXkQnr1U?t=2279&s=site&k=moment"
+        },
+        {
+          "id": "FJg5wzXcSw4",
+          "channel": "Kanał Otwarty",
+          "title": "Warzecha kontra Chrabota. Jerzy Owsiak: polityk czy dobroczyńca? Zapis LIVE",
+          "published": "2026-12-18T19:00:23+00:00",
+          "claim": "Fundacja zebrała ponad 3 miliardy złotych",
+          "t": "7:58",
+          "url": "https://podcast-digest.novvicki.pl/o/FJg5wzXcSw4?t=478&s=site&k=moment"
+        },
+        {
+          "id": "FqvrouWPgK8",
+          "channel": "Kanał Otwarty",
+          "title": "Fenomen Owsiaka. Spięcie: Łukasz Warzecha-Bogusław Chrabota - LIVE",
+          "published": "2026-12-17T21:20:33+00:00",
+          "claim": "Fundacja zebrała ponad 3 miliardy złotych",
+          "t": "8:54",
+          "url": "https://podcast-digest.novvicki.pl/o/FqvrouWPgK8?t=534&s=site&k=moment"
+        }
+      ],
+      "hype": 8,
+      "impact": 8,
+      "description": "WOŚP jest opisywana jako biznes charytatywny służący autopromocji celebrytów i widowisku, który zebrał ponad 3 miliardy złotych."
+    },
+    {
+      "name": "Jerzy Owsiak",
+      "world": "Polityka w Polsce",
+      "ring": "NOW",
+      "episodes": 4,
+      "channels": 1,
+      "first": "2026-12-17T21:20:33+00:00",
+      "last": "2026-12-18T19:00:23+00:00",
+      "items": [
+        {
+          "id": "FJg5wzXcSw4",
+          "channel": "Kanał Otwarty",
+          "title": "Warzecha kontra Chrabota. Jerzy Owsiak: polityk czy dobroczyńca? Zapis LIVE",
+          "published": "2026-12-18T19:00:23+00:00",
+          "claim": "Łukasz Warzecha uważa go za polityka udającego filantropa, podczas gdy Bogusław Chrabota widzi w nim bohatera",
+          "t": "3:50",
+          "url": "https://podcast-digest.novvicki.pl/o/FJg5wzXcSw4?t=230&s=site&k=moment"
+        },
+        {
+          "id": "bT1V576eLCY",
+          "channel": "Kanał Otwarty",
+          "title": "18.12: Owsiak odchodzi, hiszpańska policja przeszukała biuro Vox-u, Rosja rozmieśc nowe jednostki",
+          "published": "2026-12-18T05:00:19+00:00",
+          "claim": "Jerzy Owsiak rezygnuje z kierowania WOŚP z powodu internetowego hejtu",
+          "t": "9:57",
+          "url": "https://podcast-digest.novvicki.pl/o/bT1V576eLCY?t=597&s=site&k=moment"
+        },
+        {
+          "id": "vAXLIvPcfhI",
+          "channel": "Kanał Otwarty",
+          "title": "Fenomen Owsiaka. Spięcie: Łukasz Warzecha-Bogusław Chrabota 📱",
+          "published": "2026-12-17T21:58:52+00:00",
+          "claim": "Łukasz Warzecha uważa go za polityka manipulującego wizerunkiem, podczas gdy Bogusław Chrabota widzi w nim bohatera filantropii",
+          "t": "3:50",
+          "url": "https://podcast-digest.novvicki.pl/o/vAXLIvPcfhI?t=230&s=site&k=moment"
+        },
+        {
+          "id": "FqvrouWPgK8",
+          "channel": "Kanał Otwarty",
+          "title": "Fenomen Owsiaka. Spięcie: Łukasz Warzecha-Bogusław Chrabota - LIVE",
+          "published": "2026-12-17T21:20:33+00:00",
+          "claim": "Postać budzi skrajne emocje od uznania za bohatera filantropii po oskarżenia o polityczną manipulację",
+          "t": "4:15",
+          "url": "https://podcast-digest.novvicki.pl/o/FqvrouWPgK8?t=255&s=site&k=moment"
+        }
+      ],
+      "hype": 8,
+      "impact": 8,
+      "description": "Postać Jerzego Owsiaka budzi skrajne emocje, od uznania go za bohatera filantropii po oskarżenia o bycie politykiem manipulującym wizerunkiem. Pojawia się informacja o jego rezygnacji z kierowania WOŚP z powodu hejtu w internecie."
+    },
+    {
       "name": "Wpływy AfD",
       "world": "Polityka w Polsce",
       "ring": "NOW",
@@ -4736,6 +4836,38 @@
       "description": "Zarządzanie ryzykiem opiera się na elastyczności i analizie spadków w celu ochrony kapitału oraz określenia granic inwestora. Autorzy różnią się podejściem, wskazując odpowiednio na przyznanie się do błędu oraz badanie historycznych minimów."
     },
     {
+      "name": "Anonimowość w sieci",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-17T21:58:52+00:00",
+      "last": "2026-12-18T19:00:23+00:00",
+      "items": [
+        {
+          "id": "FJg5wzXcSw4",
+          "channel": "Kanał Otwarty",
+          "title": "Warzecha kontra Chrabota. Jerzy Owsiak: polityk czy dobroczyńca? Zapis LIVE",
+          "published": "2026-12-18T19:00:23+00:00",
+          "claim": "Bogusław Chrabota opowiada się za całkowitym końcem anonimowości w sieci",
+          "t": "50:17",
+          "url": "https://podcast-digest.novvicki.pl/o/FJg5wzXcSw4?t=3017&s=site&k=moment"
+        },
+        {
+          "id": "vAXLIvPcfhI",
+          "channel": "Kanał Otwarty",
+          "title": "Fenomen Owsiaka. Spięcie: Łukasz Warzecha-Bogusław Chrabota 📱",
+          "published": "2026-12-17T21:58:52+00:00",
+          "claim": "Bogusław Chrabota wskazuje na konieczność zakończenia anonimowości w internecie",
+          "t": "50:05",
+          "url": "https://podcast-digest.novvicki.pl/o/vAXLIvPcfhI?t=3005&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": "Bogusław Chrabota w Kanale Otwartym opowiada się za całkowitym końcem anonimowości w sieci i wskazuje na konieczność jej zakończenia."
+    },
+    {
       "name": "Donald Tusk",
       "world": "Polityka w Polsce",
       "ring": "NOW",
@@ -5232,106 +5364,6 @@
       "description": "Podcasty wskazują na zagrożenie atakami Rosji na państwa bałtyckie, szczególnie na Łotwę, oraz możliwość testowania spójności NATO. Wspominają o prorosyjskich sympatiach w Dyneburgu i polskiej gotowości do wsparcia obronności Litwy."
     },
     {
-      "name": "Działalność WOŚP",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEW",
-      "episodes": 4,
-      "channels": 1,
-      "first": "2026-12-17T21:20:33+00:00",
-      "last": "2026-12-30T12:00:05+00:00",
-      "items": [
-        {
-          "id": "CvEnuwjOmDA",
-          "channel": "Kanał Otwarty",
-          "title": "WOŚP to wielka platforma lansu. Rafał Ziemkiewicz krytykuje Owsiaka - fragment live",
-          "published": "2026-12-30T12:00:05+00:00",
-          "claim": "Ziemkiewicz ocenia WOŚP jako biznes charytatywny służący autopromocji celebrytów i sprzedaży poczucia bycia świetnym",
-          "t": "0:37",
-          "url": "https://podcast-digest.novvicki.pl/o/CvEnuwjOmDA?t=37&s=site&k=moment"
-        },
-        {
-          "id": "CSSAXkQnr1U",
-          "channel": "Kanał Otwarty",
-          "title": "Rafał Ziemkiewicz o Republice, odejściu Owsiaka i kontrowersjach wokół fundacji Pierwszej Damy -LIVE",
-          "published": "2026-12-21T12:29:49+00:00",
-          "claim": "Jerzy Owsiak stworzył biznes charytatywny łączący widowisko z lansem",
-          "t": "37:59",
-          "url": "https://podcast-digest.novvicki.pl/o/CSSAXkQnr1U?t=2279&s=site&k=moment"
-        },
-        {
-          "id": "FJg5wzXcSw4",
-          "channel": "Kanał Otwarty",
-          "title": "Warzecha kontra Chrabota. Jerzy Owsiak: polityk czy dobroczyńca? Zapis LIVE",
-          "published": "2026-12-18T19:00:23+00:00",
-          "claim": "Fundacja zebrała ponad 3 miliardy złotych",
-          "t": "7:58",
-          "url": "https://podcast-digest.novvicki.pl/o/FJg5wzXcSw4?t=478&s=site&k=moment"
-        },
-        {
-          "id": "FqvrouWPgK8",
-          "channel": "Kanał Otwarty",
-          "title": "Fenomen Owsiaka. Spięcie: Łukasz Warzecha-Bogusław Chrabota - LIVE",
-          "published": "2026-12-17T21:20:33+00:00",
-          "claim": "Fundacja zebrała ponad 3 miliardy złotych",
-          "t": "8:54",
-          "url": "https://podcast-digest.novvicki.pl/o/FqvrouWPgK8?t=534&s=site&k=moment"
-        }
-      ],
-      "hype": 8,
-      "impact": 8,
-      "description": "WOŚP jest opisywana jako biznes charytatywny służący autopromocji celebrytów i widowisku, który zebrał ponad 3 miliardy złotych."
-    },
-    {
-      "name": "Jerzy Owsiak",
-      "world": "Polityka w Polsce",
-      "ring": "NEW",
-      "episodes": 4,
-      "channels": 1,
-      "first": "2026-12-17T21:20:33+00:00",
-      "last": "2026-12-18T19:00:23+00:00",
-      "items": [
-        {
-          "id": "FJg5wzXcSw4",
-          "channel": "Kanał Otwarty",
-          "title": "Warzecha kontra Chrabota. Jerzy Owsiak: polityk czy dobroczyńca? Zapis LIVE",
-          "published": "2026-12-18T19:00:23+00:00",
-          "claim": "Łukasz Warzecha uważa go za polityka udającego filantropa, podczas gdy Bogusław Chrabota widzi w nim bohatera",
-          "t": "3:50",
-          "url": "https://podcast-digest.novvicki.pl/o/FJg5wzXcSw4?t=230&s=site&k=moment"
-        },
-        {
-          "id": "bT1V576eLCY",
-          "channel": "Kanał Otwarty",
-          "title": "18.12: Owsiak odchodzi, hiszpańska policja przeszukała biuro Vox-u, Rosja rozmieśc nowe jednostki",
-          "published": "2026-12-18T05:00:19+00:00",
-          "claim": "Jerzy Owsiak rezygnuje z kierowania WOŚP z powodu internetowego hejtu",
-          "t": "9:57",
-          "url": "https://podcast-digest.novvicki.pl/o/bT1V576eLCY?t=597&s=site&k=moment"
-        },
-        {
-          "id": "vAXLIvPcfhI",
-          "channel": "Kanał Otwarty",
-          "title": "Fenomen Owsiaka. Spięcie: Łukasz Warzecha-Bogusław Chrabota 📱",
-          "published": "2026-12-17T21:58:52+00:00",
-          "claim": "Łukasz Warzecha uważa go za polityka manipulującego wizerunkiem, podczas gdy Bogusław Chrabota widzi w nim bohatera filantropii",
-          "t": "3:50",
-          "url": "https://podcast-digest.novvicki.pl/o/vAXLIvPcfhI?t=230&s=site&k=moment"
-        },
-        {
-          "id": "FqvrouWPgK8",
-          "channel": "Kanał Otwarty",
-          "title": "Fenomen Owsiaka. Spięcie: Łukasz Warzecha-Bogusław Chrabota - LIVE",
-          "published": "2026-12-17T21:20:33+00:00",
-          "claim": "Postać budzi skrajne emocje od uznania za bohatera filantropii po oskarżenia o polityczną manipulację",
-          "t": "4:15",
-          "url": "https://podcast-digest.novvicki.pl/o/FqvrouWPgK8?t=255&s=site&k=moment"
-        }
-      ],
-      "hype": 8,
-      "impact": 8,
-      "description": "Postać Jerzego Owsiaka budzi skrajne emocje, od uznania go za bohatera filantropii po oskarżenia o bycie politykiem manipulującym wizerunkiem. Pojawia się informacja o jego rezygnacji z kierowania WOŚP z powodu hejtu w internecie."
-    },
-    {
       "name": "Potencjał militarny Polski",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -5595,38 +5627,6 @@
       "hype": 4,
       "impact": 8,
       "description": "Chiny dążą do zostania jedynym biegunem władzy na świecie. Xi Jinping osiąga to poprzez konsolidację władzy oraz geoekonomiczną potęgę."
-    },
-    {
-      "name": "Anonimowość w sieci",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 1,
-      "first": "2026-12-17T21:58:52+00:00",
-      "last": "2026-12-18T19:00:23+00:00",
-      "items": [
-        {
-          "id": "FJg5wzXcSw4",
-          "channel": "Kanał Otwarty",
-          "title": "Warzecha kontra Chrabota. Jerzy Owsiak: polityk czy dobroczyńca? Zapis LIVE",
-          "published": "2026-12-18T19:00:23+00:00",
-          "claim": "Bogusław Chrabota opowiada się za całkowitym końcem anonimowości w sieci",
-          "t": "50:17",
-          "url": "https://podcast-digest.novvicki.pl/o/FJg5wzXcSw4?t=3017&s=site&k=moment"
-        },
-        {
-          "id": "vAXLIvPcfhI",
-          "channel": "Kanał Otwarty",
-          "title": "Fenomen Owsiaka. Spięcie: Łukasz Warzecha-Bogusław Chrabota 📱",
-          "published": "2026-12-17T21:58:52+00:00",
-          "claim": "Bogusław Chrabota wskazuje na konieczność zakończenia anonimowości w internecie",
-          "t": "50:05",
-          "url": "https://podcast-digest.novvicki.pl/o/vAXLIvPcfhI?t=3005&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": "Bogusław Chrabota w Kanale Otwartym opowiada się za całkowitym końcem anonimowości w sieci i wskazuje na konieczność jej zakończenia."
     },
     {
       "name": "Fundacja Marty Nawrockiej",
