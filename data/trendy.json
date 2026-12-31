@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T01:48:40+00:00",
+  "updated": "2026-12-31T08:11:48+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -2770,6 +2770,65 @@
       "description": "Relacje z Rosją są postrzegane jako zagrożenie lub obszar potencjalnych rozmów i handlu, co widać w postawach Davida Lisnarda oraz Roberta Fico i partii AfD. Wątki obejmują brak kontaktu Putina z Polską, zwycięstwo Polski w ONZ oraz wpływ pamięci o nalotach NATO na sentyment Serbii."
     },
     {
+      "name": "Ofiary II wojny światowej",
+      "world": "Historia",
+      "ring": "NOW",
+      "episodes": 5,
+      "channels": 4,
+      "first": "2026-11-26T15:58:16+00:00",
+      "last": "2026-12-31T07:00:29+00:00",
+      "items": [
+        {
+          "id": "1ECUK-4cFok",
+          "channel": "Radio Naukowe",
+          "title": "100 lat Gdyni – jak budowano polski Nowy Jork? | dr Tomasz Rembalski",
+          "published": "2026-12-31T07:00:29+00:00",
+          "claim": "Jesienią 1939 roku przeprowadzono masowe mordy na pomorskich elitach",
+          "t": "56:29",
+          "url": "https://podcast-digest.novvicki.pl/o/1ECUK-4cFok?t=3389&s=site&k=moment"
+        },
+        {
+          "id": "gf_PobR-9Xw",
+          "channel": "HISTORIA REALNA",
+          "title": "Geneza Zagłady. Jaką rolę odegrał Hitler? Czy wydał rozkaz o dokonaniu Holokaustu? - Piotr Zychowicz",
+          "published": "2026-12-20T11:10:27+00:00",
+          "claim": "Hitler był ideologicznym liderem i podżegaczem aprobującym masowe morderstwa Żydów",
+          "t": "1:31:08",
+          "url": "https://podcast-digest.novvicki.pl/o/gf_PobR-9Xw?t=5468&s=site&k=moment"
+        },
+        {
+          "id": "RWjrBaByTWA",
+          "channel": "HISTORIA REALNA",
+          "title": "Niewygodne fakty? Prawdziwa skala zbrodni Hitlera, Stalina i UPA? – Norbert Bączyk i Piotr Zychowicz",
+          "published": "2026-11-29T17:00:10+00:00",
+          "claim": "Liczba ofiar polskich etnicznych zginących w wojnie wynosi około 1,5 miliona",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/RWjrBaByTWA?t=157&s=site&k=start"
+        },
+        {
+          "id": "Ht67Vf2xUj4",
+          "channel": "TERAZ WP",
+          "title": "36 km od Łeby wydarzyła się największa tragedia morska w historii | TERAZ Czejarek #2",
+          "published": "2026-11-27T18:00:20+00:00",
+          "claim": "Katastrofa statku Wilhelma Gustloff w 1945 roku spowodowała śmierć około 10 tysięcy osób",
+          "t": "4:00",
+          "url": "https://podcast-digest.novvicki.pl/o/Ht67Vf2xUj4?t=240&s=site&k=moment"
+        },
+        {
+          "id": "GVDXAkTcIQs",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#613 Czy USA Zainspirowały Hitlera Do Holocaustu? Jak Zmuszano Ludzi Do Zabijania? - Norbert Bączyk",
+          "published": "2026-11-26T15:58:16+00:00",
+          "claim": "Niemcy dopuścili się systemowego ludobójstwa jeńców Armii Czerwonej",
+          "t": "1:00:47",
+          "url": "https://podcast-digest.novvicki.pl/o/GVDXAkTcIQs?t=3647&s=site&k=moment"
+        }
+      ],
+      "hype": 10,
+      "impact": 31,
+      "description": "Podcasty wskazują na masowe morderstwa elit pomorskich, Żydów oraz jeńców Armii Czerwonej. Wspominają o śmierci 1,5 miliona etnicznych Polaków oraz około 10 tysięcy osób w katastrofie statku Wilhelma Gustloff."
+    },
+    {
       "name": "Rynek pracy w Polsce",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
@@ -3281,56 +3340,6 @@
       "hype": 8,
       "impact": 31,
       "description": "Podcasty wskazują na wpływ programu bezpieczny kredyt 2% na wzrost cen oraz ryzyka przy zakupach od deweloperów. Zwracają uwagę na inwestycyjny charakter większości transakcji i fakt, że ceny w Warszawie są niższe niż w 2007 roku."
-    },
-    {
-      "name": "Ofiary II wojny światowej",
-      "world": "Historia",
-      "ring": "NOW",
-      "episodes": 4,
-      "channels": 3,
-      "first": "2026-11-26T15:58:16+00:00",
-      "last": "2026-12-20T11:10:27+00:00",
-      "items": [
-        {
-          "id": "gf_PobR-9Xw",
-          "channel": "HISTORIA REALNA",
-          "title": "Geneza Zagłady. Jaką rolę odegrał Hitler? Czy wydał rozkaz o dokonaniu Holokaustu? - Piotr Zychowicz",
-          "published": "2026-12-20T11:10:27+00:00",
-          "claim": "Hitler był ideologicznym liderem i podżegaczem aprobującym masowe morderstwa Żydów",
-          "t": "1:31:08",
-          "url": "https://podcast-digest.novvicki.pl/o/gf_PobR-9Xw?t=5468&s=site&k=moment"
-        },
-        {
-          "id": "RWjrBaByTWA",
-          "channel": "HISTORIA REALNA",
-          "title": "Niewygodne fakty? Prawdziwa skala zbrodni Hitlera, Stalina i UPA? – Norbert Bączyk i Piotr Zychowicz",
-          "published": "2026-11-29T17:00:10+00:00",
-          "claim": "Liczba ofiar polskich etnicznych zginących w wojnie wynosi około 1,5 miliona",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/RWjrBaByTWA?t=157&s=site&k=start"
-        },
-        {
-          "id": "Ht67Vf2xUj4",
-          "channel": "TERAZ WP",
-          "title": "36 km od Łeby wydarzyła się największa tragedia morska w historii | TERAZ Czejarek #2",
-          "published": "2026-11-27T18:00:20+00:00",
-          "claim": "Katastrofa statku Wilhelma Gustloff w 1945 roku spowodowała śmierć około 10 tysięcy osób",
-          "t": "4:00",
-          "url": "https://podcast-digest.novvicki.pl/o/Ht67Vf2xUj4?t=240&s=site&k=moment"
-        },
-        {
-          "id": "GVDXAkTcIQs",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#613 Czy USA Zainspirowały Hitlera Do Holocaustu? Jak Zmuszano Ludzi Do Zabijania? - Norbert Bączyk",
-          "published": "2026-11-26T15:58:16+00:00",
-          "claim": "Niemcy dopuścili się systemowego ludobójstwa jeńców Armii Czerwonej",
-          "t": "1:00:47",
-          "url": "https://podcast-digest.novvicki.pl/o/GVDXAkTcIQs?t=3647&s=site&k=moment"
-        }
-      ],
-      "hype": 8,
-      "impact": 23,
-      "description": "Podcasty wskazują na masowe morderstwa Żydów, ludobójstwo jeńców Armii Czerwonej oraz śmierć 1,5 miliona Polych etnicznych i 10 tysięcy osób w katastrofie Wilhelma Gustloffa. Wszystkie odcinki skupiają się na różnych grupach ofiar i konkretnych liczbach zgonów."
     },
     {
       "name": "Wczesne chrześcijaństwo",
@@ -5617,29 +5626,6 @@
       "description": ""
     },
     {
-      "name": "Amerykański system zdrowia",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-26T07:00:22+00:00",
-      "last": "2026-12-26T07:00:22+00:00",
-      "items": [
-        {
-          "id": "aaqhG1hWs5A",
-          "channel": "Kanał Otwarty",
-          "title": "Polski lekarz podbił Dolinę Krzemową. Teraz chce zmienić medycynę dzięki AI",
-          "published": "2026-12-26T07:00:22+00:00",
-          "claim": "System zdrowia w USA jest pofragmentowany i bardzo drogi dla pacjentów",
-          "t": "40:09",
-          "url": "https://podcast-digest.novvicki.pl/o/aaqhG1hWs5A?t=2409&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Autentyczność słów Jezusa",
       "world": "Historia",
       "ring": "NEXT",
@@ -5702,6 +5688,29 @@
           "claim": "Zwiększenie prędkości z 50 na 60 km/h drastycznie obniża szanse przeżycia pieszego",
           "t": "56:54",
           "url": "https://podcast-digest.novvicki.pl/o/iPBMj9RJU84?t=3414&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Budowa portu Gdynia",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-31T07:00:29+00:00",
+      "last": "2026-12-31T07:00:29+00:00",
+      "items": [
+        {
+          "id": "1ECUK-4cFok",
+          "channel": "Radio Naukowe",
+          "title": "100 lat Gdyni – jak budowano polski Nowy Jork? | dr Tomasz Rembalski",
+          "published": "2026-12-31T07:00:29+00:00",
+          "claim": "Port powstał z powodu sabotażu w Gdańsku i potrzeb dostaw broni podczas wojny polsko-bolszewickiej",
+          "t": "28:58",
+          "url": "https://podcast-digest.novvicki.pl/o/1ECUK-4cFok?t=1738&s=site&k=moment"
         }
       ],
       "hype": 2,
@@ -5801,6 +5810,29 @@
       "description": ""
     },
     {
+      "name": "Inżynieria lądowa",
+      "world": "Nauka i technologia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-31T07:00:29+00:00",
+      "last": "2026-12-31T07:00:29+00:00",
+      "items": [
+        {
+          "id": "1ECUK-4cFok",
+          "channel": "Radio Naukowe",
+          "title": "100 lat Gdyni – jak budowano polski Nowy Jork? | dr Tomasz Rembalski",
+          "published": "2026-12-31T07:00:29+00:00",
+          "claim": "Tadeusz Wenda zastosował nowoczesną metodę zatapiania żelbetowych skrzyń odlewanych na brzegu",
+          "t": "45:35",
+          "url": "https://podcast-digest.novvicki.pl/o/1ECUK-4cFok?t=2735&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Konfederacja",
       "world": "Polityka w Polsce",
       "ring": "NEXT",
@@ -5863,29 +5895,6 @@
           "claim": "Odporność narodu buduje się poprzez przygotowanie psychiczne i wspólnoty.",
           "t": "52:05",
           "url": "https://podcast-digest.novvicki.pl/o/bQgregednz8?t=3125&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Prywatyzacja w Polsce",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-27T11:00:14+00:00",
-      "last": "2026-12-27T11:00:14+00:00",
-      "items": [
-        {
-          "id": "PFejiaqdjhc",
-          "channel": "TERAZ WP",
-          "title": "Czy Polska musiała sięgnąć dna? I prof. Antoni Dudek I TERAZ Wyżga #13",
-          "published": "2026-12-27T11:00:14+00:00",
-          "claim": "Nomenklatura tworzyła spółki z kapitałem mieszanym do wypompowywania zysków z firm",
-          "t": "44:03",
-          "url": "https://podcast-digest.novvicki.pl/o/PFejiaqdjhc?t=2643&s=site&k=moment"
         }
       ],
       "hype": 2,

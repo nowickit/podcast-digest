@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-31T01:48:40+00:00",
+  "updated": "2026-12-31T08:11:48+00:00",
   "items": [
+    {
+      "id": "1ECUK-4cFok",
+      "channel": "Radio Naukowe",
+      "title": "100 lat Gdyni – jak budowano polski Nowy Jork? | dr Tomasz Rembalski",
+      "duration": 4520,
+      "url": "https://podcast-digest.novvicki.pl/o/1ECUK-4cFok?s=site&k=start",
+      "start": "1:12",
+      "start_s": 72,
+      "start_url": "https://podcast-digest.novvicki.pl/o/1ECUK-4cFok?t=72&s=site&k=start",
+      "summary": "Odcinek opowiada o historii Gdyni i obala mit o budowie miasta z niczego. Najważniejszym wnioskiem jest to, że port powstał w odpowiedzi na potrzeby militarne podczas wojny polsko-bolszewickiej i opierał się na istniejącej wcześniej infrastrukturze wiejskiej.",
+      "title_answer": "Port zbudowano ze względu na potrzebę bezpiecznych dostaw broni podczas wojny polsko-bolszewickiej oraz sabotaż w Gdańsku. Inżynier Tadeusz Wenda zastosował nowoczesną metodę zatapiania wielkich żelbetowych skrzyń odlewanych na brzegu.",
+      "title_answer_t": "28:58",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/1ECUK-4cFok?t=1738&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie zapowiadają rozmowę o dziejach miasta i procesie budowy portu.",
+      "thumbnail_text": "DZIEJE GDYNI. WIELKI PORT NIE POWSTAŁ W PRÓŻNI.",
+      "thumbnail_answer": "Przed budową portu Gdynia była dużą wsią z około tysiącem mieszkańców, murowanymi domami, szkołami i czterema karczmami. Rozwijała się tam również turystyka oraz społeczność rolników posiadających przywileje rybackie.",
+      "thumbnail_t": "1:33",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/1ECUK-4cFok?t=93&s=site&k=thumb",
+      "published": "2026-12-31T07:00:29+00:00",
+      "highlights": [
+        {
+          "t": "2:05",
+          "url": "https://podcast-digest.novvicki.pl/o/1ECUK-4cFok?t=125&s=site&k=moment",
+          "topic": "Gdynia w 1920 roku była dużą wsią z murowanymi domami.",
+          "replayed": false
+        },
+        {
+          "t": "28:58",
+          "url": "https://podcast-digest.novvicki.pl/o/1ECUK-4cFok?t=1738&s=site&k=moment",
+          "topic": "Wojna polsko-bolszewicka i sabotaż w Gdańsku wymusiły budowę portu.",
+          "replayed": false
+        },
+        {
+          "t": "45:35",
+          "url": "https://podcast-digest.novvicki.pl/o/1ECUK-4cFok?t=2735&s=site&k=moment",
+          "topic": "Tadeusz Wenda zastosował metodę budowy z żelbetowych skrzyń.",
+          "replayed": false
+        },
+        {
+          "t": "56:29",
+          "url": "https://podcast-digest.novvicki.pl/o/1ECUK-4cFok?t=3389&s=site&k=moment",
+          "topic": "Jesień 1939 roku przyniosła masowe mordy na pomorskich elitach.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "iPBMj9RJU84",
       "channel": "TERAZ WP",
