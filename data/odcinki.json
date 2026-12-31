@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-31T17:06:51+00:00",
+  "updated": "2026-12-31T19:17:13+00:00",
   "items": [
+    {
+      "id": "q7bz4iINJHo",
+      "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+      "title": "5 wydarzeń, które zmieniły rynek w 2026 roku. Wojna i podwyżki stóp, a S&P 500 i tak na plusie!",
+      "duration": 1403,
+      "url": "https://podcast-digest.novvicki.pl/o/q7bz4iINJHo?s=site&k=start",
+      "start": "2:49",
+      "start_s": 169,
+      "start_url": "https://podcast-digest.novvicki.pl/o/q7bz4iINJHo?t=169&s=site&k=start",
+      "summary": "Odcinek analizuje kluczowe wydarzenia rynkowe 2026 roku, w tym wojnę z Iranem, zmiany w Fed oraz rozwój agentów AI. Najważniejszym wnioskiem jest optymistyczne spojrzenie na 2027 rok ze względu na szczyt rentowności obligacji i silny popyt na technologię AI.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł obiecuje 5 wydarzeń, podczas gdy w materiale autor omawia ich siedem.",
+      "thumbnail_text": "PODSUMOWANIE 2026 NA GIEŁDZIE CO Z 2027?",
+      "thumbnail_answer": "Raczej tak: autor z większym spokojem ocenia 2027 rok, ponieważ rentowności obligacji osiągnęły już swój szczyt, a popyt na agentów AI pozostaje bardzo wysoki.",
+      "thumbnail_t": "0:00",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/q7bz4iINJHo?s=site&k=thumb",
+      "published": "2026-12-31T17:55:59+00:00",
+      "highlights": [
+        {
+          "t": "3:36",
+          "url": "https://podcast-digest.novvicki.pl/o/q7bz4iINJHo?t=216&s=site&k=moment",
+          "topic": "Wojna USA i Izraela z Iranem podbiła cenę ropy do 118 dolarów.",
+          "replayed": false
+        },
+        {
+          "t": "6:24",
+          "url": "https://podcast-digest.novvicki.pl/o/q7bz4iINJHo?t=384&s=site&k=moment",
+          "topic": "Nominacja Kevina Warsha na szefa Fed spowodowała spadek srebra o 31%.",
+          "replayed": false
+        },
+        {
+          "t": "8:53",
+          "url": "https://podcast-digest.novvicki.pl/o/q7bz4iINJHo?t=533&s=site&k=moment",
+          "topic": "Agenci AI zużywają obecnie osiem razy więcej tokenów niż ludzie.",
+          "replayed": false
+        },
+        {
+          "t": "19:10",
+          "url": "https://podcast-digest.novvicki.pl/o/q7bz4iINJHo?t=1150&s=site&k=moment",
+          "topic": "Afera romansowa Jensena Huanga doprowadziła do chwilowej utraty połowy wartości Nvidii.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "Gpkf4mLJv5U",
       "channel": "Kanał Otwarty",

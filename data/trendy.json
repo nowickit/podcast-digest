@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T18:07:27+00:00",
+  "updated": "2026-12-31T19:17:13+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -478,11 +478,20 @@
       "name": "Sztuczna inteligencja",
       "world": "Nauka i technologia",
       "ring": "NOW",
-      "episodes": 32,
+      "episodes": 33,
       "channels": 8,
       "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-31T05:00:22+00:00",
+      "last": "2026-12-31T17:55:59+00:00",
       "items": [
+        {
+          "id": "q7bz4iINJHo",
+          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+          "title": "5 wydarzeń, które zmieniły rynek w 2026 roku. Wojna i podwyżki stóp, a S&P 500 i tak na plusie!",
+          "published": "2026-12-31T17:55:59+00:00",
+          "claim": "Agenci AI zużywają obecnie osiem razy więcej tokenów niż ludzie",
+          "t": "8:53",
+          "url": "https://podcast-digest.novvicki.pl/o/q7bz4iINJHo?t=533&s=site&k=moment"
+        },
         {
           "id": "h3dtXOPqq8M",
           "channel": "Kanał Otwarty",
@@ -772,9 +781,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 63,
+      "hype": 65,
       "impact": 62,
-      "description": "Sztuczna inteligencja wpływa na rynek pracy, naukę i geopolitykę, niosąc zarówno szanse w diagnostyce medycznej, jak i zagrożenia w postaci cyberataków czy fałszywych danych. Wpływa na giełdę poprzez popyt na moc obliczeniową i błędne klasyfikacje spółek."
+      "description": "Sztuczna inteligencja wpływa na rynek pracy, naukę i cyberbezpieczeństwo, wykazując potencjał w diagnostyce medycznej oraz dowodzeniu hipotez. Wskazano na różnice między boomem AI a bańką dot com oraz na ryzyka związane z fałszywymi danymi i zużyciem tokenów."
     },
     {
       "name": "Obronność Polski",
@@ -5087,6 +5096,74 @@
       "description": "USA zaatakowały port w Hawanie oraz fabrykę dronów, by uderzyć w wpływy Chin, Rosji i Iranu. Podcasty różnią się w ocenie motywów, wskazując na chęć przejęcia gospodarki lub demonstrację siły."
     },
     {
+      "name": "Relacje USA i Iranu",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 6,
+      "channels": 4,
+      "first": "2026-12-18T14:48:49+00:00",
+      "last": "2026-12-31T17:55:59+00:00",
+      "items": [
+        {
+          "id": "q7bz4iINJHo",
+          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+          "title": "5 wydarzeń, które zmieniły rynek w 2026 roku. Wojna i podwyżki stóp, a S&P 500 i tak na plusie!",
+          "published": "2026-12-31T17:55:59+00:00",
+          "claim": "Wojna USA i Izraela z Iranem spowodowała wzrost ceny ropy do 118 dolarów",
+          "t": "3:36",
+          "url": "https://podcast-digest.novvicki.pl/o/q7bz4iINJHo?t=216&s=site&k=moment"
+        },
+        {
+          "id": "ibKbR-AsKrg",
+          "channel": "HISTORIA REALNA",
+          "title": "Atak na Mar-a-Lago? Izrael zachęcił Trumpa do uderzenia na Kubę?-Mariusz Borkowski i Piotr Zychowicz",
+          "published": "2026-12-30T12:30:38+00:00",
+          "claim": "Izraelski wywiad nakłaniał Trumpa do uderzenia na Iran",
+          "t": "4:07",
+          "url": "https://podcast-digest.novvicki.pl/o/ibKbR-AsKrg?t=247&s=site&k=moment"
+        },
+        {
+          "id": "IUdb6MmKIVM",
+          "channel": "Kanał Otwarty",
+          "title": "Płk Piotr Lewandowski podsumowuje 2026: Rosja nie radzi sobie z Ukrainą, USA z Iranem",
+          "published": "2026-12-29T16:00:10+00:00",
+          "claim": "Strategia bez wysyłania żołnierzy na ziemię uniemożliwiła USA pokonanie Iranu",
+          "t": "26:43",
+          "url": "https://podcast-digest.novvicki.pl/o/IUdb6MmKIVM?t=1603&s=site&k=moment"
+        },
+        {
+          "id": "6Dilv8OZ7_k",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "USA zaatakowały Kubę. Trump rozpoczą kolejną wojnę? Dlaczego uderzył? Raport M. Lachowskiego.",
+          "published": "2026-12-28T19:29:09+00:00",
+          "claim": "Atak na Kubę może być próbą odwrócenia uwagi od problemów prezydenta w Iranie",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/6Dilv8OZ7_k?s=site&k=start"
+        },
+        {
+          "id": "p8zbqFnjg7M",
+          "channel": "HISTORIA REALNA",
+          "title": "Prognoza na 2027! Czy Rosja zaatakuje? Królewiec będzie polski? - Jacek Bartosiak i Piotr Zychowicz",
+          "published": "2026-12-23T09:19:43+00:00",
+          "claim": "Wojna z Iranem obnażyła brak zdolności USA do projekcji siły",
+          "t": "40:07",
+          "url": "https://podcast-digest.novvicki.pl/o/p8zbqFnjg7M?t=2407&s=site&k=moment"
+        },
+        {
+          "id": "XD0LerYqkCs",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
+          "published": "2026-12-18T14:48:49+00:00",
+          "claim": "Rozwój Bliskiego Wschodu zależy od osiągnięcia porozumienia między USA a Iranem",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=86&s=site&k=start"
+        }
+      ],
+      "hype": 12,
+      "impact": 31,
+      "description": "Relacje USA i Iranu wiążą się z konfliktami zbrojnymi, wzrostem cen ropy oraz brakiem zdolności USA do projekcji siły. Podcasty wskazują na wpływ wywiadu Izraela na Trumpa oraz zależność rozwoju Bliskiego Wschodu od porozumienia obu stron."
+    },
+    {
       "name": "Bezpieczeństwo państw bałtyckich",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -5153,65 +5230,6 @@
       "hype": 12,
       "impact": 23,
       "description": "Podcasty wskazują na zagrożenie atakami Rosji na państwa bałtyckie, szczególnie na Łotwę, oraz możliwość testowania spójności NATO. Wspominają o prorosyjskich sympatiach w Dyneburgu i polskiej gotowości do wsparcia obronności Litwy."
-    },
-    {
-      "name": "Relacje USA i Iranu",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 5,
-      "channels": 3,
-      "first": "2026-12-18T14:48:49+00:00",
-      "last": "2026-12-30T12:30:38+00:00",
-      "items": [
-        {
-          "id": "ibKbR-AsKrg",
-          "channel": "HISTORIA REALNA",
-          "title": "Atak na Mar-a-Lago? Izrael zachęcił Trumpa do uderzenia na Kubę?-Mariusz Borkowski i Piotr Zychowicz",
-          "published": "2026-12-30T12:30:38+00:00",
-          "claim": "Izraelski wywiad nakłaniał Trumpa do uderzenia na Iran",
-          "t": "4:07",
-          "url": "https://podcast-digest.novvicki.pl/o/ibKbR-AsKrg?t=247&s=site&k=moment"
-        },
-        {
-          "id": "IUdb6MmKIVM",
-          "channel": "Kanał Otwarty",
-          "title": "Płk Piotr Lewandowski podsumowuje 2026: Rosja nie radzi sobie z Ukrainą, USA z Iranem",
-          "published": "2026-12-29T16:00:10+00:00",
-          "claim": "Strategia bez wysyłania żołnierzy na ziemię uniemożliwiła USA pokonanie Iranu",
-          "t": "26:43",
-          "url": "https://podcast-digest.novvicki.pl/o/IUdb6MmKIVM?t=1603&s=site&k=moment"
-        },
-        {
-          "id": "6Dilv8OZ7_k",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "USA zaatakowały Kubę. Trump rozpoczą kolejną wojnę? Dlaczego uderzył? Raport M. Lachowskiego.",
-          "published": "2026-12-28T19:29:09+00:00",
-          "claim": "Atak na Kubę może być próbą odwrócenia uwagi od problemów prezydenta w Iranie",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/6Dilv8OZ7_k?s=site&k=start"
-        },
-        {
-          "id": "p8zbqFnjg7M",
-          "channel": "HISTORIA REALNA",
-          "title": "Prognoza na 2027! Czy Rosja zaatakuje? Królewiec będzie polski? - Jacek Bartosiak i Piotr Zychowicz",
-          "published": "2026-12-23T09:19:43+00:00",
-          "claim": "Wojna z Iranem obnażyła brak zdolności USA do projekcji siły",
-          "t": "40:07",
-          "url": "https://podcast-digest.novvicki.pl/o/p8zbqFnjg7M?t=2407&s=site&k=moment"
-        },
-        {
-          "id": "XD0LerYqkCs",
-          "channel": "Kanał Otwarty",
-          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
-          "published": "2026-12-18T14:48:49+00:00",
-          "claim": "Rozwój Bliskiego Wschodu zależy od osiągnięcia porozumienia między USA a Iranem",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=86&s=site&k=start"
-        }
-      ],
-      "hype": 10,
-      "impact": 23,
-      "description": "Podcasty wskazują na problemy USA w projekcji siły i pokonaniu Iranu oraz wpływ izraelskiego wywiadu na decyzje Trumpa. Pojawiają się opinie o konieczności porozumienia dla rozwoju regionu oraz o próbach odwrócenia uwagi od problemów w Iranie."
     },
     {
       "name": "Działalność WOŚP",
@@ -5481,6 +5499,38 @@
       "hype": 4,
       "impact": 15,
       "description": "Nadmierna opieka matki buduje bierność i zależność syna, natomiast w innym przypadku występuje decyzja o nieotwieraniu listu od ojca."
+    },
+    {
+      "name": "Rezerwa Federalna",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-29T05:00:28+00:00",
+      "last": "2026-12-31T17:55:59+00:00",
+      "items": [
+        {
+          "id": "q7bz4iINJHo",
+          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+          "title": "5 wydarzeń, które zmieniły rynek w 2026 roku. Wojna i podwyżki stóp, a S&P 500 i tak na plusie!",
+          "published": "2026-12-31T17:55:59+00:00",
+          "claim": "Nominacja Kevina Warsha na szefa Fed doprowadziła do spadku srebra o 31%",
+          "t": "6:24",
+          "url": "https://podcast-digest.novvicki.pl/o/q7bz4iINJHo?t=384&s=site&k=moment"
+        },
+        {
+          "id": "T2NDwbb45ak",
+          "channel": "Kanał Otwarty",
+          "title": "29.12: Wybory w Serbii, Słowacja a Rosja, Putin kontra Polska, USA atakuje Kubę, Trump vs Fed",
+          "published": "2026-12-29T05:00:28+00:00",
+          "claim": "Donald Trump uznaje Rezerwę Federalną za największego wroga amerykańskiej gospodarki",
+          "t": "6:00",
+          "url": "https://podcast-digest.novvicki.pl/o/T2NDwbb45ak?t=360&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 15,
+      "description": "Podcasty wskazują na negatywny wpływ Rezerwy Federalnej, wspominając o spadku srebra po nominacji Kevina Warsha oraz uznaniu Fed za największego wroga gospodarki przez Donalda Trumpa."
     },
     {
       "name": "Sytuacja w Iraku",
@@ -6024,6 +6074,29 @@
       "description": ""
     },
     {
+      "name": "Kult Stalina",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2026-12-25T18:00:11+00:00",
+      "last": "2026-12-25T18:00:11+00:00",
+      "items": [
+        {
+          "id": "HhUaJj9bXU4",
+          "channel": "TERAZ WP",
+          "title": "Dlaczego odeszła z \"Kabaretu Moralnego Niepokoju\" | Katarzyna Pakosińska | TERAZ Korościel #13",
+          "published": "2026-12-25T18:00:11+00:00",
+          "claim": "W Gruzji wciąż istnieje muzeum Stalina i kult jego osoby",
+          "t": "1:00:22",
+          "url": "https://podcast-digest.novvicki.pl/o/HhUaJj9bXU4?t=3622&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Mateusz Morawiecki",
       "world": "Polityka w Polsce",
       "ring": "NEXT",
@@ -6086,29 +6159,6 @@
           "claim": "Nomenklatura tworzyła spółki z kapitałem mieszanym do wypompowywania zysków z firm",
           "t": "44:03",
           "url": "https://podcast-digest.novvicki.pl/o/PFejiaqdjhc?t=2643&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Rezerwa Federalna",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-29T05:00:28+00:00",
-      "last": "2026-12-29T05:00:28+00:00",
-      "items": [
-        {
-          "id": "T2NDwbb45ak",
-          "channel": "Kanał Otwarty",
-          "title": "29.12: Wybory w Serbii, Słowacja a Rosja, Putin kontra Polska, USA atakuje Kubę, Trump vs Fed",
-          "published": "2026-12-29T05:00:28+00:00",
-          "claim": "Donald Trump uznaje Rezerwę Federalną za największego wroga amerykańskiej gospodarki",
-          "t": "6:00",
-          "url": "https://podcast-digest.novvicki.pl/o/T2NDwbb45ak?t=360&s=site&k=moment"
         }
       ],
       "hype": 2,
