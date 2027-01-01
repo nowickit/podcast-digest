@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T23:18:59+00:00",
+  "updated": "2027-01-01T10:21:35+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -2265,6 +2265,110 @@
       "hype": 20,
       "impact": 46,
       "description": "Podcasty wskazują na niską przestępczość i wysoką czystość Polski, co potwierdzają zagraniczni influencerzy oraz Donald Trump. Pojawiają się jednak problemy z odpornością państwa na kryzysy, braki kadrowe w szpitalach oraz potrzeba poprawy bezpieczeństwa na drogach."
+    },
+    {
+      "name": "Interwencja USA na Kubie",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 10,
+      "channels": 3,
+      "first": "2026-12-18T09:46:30+00:00",
+      "last": "2026-12-30T14:20:00+00:00",
+      "items": [
+        {
+          "id": "197Ujan7m-4",
+          "channel": "Kanał Otwarty",
+          "title": "Andrew Michta: Rozmowy o Ukrainie bez Polski? Trump atakuje Kubę a Rosja przetestuje NATO? LIVE",
+          "published": "2026-12-30T14:20:00+00:00",
+          "claim": "Trump zaatakował Kubę w celu usunięcia wpływów Chin i Rosji oraz zademonstrowania siły",
+          "t": "2:32",
+          "url": "https://podcast-digest.novvicki.pl/o/197Ujan7m-4?t=152&s=site&k=moment"
+        },
+        {
+          "id": "ibKbR-AsKrg",
+          "channel": "HISTORIA REALNA",
+          "title": "Atak na Mar-a-Lago? Izrael zachęcił Trumpa do uderzenia na Kubę?-Mariusz Borkowski i Piotr Zychowicz",
+          "published": "2026-12-30T12:30:38+00:00",
+          "claim": "Atak na Kubę mógł służyć jako pretekst do przejęcia jej gospodarki",
+          "t": "33:23",
+          "url": "https://podcast-digest.novvicki.pl/o/ibKbR-AsKrg?t=2003&s=site&k=moment"
+        },
+        {
+          "id": "ZCAV2vb4WG0",
+          "channel": "Kanał Otwarty",
+          "title": "30.12: Szef ONZ potępił atak USA na Kubę, Włochy nie przekażą Ukrainie nowej broni, Hiszpania",
+          "published": "2026-12-30T05:00:26+00:00",
+          "claim": "Szef ONZ potępił atak USA na Kubę za złamanie prawa międzynarodowego",
+          "t": "0:57",
+          "url": "https://podcast-digest.novvicki.pl/o/ZCAV2vb4WG0?t=57&s=site&k=moment"
+        },
+        {
+          "id": "3DRM3fU9x2c",
+          "channel": "HISTORIA REALNA",
+          "title": "Ściema Trumpa! Drony Kuby nie zagrażały USA? Dlaczego Putin nie dzwoni do Polski? - Piotr Zychowicz",
+          "published": "2026-12-29T15:03:27+00:00",
+          "claim": "Atak na Kubę oparto na fałszywym pretekście zagrożenia dronami, by uderzyć w bazy wywiadowcze Chin i Rosji",
+          "t": "21:57",
+          "url": "https://podcast-digest.novvicki.pl/o/3DRM3fU9x2c?t=1317&s=site&k=moment"
+        },
+        {
+          "id": "T2NDwbb45ak",
+          "channel": "Kanał Otwarty",
+          "title": "29.12: Wybory w Serbii, Słowacja a Rosja, Putin kontra Polska, USA atakuje Kubę, Trump vs Fed",
+          "published": "2026-12-29T05:00:28+00:00",
+          "claim": "USA zaatakowały cele wojskowe na Kubie, co spowodowało zerwanie stosunków dyplomatycznych",
+          "t": "0:54",
+          "url": "https://podcast-digest.novvicki.pl/o/T2NDwbb45ak?t=54&s=site&k=moment"
+        },
+        {
+          "id": "6Dilv8OZ7_k",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "USA zaatakowały Kubę. Trump rozpoczą kolejną wojnę? Dlaczego uderzył? Raport M. Lachowskiego.",
+          "published": "2026-12-28T19:29:09+00:00",
+          "claim": "USA przeprowadziły atak czterema myśliwcami F-35 w celu zniszczenia programu dronów bojowych",
+          "t": "0:01",
+          "url": "https://podcast-digest.novvicki.pl/o/6Dilv8OZ7_k?t=1&s=site&k=moment"
+        },
+        {
+          "id": "1dglFduDOoA",
+          "channel": "HISTORIA REALNA",
+          "title": "Nowa wojna Trumpa! Kuba zaatakuje Florydę? Polska (znowu) nie zestrzeliła drona! Budzisz i Zychowicz",
+          "published": "2026-12-28T19:00:09+00:00",
+          "claim": "Trump zaatakował port w Hawanie oraz fabrykę dronów z Rosji i Iranu",
+          "t": "6:15",
+          "url": "https://podcast-digest.novvicki.pl/o/1dglFduDOoA?t=375&s=site&k=moment"
+        },
+        {
+          "id": "KUMzc1psBno",
+          "channel": "Kanał Otwarty",
+          "title": "Trump uderzył w Hawanę. Czy to początek końca komunistycznej Kuby? Tomasz Surdel",
+          "published": "2026-12-28T16:00:09+00:00",
+          "claim": "Stany Zjednoczone zbombardowały port w Hawanie oraz fabrykę lub skład dronów",
+          "t": "0:51",
+          "url": "https://podcast-digest.novvicki.pl/o/KUMzc1psBno?t=51&s=site&k=moment"
+        },
+        {
+          "id": "jeUeiiz2h58",
+          "channel": "HISTORIA REALNA",
+          "title": "Bomby na Hawanę! Dlaczego Trump to zrobił? Reżim upadnie? — Piotr Zychowicz LIVE",
+          "published": "2026-12-28T08:52:32+00:00",
+          "claim": "USA przeprowadziły 32 precyzyjne uderzenia na kubańskie obiekty wojskowe i stocznię w Hawanie",
+          "t": "5:53",
+          "url": "https://podcast-digest.novvicki.pl/o/jeUeiiz2h58?t=353&s=site&k=moment"
+        },
+        {
+          "id": "_IDJ68FtmXo",
+          "channel": "HISTORIA REALNA",
+          "title": "USA szykują atak! Kuba nowym celem agresji? Most Krymski znowu w ogniu! - Piotr Zychowicz",
+          "published": "2026-12-18T09:46:30+00:00",
+          "claim": "Amerykanie przerzucają komandosów do bazy Guantanamo w celu zmiany reżimu na Kubie",
+          "t": "6:12",
+          "url": "https://podcast-digest.novvicki.pl/o/_IDJ68FtmXo?t=372&s=site&k=moment"
+        }
+      ],
+      "hype": 20,
+      "impact": 23,
+      "description": "USA zaatakowały port w Hawanie oraz fabrykę dronów, by uderzyć w wpływy Chin, Rosji i Iranu. Podcasty różnią się w ocenie motywów, wskazując na chęć przejęcia gospodarki lub demonstrację siły."
     },
     {
       "name": "Rosyjska propaganda",
@@ -5122,110 +5226,6 @@
       "hype": 4,
       "impact": 8,
       "description": "Podcasty informują o wymianach jeńców na granicy białorusko ukraińskiej obejmującej 2004 osoby oraz o największej w historii wojny wymianie 3404 osób."
-    },
-    {
-      "name": "Interwencja USA na Kubie",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 10,
-      "channels": 3,
-      "first": "2026-12-18T09:46:30+00:00",
-      "last": "2026-12-30T14:20:00+00:00",
-      "items": [
-        {
-          "id": "197Ujan7m-4",
-          "channel": "Kanał Otwarty",
-          "title": "Andrew Michta: Rozmowy o Ukrainie bez Polski? Trump atakuje Kubę a Rosja przetestuje NATO? LIVE",
-          "published": "2026-12-30T14:20:00+00:00",
-          "claim": "Trump zaatakował Kubę w celu usunięcia wpływów Chin i Rosji oraz zademonstrowania siły",
-          "t": "2:32",
-          "url": "https://podcast-digest.novvicki.pl/o/197Ujan7m-4?t=152&s=site&k=moment"
-        },
-        {
-          "id": "ibKbR-AsKrg",
-          "channel": "HISTORIA REALNA",
-          "title": "Atak na Mar-a-Lago? Izrael zachęcił Trumpa do uderzenia na Kubę?-Mariusz Borkowski i Piotr Zychowicz",
-          "published": "2026-12-30T12:30:38+00:00",
-          "claim": "Atak na Kubę mógł służyć jako pretekst do przejęcia jej gospodarki",
-          "t": "33:23",
-          "url": "https://podcast-digest.novvicki.pl/o/ibKbR-AsKrg?t=2003&s=site&k=moment"
-        },
-        {
-          "id": "ZCAV2vb4WG0",
-          "channel": "Kanał Otwarty",
-          "title": "30.12: Szef ONZ potępił atak USA na Kubę, Włochy nie przekażą Ukrainie nowej broni, Hiszpania",
-          "published": "2026-12-30T05:00:26+00:00",
-          "claim": "Szef ONZ potępił atak USA na Kubę za złamanie prawa międzynarodowego",
-          "t": "0:57",
-          "url": "https://podcast-digest.novvicki.pl/o/ZCAV2vb4WG0?t=57&s=site&k=moment"
-        },
-        {
-          "id": "3DRM3fU9x2c",
-          "channel": "HISTORIA REALNA",
-          "title": "Ściema Trumpa! Drony Kuby nie zagrażały USA? Dlaczego Putin nie dzwoni do Polski? - Piotr Zychowicz",
-          "published": "2026-12-29T15:03:27+00:00",
-          "claim": "Atak na Kubę oparto na fałszywym pretekście zagrożenia dronami, by uderzyć w bazy wywiadowcze Chin i Rosji",
-          "t": "21:57",
-          "url": "https://podcast-digest.novvicki.pl/o/3DRM3fU9x2c?t=1317&s=site&k=moment"
-        },
-        {
-          "id": "T2NDwbb45ak",
-          "channel": "Kanał Otwarty",
-          "title": "29.12: Wybory w Serbii, Słowacja a Rosja, Putin kontra Polska, USA atakuje Kubę, Trump vs Fed",
-          "published": "2026-12-29T05:00:28+00:00",
-          "claim": "USA zaatakowały cele wojskowe na Kubie, co spowodowało zerwanie stosunków dyplomatycznych",
-          "t": "0:54",
-          "url": "https://podcast-digest.novvicki.pl/o/T2NDwbb45ak?t=54&s=site&k=moment"
-        },
-        {
-          "id": "6Dilv8OZ7_k",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "USA zaatakowały Kubę. Trump rozpoczą kolejną wojnę? Dlaczego uderzył? Raport M. Lachowskiego.",
-          "published": "2026-12-28T19:29:09+00:00",
-          "claim": "USA przeprowadziły atak czterema myśliwcami F-35 w celu zniszczenia programu dronów bojowych",
-          "t": "0:01",
-          "url": "https://podcast-digest.novvicki.pl/o/6Dilv8OZ7_k?t=1&s=site&k=moment"
-        },
-        {
-          "id": "1dglFduDOoA",
-          "channel": "HISTORIA REALNA",
-          "title": "Nowa wojna Trumpa! Kuba zaatakuje Florydę? Polska (znowu) nie zestrzeliła drona! Budzisz i Zychowicz",
-          "published": "2026-12-28T19:00:09+00:00",
-          "claim": "Trump zaatakował port w Hawanie oraz fabrykę dronów z Rosji i Iranu",
-          "t": "6:15",
-          "url": "https://podcast-digest.novvicki.pl/o/1dglFduDOoA?t=375&s=site&k=moment"
-        },
-        {
-          "id": "KUMzc1psBno",
-          "channel": "Kanał Otwarty",
-          "title": "Trump uderzył w Hawanę. Czy to początek końca komunistycznej Kuby? Tomasz Surdel",
-          "published": "2026-12-28T16:00:09+00:00",
-          "claim": "Stany Zjednoczone zbombardowały port w Hawanie oraz fabrykę lub skład dronów",
-          "t": "0:51",
-          "url": "https://podcast-digest.novvicki.pl/o/KUMzc1psBno?t=51&s=site&k=moment"
-        },
-        {
-          "id": "jeUeiiz2h58",
-          "channel": "HISTORIA REALNA",
-          "title": "Bomby na Hawanę! Dlaczego Trump to zrobił? Reżim upadnie? — Piotr Zychowicz LIVE",
-          "published": "2026-12-28T08:52:32+00:00",
-          "claim": "USA przeprowadziły 32 precyzyjne uderzenia na kubańskie obiekty wojskowe i stocznię w Hawanie",
-          "t": "5:53",
-          "url": "https://podcast-digest.novvicki.pl/o/jeUeiiz2h58?t=353&s=site&k=moment"
-        },
-        {
-          "id": "_IDJ68FtmXo",
-          "channel": "HISTORIA REALNA",
-          "title": "USA szykują atak! Kuba nowym celem agresji? Most Krymski znowu w ogniu! - Piotr Zychowicz",
-          "published": "2026-12-18T09:46:30+00:00",
-          "claim": "Amerykanie przerzucają komandosów do bazy Guantanamo w celu zmiany reżimu na Kubie",
-          "t": "6:12",
-          "url": "https://podcast-digest.novvicki.pl/o/_IDJ68FtmXo?t=372&s=site&k=moment"
-        }
-      ],
-      "hype": 20,
-      "impact": 23,
-      "description": "USA zaatakowały port w Hawanie oraz fabrykę dronów, by uderzyć w wpływy Chin, Rosji i Iranu. Podcasty różnią się w ocenie motywów, wskazując na chęć przejęcia gospodarki lub demonstrację siły."
     },
     {
       "name": "Relacje USA i Iranu",
