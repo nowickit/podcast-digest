@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-31T19:17:13+00:00",
+  "updated": "2027-01-01T12:31:40+00:00",
   "items": [
+    {
+      "id": "bn8jyjA3AJA",
+      "channel": "Nie wiem, ale się dowiem!",
+      "title": "Tak Nestle niszczy świat i ludzi.",
+      "duration": 1905,
+      "url": "https://podcast-digest.novvicki.pl/o/bn8jyjA3AJA?s=site&k=start",
+      "start": "2:58",
+      "start_s": 178,
+      "start_url": "https://podcast-digest.novvicki.pl/o/bn8jyjA3AJA?t=178&s=site&k=start",
+      "summary": "Odcinek analizuje liczne skandale związane z działalnością koncernu Nestlé, od wyzysku dzieci po szkodliwy marketing mleka modyfikowanego. Autor wyciąga wniosek, że świadoma presja konsumencka i bojkoty mogą zmusić nawet największe korporacje do zmiany szkodliwych praktyk.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł używa mocnych sformułowań, ale odcinek potwierdza tezy o szkodliwości działań firmy.",
+      "thumbnail_text": "",
+      "thumbnail_answer": "",
+      "thumbnail_t": "",
+      "thumbnail_link": "",
+      "published": "2027-01-01T11:36:45+00:00",
+      "highlights": [
+        {
+          "t": "9:23",
+          "url": "https://podcast-digest.novvicki.pl/o/bn8jyjA3AJA?t=563&s=site&k=moment",
+          "topic": "Agresywny marketing mleka modyfikowanego doprowadził do milionów zgonów niemowląt.",
+          "replayed": false
+        },
+        {
+          "t": "14:03",
+          "url": "https://podcast-digest.novvicki.pl/o/bn8jyjA3AJA?t=843&s=site&k=moment",
+          "topic": "Koncern dodaje cukier do żywności dla niemowląt w biedniejszych krajach.",
+          "replayed": false
+        },
+        {
+          "t": "16:07",
+          "url": "https://podcast-digest.novvicki.pl/o/bn8jyjA3AJA?t=967&s=site&k=moment",
+          "topic": "Na plantacjach kakao w Afryce Zachodniej wykorzystuje się pracę dzieci.",
+          "replayed": false
+        },
+        {
+          "t": "25:00",
+          "url": "https://podcast-digest.novvicki.pl/o/bn8jyjA3AJA?t=1500&s=site&k=moment",
+          "topic": "Skażone bakterią E. coli pizze Buitoni spowodowały śmierć dzieci we Francji.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "q7bz4iINJHo",
       "channel": "Piotr Cymcyk - Merytorycznie o Finansach",

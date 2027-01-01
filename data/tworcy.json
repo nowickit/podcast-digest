@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T19:17:13+00:00",
+  "updated": "2027-01-01T12:31:40+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -117,22 +117,22 @@
     },
     {
       "channel": "Nie wiem, ale się dowiem!",
-      "episodes": 17,
-      "rated": 17,
+      "episodes": 18,
+      "rated": 18,
       "clickbait": {
         "nie": 1,
-        "trochę": 13,
+        "trochę": 14,
         "tak": 3
       },
-      "tracked": 18,
+      "tracked": 19,
       "title_changed": 6,
-      "thumb_tracked": 17,
+      "thumb_tracked": 18,
       "thumb_changed": 0,
       "direct_starts": 1,
-      "last_published": "2026-12-28T18:32:45+00:00",
+      "last_published": "2027-01-01T11:36:45+00:00",
       "clickbait_index": 56,
-      "avg_start_s": 129,
-      "avg_duration_s": 2262
+      "avg_start_s": 132,
+      "avg_duration_s": 2242
     },
     {
       "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
