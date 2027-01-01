@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T13:49:22+00:00",
+  "updated": "2027-01-01T14:50:06+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -2665,6 +2665,83 @@
       "description": "Rekomendowana jest dywersyfikacja portfela poprzez akcje, obligacje i złoto, co ogranicza spadki w kryzysie. Podkreślono znaczenie dyscypliny w utrzymaniu strategii oraz długoterminowe inwestowanie w niedoszacowane spółki."
     },
     {
+      "name": "Relacje USA i Iranu",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 7,
+      "channels": 4,
+      "first": "2026-12-18T14:48:49+00:00",
+      "last": "2027-01-01T12:00:30+00:00",
+      "items": [
+        {
+          "id": "Sxm_Y3-S3Vc",
+          "channel": "Kanał Otwarty",
+          "title": "USA przegrały wojnę z Iranem? Płk Piotr Lewandowski wskazuje błędy Trumpa - fragment nagrania",
+          "published": "2027-01-01T12:00:30+00:00",
+          "claim": "Stany Zjednoczone poniosły strategiczną porażkę ponieważ nie osiągnęły celu politycznego i nie złamały Iranu",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/Sxm_Y3-S3Vc?t=34&s=site&k=start"
+        },
+        {
+          "id": "q7bz4iINJHo",
+          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+          "title": "5 wydarzeń, które zmieniły rynek w 2026 roku. Wojna i podwyżki stóp, a S&P 500 i tak na plusie!",
+          "published": "2026-12-31T17:55:59+00:00",
+          "claim": "Wojna USA i Izraela z Iranem spowodowała wzrost ceny ropy do 118 dolarów",
+          "t": "3:36",
+          "url": "https://podcast-digest.novvicki.pl/o/q7bz4iINJHo?t=216&s=site&k=moment"
+        },
+        {
+          "id": "ibKbR-AsKrg",
+          "channel": "HISTORIA REALNA",
+          "title": "Atak na Mar-a-Lago? Izrael zachęcił Trumpa do uderzenia na Kubę?-Mariusz Borkowski i Piotr Zychowicz",
+          "published": "2026-12-30T12:30:38+00:00",
+          "claim": "Izraelski wywiad nakłaniał Trumpa do uderzenia na Iran",
+          "t": "4:07",
+          "url": "https://podcast-digest.novvicki.pl/o/ibKbR-AsKrg?t=247&s=site&k=moment"
+        },
+        {
+          "id": "IUdb6MmKIVM",
+          "channel": "Kanał Otwarty",
+          "title": "Płk Piotr Lewandowski podsumowuje 2026: Rosja nie radzi sobie z Ukrainą, USA z Iranem",
+          "published": "2026-12-29T16:00:10+00:00",
+          "claim": "Strategia bez wysyłania żołnierzy na ziemię uniemożliwiła USA pokonanie Iranu",
+          "t": "26:43",
+          "url": "https://podcast-digest.novvicki.pl/o/IUdb6MmKIVM?t=1603&s=site&k=moment"
+        },
+        {
+          "id": "6Dilv8OZ7_k",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "USA zaatakowały Kubę. Trump rozpoczą kolejną wojnę? Dlaczego uderzył? Raport M. Lachowskiego.",
+          "published": "2026-12-28T19:29:09+00:00",
+          "claim": "Atak na Kubę może być próbą odwrócenia uwagi od problemów prezydenta w Iranie",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/6Dilv8OZ7_k?s=site&k=start"
+        },
+        {
+          "id": "p8zbqFnjg7M",
+          "channel": "HISTORIA REALNA",
+          "title": "Prognoza na 2027! Czy Rosja zaatakuje? Królewiec będzie polski? - Jacek Bartosiak i Piotr Zychowicz",
+          "published": "2026-12-23T09:19:43+00:00",
+          "claim": "Wojna z Iranem obnażyła brak zdolności USA do projekcji siły",
+          "t": "40:07",
+          "url": "https://podcast-digest.novvicki.pl/o/p8zbqFnjg7M?t=2407&s=site&k=moment"
+        },
+        {
+          "id": "XD0LerYqkCs",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
+          "published": "2026-12-18T14:48:49+00:00",
+          "claim": "Rozwój Bliskiego Wschodu zależy od osiągnięcia porozumienia między USA a Iranem",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=86&s=site&k=start"
+        }
+      ],
+      "hype": 14,
+      "impact": 31,
+      "description": "Podcasty wskazują na strategiczną porażkę USA w Iranie oraz brak zdolności do projekcji siły, co wpłynęło na wzrost cen ropy. Pojawiają się różnice w ocenie przyczyn tych zdarzeń, od błędnej strategii wojskowej po wpływ izraelskiego wywiadu."
+    },
+    {
       "name": "Męskość",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
@@ -4853,6 +4930,38 @@
       "description": "W Jaworznie powstanie centrum produkcji samochodów elektrycznych, jednak pojawia się niechęć do ich użytkowania na trasach."
     },
     {
+      "name": "Sytuacja w Iraku",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-18T14:48:49+00:00",
+      "last": "2026-12-29T18:00:06+00:00",
+      "items": [
+        {
+          "id": "bQgregednz8",
+          "channel": "TERAZ WP",
+          "title": "Operator GROM o misji w Iraku i Afganistanie || Mjr rez. Krzysztof Puwalski I TERAZ Wyżga #14",
+          "published": "2026-12-29T18:00:06+00:00",
+          "claim": "Major Puwalski uratował generała Tyszkiewicza przed atakiem przeciwników w Iraku.",
+          "t": "12:31",
+          "url": "https://podcast-digest.novvicki.pl/o/bQgregednz8?t=751&s=site&k=moment"
+        },
+        {
+          "id": "XD0LerYqkCs",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
+          "published": "2026-12-18T14:48:49+00:00",
+          "claim": "W Iraku trwa proces rozbrajania trzech brygad katajeb Hezbollah",
+          "t": "44:54",
+          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=2694&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 15,
+      "description": "Podcasty informują o ratowaniu generała Tyszkiewicza przez majora Puwalskiego oraz o procesie rozbrajania trzech brygad katajeb Hezbollah. Materiały nie wykazują punktów wspólnych ani różnic w przekazie."
+    },
+    {
       "name": "Terapia testosteronem",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
@@ -5237,83 +5346,6 @@
       "description": "Podcasty informują o wymianach jeńców na granicy białorusko ukraińskiej obejmującej 2004 osoby oraz o największej w historii wojny wymianie 3404 osób."
     },
     {
-      "name": "Relacje USA i Iranu",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 7,
-      "channels": 4,
-      "first": "2026-12-18T14:48:49+00:00",
-      "last": "2027-01-01T12:00:30+00:00",
-      "items": [
-        {
-          "id": "Sxm_Y3-S3Vc",
-          "channel": "Kanał Otwarty",
-          "title": "USA przegrały wojnę z Iranem? Płk Piotr Lewandowski wskazuje błędy Trumpa - fragment nagrania",
-          "published": "2027-01-01T12:00:30+00:00",
-          "claim": "Stany Zjednoczone poniosły strategiczną porażkę ponieważ nie osiągnęły celu politycznego i nie złamały Iranu",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/Sxm_Y3-S3Vc?t=34&s=site&k=start"
-        },
-        {
-          "id": "q7bz4iINJHo",
-          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
-          "title": "5 wydarzeń, które zmieniły rynek w 2026 roku. Wojna i podwyżki stóp, a S&P 500 i tak na plusie!",
-          "published": "2026-12-31T17:55:59+00:00",
-          "claim": "Wojna USA i Izraela z Iranem spowodowała wzrost ceny ropy do 118 dolarów",
-          "t": "3:36",
-          "url": "https://podcast-digest.novvicki.pl/o/q7bz4iINJHo?t=216&s=site&k=moment"
-        },
-        {
-          "id": "ibKbR-AsKrg",
-          "channel": "HISTORIA REALNA",
-          "title": "Atak na Mar-a-Lago? Izrael zachęcił Trumpa do uderzenia na Kubę?-Mariusz Borkowski i Piotr Zychowicz",
-          "published": "2026-12-30T12:30:38+00:00",
-          "claim": "Izraelski wywiad nakłaniał Trumpa do uderzenia na Iran",
-          "t": "4:07",
-          "url": "https://podcast-digest.novvicki.pl/o/ibKbR-AsKrg?t=247&s=site&k=moment"
-        },
-        {
-          "id": "IUdb6MmKIVM",
-          "channel": "Kanał Otwarty",
-          "title": "Płk Piotr Lewandowski podsumowuje 2026: Rosja nie radzi sobie z Ukrainą, USA z Iranem",
-          "published": "2026-12-29T16:00:10+00:00",
-          "claim": "Strategia bez wysyłania żołnierzy na ziemię uniemożliwiła USA pokonanie Iranu",
-          "t": "26:43",
-          "url": "https://podcast-digest.novvicki.pl/o/IUdb6MmKIVM?t=1603&s=site&k=moment"
-        },
-        {
-          "id": "6Dilv8OZ7_k",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "USA zaatakowały Kubę. Trump rozpoczą kolejną wojnę? Dlaczego uderzył? Raport M. Lachowskiego.",
-          "published": "2026-12-28T19:29:09+00:00",
-          "claim": "Atak na Kubę może być próbą odwrócenia uwagi od problemów prezydenta w Iranie",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/6Dilv8OZ7_k?s=site&k=start"
-        },
-        {
-          "id": "p8zbqFnjg7M",
-          "channel": "HISTORIA REALNA",
-          "title": "Prognoza na 2027! Czy Rosja zaatakuje? Królewiec będzie polski? - Jacek Bartosiak i Piotr Zychowicz",
-          "published": "2026-12-23T09:19:43+00:00",
-          "claim": "Wojna z Iranem obnażyła brak zdolności USA do projekcji siły",
-          "t": "40:07",
-          "url": "https://podcast-digest.novvicki.pl/o/p8zbqFnjg7M?t=2407&s=site&k=moment"
-        },
-        {
-          "id": "XD0LerYqkCs",
-          "channel": "Kanał Otwarty",
-          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
-          "published": "2026-12-18T14:48:49+00:00",
-          "claim": "Rozwój Bliskiego Wschodu zależy od osiągnięcia porozumienia między USA a Iranem",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=86&s=site&k=start"
-        }
-      ],
-      "hype": 14,
-      "impact": 31,
-      "description": "Podcasty wskazują na strategiczną porażkę USA w Iranie oraz brak zdolności do projekcji siły, co wpłynęło na wzrost cen ropy. Pojawiają się różnice w ocenie przyczyn tych zdarzeń, od błędnej strategii wojskowej po wpływ izraelskiego wywiadu."
-    },
-    {
       "name": "Bezpieczeństwo państw bałtyckich",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -5581,38 +5613,6 @@
       "hype": 4,
       "impact": 15,
       "description": "Podcasty wskazują na negatywny wpływ Rezerwy Federalnej, wspominając o spadku srebra po nominacji Kevina Warsha oraz uznaniu Fed za największego wroga gospodarki przez Donalda Trumpa."
-    },
-    {
-      "name": "Sytuacja w Iraku",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-12-18T14:48:49+00:00",
-      "last": "2026-12-29T18:00:06+00:00",
-      "items": [
-        {
-          "id": "bQgregednz8",
-          "channel": "TERAZ WP",
-          "title": "Operator GROM o misji w Iraku i Afganistanie || Mjr rez. Krzysztof Puwalski I TERAZ Wyżga #14",
-          "published": "2026-12-29T18:00:06+00:00",
-          "claim": "Major Puwalski uratował generała Tyszkiewicza przed atakiem przeciwników w Iraku.",
-          "t": "12:31",
-          "url": "https://podcast-digest.novvicki.pl/o/bQgregednz8?t=751&s=site&k=moment"
-        },
-        {
-          "id": "XD0LerYqkCs",
-          "channel": "Kanał Otwarty",
-          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
-          "published": "2026-12-18T14:48:49+00:00",
-          "claim": "W Iraku trwa proces rozbrajania trzech brygad katajeb Hezbollah",
-          "t": "44:54",
-          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=2694&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 15,
-      "description": "Podcasty informują o ratowaniu generała Tyszkiewicza przez majora Puwalskiego oraz o procesie rozbrajania trzech brygad katajeb Hezbollah. Materiały nie wykazują punktów wspólnych ani różnic w przekazie."
     },
     {
       "name": "Ambicje Chin",
