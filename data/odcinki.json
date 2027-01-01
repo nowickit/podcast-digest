@@ -1,6 +1,100 @@
 {
-  "updated": "2027-01-01T13:49:22+00:00",
+  "updated": "2027-01-01T20:34:37+00:00",
   "items": [
+    {
+      "id": "SBHA8Ju47kY",
+      "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+      "title": "Kto naprawdę zarabia na rewolucji AI? Nvidia to dopiero początek  | OFF COURSE #1",
+      "duration": 3563,
+      "url": "https://podcast-digest.novvicki.pl/o/SBHA8Ju47kY?s=site&k=start",
+      "start": "2:15",
+      "start_s": 135,
+      "start_url": "https://podcast-digest.novvicki.pl/o/SBHA8Ju47kY?t=135&s=site&k=start",
+      "summary": "Odcinek analizuje strukturę branży półprzewodników: od projektantów fabless po producentów sprzętu semicap. Głównym wnioskiem jest teza, że w długim terminie najtrwalsze przewagi konkurencyjne mają producenci sprzętu i fabryki, a nie projektanci chipów.",
+      "title_answer": "Zarabiają projektanci układów, tacy jak Nvidia i Broadcom, fabryki takie jak TSMC oraz dostawcy sprzętu do produkcji, w tym ASML. Najtrwalsze zyski generują jednak firmy z segmentu semicap i foundry ze względu na naturalne monopole i wysokie bariery wejścia.",
+      "title_answer_t": "52:31",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/SBHA8Ju47kY?t=3151&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura są sformułowane w sposób sensacyjny, ale treść merytorycznie odpowiada na postawione pytania.",
+      "thumbnail_text": "WSZYSTKO O CHIPACH AI NA KTÓRE SPÓŁKI STAWIAMY?",
+      "thumbnail_answer": "Autorzy stawiają na producentów sprzętu i fabryki, konkretnie na spółki ASML, Besi oraz TSMC, ponieważ posiadają one najtrwalsze przewagi konkurencyjne i działają jako naturalne monopole.",
+      "thumbnail_t": "52:31",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/SBHA8Ju47kY?t=3151&s=site&k=thumb",
+      "published": "2027-01-01T18:03:43+00:00",
+      "highlights": [
+        {
+          "t": "13:07",
+          "url": "https://podcast-digest.novvicki.pl/o/SBHA8Ju47kY?t=787&s=site&k=moment",
+          "topic": "GPU wykonują obliczenia równoległe, co czyni je idealnymi do AI",
+          "replayed": false
+        },
+        {
+          "t": "21:22",
+          "url": "https://podcast-digest.novvicki.pl/o/SBHA8Ju47kY?t=1282&s=site&k=moment",
+          "topic": "Układy ASIC są projektowane pod konkretne zastosowania dla większej wydajności",
+          "replayed": false
+        },
+        {
+          "t": "28:41",
+          "url": "https://podcast-digest.novvicki.pl/o/SBHA8Ju47kY?t=1721&s=site&k=moment",
+          "topic": "Przewaga TSMC wynika z ogromnego uzysku poprawnych chipów podczas produkcji",
+          "replayed": false
+        },
+        {
+          "t": "34:24",
+          "url": "https://podcast-digest.novvicki.pl/o/SBHA8Ju47kY?t=2064&s=site&k=moment",
+          "topic": "Budowa nowoczesnej fabryki półprzewodników kosztuje obecnie około 30 miliardów dolarów",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "huJKgU2j1ms",
+      "channel": "Kanał Otwarty",
+      "title": "Rafał Ziemkiewicz: Wszyscy czekają na upadek Tuska. Co przyniesie 2027 rok?",
+      "duration": 2310,
+      "url": "https://podcast-digest.novvicki.pl/o/huJKgU2j1ms?s=site&k=start",
+      "start": "0:34",
+      "start_s": 34,
+      "start_url": "https://podcast-digest.novvicki.pl/o/huJKgU2j1ms?t=34&s=site&k=start",
+      "summary": "Rafał Ziemkiewicz analizuje relacje Polski z Unią Europejską oraz specyfikę narodową Polaków i Niemców. Przewiduje nadchodzące przesilenie polityczne i zmianę władzy w Polsce. Głównym wnioskiem jest potrzeba budowy sprawnego państwa do realizacji własnych interesów.",
+      "title_answer": "Nastąpi zmiana polityczna i powstanie nowa koalicja prawicowa. Będzie ona mniej demokratyczna, ale powinna realizować polskie interesy zamiast obcych.",
+      "title_answer_t": "36:15",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/huJKgU2j1ms?t=2175&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł obiecuje konkretną odpowiedź na pytanie o rok 2027, a odcinek daje jedynie ogólne prognozy polityczne.",
+      "thumbnail_text": "",
+      "thumbnail_answer": "",
+      "thumbnail_t": "",
+      "thumbnail_link": "",
+      "published": "2027-01-01T16:00:32+00:00",
+      "highlights": [
+        {
+          "t": "4:19",
+          "url": "https://podcast-digest.novvicki.pl/o/huJKgU2j1ms?t=259&s=site&k=moment",
+          "topic": "Wejście do Unii Europejskiej porównano do kredytu bankowego z nowym zarządem.",
+          "replayed": false
+        },
+        {
+          "t": "15:18",
+          "url": "https://podcast-digest.novvicki.pl/o/huJKgU2j1ms?t=918&s=site&k=moment",
+          "topic": "Polska zaradność i kombinowanie stanowią przewagę nad narodami zachodnimi.",
+          "replayed": false
+        },
+        {
+          "t": "21:02",
+          "url": "https://podcast-digest.novvicki.pl/o/huJKgU2j1ms?t=1262&s=site&k=moment",
+          "topic": "Polska jest jak odporna roślina, a Niemcy jak niezdolna do naprawy maszyna.",
+          "replayed": false
+        },
+        {
+          "t": "36:15",
+          "url": "https://podcast-digest.novvicki.pl/o/huJKgU2j1ms?t=2175&s=site&k=moment",
+          "topic": "Nastąpi zmiana polityczna i powstanie nowej, mniej demokratycznej koalicji prawicowej.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "Sxm_Y3-S3Vc",
       "channel": "Kanał Otwarty",
@@ -138,6 +232,53 @@
           "t": "19:10",
           "url": "https://podcast-digest.novvicki.pl/o/q7bz4iINJHo?t=1150&s=site&k=moment",
           "topic": "Afera romansowa Jensena Huanga doprowadziła do chwilowej utraty połowy wartości Nvidii.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "QLtWbwK3FPI",
+      "channel": "Strategy&Future",
+      "title": "Strategy&Future | Geopolityczne prognozy na rok 2027 | Stefan, Świdziński, Budzisz",
+      "duration": 3337,
+      "url": "https://podcast-digest.novvicki.pl/o/QLtWbwK3FPI?s=site&k=start",
+      "start": "0:26",
+      "start_s": 26,
+      "start_url": "https://podcast-digest.novvicki.pl/o/QLtWbwK3FPI?t=26&s=site&k=start",
+      "summary": "Eksperci analizują geopolityczne wyzwania roku 2027, w tym wojnę na Ukrainie oraz relacje USA i Chin. Głównym wnioskiem jest prognoza narastającej presji Rosji i Chin na Europę w obliczu wewnętrznych kryzysów politycznych UE.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł uczciwie opisuje treść odcinka.",
+      "thumbnail_text": "",
+      "thumbnail_answer": "",
+      "thumbnail_t": "",
+      "thumbnail_link": "",
+      "published": "2026-12-31T16:39:07+00:00",
+      "highlights": [
+        {
+          "t": "1:40",
+          "url": "https://podcast-digest.novvicki.pl/o/QLtWbwK3FPI?t=100&s=site&k=moment",
+          "topic": "Ukraińcy mogą przejść do intensywniejszych operacji zaczepnych na froncie.",
+          "replayed": false
+        },
+        {
+          "t": "8:56",
+          "url": "https://podcast-digest.novvicki.pl/o/QLtWbwK3FPI?t=536&s=site&k=moment",
+          "topic": "Rosja planuje wyszkolić 300 tysięcy operatorów systemów bezzałogowych do 2028 roku.",
+          "replayed": false
+        },
+        {
+          "t": "19:27",
+          "url": "https://podcast-digest.novvicki.pl/o/QLtWbwK3FPI?t=1167&s=site&k=moment",
+          "topic": "Kongres USA wprowadza przepisy ograniczające dostęp chińskich spółek córek do technologii.",
+          "replayed": false
+        },
+        {
+          "t": "21:35",
+          "url": "https://podcast-digest.novvicki.pl/o/QLtWbwK3FPI?t=1295&s=site&k=moment",
+          "topic": "Trump i Rubio chcą wykorzystać sytuację na Kubie przeciwko Demokratom.",
           "replayed": false
         }
       ]

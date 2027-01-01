@@ -1,15 +1,24 @@
 {
-  "updated": "2027-01-01T14:50:06+00:00",
+  "updated": "2027-01-01T20:34:37+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 51,
+      "episodes": 52,
       "channels": 6,
       "first": "2026-11-14T00:00:00+00:00",
-      "last": "2026-12-31T05:00:22+00:00",
+      "last": "2026-12-31T16:39:07+00:00",
       "items": [
+        {
+          "id": "QLtWbwK3FPI",
+          "channel": "Strategy&Future",
+          "title": "Strategy&Future | Geopolityczne prognozy na rok 2027 | Stefan, Świdziński, Budzisz",
+          "published": "2026-12-31T16:39:07+00:00",
+          "claim": "Ukraińcy mogą przejść do intensywniejszych operacji zaczepnych na froncie",
+          "t": "1:40",
+          "url": "https://podcast-digest.novvicki.pl/o/QLtWbwK3FPI?t=100&s=site&k=moment"
+        },
         {
           "id": "h3dtXOPqq8M",
           "channel": "Kanał Otwarty",
@@ -472,17 +481,26 @@
       ],
       "hype": 100,
       "impact": 46,
-      "description": "Podcasty wskazują na ogromne straty Rosji przekraczające 700 tysięcy osób oraz brak realizacji celów strategicznych. Wspominają o atakach pocyskami H-22, roli dronów FPV w Donbasie, wstrzymaniu dostaw broni przez Włochy oraz planowanych negocjacjach w Abu Zabi."
+      "description": "Podcasty wskazują na ogromne straty Rosji przekraczające 700 tysięcy osób oraz minimalne zdobycze terytorialne. Pojawiają się informacje o planowanych negocjacjach w Abu Zabi, wstrzymaniu dostaw broni przez Włochy oraz wpływie dronów na logistykę w Donbasie."
     },
     {
       "name": "Sztuczna inteligencja",
       "world": "Nauka i technologia",
       "ring": "NOW",
-      "episodes": 33,
+      "episodes": 34,
       "channels": 8,
       "first": "2026-11-17T15:20:25+00:00",
-      "last": "2026-12-31T17:55:59+00:00",
+      "last": "2027-01-01T18:03:43+00:00",
       "items": [
+        {
+          "id": "SBHA8Ju47kY",
+          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+          "title": "Kto naprawdę zarabia na rewolucji AI? Nvidia to dopiero początek  | OFF COURSE #1",
+          "published": "2027-01-01T18:03:43+00:00",
+          "claim": "GPU są idealne do AI ponieważ wykonują obliczenia równoległe",
+          "t": "13:07",
+          "url": "https://podcast-digest.novvicki.pl/o/SBHA8Ju47kY?t=787&s=site&k=moment"
+        },
         {
           "id": "q7bz4iINJHo",
           "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
@@ -783,7 +801,7 @@
       ],
       "hype": 65,
       "impact": 62,
-      "description": "Sztuczna inteligencja wpływa na rynek pracy, naukę i cyberbezpieczeństwo, wykazując potencjał w diagnostyce medycznej oraz dowodzeniu hipotez. Wskazano na różnice między boomem AI a bańką dot com oraz na ryzyka związane z fałszywymi danymi i zużyciem tokenów."
+      "description": "Sztuczna inteligencja wpływa na rynek pracy, naukę i cyberbezpieczeństwo, a jej rozwój opiera się na zapotrzebowaniu na moc obliczeniową GPU. Wskazano na korzyści w dowodzeniu hipotez oraz zagrożenia w postaci fałszywych danych i utraty zatrudnienia przez prawników i analityków."
     },
     {
       "name": "Obronność Polski",
@@ -1029,7 +1047,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=1195&s=site&k=moment"
         }
       ],
-      "hype": 51,
+      "hype": 50,
       "impact": 46,
       "description": "Podcasty wskazują na braki w obronie przeciwlotniczej i systemach wymiany informacji o dronach oraz konieczność budowy zapory Tarcza Wschód. Pojawiają się postulaty zwiększenia autonomii militarnej i współpracy regionalnej przy jednoczesnym uznaniu zależności od wsparcia NATO w razie wojny."
     },
@@ -1250,7 +1268,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 45,
+      "hype": 44,
       "impact": 31,
       "description": "Podcasty wskazują na dążenie USA do przerzucenia kosztów obrony na Europę oraz problemy z gotowością sił i walką z zagrożeniami hybrydowymi w Polsce. Wspominają o potencjale niszczenia sił rosyjskich przy jednoczesnym braku woli politycznej do zestrzeliwania pocisków nad Ukrainą."
     },
@@ -1932,7 +1950,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/TvlsJ0155RE?t=1273&s=site&k=moment"
         }
       ],
-      "hype": 24,
+      "hype": 23,
       "impact": 31,
       "description": "Podcasty wskazują na ogromny skok cywilizacyjny, wzrost gospodarczy i zyski z Unii Europejskiej, podkreślając międzynarodowe uznanie Polski. Zwracają uwagę na kontrast między bankructwem w 1989 roku a obecną pozycją 21. gospodarki świata przy jednoczesnym deficycie budżetowym."
     },
@@ -2054,7 +2072,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=1629&s=site&k=moment"
         }
       ],
-      "hype": 24,
+      "hype": 23,
       "impact": 23,
       "description": "Podcasty wskazują na militarną skuteczność Izraela i działania Mossadu, a także na wewnętrzne sprzeczności nowego rządu oraz krytykę dostaw broni z USA. Wspominają o taktyce spalonej ziemi w Libanie i powołaniu komisji śledczej po ataku Hamasu."
     },
@@ -2167,7 +2185,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/tr1QnwOxuLk?t=191&s=site&k=moment"
         }
       ],
-      "hype": 22,
+      "hype": 21,
       "impact": 31,
       "description": "Podcasty wskazują na udział Polski w szczycie G20 jako źródło prestiżu i relacji z liderami dzięki przekroczeniu biliona dolarów PKB. Pojawia się jednak opinia o braku wpływu Europy na komunikaty końcowe szczytu."
     },
@@ -2271,7 +2289,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Ci_FxPH7MTc?t=2737&s=site&k=moment"
         }
       ],
-      "hype": 20,
+      "hype": 19,
       "impact": 46,
       "description": "Podcasty wskazują na niską przestępczość i wysoką czystość Polski, co potwierdzają zagraniczni influencerzy oraz Donald Trump. Pojawiają się jednak problemy z odpornością państwa na kryzysy, braki kadrowe w szpitalach oraz potrzeba poprawy bezpieczeństwa na drogach."
     },
@@ -2375,7 +2393,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/_IDJ68FtmXo?t=372&s=site&k=moment"
         }
       ],
-      "hype": 20,
+      "hype": 19,
       "impact": 23,
       "description": "USA zaatakowały port w Hawanie oraz fabrykę dronów, by uderzyć w wpływy Chin, Rosji i Iranu. Podcasty różnią się w ocenie motywów, wskazując na chęć przejęcia gospodarki lub demonstrację siły."
     },
@@ -2479,7 +2497,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/u9IWJdiJErw?t=2173&s=site&k=moment"
         }
       ],
-      "hype": 20,
+      "hype": 19,
       "impact": 23,
       "description": "Rosyjska propaganda służy kontroli społeczeństwa, budowaniu wizerunku prezydenta oraz manipulowaniu faktami terytorialnymi i relacjami polsko ukraińskimi. Wykorzystuje do tego farmy trolli, przekłamane mapy oraz kontrolowaną krytykę armii."
     },
@@ -2574,7 +2592,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/_kiGwypygoM?t=910&s=site&k=moment"
         }
       ],
-      "hype": 18,
+      "hype": 17,
       "impact": 23,
       "description": "Obwód królewiecki jest przedstawiany jako miejsce koncentracji wojsk i potencjalnego rozmieszczenia broni jądrowej w celu nacisku na NATO. Pojawiają się opinie o jego roli jako narzędzia hybrydowego, logistycznego ciężaru lub przyszłej możliwości włączenia do Polski."
     },
@@ -2660,7 +2678,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/Fu8P_wcaiM0?s=site&k=start"
         }
       ],
-      "hype": 16,
+      "hype": 15,
       "impact": 31,
       "description": "Rekomendowana jest dywersyfikacja portfela poprzez akcje, obligacje i złoto, co ogranicza spadki w kryzysie. Podkreślono znaczenie dyscypliny w utrzymaniu strategii oraz długoterminowe inwestowanie w niedoszacowane spółki."
     },
@@ -2737,7 +2755,7 @@
           "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=86&s=site&k=start"
         }
       ],
-      "hype": 14,
+      "hype": 13,
       "impact": 31,
       "description": "Podcasty wskazują na strategiczną porażkę USA w Iranie oraz brak zdolności do projekcji siły, co wpłynęło na wzrost cen ropy. Pojawiają się różnice w ocenie przyczyn tych zdarzeń, od błędnej strategii wojskowej po wpływ izraelskiego wywiadu."
     },
@@ -2808,6 +2826,74 @@
       "hype": 12,
       "impact": 31,
       "description": "Męskość jest definiowana jako status oparty na sile i pieniądzach, choć współczesne oczekiwania wykraczają poza rolę żywiciela. Wątki różnią się w ocenie red pillu i Andrew Tate oraz wskazują na lęki mężczyzn związane z dyskryminacją systemową i sprawnością seksualną."
+    },
+    {
+      "name": "Taktyka dronów",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 6,
+      "channels": 4,
+      "first": "2026-12-10T18:30:11+00:00",
+      "last": "2026-12-31T16:39:07+00:00",
+      "items": [
+        {
+          "id": "QLtWbwK3FPI",
+          "channel": "Strategy&Future",
+          "title": "Strategy&Future | Geopolityczne prognozy na rok 2027 | Stefan, Świdziński, Budzisz",
+          "published": "2026-12-31T16:39:07+00:00",
+          "claim": "Rosja planuje wyszkolić 300 tysięcy operatorów systemów bezzałogowych do 2028 roku",
+          "t": "8:56",
+          "url": "https://podcast-digest.novvicki.pl/o/QLtWbwK3FPI?t=536&s=site&k=moment"
+        },
+        {
+          "id": "6Dilv8OZ7_k",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "USA zaatakowały Kubę. Trump rozpoczą kolejną wojnę? Dlaczego uderzył? Raport M. Lachowskiego.",
+          "published": "2026-12-28T19:29:09+00:00",
+          "claim": "Kolejny dron spadł w Polsce w pobliżu Hrubieszowa",
+          "t": "16:16",
+          "url": "https://podcast-digest.novvicki.pl/o/6Dilv8OZ7_k?t=976&s=site&k=moment"
+        },
+        {
+          "id": "1dglFduDOoA",
+          "channel": "HISTORIA REALNA",
+          "title": "Nowa wojna Trumpa! Kuba zaatakuje Florydę? Polska (znowu) nie zestrzeliła drona! Budzisz i Zychowicz",
+          "published": "2026-12-28T19:00:09+00:00",
+          "claim": "Rosja planuje wyszkolić 300 000 operatorów systemów bezzałogowych do 2028 roku",
+          "t": "57:24",
+          "url": "https://podcast-digest.novvicki.pl/o/1dglFduDOoA?t=3444&s=site&k=moment"
+        },
+        {
+          "id": "XU6nHeYCGE8",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Jak wyglądają święta na froncie? Jak ratuje się rannych w Donbasie? Damian Duda i M. Lachowski.",
+          "published": "2026-12-23T14:54:19+00:00",
+          "claim": "Drony stale monitorują i atakują żołnierzy w pobliżu ziemianek",
+          "t": "7:49",
+          "url": "https://podcast-digest.novvicki.pl/o/XU6nHeYCGE8?t=469&s=site&k=moment"
+        },
+        {
+          "id": "8xXzExl-AQ0",
+          "channel": "Kanał Otwarty",
+          "title": "Rosyjskie wojska przetrwałyby 2 tygodnie?Płk Piotr Lewandowski o możliwym ataku na państwa bałtyckie",
+          "published": "2026-12-16T07:00:10+00:00",
+          "claim": "Fabryka dronów w Ałabudze stanowi kluczowy i trudny do zniszczenia cel",
+          "t": "35:15",
+          "url": "https://podcast-digest.novvicki.pl/o/8xXzExl-AQ0?t=2115&s=site&k=moment"
+        },
+        {
+          "id": "tmMZnVwEAQo",
+          "channel": "Strategy&Future",
+          "title": "Przedpremierowa Prezentacja Trybu Multiplayer SYSTEMIC WAR by Play of Battle",
+          "published": "2026-12-10T18:30:11+00:00",
+          "claim": "Drony zmieniają geometrię pola walki i wymagają balansowania skuteczności",
+          "t": "21:22",
+          "url": "https://podcast-digest.novvicki.pl/o/tmMZnVwEAQo?t=1282&s=site&k=moment"
+        }
+      ],
+      "hype": 12,
+      "impact": 31,
+      "description": "Rosja planuje wyszkolić 300 tysięcy operatorów dronów do 2028 roku. Bezzałogowce zmieniają geometrię pola walki, atakują żołnierzy i spadają w pobliżu Hrubieszowa."
     },
     {
       "name": "Oszczędzanie pieniędzy",
@@ -3014,6 +3100,74 @@
       "description": "Relacje z Rosją są postrzegane jako zagrożenie lub obszar potencjalnych rozmów i handlu, co widać w postawach Davida Lisnarda oraz Roberta Fico i partii AfD. Wątki obejmują brak kontaktu Putina z Polską, zwycięstwo Polski w ONZ oraz wpływ pamięci o nalotach NATO na sentyment Serbii."
     },
     {
+      "name": "Wybory 2027",
+      "world": "Polityka w Polsce",
+      "ring": "NOW",
+      "episodes": 6,
+      "channels": 3,
+      "first": "2026-12-15T13:06:42+00:00",
+      "last": "2027-01-01T16:00:32+00:00",
+      "items": [
+        {
+          "id": "huJKgU2j1ms",
+          "channel": "Kanał Otwarty",
+          "title": "Rafał Ziemkiewicz: Wszyscy czekają na upadek Tuska. Co przyniesie 2027 rok?",
+          "published": "2027-01-01T16:00:32+00:00",
+          "claim": "W 2027 roku nastąpi zmiana polityczna i powstanie nowa, mniej demokratyczna koalicja prawicowa",
+          "t": "36:15",
+          "url": "https://podcast-digest.novvicki.pl/o/huJKgU2j1ms?t=2175&s=site&k=moment"
+        },
+        {
+          "id": "AWkpCRpzm8E",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk może wygrać wybory i stracić władzę? Paradoks roku 2027 - komentarz Kamili Baranowskiej",
+          "published": "2026-12-31T07:00:01+00:00",
+          "claim": "Samodzielne starty partii koalicyjnych mogą uniemożliwić sformowanie rządu mimo zwycięstwa Koalicji Obywatelskiej",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/AWkpCRpzm8E?t=49&s=site&k=start"
+        },
+        {
+          "id": "lHGjsj_5lf0",
+          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+          "title": "6 wydarzeń, które zatrzęsą giełdą w 2027 roku. Przygotuj swój portfel!",
+          "published": "2026-12-26T17:57:03+00:00",
+          "claim": "Niepewność przed wyborami w Polsce uderzy w duże spółki z WIG20.",
+          "t": "17:38",
+          "url": "https://podcast-digest.novvicki.pl/o/lHGjsj_5lf0?t=1058&s=site&k=moment"
+        },
+        {
+          "id": "6xEb7hQ0NNQ",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk, bigos i polityka. Rok 2026 okiem  Marka Jakubiaka",
+          "published": "2026-12-22T16:00:08+00:00",
+          "claim": "Brak stabilnego rządu doprowadzi do przyspieszonych wyborów wygranych przez prawicę.",
+          "t": "30:08",
+          "url": "https://podcast-digest.novvicki.pl/o/6xEb7hQ0NNQ?t=1808&s=site&k=moment"
+        },
+        {
+          "id": "k7pn3oR9HKg",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk wzmocnił się w 2026. To także zasługa Karola Nawrockiego, który mobilizował wyborców KO",
+          "published": "2026-12-16T11:23:36+00:00",
+          "claim": "Utrzymuje się duopol PO i PiS mimo pojawienia się nowych graczy",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=159&s=site&k=start"
+        },
+        {
+          "id": "BUf9S7rJyxc",
+          "channel": "TERAZ WP",
+          "title": "Analiza wariantów roku wyborczego. Dlaczego PiS nie zyskuje? I prof. Antoni Dudek I TERAZ Wyżga #12",
+          "published": "2026-12-15T13:06:42+00:00",
+          "claim": "Donald Tusk i Jarosław Kaczyński mogą obaj zostać przegranymi wyborów w 2027 roku",
+          "t": "1:37",
+          "url": "https://podcast-digest.novvicki.pl/o/BUf9S7rJyxc?t=97&s=site&k=moment"
+        }
+      ],
+      "hype": 12,
+      "impact": 23,
+      "description": "Podcasty wskazują na ryzyko niestabilności rządu i negatywny wpływ na spółki WIG20. Rozbieżności dotyczą wyników wyborów, od zwycięstwa prawicy po możliwość jednoczesnej przegranej Tuska i Kaczyńskiego."
+    },
+    {
       "name": "Ofiary II wojny światowej",
       "world": "Historia",
       "ring": "NOW",
@@ -3191,65 +3345,6 @@
       "description": "Podcasty wskazują na straty Rosjan w przedziale 700 do 800 tysięcy osób oraz naturalny ubytek ludności na poziomie 3,2 miliona. Podkreślają śmierć 65 procent mężczyzn w wieku 18 do 24 lat."
     },
     {
-      "name": "Taktyka dronów",
-      "world": "Geopolityka i wojna",
-      "ring": "NOW",
-      "episodes": 5,
-      "channels": 4,
-      "first": "2026-12-10T18:30:11+00:00",
-      "last": "2026-12-28T19:29:09+00:00",
-      "items": [
-        {
-          "id": "6Dilv8OZ7_k",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "USA zaatakowały Kubę. Trump rozpoczą kolejną wojnę? Dlaczego uderzył? Raport M. Lachowskiego.",
-          "published": "2026-12-28T19:29:09+00:00",
-          "claim": "Kolejny dron spadł w Polsce w pobliżu Hrubieszowa",
-          "t": "16:16",
-          "url": "https://podcast-digest.novvicki.pl/o/6Dilv8OZ7_k?t=976&s=site&k=moment"
-        },
-        {
-          "id": "1dglFduDOoA",
-          "channel": "HISTORIA REALNA",
-          "title": "Nowa wojna Trumpa! Kuba zaatakuje Florydę? Polska (znowu) nie zestrzeliła drona! Budzisz i Zychowicz",
-          "published": "2026-12-28T19:00:09+00:00",
-          "claim": "Rosja planuje wyszkolić 300 000 operatorów systemów bezzałogowych do 2028 roku",
-          "t": "57:24",
-          "url": "https://podcast-digest.novvicki.pl/o/1dglFduDOoA?t=3444&s=site&k=moment"
-        },
-        {
-          "id": "XU6nHeYCGE8",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "Jak wyglądają święta na froncie? Jak ratuje się rannych w Donbasie? Damian Duda i M. Lachowski.",
-          "published": "2026-12-23T14:54:19+00:00",
-          "claim": "Drony stale monitorują i atakują żołnierzy w pobliżu ziemianek",
-          "t": "7:49",
-          "url": "https://podcast-digest.novvicki.pl/o/XU6nHeYCGE8?t=469&s=site&k=moment"
-        },
-        {
-          "id": "8xXzExl-AQ0",
-          "channel": "Kanał Otwarty",
-          "title": "Rosyjskie wojska przetrwałyby 2 tygodnie?Płk Piotr Lewandowski o możliwym ataku na państwa bałtyckie",
-          "published": "2026-12-16T07:00:10+00:00",
-          "claim": "Fabryka dronów w Ałabudze stanowi kluczowy i trudny do zniszczenia cel",
-          "t": "35:15",
-          "url": "https://podcast-digest.novvicki.pl/o/8xXzExl-AQ0?t=2115&s=site&k=moment"
-        },
-        {
-          "id": "tmMZnVwEAQo",
-          "channel": "Strategy&Future",
-          "title": "Przedpremierowa Prezentacja Trybu Multiplayer SYSTEMIC WAR by Play of Battle",
-          "published": "2026-12-10T18:30:11+00:00",
-          "claim": "Drony zmieniają geometrię pola walki i wymagają balansowania skuteczności",
-          "t": "21:22",
-          "url": "https://podcast-digest.novvicki.pl/o/tmMZnVwEAQo?t=1282&s=site&k=moment"
-        }
-      ],
-      "hype": 10,
-      "impact": 31,
-      "description": "Drony zmieniają geometrię pola walki poprzez stały monitoring i ataki na żołnierzy oraz naruszanie przestrzeni powietrznej Polski. Rosja planuje masowe szkolenie operatorów, a fabryka w Ałabudze jest kluczowym celem."
-    },
-    {
       "name": "Emocje mężczyzn",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
@@ -3366,65 +3461,6 @@
       "hype": 10,
       "impact": 23,
       "description": "Podcasty przedstawiają Rosję jako agresora stosującego taktykę salami oraz agentów jednorazowych, przy czym wskazują na możliwość jej konwencjonalnej porażki. Pojawiają się analizy krytyczne wobec mitu dobrych Rosjan oraz kontrowersyjne opinie o państwie jako agresorze."
-    },
-    {
-      "name": "Wybory 2027",
-      "world": "Polityka w Polsce",
-      "ring": "NOW",
-      "episodes": 5,
-      "channels": 3,
-      "first": "2026-12-15T13:06:42+00:00",
-      "last": "2026-12-31T07:00:01+00:00",
-      "items": [
-        {
-          "id": "AWkpCRpzm8E",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk może wygrać wybory i stracić władzę? Paradoks roku 2027 - komentarz Kamili Baranowskiej",
-          "published": "2026-12-31T07:00:01+00:00",
-          "claim": "Samodzielne starty partii koalicyjnych mogą uniemożliwić sformowanie rządu mimo zwycięstwa Koalicji Obywatelskiej",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/AWkpCRpzm8E?t=49&s=site&k=start"
-        },
-        {
-          "id": "lHGjsj_5lf0",
-          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
-          "title": "6 wydarzeń, które zatrzęsą giełdą w 2027 roku. Przygotuj swój portfel!",
-          "published": "2026-12-26T17:57:03+00:00",
-          "claim": "Niepewność przed wyborami w Polsce uderzy w duże spółki z WIG20.",
-          "t": "17:38",
-          "url": "https://podcast-digest.novvicki.pl/o/lHGjsj_5lf0?t=1058&s=site&k=moment"
-        },
-        {
-          "id": "6xEb7hQ0NNQ",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk, bigos i polityka. Rok 2026 okiem  Marka Jakubiaka",
-          "published": "2026-12-22T16:00:08+00:00",
-          "claim": "Brak stabilnego rządu doprowadzi do przyspieszonych wyborów wygranych przez prawicę.",
-          "t": "30:08",
-          "url": "https://podcast-digest.novvicki.pl/o/6xEb7hQ0NNQ?t=1808&s=site&k=moment"
-        },
-        {
-          "id": "k7pn3oR9HKg",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk wzmocnił się w 2026. To także zasługa Karola Nawrockiego, który mobilizował wyborców KO",
-          "published": "2026-12-16T11:23:36+00:00",
-          "claim": "Utrzymuje się duopol PO i PiS mimo pojawienia się nowych graczy",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/k7pn3oR9HKg?t=159&s=site&k=start"
-        },
-        {
-          "id": "BUf9S7rJyxc",
-          "channel": "TERAZ WP",
-          "title": "Analiza wariantów roku wyborczego. Dlaczego PiS nie zyskuje? I prof. Antoni Dudek I TERAZ Wyżga #12",
-          "published": "2026-12-15T13:06:42+00:00",
-          "claim": "Donald Tusk i Jarosław Kaczyński mogą obaj zostać przegranymi wyborów w 2027 roku",
-          "t": "1:37",
-          "url": "https://podcast-digest.novvicki.pl/o/BUf9S7rJyxc?t=97&s=site&k=moment"
-        }
-      ],
-      "hype": 10,
-      "impact": 23,
-      "description": "Podcasty wskazują na ryzyka polityczne i gospodarcze związane z wyborami 2027, w tym wpływ na spółki WIG20 oraz możliwość przegranej Tuska i Kaczyńskiego. Pojawiają się rozbieżne opinie dotyczące trwałości duopolu PO i PiS oraz skutków samodzielnych startów partii koalicyjnych."
     },
     {
       "name": "Ceny energii",
@@ -4866,6 +4902,38 @@
       "description": "Podcasty wskazują na patriotyzm i poczucie obowiązku w sytuacjach ekstremalnych oraz określają górną granicę ofiar powstania na 100 tysięcy."
     },
     {
+      "name": "Relacje z rodzicami",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-18T16:00:37+00:00",
+      "last": "2026-12-20T15:57:42+00:00",
+      "items": [
+        {
+          "id": "hZ38qCoHlq4",
+          "channel": "Przemek Górczyk Podcast",
+          "title": "#620 Jak Matka Robi z Syna Nieudacznika? Dlaczego Czekasz, Aż On Się Domyśli? - Agnieszka Kozak",
+          "published": "2026-12-20T15:57:42+00:00",
+          "claim": "Nadmierna opieka matki uczy syna bierności i buduje relacje oparte na zależności",
+          "t": "28:31",
+          "url": "https://podcast-digest.novvicki.pl/o/hZ38qCoHlq4?t=1711&s=site&k=moment"
+        },
+        {
+          "id": "9MUKc45mplQ",
+          "channel": "TERAZ WP",
+          "title": "Simlat po „Wśród nocnej ciszy” o rolach, których nigdy nie przyjmie | TERAZ Ratajczak #4",
+          "published": "2026-12-18T16:00:37+00:00",
+          "claim": "Łukasz Simlat podjął decyzję o nieotwieraniu listu otrzymanego od ojca",
+          "t": "27:02",
+          "url": "https://podcast-digest.novvicki.pl/o/9MUKc45mplQ?t=1622&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 15,
+      "description": "Nadmierna opieka matki buduje bierność i zależność syna, natomiast w innym przypadku występuje decyzja o nieotwieraniu listu od ojca."
+    },
+    {
       "name": "Rosyjska ideologia",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
@@ -5186,6 +5254,38 @@
       "description": "Kwantowanie grawitacji i połączenie filarów fizyki stanowią największą tajemnicę nauki. Fizyka opiera się na eksperymentach i aparaturze, a matematyka jest przedsięwzięciem intelektualnym."
     },
     {
+      "name": "Fundacja Marty Nawrockiej",
+      "world": "Polityka w Polsce",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-18T16:00:08+00:00",
+      "last": "2026-12-21T16:00:31+00:00",
+      "items": [
+        {
+          "id": "PIQ7M4GMlT4",
+          "channel": "Kanał Otwarty",
+          "title": "Giertych i Stonoga w sprawie Nawrockiego. Co jest faktem, a co oskarżeniem? Kamila Baranowska",
+          "published": "2026-12-21T16:00:31+00:00",
+          "claim": "Teza o handlu ułaskawieniami za wpłaty na fundację jest niewiarygodna z powodu błędnej chronologii zdarzeń",
+          "t": "13:04",
+          "url": "https://podcast-digest.novvicki.pl/o/PIQ7M4GMlT4?t=784&s=site&k=moment"
+        },
+        {
+          "id": "vvi0m0vjQno",
+          "channel": "Kanał Otwarty",
+          "title": "Fundacja Marty Nawrockiej pod ostrzałem. Igor Janke chce jawności darczyńców",
+          "published": "2026-12-18T16:00:08+00:00",
+          "claim": "Fundacja jest oskarżana o handel ułaskawieniami w zamian za wpłaty",
+          "t": "0:57",
+          "url": "https://podcast-digest.novvicki.pl/o/vvi0m0vjQno?t=57&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": "Fundacja Marty Nawrockiej jest oskarżana o handel ułaskawieniami za wpłaty. Pojawia się jednak teza, że oskarżenia te są niewiarygodne przez błędną chronologię zdarzeń."
+    },
+    {
       "name": "Impulsywne zakupy",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
@@ -5216,6 +5316,38 @@
       "hype": 4,
       "impact": 8,
       "description": "Impulsywne zakupy wynikają z mechanizmów dopaminy i strategii marketingowych. Darmowy kredyt zwiększa wydatki konsumenta oraz buduje przyzwyczajenie do długu."
+    },
+    {
+      "name": "Jawność darczyńców",
+      "world": "Polityka w Polsce",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-18T16:00:08+00:00",
+      "last": "2026-12-21T16:00:31+00:00",
+      "items": [
+        {
+          "id": "PIQ7M4GMlT4",
+          "channel": "Kanał Otwarty",
+          "title": "Giertych i Stonoga w sprawie Nawrockiego. Co jest faktem, a co oskarżeniem? Kamila Baranowska",
+          "published": "2026-12-21T16:00:31+00:00",
+          "claim": "Prezes NBP Adam Glapiński odmówił prokuraturze udostępnienia danych darczyńców fundacji",
+          "t": "5:18",
+          "url": "https://podcast-digest.novvicki.pl/o/PIQ7M4GMlT4?t=318&s=site&k=moment"
+        },
+        {
+          "id": "vvi0m0vjQno",
+          "channel": "Kanał Otwarty",
+          "title": "Fundacja Marty Nawrockiej pod ostrzałem. Igor Janke chce jawności darczyńców",
+          "published": "2026-12-18T16:00:08+00:00",
+          "claim": "Fundacje pierwszych dam powinny ujawniać darczyńców dla budowania zaufania publicznego",
+          "t": "10:25",
+          "url": "https://podcast-digest.novvicki.pl/o/vvi0m0vjQno?t=625&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": "Podcasty wskazują na odmowę udostępnienia danych darczyńców przez Adama Glapińskiego oraz potrzebę ujawniania darczyńców przez fundacje pierwszych dam dla zaufania publicznego."
     },
     {
       "name": "Okupacja Polski",
@@ -5346,6 +5478,38 @@
       "description": "Podcasty informują o wymianach jeńców na granicy białorusko ukraińskiej obejmującej 2004 osoby oraz o największej w historii wojny wymianie 3404 osób."
     },
     {
+      "name": "Zawód aktora",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NOW",
+      "episodes": 2,
+      "channels": 1,
+      "first": "2026-12-18T16:00:37+00:00",
+      "last": "2026-12-25T18:00:11+00:00",
+      "items": [
+        {
+          "id": "HhUaJj9bXU4",
+          "channel": "TERAZ WP",
+          "title": "Dlaczego odeszła z \"Kabaretu Moralnego Niepokoju\" | Katarzyna Pakosińska | TERAZ Korościel #13",
+          "published": "2026-12-25T18:00:11+00:00",
+          "claim": "Wrażliwość i nieśmiałość są kluczowe w pracy na scenie",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/HhUaJj9bXU4?s=site&k=start"
+        },
+        {
+          "id": "9MUKc45mplQ",
+          "channel": "TERAZ WP",
+          "title": "Simlat po „Wśród nocnej ciszy” o rolach, których nigdy nie przyjmie | TERAZ Ratajczak #4",
+          "published": "2026-12-18T16:00:37+00:00",
+          "claim": "Praca aktora w Polsce wymaga ogromnej odwagi oraz odporności psychofizycznej",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/9MUKc45mplQ?s=site&k=start"
+        }
+      ],
+      "hype": 4,
+      "impact": 8,
+      "description": "Praca aktora w Polsce wymaga odwagi oraz odporności psychofizycznej. Kluczowe w tej profesji są jednocześnie wrażliwość i nieśmiałość."
+    },
+    {
       "name": "Bezpieczeństwo państw bałtyckich",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -5412,6 +5576,47 @@
       "hype": 12,
       "impact": 23,
       "description": "Podcasty wskazują na zagrożenie atakami Rosji na państwa bałtyckie, szczególnie na Łotwę, oraz możliwość testowania spójności NATO. Wspominają o prorosyjskich sympatiach w Dyneburgu i polskiej gotowości do wsparcia obronności Litwy."
+    },
+    {
+      "name": "Ambicje Chin",
+      "world": "Geopolityka i wojna",
+      "ring": "NEW",
+      "episodes": 3,
+      "channels": 2,
+      "first": "2026-12-28T14:08:00+00:00",
+      "last": "2026-12-31T16:39:07+00:00",
+      "items": [
+        {
+          "id": "QLtWbwK3FPI",
+          "channel": "Strategy&Future",
+          "title": "Strategy&Future | Geopolityczne prognozy na rok 2027 | Stefan, Świdziński, Budzisz",
+          "published": "2026-12-31T16:39:07+00:00",
+          "claim": "Kongres USA wprowadza przepisy ograniczające dostęp chińskich spółek córek do technologii",
+          "t": "19:27",
+          "url": "https://podcast-digest.novvicki.pl/o/QLtWbwK3FPI?t=1167&s=site&k=moment"
+        },
+        {
+          "id": "cSqepVyqO-4",
+          "channel": "Kanał Otwarty",
+          "title": "Trump przegrał, Xi Jinping wygrał? Prof. Hieronim Grala i dr Krzysztof Rak podsumowują 2026 rok",
+          "published": "2026-12-30T12:39:48+00:00",
+          "claim": "Xi Jinping wygrywa dzięki geoekonomicznej potędze Chin i konsolidacji władzy.",
+          "t": "30:28",
+          "url": "https://podcast-digest.novvicki.pl/o/cSqepVyqO-4?t=1828&s=site&k=moment"
+        },
+        {
+          "id": "os7CryscrDA",
+          "channel": "Kanał Otwarty",
+          "title": "My nie siedzimy przy stole. My jesteśmy na stole!  Ziemkiewicz i Sadura o Polsce",
+          "published": "2026-12-28T14:08:00+00:00",
+          "claim": "Chiny dążą do zostania jedynym biegunem władzy na świecie",
+          "t": "10:02",
+          "url": "https://podcast-digest.novvicki.pl/o/os7CryscrDA?t=602&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 15,
+      "description": "Chiny dążą do globalnej dominacji i wykorzystują potęgę geoekonomiczną oraz konsolidację władzy. USA reagują na te ambicje ograniczaniem dostępu chińskich spółek do technologii."
     },
     {
       "name": "Potencjał militarny Polski",
@@ -5519,6 +5724,38 @@
       "description": "Modernizacja Wojska Polskiego obejmuje zakup nowoczesnych czołgów oraz systemów minowania Baobab i Sans do niszczenia dronów. Działania te mają na celu wzmocnienie wschodniej flanki NATO."
     },
     {
+      "name": "Odporność narodu",
+      "world": "Społeczeństwo i zdrowie",
+      "ring": "NEW",
+      "episodes": 2,
+      "channels": 2,
+      "first": "2026-12-29T18:00:06+00:00",
+      "last": "2027-01-01T16:00:32+00:00",
+      "items": [
+        {
+          "id": "huJKgU2j1ms",
+          "channel": "Kanał Otwarty",
+          "title": "Rafał Ziemkiewicz: Wszyscy czekają na upadek Tuska. Co przyniesie 2027 rok?",
+          "published": "2027-01-01T16:00:32+00:00",
+          "claim": "Polska zaradność i kombinowanie stanowią przewagę nad narodami zachodnimi",
+          "t": "15:18",
+          "url": "https://podcast-digest.novvicki.pl/o/huJKgU2j1ms?t=918&s=site&k=moment"
+        },
+        {
+          "id": "bQgregednz8",
+          "channel": "TERAZ WP",
+          "title": "Operator GROM o misji w Iraku i Afganistanie || Mjr rez. Krzysztof Puwalski I TERAZ Wyżga #14",
+          "published": "2026-12-29T18:00:06+00:00",
+          "claim": "Odporność narodu buduje się poprzez przygotowanie psychiczne i wspólnoty.",
+          "t": "52:05",
+          "url": "https://podcast-digest.novvicki.pl/o/bQgregednz8?t=3125&s=site&k=moment"
+        }
+      ],
+      "hype": 4,
+      "impact": 15,
+      "description": "Odporność narodu wynika z zaradności i kombinowania lub z przygotowania psychicznego i wspólnot. Podcasty różnią się w definicji źródeł tej odporności."
+    },
+    {
       "name": "Podmiotowość Polski",
       "world": "Polityka w Polsce",
       "ring": "NEW",
@@ -5551,38 +5788,6 @@
       "description": "Podcasty różnią się w ocenie podmiotowości Polski. Kanał Otwarty twierdzi że Polska jest przedmiotem gry mocarstw, natomiast Historia Realna wspomina o dowodach premiera Tuska na rosyjskie pochodzenie drona Gerań 5K."
     },
     {
-      "name": "Relacje z rodzicami",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 2,
-      "first": "2026-12-18T16:00:37+00:00",
-      "last": "2026-12-20T15:57:42+00:00",
-      "items": [
-        {
-          "id": "hZ38qCoHlq4",
-          "channel": "Przemek Górczyk Podcast",
-          "title": "#620 Jak Matka Robi z Syna Nieudacznika? Dlaczego Czekasz, Aż On Się Domyśli? - Agnieszka Kozak",
-          "published": "2026-12-20T15:57:42+00:00",
-          "claim": "Nadmierna opieka matki uczy syna bierności i buduje relacje oparte na zależności",
-          "t": "28:31",
-          "url": "https://podcast-digest.novvicki.pl/o/hZ38qCoHlq4?t=1711&s=site&k=moment"
-        },
-        {
-          "id": "9MUKc45mplQ",
-          "channel": "TERAZ WP",
-          "title": "Simlat po „Wśród nocnej ciszy” o rolach, których nigdy nie przyjmie | TERAZ Ratajczak #4",
-          "published": "2026-12-18T16:00:37+00:00",
-          "claim": "Łukasz Simlat podjął decyzję o nieotwieraniu listu otrzymanego od ojca",
-          "t": "27:02",
-          "url": "https://podcast-digest.novvicki.pl/o/9MUKc45mplQ?t=1622&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 15,
-      "description": "Nadmierna opieka matki buduje bierność i zależność syna, natomiast w innym przypadku występuje decyzja o nieotwieraniu listu od ojca."
-    },
-    {
       "name": "Rezerwa Federalna",
       "world": "Gospodarka i pieniądze",
       "ring": "NEW",
@@ -5613,102 +5818,6 @@
       "hype": 4,
       "impact": 15,
       "description": "Podcasty wskazują na negatywny wpływ Rezerwy Federalnej, wspominając o spadku srebra po nominacji Kevina Warsha oraz uznaniu Fed za największego wroga gospodarki przez Donalda Trumpa."
-    },
-    {
-      "name": "Ambicje Chin",
-      "world": "Geopolityka i wojna",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 1,
-      "first": "2026-12-28T14:08:00+00:00",
-      "last": "2026-12-30T12:39:48+00:00",
-      "items": [
-        {
-          "id": "cSqepVyqO-4",
-          "channel": "Kanał Otwarty",
-          "title": "Trump przegrał, Xi Jinping wygrał? Prof. Hieronim Grala i dr Krzysztof Rak podsumowują 2026 rok",
-          "published": "2026-12-30T12:39:48+00:00",
-          "claim": "Xi Jinping wygrywa dzięki geoekonomicznej potędze Chin i konsolidacji władzy.",
-          "t": "30:28",
-          "url": "https://podcast-digest.novvicki.pl/o/cSqepVyqO-4?t=1828&s=site&k=moment"
-        },
-        {
-          "id": "os7CryscrDA",
-          "channel": "Kanał Otwarty",
-          "title": "My nie siedzimy przy stole. My jesteśmy na stole!  Ziemkiewicz i Sadura o Polsce",
-          "published": "2026-12-28T14:08:00+00:00",
-          "claim": "Chiny dążą do zostania jedynym biegunem władzy na świecie",
-          "t": "10:02",
-          "url": "https://podcast-digest.novvicki.pl/o/os7CryscrDA?t=602&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": "Chiny dążą do zostania jedynym biegunem władzy na świecie. Xi Jinping osiąga to poprzez konsolidację władzy oraz geoekonomiczną potęgę."
-    },
-    {
-      "name": "Fundacja Marty Nawrockiej",
-      "world": "Polityka w Polsce",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 1,
-      "first": "2026-12-18T16:00:08+00:00",
-      "last": "2026-12-21T16:00:31+00:00",
-      "items": [
-        {
-          "id": "PIQ7M4GMlT4",
-          "channel": "Kanał Otwarty",
-          "title": "Giertych i Stonoga w sprawie Nawrockiego. Co jest faktem, a co oskarżeniem? Kamila Baranowska",
-          "published": "2026-12-21T16:00:31+00:00",
-          "claim": "Teza o handlu ułaskawieniami za wpłaty na fundację jest niewiarygodna z powodu błędnej chronologii zdarzeń",
-          "t": "13:04",
-          "url": "https://podcast-digest.novvicki.pl/o/PIQ7M4GMlT4?t=784&s=site&k=moment"
-        },
-        {
-          "id": "vvi0m0vjQno",
-          "channel": "Kanał Otwarty",
-          "title": "Fundacja Marty Nawrockiej pod ostrzałem. Igor Janke chce jawności darczyńców",
-          "published": "2026-12-18T16:00:08+00:00",
-          "claim": "Fundacja jest oskarżana o handel ułaskawieniami w zamian za wpłaty",
-          "t": "0:57",
-          "url": "https://podcast-digest.novvicki.pl/o/vvi0m0vjQno?t=57&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": "Fundacja Marty Nawrockiej jest oskarżana o handel ułaskawieniami za wpłaty. Pojawia się jednak teza, że oskarżenia te są niewiarygodne przez błędną chronologię zdarzeń."
-    },
-    {
-      "name": "Jawność darczyńców",
-      "world": "Polityka w Polsce",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 1,
-      "first": "2026-12-18T16:00:08+00:00",
-      "last": "2026-12-21T16:00:31+00:00",
-      "items": [
-        {
-          "id": "PIQ7M4GMlT4",
-          "channel": "Kanał Otwarty",
-          "title": "Giertych i Stonoga w sprawie Nawrockiego. Co jest faktem, a co oskarżeniem? Kamila Baranowska",
-          "published": "2026-12-21T16:00:31+00:00",
-          "claim": "Prezes NBP Adam Glapiński odmówił prokuraturze udostępnienia danych darczyńców fundacji",
-          "t": "5:18",
-          "url": "https://podcast-digest.novvicki.pl/o/PIQ7M4GMlT4?t=318&s=site&k=moment"
-        },
-        {
-          "id": "vvi0m0vjQno",
-          "channel": "Kanał Otwarty",
-          "title": "Fundacja Marty Nawrockiej pod ostrzałem. Igor Janke chce jawności darczyńców",
-          "published": "2026-12-18T16:00:08+00:00",
-          "claim": "Fundacje pierwszych dam powinny ujawniać darczyńców dla budowania zaufania publicznego",
-          "t": "10:25",
-          "url": "https://podcast-digest.novvicki.pl/o/vvi0m0vjQno?t=625&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": "Podcasty wskazują na odmowę udostępnienia danych darczyńców przez Adama Glapińskiego oraz potrzebę ujawniania darczyńców przez fundacje pierwszych dam dla zaufania publicznego."
     },
     {
       "name": "S&P 500",
@@ -5807,38 +5916,6 @@
       "description": "Presja ekonomiczna Donalda Trumpa nie osłabiła wpływów rządu Kuby. Brak energii elektrycznej prowadzi do zamykania szpitali i szkół."
     },
     {
-      "name": "Zawód aktora",
-      "world": "Społeczeństwo i zdrowie",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 1,
-      "first": "2026-12-18T16:00:37+00:00",
-      "last": "2026-12-25T18:00:11+00:00",
-      "items": [
-        {
-          "id": "HhUaJj9bXU4",
-          "channel": "TERAZ WP",
-          "title": "Dlaczego odeszła z \"Kabaretu Moralnego Niepokoju\" | Katarzyna Pakosińska | TERAZ Korościel #13",
-          "published": "2026-12-25T18:00:11+00:00",
-          "claim": "Wrażliwość i nieśmiałość są kluczowe w pracy na scenie",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/HhUaJj9bXU4?s=site&k=start"
-        },
-        {
-          "id": "9MUKc45mplQ",
-          "channel": "TERAZ WP",
-          "title": "Simlat po „Wśród nocnej ciszy” o rolach, których nigdy nie przyjmie | TERAZ Ratajczak #4",
-          "published": "2026-12-18T16:00:37+00:00",
-          "claim": "Praca aktora w Polsce wymaga ogromnej odwagi oraz odporności psychofizycznej",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/9MUKc45mplQ?s=site&k=start"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": "Praca aktora w Polsce wymaga odwagi oraz odporności psychofizycznej. Kluczowe w tej profesji są jednocześnie wrażliwość i nieśmiałość."
-    },
-    {
       "name": "Autentyczność słów Jezusa",
       "world": "Historia",
       "ring": "NEXT",
@@ -5924,6 +6001,29 @@
           "claim": "Skażone bakterią E. coli pizze Buitoni spowodowały śmierć dzieci we Francji",
           "t": "25:00",
           "url": "https://podcast-digest.novvicki.pl/o/bn8jyjA3AJA?t=1500&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Branża półprzewodników",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2027-01-01T18:03:43+00:00",
+      "last": "2027-01-01T18:03:43+00:00",
+      "items": [
+        {
+          "id": "SBHA8Ju47kY",
+          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+          "title": "Kto naprawdę zarabia na rewolucji AI? Nvidia to dopiero początek  | OFF COURSE #1",
+          "published": "2027-01-01T18:03:43+00:00",
+          "claim": "Najtrwalsze przewagi konkurencyjne mają producenci sprzętu i fabryki chipów",
+          "t": "28:41",
+          "url": "https://podcast-digest.novvicki.pl/o/SBHA8Ju47kY?t=1721&s=site&k=moment"
         }
       ],
       "hype": 2,
@@ -6138,22 +6238,22 @@
       "description": ""
     },
     {
-      "name": "Odporność narodu",
-      "world": "Społeczeństwo i zdrowie",
+      "name": "Relacje z Unią Europejską",
+      "world": "Geopolityka i wojna",
       "ring": "NEXT",
       "episodes": 1,
       "channels": 1,
-      "first": "2026-12-29T18:00:06+00:00",
-      "last": "2026-12-29T18:00:06+00:00",
+      "first": "2027-01-01T16:00:32+00:00",
+      "last": "2027-01-01T16:00:32+00:00",
       "items": [
         {
-          "id": "bQgregednz8",
-          "channel": "TERAZ WP",
-          "title": "Operator GROM o misji w Iraku i Afganistanie || Mjr rez. Krzysztof Puwalski I TERAZ Wyżga #14",
-          "published": "2026-12-29T18:00:06+00:00",
-          "claim": "Odporność narodu buduje się poprzez przygotowanie psychiczne i wspólnoty.",
-          "t": "52:05",
-          "url": "https://podcast-digest.novvicki.pl/o/bQgregednz8?t=3125&s=site&k=moment"
+          "id": "huJKgU2j1ms",
+          "channel": "Kanał Otwarty",
+          "title": "Rafał Ziemkiewicz: Wszyscy czekają na upadek Tuska. Co przyniesie 2027 rok?",
+          "published": "2027-01-01T16:00:32+00:00",
+          "claim": "Wejście Polski do Unii Europejskiej zostało porównane do zaciągnięcia kredytu bankowego z nowym zarządem",
+          "t": "4:19",
+          "url": "https://podcast-digest.novvicki.pl/o/huJKgU2j1ms?t=259&s=site&k=moment"
         }
       ],
       "hype": 2,
@@ -6177,29 +6277,6 @@
           "claim": "W siłach specjalnych przyjście na czas jest traktowane jako spóźnienie.",
           "t": "16:52",
           "url": "https://podcast-digest.novvicki.pl/o/bQgregednz8?t=1012&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Transformacja ustrojowa",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-27T11:00:14+00:00",
-      "last": "2026-12-27T11:00:14+00:00",
-      "items": [
-        {
-          "id": "PFejiaqdjhc",
-          "channel": "TERAZ WP",
-          "title": "Czy Polska musiała sięgnąć dna? I prof. Antoni Dudek I TERAZ Wyżga #13",
-          "published": "2026-12-27T11:00:14+00:00",
-          "claim": "Radykalny plan Balcerowicza był konieczny do stabilizacji kraju i przejścia na system rynkowy",
-          "t": "25:43",
-          "url": "https://podcast-digest.novvicki.pl/o/PFejiaqdjhc?t=1543&s=site&k=moment"
         }
       ],
       "hype": 2,
