@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T12:31:40+00:00",
+  "updated": "2027-01-01T13:49:22+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1937,6 +1937,128 @@
       "description": "Podcasty wskazują na ogromny skok cywilizacyjny, wzrost gospodarczy i zyski z Unii Europejskiej, podkreślając międzynarodowe uznanie Polski. Zwracają uwagę na kontrast między bankructwem w 1989 roku a obecną pozycją 21. gospodarki świata przy jednoczesnym deficycie budżetowym."
     },
     {
+      "name": "Polityka Izraela",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 12,
+      "channels": 3,
+      "first": "2026-12-11T08:56:09+00:00",
+      "last": "2027-01-01T12:00:30+00:00",
+      "items": [
+        {
+          "id": "Sxm_Y3-S3Vc",
+          "channel": "Kanał Otwarty",
+          "title": "USA przegrały wojnę z Iranem? Płk Piotr Lewandowski wskazuje błędy Trumpa - fragment nagrania",
+          "published": "2027-01-01T12:00:30+00:00",
+          "claim": "Armia izraelska posiada najsprawniejsze zdolności mobilizacyjne na świecie",
+          "t": "12:03",
+          "url": "https://podcast-digest.novvicki.pl/o/Sxm_Y3-S3Vc?t=723&s=site&k=moment"
+        },
+        {
+          "id": "ibKbR-AsKrg",
+          "channel": "HISTORIA REALNA",
+          "title": "Atak na Mar-a-Lago? Izrael zachęcił Trumpa do uderzenia na Kubę?-Mariusz Borkowski i Piotr Zychowicz",
+          "published": "2026-12-30T12:30:38+00:00",
+          "claim": "Mossad manipulował Donaldem Trumpem w celu ochrony politycznej Benjamina Netanjahu",
+          "t": "4:07",
+          "url": "https://podcast-digest.novvicki.pl/o/ibKbR-AsKrg?t=247&s=site&k=moment"
+        },
+        {
+          "id": "IUdb6MmKIVM",
+          "channel": "Kanał Otwarty",
+          "title": "Płk Piotr Lewandowski podsumowuje 2026: Rosja nie radzi sobie z Ukrainą, USA z Iranem",
+          "published": "2026-12-29T16:00:10+00:00",
+          "claim": "Izrael stosuje militarnie skuteczną lecz politycznie nieskuteczną taktykę spalonej ziemi w Libanie",
+          "t": "2:07",
+          "url": "https://podcast-digest.novvicki.pl/o/IUdb6MmKIVM?t=127&s=site&k=moment"
+        },
+        {
+          "id": "6D3MBzaqR8M",
+          "channel": "Kanał Otwarty",
+          "title": "28.12: Spadł rosyjski dron, Finlandia i incydenty powietrzne, Izrael przeprowadził serię nalotów",
+          "published": "2026-12-28T05:00:12+00:00",
+          "claim": "Izraelskie lotnictwo zabiło Hadża Abu Issę, szefa sztabu militarnych struktur Partii Boga",
+          "t": "6:45",
+          "url": "https://podcast-digest.novvicki.pl/o/6D3MBzaqR8M?t=405&s=site&k=moment"
+        },
+        {
+          "id": "I-UIdqZeU4s",
+          "channel": "Kanał Otwarty",
+          "title": "Trump, Chiny, Izrael i AfD. Cztery wydarzenia, które mogą poruszyć rynki",
+          "published": "2026-12-21T07:00:07+00:00",
+          "claim": "Nowy rząd Gadi Eisenkota może zatrzymać wojnę z Iranem i obniżyć ceny ropy",
+          "t": "25:24",
+          "url": "https://podcast-digest.novvicki.pl/o/I-UIdqZeU4s?t=1524&s=site&k=moment"
+        },
+        {
+          "id": "ktVok4MnRQM",
+          "channel": "Kanał Otwarty",
+          "title": "21.12: Trump  grozi wycofaniem  wojsk z Korei Południowej, starcia w Izraelu, protest pracowników",
+          "published": "2026-12-21T05:00:20+00:00",
+          "claim": "Kongresmeni USA krytykują plan wysłania broni do Izraela za 6 miliardów dolarów",
+          "t": "5:46",
+          "url": "https://podcast-digest.novvicki.pl/o/ktVok4MnRQM?t=346&s=site&k=moment"
+        },
+        {
+          "id": "XD0LerYqkCs",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
+          "published": "2026-12-18T14:48:49+00:00",
+          "claim": "Nowy rząd Izraela to koalicja sprzeczności obejmująca Arabów oraz ortodoksów",
+          "t": "11:07",
+          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=667&s=site&k=moment"
+        },
+        {
+          "id": "8i8X1JZ_-nI",
+          "channel": "Kanał Otwarty",
+          "title": "15.12: Rosja zapowiada zawieszenie broni, wojsko będzie ochraniać polskie fabryki amunicji",
+          "published": "2026-12-15T05:00:39+00:00",
+          "claim": "Izrael powołał komisję śledczą do zbadania ataku Hamasu z 2023 roku",
+          "t": "7:20",
+          "url": "https://podcast-digest.novvicki.pl/o/8i8X1JZ_-nI?t=440&s=site&k=moment"
+        },
+        {
+          "id": "-tkUOrVLWxs",
+          "channel": "Kanał Otwarty",
+          "title": "Tusk wrócił z Chin. Co Polska naprawdę na tym zyska? Paweł Blajer, Grzegorz Ślubowski",
+          "published": "2026-12-14T12:00:07+00:00",
+          "claim": "Nowy rząd w Izraelu może dążyć do wygaszenia wojny z Iranem",
+          "t": "33:13",
+          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=1993&s=site&k=moment"
+        },
+        {
+          "id": "eWDPAELYq_0",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "Trump ogłosił noworoczne zawieszenie broni. Nowy rząd w Izraelu. Raport Mateusza Lachowskiego.",
+          "published": "2026-12-12T12:48:51+00:00",
+          "claim": "Gadi Eisenkot został premierem w nowym rządzie Izraela",
+          "t": "27:55",
+          "url": "https://podcast-digest.novvicki.pl/o/eWDPAELYq_0?t=1675&s=site&k=moment"
+        },
+        {
+          "id": "OaJUvtFzXYk",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Wstrząs polityczny w Izraelu. Bójki w Kensecie. Natanjahu odchodzi, ale czy zatonie?",
+          "published": "2026-12-11T14:07:32+00:00",
+          "claim": "Benjamin Netanjahu stracił władzę po głosowaniu w Knesecie a nowym premierem został Gadi Eisenkot",
+          "t": "2:46",
+          "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=166&s=site&k=moment"
+        },
+        {
+          "id": "x1vzCrxAwU0",
+          "channel": "HISTORIA REALNA",
+          "title": "Tuż przy Polsce! 40,000 żołnierzy Rosji w Królewcu! Co szykuje Putin? - Piotr Zychowicz",
+          "published": "2026-12-11T08:56:09+00:00",
+          "claim": "Eisenkot został nowym premierem Izraela po zakończeniu epoki Benjamina Netanjahu",
+          "t": "27:09",
+          "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=1629&s=site&k=moment"
+        }
+      ],
+      "hype": 24,
+      "impact": 23,
+      "description": "Podcasty wskazują na militarną skuteczność Izraela i działania Mossadu, a także na wewnętrzne sprzeczności nowego rządu oraz krytykę dostaw broni z USA. Wspominają o taktyce spalonej ziemi w Libanie i powołaniu komisji śledczej po ataku Hamasu."
+    },
+    {
       "name": "Grupa G20",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
@@ -2048,119 +2170,6 @@
       "hype": 22,
       "impact": 31,
       "description": "Podcasty wskazują na udział Polski w szczycie G20 jako źródło prestiżu i relacji z liderami dzięki przekroczeniu biliona dolarów PKB. Pojawia się jednak opinia o braku wpływu Europy na komunikaty końcowe szczytu."
-    },
-    {
-      "name": "Polityka Izraela",
-      "world": "Geopolityka i wojna",
-      "ring": "NOW",
-      "episodes": 11,
-      "channels": 3,
-      "first": "2026-12-11T08:56:09+00:00",
-      "last": "2026-12-30T12:30:38+00:00",
-      "items": [
-        {
-          "id": "ibKbR-AsKrg",
-          "channel": "HISTORIA REALNA",
-          "title": "Atak na Mar-a-Lago? Izrael zachęcił Trumpa do uderzenia na Kubę?-Mariusz Borkowski i Piotr Zychowicz",
-          "published": "2026-12-30T12:30:38+00:00",
-          "claim": "Mossad manipulował Donaldem Trumpem w celu ochrony politycznej Benjamina Netanjahu",
-          "t": "4:07",
-          "url": "https://podcast-digest.novvicki.pl/o/ibKbR-AsKrg?t=247&s=site&k=moment"
-        },
-        {
-          "id": "IUdb6MmKIVM",
-          "channel": "Kanał Otwarty",
-          "title": "Płk Piotr Lewandowski podsumowuje 2026: Rosja nie radzi sobie z Ukrainą, USA z Iranem",
-          "published": "2026-12-29T16:00:10+00:00",
-          "claim": "Izrael stosuje militarnie skuteczną lecz politycznie nieskuteczną taktykę spalonej ziemi w Libanie",
-          "t": "2:07",
-          "url": "https://podcast-digest.novvicki.pl/o/IUdb6MmKIVM?t=127&s=site&k=moment"
-        },
-        {
-          "id": "6D3MBzaqR8M",
-          "channel": "Kanał Otwarty",
-          "title": "28.12: Spadł rosyjski dron, Finlandia i incydenty powietrzne, Izrael przeprowadził serię nalotów",
-          "published": "2026-12-28T05:00:12+00:00",
-          "claim": "Izraelskie lotnictwo zabiło Hadża Abu Issę, szefa sztabu militarnych struktur Partii Boga",
-          "t": "6:45",
-          "url": "https://podcast-digest.novvicki.pl/o/6D3MBzaqR8M?t=405&s=site&k=moment"
-        },
-        {
-          "id": "I-UIdqZeU4s",
-          "channel": "Kanał Otwarty",
-          "title": "Trump, Chiny, Izrael i AfD. Cztery wydarzenia, które mogą poruszyć rynki",
-          "published": "2026-12-21T07:00:07+00:00",
-          "claim": "Nowy rząd Gadi Eisenkota może zatrzymać wojnę z Iranem i obniżyć ceny ropy",
-          "t": "25:24",
-          "url": "https://podcast-digest.novvicki.pl/o/I-UIdqZeU4s?t=1524&s=site&k=moment"
-        },
-        {
-          "id": "ktVok4MnRQM",
-          "channel": "Kanał Otwarty",
-          "title": "21.12: Trump  grozi wycofaniem  wojsk z Korei Południowej, starcia w Izraelu, protest pracowników",
-          "published": "2026-12-21T05:00:20+00:00",
-          "claim": "Kongresmeni USA krytykują plan wysłania broni do Izraela za 6 miliardów dolarów",
-          "t": "5:46",
-          "url": "https://podcast-digest.novvicki.pl/o/ktVok4MnRQM?t=346&s=site&k=moment"
-        },
-        {
-          "id": "XD0LerYqkCs",
-          "channel": "Kanał Otwarty",
-          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
-          "published": "2026-12-18T14:48:49+00:00",
-          "claim": "Nowy rząd Izraela to koalicja sprzeczności obejmująca Arabów oraz ortodoksów",
-          "t": "11:07",
-          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=667&s=site&k=moment"
-        },
-        {
-          "id": "8i8X1JZ_-nI",
-          "channel": "Kanał Otwarty",
-          "title": "15.12: Rosja zapowiada zawieszenie broni, wojsko będzie ochraniać polskie fabryki amunicji",
-          "published": "2026-12-15T05:00:39+00:00",
-          "claim": "Izrael powołał komisję śledczą do zbadania ataku Hamasu z 2023 roku",
-          "t": "7:20",
-          "url": "https://podcast-digest.novvicki.pl/o/8i8X1JZ_-nI?t=440&s=site&k=moment"
-        },
-        {
-          "id": "-tkUOrVLWxs",
-          "channel": "Kanał Otwarty",
-          "title": "Tusk wrócił z Chin. Co Polska naprawdę na tym zyska? Paweł Blajer, Grzegorz Ślubowski",
-          "published": "2026-12-14T12:00:07+00:00",
-          "claim": "Nowy rząd w Izraelu może dążyć do wygaszenia wojny z Iranem",
-          "t": "33:13",
-          "url": "https://podcast-digest.novvicki.pl/o/-tkUOrVLWxs?t=1993&s=site&k=moment"
-        },
-        {
-          "id": "eWDPAELYq_0",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "Trump ogłosił noworoczne zawieszenie broni. Nowy rząd w Izraelu. Raport Mateusza Lachowskiego.",
-          "published": "2026-12-12T12:48:51+00:00",
-          "claim": "Gadi Eisenkot został premierem w nowym rządzie Izraela",
-          "t": "27:55",
-          "url": "https://podcast-digest.novvicki.pl/o/eWDPAELYq_0?t=1675&s=site&k=moment"
-        },
-        {
-          "id": "OaJUvtFzXYk",
-          "channel": "Kanał Otwarty",
-          "title": "Paweł Rakowski: Wstrząs polityczny w Izraelu. Bójki w Kensecie. Natanjahu odchodzi, ale czy zatonie?",
-          "published": "2026-12-11T14:07:32+00:00",
-          "claim": "Benjamin Netanjahu stracił władzę po głosowaniu w Knesecie a nowym premierem został Gadi Eisenkot",
-          "t": "2:46",
-          "url": "https://podcast-digest.novvicki.pl/o/OaJUvtFzXYk?t=166&s=site&k=moment"
-        },
-        {
-          "id": "x1vzCrxAwU0",
-          "channel": "HISTORIA REALNA",
-          "title": "Tuż przy Polsce! 40,000 żołnierzy Rosji w Królewcu! Co szykuje Putin? - Piotr Zychowicz",
-          "published": "2026-12-11T08:56:09+00:00",
-          "claim": "Eisenkot został nowym premierem Izraela po zakończeniu epoki Benjamina Netanjahu",
-          "t": "27:09",
-          "url": "https://podcast-digest.novvicki.pl/o/x1vzCrxAwU0?t=1629&s=site&k=moment"
-        }
-      ],
-      "hype": 22,
-      "impact": 23,
-      "description": "Podcasty analizują działania militarne Izraela w Libanie i przeciwko Partii Boga oraz kwestie polityczne, takie jak nowy rząd i wsparcie z USA. Pojawiają się wątki manipulacji Trumpem oraz powołania komisji śledczej po ataku Hamasu."
     },
     {
       "name": "Bezpieczeństwo w Polsce",
@@ -5231,11 +5240,20 @@
       "name": "Relacje USA i Iranu",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
-      "episodes": 6,
+      "episodes": 7,
       "channels": 4,
       "first": "2026-12-18T14:48:49+00:00",
-      "last": "2026-12-31T17:55:59+00:00",
+      "last": "2027-01-01T12:00:30+00:00",
       "items": [
+        {
+          "id": "Sxm_Y3-S3Vc",
+          "channel": "Kanał Otwarty",
+          "title": "USA przegrały wojnę z Iranem? Płk Piotr Lewandowski wskazuje błędy Trumpa - fragment nagrania",
+          "published": "2027-01-01T12:00:30+00:00",
+          "claim": "Stany Zjednoczone poniosły strategiczną porażkę ponieważ nie osiągnęły celu politycznego i nie złamały Iranu",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/Sxm_Y3-S3Vc?t=34&s=site&k=start"
+        },
         {
           "id": "q7bz4iINJHo",
           "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
@@ -5291,9 +5309,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=86&s=site&k=start"
         }
       ],
-      "hype": 12,
+      "hype": 14,
       "impact": 31,
-      "description": "Relacje USA i Iranu wiążą się z konfliktami zbrojnymi, wzrostem cen ropy oraz brakiem zdolności USA do projekcji siły. Podcasty wskazują na wpływ wywiadu Izraela na Trumpa oraz zależność rozwoju Bliskiego Wschodu od porozumienia obu stron."
+      "description": "Podcasty wskazują na strategiczną porażkę USA w Iranie oraz brak zdolności do projekcji siły, co wpłynęło na wzrost cen ropy. Pojawiają się różnice w ocenie przyczyn tych zdarzeń, od błędnej strategii wojskowej po wpływ izraelskiego wywiadu."
     },
     {
       "name": "Bezpieczeństwo państw bałtyckich",

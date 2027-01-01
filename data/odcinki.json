@@ -1,6 +1,53 @@
 {
-  "updated": "2027-01-01T12:31:40+00:00",
+  "updated": "2027-01-01T13:49:22+00:00",
   "items": [
+    {
+      "id": "Sxm_Y3-S3Vc",
+      "channel": "Kanał Otwarty",
+      "title": "USA przegrały wojnę z Iranem? Płk Piotr Lewandowski wskazuje błędy Trumpa - fragment nagrania",
+      "duration": 2509,
+      "url": "https://podcast-digest.novvicki.pl/o/Sxm_Y3-S3Vc?s=site&k=start",
+      "start": "0:34",
+      "start_s": 34,
+      "start_url": "https://podcast-digest.novvicki.pl/o/Sxm_Y3-S3Vc?t=34&s=site&k=start",
+      "summary": "Płk Piotr Lewandowski analizuje działania Izraela w Libanie oraz przebieg konfliktu USA z Iranem. Wskazuje na strategiczną porażkę Stanów Zjednoczonych, które mimo sukcesów taktycznych nie osiągnęły swoich celów politycznych.",
+      "title_answer": "Raczej tak: Stany Zjednoczone poniosły strategiczną porażkę, ponieważ nie osiągnęły celu politycznego i nie złamały Iranu atakami powietrznymi.",
+      "title_answer_t": "40:14",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/Sxm_Y3-S3Vc?t=2414&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie odzwierciedlają tezę gościa o strategicznej porażce USA.",
+      "thumbnail_text": "WOJNA BEZ ZWYCIĘSTWA",
+      "thumbnail_answer": "Konflikt nie przyniósł zwycięstwa USA, które nie zrealizowały celów strategicznych, a osłabiony Iran zachował zdolność oporu.",
+      "thumbnail_t": "14:06",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/Sxm_Y3-S3Vc?t=846&s=site&k=thumb",
+      "published": "2027-01-01T12:00:30+00:00",
+      "highlights": [
+        {
+          "t": "1:38",
+          "url": "https://podcast-digest.novvicki.pl/o/Sxm_Y3-S3Vc?t=98&s=site&k=moment",
+          "topic": "Świadome atakowanie cywilnych celów nigdy nie jest usprawiedliwione.",
+          "replayed": false
+        },
+        {
+          "t": "12:03",
+          "url": "https://podcast-digest.novvicki.pl/o/Sxm_Y3-S3Vc?t=723&s=site&k=moment",
+          "topic": "Armia izraelska posiada imponujące i najsprawniejsze zdolności mobilizacyjne na świecie.",
+          "replayed": false
+        },
+        {
+          "t": "15:08",
+          "url": "https://podcast-digest.novvicki.pl/o/Sxm_Y3-S3Vc?t=908&s=site&k=moment",
+          "topic": "Największe straty amerykańskiej marynarki wojennej powstały przez ogień sojuszniczy.",
+          "replayed": false
+        },
+        {
+          "t": "30:12",
+          "url": "https://podcast-digest.novvicki.pl/o/Sxm_Y3-S3Vc?t=1812&s=site&k=moment",
+          "topic": "Amerykanie nie posiadają wystarczającej liczby wyspecjalizowanych systemów niszczenia min.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "bn8jyjA3AJA",
       "channel": "Nie wiem, ale się dowiem!",
