@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T17:29:47+00:00",
+  "updated": "2027-01-02T17:39:55+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -86,10 +86,10 @@
         "trochę": 33,
         "tak": 2
       },
-      "tracked": 100,
+      "tracked": 101,
       "title_changed": 5,
-      "thumb_tracked": 100,
-      "thumb_changed": 4,
+      "thumb_tracked": 101,
+      "thumb_changed": 5,
       "direct_starts": 0,
       "last_published": "2027-01-02T16:00:09+00:00",
       "clickbait_index": 19,
