@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T17:09:29+00:00",
+  "updated": "2027-01-02T17:29:47+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -19,6 +19,25 @@
       "clickbait_index": 21,
       "avg_start_s": 34,
       "avg_duration_s": 2409
+    },
+    {
+      "channel": "dr Bartek Kulczyński",
+      "episodes": 0,
+      "rated": 0,
+      "clickbait": {
+        "nie": 0,
+        "trochę": 0,
+        "tak": 0
+      },
+      "tracked": 15,
+      "title_changed": 0,
+      "thumb_tracked": 15,
+      "thumb_changed": 0,
+      "direct_starts": 0,
+      "last_published": null,
+      "clickbait_index": null,
+      "avg_start_s": null,
+      "avg_duration_s": null
     },
     {
       "channel": "Good Times Bad Times Polska",
@@ -67,9 +86,9 @@
         "trochę": 33,
         "tak": 2
       },
-      "tracked": 99,
+      "tracked": 100,
       "title_changed": 5,
-      "thumb_tracked": 99,
+      "thumb_tracked": 100,
       "thumb_changed": 4,
       "direct_starts": 0,
       "last_published": "2027-01-02T16:00:09+00:00",
