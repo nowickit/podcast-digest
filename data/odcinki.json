@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T11:12:58+00:00",
+  "updated": "2027-01-02T12:27:59+00:00",
   "items": [
     {
       "id": "TwgKlMwnggY",
@@ -44,6 +44,53 @@
           "t": "1:01:01",
           "url": "https://podcast-digest.novvicki.pl/o/TwgKlMwnggY?t=3661&s=site&k=moment",
           "topic": "Iran odpowiedział atakami na obiekty w dziewięciu różnych państwach.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "7fXF4eiDrbQ",
+      "channel": "Kanał Otwarty",
+      "title": "USA i Izrael atakują Iran - Paweł Rakowski - LIVE",
+      "duration": 5256,
+      "url": "https://podcast-digest.novvicki.pl/o/7fXF4eiDrbQ?s=site&k=start",
+      "start": "1:30",
+      "start_s": 90,
+      "start_url": "https://podcast-digest.novvicki.pl/o/7fXF4eiDrbQ?t=90&s=site&k=start",
+      "summary": "Odcinek analizuje potężny atak USA i Izraela na Iran oraz gwałtowną odpowiedź Teheranu na dziewięć państw regionu. Najważniejszym wnioskiem jest dążenie USA do zlikwidowania irańskiego projektu atomowego i ryzyko wzrostu cen energii.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura używają sensacyjnej formy, ale treść potwierdza opisane wydarzenia.",
+      "thumbnail_text": "POTĘŻNY ATAK NA IRAN",
+      "thumbnail_answer": "USA i Izrael zaatakowały od 100 do 150 celów w 27 prowincjach Iranu. Wykorzystano bombę GBU-43 na wyspie Faras oraz uderzono w obiekty nuklearne w Fordow.",
+      "thumbnail_t": "0:09",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/7fXF4eiDrbQ?t=9&s=site&k=thumb",
+      "published": "2027-01-02T07:36:13+00:00",
+      "highlights": [
+        {
+          "t": "1:44",
+          "url": "https://podcast-digest.novvicki.pl/o/7fXF4eiDrbQ?t=104&s=site&k=moment",
+          "topic": "Atak objął od 100 do 150 celów w 27 prowincjach.",
+          "replayed": false
+        },
+        {
+          "t": "5:24",
+          "url": "https://podcast-digest.novvicki.pl/o/7fXF4eiDrbQ?t=324&s=site&k=moment",
+          "topic": "Amerykanie użyli bomby GBU-43 znanej jako matka wszystkich bomb.",
+          "replayed": false
+        },
+        {
+          "t": "7:28",
+          "url": "https://podcast-digest.novvicki.pl/o/7fXF4eiDrbQ?t=448&s=site&k=moment",
+          "topic": "Atak wymierzono w projekt atomowy w Fordow i górę Kilowów.",
+          "replayed": false
+        },
+        {
+          "t": "1:01:08",
+          "url": "https://podcast-digest.novvicki.pl/o/7fXF4eiDrbQ?t=3668&s=site&k=moment",
+          "topic": "Iran odpowiedział atakami na obiekty w dziewięciu państwach regionu.",
           "replayed": false
         }
       ]
