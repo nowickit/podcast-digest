@@ -23,11 +23,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
-<link rel="stylesheet" href="style.css?v=202612251200">
+<link rel="stylesheet" href="style.css?v=202701021930">
 </head>
 <body>
-<nav class="tabs" aria-label="Zakładki"><div class="wide tabs-in"><a class="brand" href="./">Samo Sedno</a><a href="./" aria-current="page">O projekcie</a><a href="odcinki.html">Odcinki</a><a href="trendy.html">Trendy</a><a href="testy-ab.html">Testy A/B</a><a href="tworcy.html">Twórcy</a></div></nav>
-<script src="site.js?v=202612251200"></script>
+<nav class="tabs" aria-label="Zakładki"><div class="wide tabs-in"><a class="brand" href="./">Samo Sedno</a><a href="./" aria-current="page">O projekcie</a><a href="odcinki.html">Odcinki</a><a href="lista.html">Na później</a><a href="trendy.html">Trendy</a><a href="testy-ab.html">Testy A/B</a><a href="tworcy.html">Twórcy</a></div></nav>
+<script src="site.js?v=202701021930"></script>
 <div class="wrap">
   <header>
     <span class="label">Podsumowania podcastów · w wybrane dni</span>
@@ -115,7 +115,7 @@
       <span class="label">Zapis</span>
       <h2>Wybierz kanały i zapisz się</h2>
       <p>Zaznacz kanały i dni, podaj adres e-mail, a dopiszę Cię do listy.</p>
-      <p class="pick-summary" id="pick-summary" aria-live="polite">Wszystkie kanały (13) · w niedzielę o 6:00</p>
+      <p class="pick-summary" id="pick-summary" aria-live="polite">Wszystkie kanały (14) · w niedzielę o 6:00</p>
       <details class="pick" id="pick">
         <summary>Zmień kanały i dni</summary>
         <div class="pick-body">
@@ -123,18 +123,19 @@
           <p class="hint"><button type="button" class="linkbtn" id="toggle-all">Odznacz wszystkie</button></p>
           <ul class="channels" id="channels">
             <li><label for="ch-1"><input type="checkbox" id="ch-1" name="kanal[]" form="signup" value="Czasem czuły, czasem barbarzyńca" checked><span><strong>Czasem czuły, czasem barbarzyńca</strong><span>psychologia, relacje, męskość</span></span></label></li>
-            <li><label for="ch-2"><input type="checkbox" id="ch-2" name="kanal[]" form="signup" value="Good Times Bad Times Polska" checked><span><strong>Good Times Bad Times Polska</strong><span>gospodarka, geopolityka, historia</span></span></label></li>
-            <li><label for="ch-3"><input type="checkbox" id="ch-3" name="kanal[]" form="signup" value="HISTORIA REALNA" checked><span><strong>HISTORIA REALNA</strong><span>historia i geopolityka: II wojna światowa, Rosja, NATO</span></span></label></li>
-            <li><label for="ch-4"><input type="checkbox" id="ch-4" name="kanal[]" form="signup" value="Kanał Otwarty" checked><span><strong>Kanał Otwarty</strong><span>geopolityka, historia, Polska w regionie</span></span></label></li>
-            <li><label for="ch-5"><input type="checkbox" id="ch-5" name="kanal[]" form="signup" value="Marcin Iwuć" checked><span><strong>Marcin Iwuć</strong><span>finanse osobiste, inwestowanie, IKE i IKZE</span></span></label></li>
-            <li><label for="ch-6"><input type="checkbox" id="ch-6" name="kanal[]" form="signup" value="Mateusz Lachowski - Korespondent PL" checked><span><strong>Mateusz Lachowski - Korespondent PL</strong><span>wojna w Ukrainie, front, wojskowość</span></span></label></li>
-            <li><label for="ch-7"><input type="checkbox" id="ch-7" name="kanal[]" form="signup" value="Nie wiem, ale się dowiem!" checked><span><strong>Nie wiem, ale się dowiem!</strong><span>społeczeństwo, praca, pokolenia</span></span></label></li>
-            <li><label for="ch-8"><input type="checkbox" id="ch-8" name="kanal[]" form="signup" value="Piotr Cymcyk - Merytorycznie o Finansach" checked><span><strong>Piotr Cymcyk - Merytorycznie o Finansach</strong><span>inwestowanie, giełda, finanse osobiste</span></span></label></li>
-            <li><label for="ch-9"><input type="checkbox" id="ch-9" name="kanal[]" form="signup" value="Przemek Górczyk Podcast" checked><span><strong>Przemek Górczyk Podcast</strong><span>długie rozmowy z ekspertami: zdrowie, nauka, technologia</span></span></label></li>
-            <li><label for="ch-10"><input type="checkbox" id="ch-10" name="kanal[]" form="signup" value="Radio Naukowe" checked><span><strong>Radio Naukowe</strong><span>rozmowy z naukowcami: historia, przyroda, kosmos, psychologia</span></span></label></li>
-            <li><label for="ch-11"><input type="checkbox" id="ch-11" name="kanal[]" form="signup" value="Strategy&amp;Future" checked><span><strong>Strategy&amp;Future</strong><span>geopolityka i strategia</span></span></label></li>
-            <li><label for="ch-12"><input type="checkbox" id="ch-12" name="kanal[]" form="signup" value="TERAZ WP" checked><span><strong>TERAZ WP</strong><span>rozmowy i debaty: polityka, historia, gospodarka, nauka</span></span></label></li>
-            <li><label for="ch-13"><input type="checkbox" id="ch-13" name="kanal[]" form="signup" value="This is IT" checked><span><strong>This is IT</strong><span>Maciej Kawecki: technologia, AI, nauka</span></span></label></li>
+            <li><label for="ch-2"><input type="checkbox" id="ch-2" name="kanal[]" form="signup" value="dr Bartek Kulczyński" checked><span><strong>dr Bartek Kulczyński</strong><span>zdrowie, żywienie, suplementacja</span></span></label></li>
+            <li><label for="ch-3"><input type="checkbox" id="ch-3" name="kanal[]" form="signup" value="Good Times Bad Times Polska" checked><span><strong>Good Times Bad Times Polska</strong><span>gospodarka, geopolityka, historia</span></span></label></li>
+            <li><label for="ch-4"><input type="checkbox" id="ch-4" name="kanal[]" form="signup" value="HISTORIA REALNA" checked><span><strong>HISTORIA REALNA</strong><span>historia i geopolityka: II wojna światowa, Rosja, NATO</span></span></label></li>
+            <li><label for="ch-5"><input type="checkbox" id="ch-5" name="kanal[]" form="signup" value="Kanał Otwarty" checked><span><strong>Kanał Otwarty</strong><span>geopolityka, historia, Polska w regionie</span></span></label></li>
+            <li><label for="ch-6"><input type="checkbox" id="ch-6" name="kanal[]" form="signup" value="Marcin Iwuć" checked><span><strong>Marcin Iwuć</strong><span>finanse osobiste, inwestowanie, IKE i IKZE</span></span></label></li>
+            <li><label for="ch-7"><input type="checkbox" id="ch-7" name="kanal[]" form="signup" value="Mateusz Lachowski - Korespondent PL" checked><span><strong>Mateusz Lachowski - Korespondent PL</strong><span>wojna w Ukrainie, front, wojskowość</span></span></label></li>
+            <li><label for="ch-8"><input type="checkbox" id="ch-8" name="kanal[]" form="signup" value="Nie wiem, ale się dowiem!" checked><span><strong>Nie wiem, ale się dowiem!</strong><span>społeczeństwo, praca, pokolenia</span></span></label></li>
+            <li><label for="ch-9"><input type="checkbox" id="ch-9" name="kanal[]" form="signup" value="Piotr Cymcyk - Merytorycznie o Finansach" checked><span><strong>Piotr Cymcyk - Merytorycznie o Finansach</strong><span>inwestowanie, giełda, finanse osobiste</span></span></label></li>
+            <li><label for="ch-10"><input type="checkbox" id="ch-10" name="kanal[]" form="signup" value="Przemek Górczyk Podcast" checked><span><strong>Przemek Górczyk Podcast</strong><span>długie rozmowy z ekspertami: zdrowie, nauka, technologia</span></span></label></li>
+            <li><label for="ch-11"><input type="checkbox" id="ch-11" name="kanal[]" form="signup" value="Radio Naukowe" checked><span><strong>Radio Naukowe</strong><span>rozmowy z naukowcami: historia, przyroda, kosmos, psychologia</span></span></label></li>
+            <li><label for="ch-12"><input type="checkbox" id="ch-12" name="kanal[]" form="signup" value="Strategy&amp;Future" checked><span><strong>Strategy&amp;Future</strong><span>geopolityka i strategia</span></span></label></li>
+            <li><label for="ch-13"><input type="checkbox" id="ch-13" name="kanal[]" form="signup" value="TERAZ WP" checked><span><strong>TERAZ WP</strong><span>rozmowy i debaty: polityka, historia, gospodarka, nauka</span></span></label></li>
+            <li><label for="ch-14"><input type="checkbox" id="ch-14" name="kanal[]" form="signup" value="This is IT" checked><span><strong>This is IT</strong><span>Maciej Kawecki: technologia, AI, nauka</span></span></label></li>
           </ul>
           <p>Lista nie jest zamknięta. Jeśli znasz ciekawy podcast na YouTube, napisz, a mogę go dodać.</p>
           <h3>W które dni?</h3>
@@ -210,12 +211,13 @@
 
     <section id="prywatnosc">
       <span class="label">Prywatność</span>
-      <h2>Bez ciasteczek</h2>
-      <p>Strona nie używa ciasteczek i nie zapisuje adresu IP. Zapisuję tylko trzy rzeczy:</p>
+      <h2>Bez ciasteczek śledzących</h2>
+      <p>Strona nie zapisuje adresu IP. Jedyne ciasteczko pojawia się, gdy zalogujesz się do listy „Na później”, i służy tylko do logowania. Zapisuję cztery rzeczy:</p>
       <ul>
         <li><strong>Liczbę wizyt.</strong> Jedna na sesję, z ogólnymi kategoriami: przeglądarka, system, rodzaj urządzenia, język, motyw, przybliżona szerokość ekranu i strona, z której przyszła wizyta. Serwer ustala też z adresu IP przybliżone miejsce (kraj, region, miasto) i dostawcę internetu, po czym adres odrzuca. Wizyty z jednego dnia łączy jednodniowy, nieodwracalny skrót, który następnego dnia jest już inny. Nie da się z tego ustalić, kim jesteś.</li>
         <li><strong>Kliknięcia w linki do odcinków</strong> (z maila, strony, Facebooka i RSS): który odcinek, skąd było kliknięcie i z jakiego urządzenia, z tym samym przybliżonym miejscem.</li>
         <li><strong>Adres e-mail, jeśli się zapiszesz.</strong> Służy tylko do wysyłki maila. Wypisanie to jedna wiadomość.</li>
+        <li><strong>Listę „Na później”, jeśli się zalogujesz.</strong> Na serwerze są odcinki z listy i nieodwracalny skrót adresu e-mail, bez samego adresu. Konto usuniesz jednym przyciskiem w zakładce <a href="lista.html">Na później</a>. Bez logowania lista nie opuszcza Twojej przeglądarki.</li>
       </ul>
       <p>Gdy przeglądarka wysyła sygnał „Do Not Track” albo „Global Privacy Control”, wizyta i kliknięcie trafiają tylko do ogólnych liczników, bez szczegółów (miasta, dostawcy internetu, odcinka).</p>
       <p>Żeby nie liczyć tej samej wizyty dwa razy, przeglądarka trzyma znacznik w pamięci karty. Znika po jej zamknięciu i nie trafia na serwer.</p>

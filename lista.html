@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Na później · Samo Sedno</title>
+<meta name="description" content="Twoja lista odcinków do obejrzenia, z linkami od właściwej rozmowy.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Samo Sedno">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="Na później · Samo Sedno">
+<meta property="og:description" content="Twoja lista odcinków do obejrzenia, z linkami od właściwej rozmowy.">
+<meta property="og:url" content="https://podcast-digest.novvicki.pl/lista.html">
+<meta property="og:image" content="https://podcast-digest.novvicki.pl/media/samo-sedno-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Samo Sedno: oś czasu odcinka z zapowiedzią, reklamą i startem właściwej rozmowy">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Samo Sedno: nowe odcinki" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css?v=202701021930">
+</head>
+<body>
+<nav class="tabs" aria-label="Zakładki"><div class="wide tabs-in"><a class="brand" href="./">Samo Sedno</a><a href="./">O projekcie</a><a href="odcinki.html">Odcinki</a><a href="lista.html" aria-current="page">Na później</a><a href="trendy.html">Trendy</a><a href="testy-ab.html">Testy A/B</a><a href="tworcy.html">Twórcy</a></div></nav>
+<script src="site.js?v=202701021930"></script>
+<script src="lista.js?v=202701021930"></script>
+<div class="wrap">
+  <header class="page">
+    <h1>Na później</h1>
+    <p class="lede">Odcinki, które chcesz obejrzeć. Link otwiera YouTube od właściwej rozmowy.</p>
+  </header>
+  <main>
+    <section>
+      <p class="list-status" id="status" role="status" aria-live="polite"></p>
+      <div class="toolbar" id="play" hidden>
+        <a class="btn" id="play-all" target="_blank" rel="noopener">Odtwórz wszystkie</a>
+        <span class="hint">Jako playlista na YouTube, każdy film od początku.</span>
+      </div>
+      <div class="episodes skrot" id="list"></div>
+    </section>
+
+    <section id="konto" hidden>
+      <h2>Ta sama lista na telefonie i komputerze</h2>
+      <div id="out">
+        <p>Bez logowania lista jest tylko w tej przeglądarce, a Safari może ją usunąć po tygodniu bez wizyty. Po zalogowaniu masz ją na każdym urządzeniu. Nie ma hasła: wpisujesz kod, który przychodzi mailem.</p>
+        <form class="signup" id="form-mail">
+          <label class="field" for="k-email"><span>Twój adres e-mail</span>
+            <input type="email" id="k-email" required maxlength="200" autocomplete="email" inputmode="email" placeholder="imie@example.com"></label>
+          <div class="actions"><button type="submit" class="btn">Wyślij kod</button></div>
+        </form>
+        <form class="signup" id="form-code" hidden>
+          <label class="field" for="k-code"><span>Kod z maila <span class="hint" id="sent-to"></span></span>
+            <input type="text" id="k-code" class="code" required inputmode="numeric" autocomplete="one-time-code" pattern="[0-9 ]{6,7}" maxlength="7" title="6 cyfr" placeholder="000000"></label>
+          <div class="actions"><button type="submit" class="btn">Zaloguj się</button><button type="button" class="linkbtn" id="other-mail">Wyślij jeszcze raz albo zmień adres</button></div>
+        </form>
+        <p class="hint">Serwer przechowuje tylko listę odcinków i nieodwracalny skrót adresu. To nie jest zapis na maila z podsumowaniami.</p>
+      </div>
+      <div id="in" hidden>
+        <p>Lista jest na Twoim koncie i zapisuje się sama.</p>
+        <div class="actions"><button type="button" class="btn btn-ghost" id="logout">Wyloguj się</button><button type="button" class="linkbtn" id="delete">Usuń konto i listę z serwera</button></div>
+        <p class="hint">Wylogowanie usuwa listę z tej przeglądarki, na koncie zostaje.</p>
+      </div>
+      <p class="hint" id="k-status" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+</div>
+
+<div class="wrap">
+  <footer>Samo Sedno · <a href="./#zapis">Zapisz się na mail</a> · <a href="mailto:podcast-digest@novvicki.pl">podcast-digest@novvicki.pl</a> · <a href="https://www.facebook.com/sedno.podcast.digest" rel="noopener">Facebook</a> · <a href="feed.xml">RSS</a><span id="visits" hidden> · Odwiedziny: <b></b></span></footer>
+</div>
+<script>
+(async () => {
+  const { el, list: L } = SS;
+  const $ = id => document.getElementById(id);
+  const dur = s => { const m = Math.floor(s / 60); return m >= 60 ? Math.floor(m / 60) + ":" + String(m % 60).padStart(2, "0") + " h" : m + " min"; };
+  const clock = s => (s >= 3600 ? Math.floor(s / 3600) + ":" + String(Math.floor(s % 3600 / 60)).padStart(2, "0") : Math.floor(s / 60)) + ":" + String(s % 60).padStart(2, "0");
+  const PLAYLIST = 50;  // tyle filmów przyjmuje tymczasowa playlista YouTube
+
+  function row(i) {
+    const r = el("div", "sk"), line = el("div", "sk-line"), name = [i.c, i.n].filter(Boolean).join(": ") || "Odcinek " + i.id;
+    const a = el("a", "sk-title", name); a.target = "_blank"; a.rel = "noopener";
+    a.href = "o/" + i.id + "?" + new URLSearchParams(i.s ? { t: i.s, s: "site", k: "start" } : { s: "site", k: "start" });
+    line.append(el("span", "sk-arrow", "▶︎"), a);
+    const m = el("div", "ep-meta"), b = el("button", "save", "Usuń"); b.type = "button";
+    b.setAttribute("aria-label", "Usuń z listy: " + name);
+    b.addEventListener("click", () => {
+      L.set(i, false);
+      const undo = el("button", "linkbtn", "Cofnij"); undo.type = "button";
+      undo.addEventListener("click", () => { L.set(i, true); say("Przywrócono: " + name + "."); });
+      say("Usunięto: " + name + ". ", undo); undo.focus();
+    });
+    m.append(el("span", null, [i.l ? dur(i.l) : "", i.s ? "start " + clock(i.s) : "od początku"].filter(Boolean).join(" · ")), b);
+    r.append(line, m);
+    return r;
+  }
+  const say = (...x) => $("status").replaceChildren(...x);
+  function render() {
+    const items = L.items();
+    $("list").replaceChildren(...items.map(row));
+    if (!items.length) {
+      const p = el("p", "tc-empty", "Lista jest pusta. Dodaj coś przyciskiem „+ Na później” w zakładce "), a = el("a", null, "Odcinki");
+      a.href = "odcinki.html"; p.append(a, "."); $("list").append(p);
+    }
+    $("play").hidden = items.length < 2;
+    $("play-all").href = "https://www.youtube.com/watch_videos?video_ids=" + items.slice(0, PLAYLIST).map(i => i.id).join(",");
+    $("play-all").textContent = items.length > PLAYLIST ? "Odtwórz pierwsze " + PLAYLIST : "Odtwórz wszystkie (" + items.length + ")";
+    $("out").hidden = L.logged(); $("in").hidden = !L.logged();
+  }
+  L.watch(render); render();
+  if (!L.stored()) say("Ta przeglądarka nie pozwala zapisać listy: zniknie po zamknięciu karty.");
+
+  // link z maila: lista.html?dodaj=<id>; parametr znika z adresu, żeby odświeżenie nie dodało odcinka drugi raz
+  const add = new URLSearchParams(location.search).get("dodaj");
+  if (add !== null) history.replaceState(null, "", location.pathname);
+  if (add && /^[\w-]{11}$/.test(add)) {
+    if (L.has(add)) say("Ten odcinek już jest na liście.");
+    else {
+      const d = await fetch("data/odcinki.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null);
+      const e = d && d.items.find(x => x.id === add);
+      if (e) { L.set(L.fromEpisode(e), true); say("Dodano: " + e.channel + ": " + e.title + "."); }
+      else say(d ? "Nie ma już tego odcinka na stronie." : "Nie udało się dodać odcinka. Otwórz link jeszcze raz za chwilę.");
+    }
+  }
+
+  // ---------- konto ----------
+  const ERR = { email: "Sprawdź adres e-mail.", kod: "Kod jest zły albo wygasł. Sprawdź go albo wyślij nowy.", limit: "Za dużo prób. Spróbuj ponownie za godzinę.",
+                mail: "Nie udało się wysłać maila. Spróbuj ponownie za chwilę." };
+  const note = (text, bad) => { $("k-status").textContent = text; $("k-status").classList.toggle("err", !!bad); };
+  const error = d => note(ERR[d && d.error] || "Coś nie zadziałało. Spróbuj ponownie za chwilę.", true);
+  // blokuje przyciski na czas żądania; błąd sieci kończy się komunikatem
+  async function busy(box, work) {
+    const bs = [...box.querySelectorAll("button")]; bs.forEach(b => b.disabled = true);
+    try { await work(); } catch { error(); } finally { bs.forEach(b => b.disabled = false); }
+  }
+  const step = code => { $("form-mail").hidden = code; $("form-code").hidden = !code; };
+  $("form-mail").addEventListener("submit", ev => { ev.preventDefault(); busy(ev.target, async () => {
+    note("Wysyłam kod…");
+    const d = await L.api({ action: "code", email: $("k-email").value });
+    if (!d.ok) return error(d);
+    $("sent-to").textContent = "(wysłany na " + $("k-email").value.trim() + ", ważny 10 minut)";
+    note("Jeśli kodu nie ma po minucie, sprawdź spam."); step(true); $("k-code").value = ""; $("k-code").focus();
+  }); });
+  $("form-code").addEventListener("submit", ev => { ev.preventDefault(); busy(ev.target, async () => {
+    const d = await L.login($("k-email").value, $("k-code").value);
+    if (!d.ok) return error(d);
+    step(false); $("k-email").value = ""; note("Zalogowano."); render();
+  }); });
+  $("other-mail").addEventListener("click", () => { step(false); note(""); $("k-email").focus(); });
+  $("logout").addEventListener("click", () => busy($("in"), async () => {
+    if (!await L.logout()) return error();
+    note("Wylogowano."); render();
+  }));
+  $("delete").addEventListener("click", () => {
+    if (!confirm("Usunąć konto i listę z serwera? W tej przeglądarce lista zostanie.")) return;
+    busy($("in"), async () => { if (!await L.remove()) return error(); note("Konto usunięte."); render(); });
+  });
+
+  // logowanie pokazujemy tylko wtedy, gdy serwer je obsługuje
+  const s = await L.api().catch(() => ({}));
+  $("konto").hidden = !s.enabled;
+  if (s.enabled && s.logged !== L.logged()) { L.mark(s.logged); if (s.logged) await L.sync(); render(); }
+})();
+</script>
+</body>
+</html>

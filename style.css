@@ -392,3 +392,17 @@ section[id] { scroll-margin-top: 4.5rem; }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }  /* pułapka na boty */
 #signup-status.ok { color: var(--ink); font-weight: 600; }
 #signup-status.err { color: var(--ad); }
+
+/* ---------- lista "Na później" ---------- */
+.ep-meta:has(.save) { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.9rem; }
+.save { font: inherit; font-family: var(--f-body); font-size: 0.88rem; font-weight: 600; color: var(--muted); background: none; border: 1px solid var(--line); border-radius: 999px; padding: 0.2rem 0.75rem; min-height: 2.1rem; cursor: pointer; }
+.save:hover { color: var(--ink); border-color: var(--muted); }
+.save[aria-pressed="true"] { color: var(--ink); border-color: var(--ink); }
+.save:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.list-status:empty { display: none; }
+#konto > div { display: grid; gap: 1.1rem; }
+#konto [hidden], #play[hidden] { display: none; }
+#k-status.err { color: var(--ad); }
+#konto .actions { align-items: center; gap: 0.6rem 1.2rem; }
+#konto button:disabled { opacity: 0.45; cursor: default; }
+.field input.code { font-family: var(--f-mono); font-size: 1.25rem; letter-spacing: 0.2em; max-width: 12rem; }

@@ -23,11 +23,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
-<link rel="stylesheet" href="style.css?v=202612251200">
+<link rel="stylesheet" href="style.css?v=202701021930">
 </head>
 <body>
-<nav class="tabs" aria-label="Zakładki"><div class="wide tabs-in"><a class="brand" href="./">Samo Sedno</a><a href="./">O projekcie</a><a href="odcinki.html" aria-current="page">Odcinki</a><a href="trendy.html">Trendy</a><a href="testy-ab.html">Testy A/B</a><a href="tworcy.html">Twórcy</a></div></nav>
-<script src="site.js?v=202612251200"></script>
+<nav class="tabs" aria-label="Zakładki"><div class="wide tabs-in"><a class="brand" href="./">Samo Sedno</a><a href="./">O projekcie</a><a href="odcinki.html" aria-current="page">Odcinki</a><a href="lista.html">Na później</a><a href="trendy.html">Trendy</a><a href="testy-ab.html">Testy A/B</a><a href="tworcy.html">Twórcy</a></div></nav>
+<script src="site.js?v=202701021930"></script>
+<script src="lista.js?v=202701021930"></script>
 <div class="wrap">
   <header class="page">
     <h1>Odcinki</h1>
@@ -82,12 +83,18 @@
     return p;
   }
 
+  function meta(e, direct) {
+    const m = el("div", "ep-meta"); m.append(el("span", null, [dur(e.duration), day(e.published), direct ? "od początku" : "start " + e.start].join(" · ")));
+    m.append(SS.list.button(SS.list.fromEpisode(e), e.title));
+    return m;
+  }
+
   function compact(e) {
     const direct = (e.start_s || 0) <= 5;
     const row = el("div", "sk");
     const line = el("div", "sk-line");
     line.append(el("span", "sk-arrow", "▶︎"), link(direct ? e.url : e.start_url, e.channel + ": " + e.title, "sk-title"));
-    row.append(line, el("div", "ep-meta", [dur(e.duration), day(e.published), direct ? "od początku" : "start " + e.start].join(" · ")));
+    row.append(line, meta(e, direct));
     if (e.original_title) row.append(origLine(e, "sk-answer ep-orig"));
     if (e.title_answer) {
       const p = el("p", "sk-answer"); p.append(el("b", null, e.original_title ? "Odpowiedź (pierwotny tytuł): " : "Odpowiedź: "), e.title_answer); answerLink(p, e); row.append(p);
@@ -100,7 +107,7 @@
     const direct = (e.start_s || 0) <= 5;
     const art = el("article", "ep");
     art.append(link(direct ? e.url : e.start_url, e.channel + ": " + e.title, "ep-title"));
-    art.append(el("div", "ep-meta", [dur(e.duration), day(e.published), direct ? "od początku" : "start " + e.start].join(" · ")));
+    art.append(meta(e, direct));
     if (e.original_title) art.append(origLine(e, "ep-orig"));
     art.append(el("p", null, e.summary));
     if (e.title_answer) art.append(answerLink(labeled(e.original_title ? "Odpowiedź na pytanie z pierwotnego tytułu:" : "Odpowiedź na pytanie z tytułu:", e.title_answer), e));
