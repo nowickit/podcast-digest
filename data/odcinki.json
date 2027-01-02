@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T13:45:00+00:00",
+  "updated": "2027-01-02T14:59:36+00:00",
   "items": [
     {
       "id": "dww9qDlI8-s",
@@ -44,6 +44,53 @@
           "t": "26:57",
           "url": "https://podcast-digest.novvicki.pl/o/dww9qDlI8-s?t=1617&s=site&k=moment",
           "topic": "Potwierdzono śmierć Ali Bagheri Kani, negocjatora do spraw programu nuklearnego.",
+          "replayed": false
+        }
+      ]
+    },
+    {
+      "id": "mKP6dGa7X5E",
+      "channel": "Kanał Otwarty",
+      "title": "Zatoka w ogniu - Marcin Krzyżanowski i Michał Żakowski LIVE",
+      "duration": 5605,
+      "url": "https://podcast-digest.novvicki.pl/o/mKP6dGa7X5E?s=site&k=start",
+      "start": "1:23",
+      "start_s": 83,
+      "start_url": "https://podcast-digest.novvicki.pl/o/mKP6dGa7X5E?t=83&s=site&k=start",
+      "summary": "Odcinek dotyczy masowego ataku Stanów Zjednoczonych i Izraela na Iran oraz gwałtownej odpowiedzi Teheranu. Goście analizują cele strategiczne operacji, potencjalny wzrost cen ropy oraz sytuację polityczną w regionie.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura rzetelnie zapowiadają temat rozmowy.",
+      "thumbnail_text": "POTĘŻNY ATAK NA IRAN",
+      "thumbnail_answer": "Stany Zjednoczone i Izrael zaatakowały ponad 100 lokalizacji w 27 prowincjach Iranu, niszcząc m.in. zakłady petrochemiczne. Iran odpowiedział atakami rakietowymi na dziewięć państw, w tym na Izrael i ambasady USA.",
+      "thumbnail_t": "0:10",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/mKP6dGa7X5E?t=10&s=site&k=thumb",
+      "published": "2027-01-02T11:05:32+00:00",
+      "highlights": [
+        {
+          "t": "0:10",
+          "url": "https://podcast-digest.novvicki.pl/o/mKP6dGa7X5E?t=10&s=site&k=moment",
+          "topic": "USA i Izrael zaatakowały ponad 100 lokalizacji w 27 prowincjach Iranu.",
+          "replayed": false
+        },
+        {
+          "t": "13:49",
+          "url": "https://podcast-digest.novvicki.pl/o/mKP6dGa7X5E?t=829&s=site&k=moment",
+          "topic": "Celem ataku jest zniszczenie potencjału militarnego i gospodarczego Iranu.",
+          "replayed": false
+        },
+        {
+          "t": "19:33",
+          "url": "https://podcast-digest.novvicki.pl/o/mKP6dGa7X5E?t=1173&s=site&k=moment",
+          "topic": "Eskalacja konfliktu prawdopodobnie spowoduje wzrost cen ropy naftowej.",
+          "replayed": false
+        },
+        {
+          "t": "26:58",
+          "url": "https://podcast-digest.novvicki.pl/o/mKP6dGa7X5E?t=1618&s=site&k=moment",
+          "topic": "Iran potwierdził śmierć negocjatora Ali Bagheri Kani i Zaheda Daliliego.",
           "replayed": false
         }
       ]
