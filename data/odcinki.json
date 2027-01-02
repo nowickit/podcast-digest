@@ -1,6 +1,53 @@
 {
-  "updated": "2027-01-02T12:27:59+00:00",
+  "updated": "2027-01-02T13:45:00+00:00",
   "items": [
+    {
+      "id": "dww9qDlI8-s",
+      "channel": "Kanał Otwarty",
+      "title": "Zatoka w ogniu 📱- Marcin Krzyżanowski i Michał Żakowski LIVE",
+      "duration": 5604,
+      "url": "https://podcast-digest.novvicki.pl/o/dww9qDlI8-s?s=site&k=start",
+      "start": "1:22",
+      "start_s": 82,
+      "start_url": "https://podcast-digest.novvicki.pl/o/dww9qDlI8-s?t=82&s=site&k=start",
+      "summary": "Odcinek analizuje potężny atak USA i Izraela na ponad 150 lokalizacji w Iranie oraz gwałtowną odpowiedź Teheranu. Goście omawiają strategiczne cele operacji, sytuację polityczną w regionie oraz ryzyko globalnego wzrostu cen ropy. Najważniejszym wnioskiem jest teza, że może to być początek większego i przedłużającego się konfliktu.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura zgodnie z treścią opisują temat ataku na Iran.",
+      "thumbnail_text": "POTĘŻNY ATAK NA IRAN",
+      "thumbnail_answer": "USA i Izrael zaatakowały ponad 150 lokalizacji w 27 prowincjach, w tym zakłady w Szazand i Natanz.",
+      "thumbnail_t": "0:09",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/dww9qDlI8-s?t=9&s=site&k=thumb",
+      "published": "2027-01-02T11:11:36+00:00",
+      "highlights": [
+        {
+          "t": "0:09",
+          "url": "https://podcast-digest.novvicki.pl/o/dww9qDlI8-s?t=9&s=site&k=moment",
+          "topic": "USA i Izrael zaatakowały ponad 150 lokalizacji w 27 prowincjach Iranu.",
+          "replayed": false
+        },
+        {
+          "t": "13:16",
+          "url": "https://podcast-digest.novvicki.pl/o/dww9qDlI8-s?t=796&s=site&k=moment",
+          "topic": "Celem operacji jest zniszczenie irańskiego potencjału militarnego oraz gospodarczego.",
+          "replayed": false
+        },
+        {
+          "t": "18:31",
+          "url": "https://podcast-digest.novvicki.pl/o/dww9qDlI8-s?t=1111&s=site&k=moment",
+          "topic": "Iran odpowiedział atakami na dziewięć państw i ambasady USA.",
+          "replayed": false
+        },
+        {
+          "t": "26:57",
+          "url": "https://podcast-digest.novvicki.pl/o/dww9qDlI8-s?t=1617&s=site&k=moment",
+          "topic": "Potwierdzono śmierć Ali Bagheri Kani, negocjatora do spraw programu nuklearnego.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "TwgKlMwnggY",
       "channel": "Kanał Otwarty",
