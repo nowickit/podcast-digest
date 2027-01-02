@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T08:53:13+00:00",
+  "updated": "2027-01-02T11:12:58+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -2624,6 +2624,92 @@
       "description": "Obwód królewiecki jest przedstawiany jako miejsce koncentracji wojsk i potencjalnego rozmieszczenia broni jądrowej w celu nacisku na NATO. Pojawiają się opinie o jego roli jako narzędzia hybrydowego, logistycznego ciężaru lub przyszłej możliwości włączenia do Polski."
     },
     {
+      "name": "Relacje USA i Iranu",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 8,
+      "channels": 4,
+      "first": "2026-12-18T14:48:49+00:00",
+      "last": "2027-01-02T08:27:03+00:00",
+      "items": [
+        {
+          "id": "TwgKlMwnggY",
+          "channel": "Kanał Otwarty",
+          "title": "USA i Izrael atakują Iran 📱Paweł Rakowski - LIVE",
+          "published": "2027-01-02T08:27:03+00:00",
+          "claim": "USA i Izrael zaatakowały około 150 celów w 27 prowincjach Iranu",
+          "t": "2:13",
+          "url": "https://podcast-digest.novvicki.pl/o/TwgKlMwnggY?t=133&s=site&k=moment"
+        },
+        {
+          "id": "Sxm_Y3-S3Vc",
+          "channel": "Kanał Otwarty",
+          "title": "USA przegrały wojnę z Iranem? Płk Piotr Lewandowski wskazuje błędy Trumpa - fragment nagrania",
+          "published": "2027-01-01T12:00:30+00:00",
+          "claim": "Stany Zjednoczone poniosły strategiczną porażkę ponieważ nie osiągnęły celu politycznego i nie złamały Iranu",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/Sxm_Y3-S3Vc?t=34&s=site&k=start"
+        },
+        {
+          "id": "q7bz4iINJHo",
+          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+          "title": "5 wydarzeń, które zmieniły rynek w 2026 roku. Wojna i podwyżki stóp, a S&P 500 i tak na plusie!",
+          "published": "2026-12-31T17:55:59+00:00",
+          "claim": "Wojna USA i Izraela z Iranem spowodowała wzrost ceny ropy do 118 dolarów",
+          "t": "3:36",
+          "url": "https://podcast-digest.novvicki.pl/o/q7bz4iINJHo?t=216&s=site&k=moment"
+        },
+        {
+          "id": "ibKbR-AsKrg",
+          "channel": "HISTORIA REALNA",
+          "title": "Atak na Mar-a-Lago? Izrael zachęcił Trumpa do uderzenia na Kubę?-Mariusz Borkowski i Piotr Zychowicz",
+          "published": "2026-12-30T12:30:38+00:00",
+          "claim": "Izraelski wywiad nakłaniał Trumpa do uderzenia na Iran",
+          "t": "4:07",
+          "url": "https://podcast-digest.novvicki.pl/o/ibKbR-AsKrg?t=247&s=site&k=moment"
+        },
+        {
+          "id": "IUdb6MmKIVM",
+          "channel": "Kanał Otwarty",
+          "title": "Płk Piotr Lewandowski podsumowuje 2026: Rosja nie radzi sobie z Ukrainą, USA z Iranem",
+          "published": "2026-12-29T16:00:10+00:00",
+          "claim": "Strategia bez wysyłania żołnierzy na ziemię uniemożliwiła USA pokonanie Iranu",
+          "t": "26:43",
+          "url": "https://podcast-digest.novvicki.pl/o/IUdb6MmKIVM?t=1603&s=site&k=moment"
+        },
+        {
+          "id": "6Dilv8OZ7_k",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "USA zaatakowały Kubę. Trump rozpoczą kolejną wojnę? Dlaczego uderzył? Raport M. Lachowskiego.",
+          "published": "2026-12-28T19:29:09+00:00",
+          "claim": "Atak na Kubę może być próbą odwrócenia uwagi od problemów prezydenta w Iranie",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/6Dilv8OZ7_k?s=site&k=start"
+        },
+        {
+          "id": "p8zbqFnjg7M",
+          "channel": "HISTORIA REALNA",
+          "title": "Prognoza na 2027! Czy Rosja zaatakuje? Królewiec będzie polski? - Jacek Bartosiak i Piotr Zychowicz",
+          "published": "2026-12-23T09:19:43+00:00",
+          "claim": "Wojna z Iranem obnażyła brak zdolności USA do projekcji siły",
+          "t": "40:07",
+          "url": "https://podcast-digest.novvicki.pl/o/p8zbqFnjg7M?t=2407&s=site&k=moment"
+        },
+        {
+          "id": "XD0LerYqkCs",
+          "channel": "Kanał Otwarty",
+          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
+          "published": "2026-12-18T14:48:49+00:00",
+          "claim": "Rozwój Bliskiego Wschodu zależy od osiągnięcia porozumienia między USA a Iranem",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=86&s=site&k=start"
+        }
+      ],
+      "hype": 15,
+      "impact": 31,
+      "description": "Podcasty wskazują na ataki USA i Izraela na Iran oraz ich wpływ na wzrost cen ropy i brak zdolności USA do projekcji siły. Podkreślają strategiczną porażkę Stanów Zjednoczonych i konieczność porozumienia dla rozwoju Bliskiego Wschodu."
+    },
+    {
       "name": "Strategia inwestycyjna",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
@@ -2708,83 +2794,6 @@
       "hype": 15,
       "impact": 31,
       "description": "Rekomendowana jest dywersyfikacja portfela poprzez akcje, obligacje i złoto, co ogranicza spadki w kryzysie. Podkreślono znaczenie dyscypliny w utrzymaniu strategii oraz długoterminowe inwestowanie w niedoszacowane spółki."
-    },
-    {
-      "name": "Relacje USA i Iranu",
-      "world": "Geopolityka i wojna",
-      "ring": "NOW",
-      "episodes": 7,
-      "channels": 4,
-      "first": "2026-12-18T14:48:49+00:00",
-      "last": "2027-01-01T12:00:30+00:00",
-      "items": [
-        {
-          "id": "Sxm_Y3-S3Vc",
-          "channel": "Kanał Otwarty",
-          "title": "USA przegrały wojnę z Iranem? Płk Piotr Lewandowski wskazuje błędy Trumpa - fragment nagrania",
-          "published": "2027-01-01T12:00:30+00:00",
-          "claim": "Stany Zjednoczone poniosły strategiczną porażkę ponieważ nie osiągnęły celu politycznego i nie złamały Iranu",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/Sxm_Y3-S3Vc?t=34&s=site&k=start"
-        },
-        {
-          "id": "q7bz4iINJHo",
-          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
-          "title": "5 wydarzeń, które zmieniły rynek w 2026 roku. Wojna i podwyżki stóp, a S&P 500 i tak na plusie!",
-          "published": "2026-12-31T17:55:59+00:00",
-          "claim": "Wojna USA i Izraela z Iranem spowodowała wzrost ceny ropy do 118 dolarów",
-          "t": "3:36",
-          "url": "https://podcast-digest.novvicki.pl/o/q7bz4iINJHo?t=216&s=site&k=moment"
-        },
-        {
-          "id": "ibKbR-AsKrg",
-          "channel": "HISTORIA REALNA",
-          "title": "Atak na Mar-a-Lago? Izrael zachęcił Trumpa do uderzenia na Kubę?-Mariusz Borkowski i Piotr Zychowicz",
-          "published": "2026-12-30T12:30:38+00:00",
-          "claim": "Izraelski wywiad nakłaniał Trumpa do uderzenia na Iran",
-          "t": "4:07",
-          "url": "https://podcast-digest.novvicki.pl/o/ibKbR-AsKrg?t=247&s=site&k=moment"
-        },
-        {
-          "id": "IUdb6MmKIVM",
-          "channel": "Kanał Otwarty",
-          "title": "Płk Piotr Lewandowski podsumowuje 2026: Rosja nie radzi sobie z Ukrainą, USA z Iranem",
-          "published": "2026-12-29T16:00:10+00:00",
-          "claim": "Strategia bez wysyłania żołnierzy na ziemię uniemożliwiła USA pokonanie Iranu",
-          "t": "26:43",
-          "url": "https://podcast-digest.novvicki.pl/o/IUdb6MmKIVM?t=1603&s=site&k=moment"
-        },
-        {
-          "id": "6Dilv8OZ7_k",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "USA zaatakowały Kubę. Trump rozpoczą kolejną wojnę? Dlaczego uderzył? Raport M. Lachowskiego.",
-          "published": "2026-12-28T19:29:09+00:00",
-          "claim": "Atak na Kubę może być próbą odwrócenia uwagi od problemów prezydenta w Iranie",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/6Dilv8OZ7_k?s=site&k=start"
-        },
-        {
-          "id": "p8zbqFnjg7M",
-          "channel": "HISTORIA REALNA",
-          "title": "Prognoza na 2027! Czy Rosja zaatakuje? Królewiec będzie polski? - Jacek Bartosiak i Piotr Zychowicz",
-          "published": "2026-12-23T09:19:43+00:00",
-          "claim": "Wojna z Iranem obnażyła brak zdolności USA do projekcji siły",
-          "t": "40:07",
-          "url": "https://podcast-digest.novvicki.pl/o/p8zbqFnjg7M?t=2407&s=site&k=moment"
-        },
-        {
-          "id": "XD0LerYqkCs",
-          "channel": "Kanał Otwarty",
-          "title": "Paweł Rakowski: Izrael bez Netanjahu. Czy Bliski Wschód czeka polityczna rewolucja?",
-          "published": "2026-12-18T14:48:49+00:00",
-          "claim": "Rozwój Bliskiego Wschodu zależy od osiągnięcia porozumienia między USA a Iranem",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/XD0LerYqkCs?t=86&s=site&k=start"
-        }
-      ],
-      "hype": 13,
-      "impact": 31,
-      "description": "Podcasty wskazują na strategiczną porażkę USA w Iranie oraz brak zdolności do projekcji siły, co wpłynęło na wzrost cen ropy. Pojawiają się różnice w ocenie przyczyn tych zdarzeń, od błędnej strategii wojskowej po wpływ izraelskiego wywiadu."
     },
     {
       "name": "Męskość",
@@ -6127,29 +6136,6 @@
       "description": ""
     },
     {
-      "name": "Doktryna Monroe",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-28T14:08:00+00:00",
-      "last": "2026-12-28T14:08:00+00:00",
-      "items": [
-        {
-          "id": "os7CryscrDA",
-          "channel": "Kanał Otwarty",
-          "title": "My nie siedzimy przy stole. My jesteśmy na stole!  Ziemkiewicz i Sadura o Polsce",
-          "published": "2026-12-28T14:08:00+00:00",
-          "claim": "Atak USA na Kubę oznacza powrót do doktryny Monroe",
-          "t": "1:10",
-          "url": "https://podcast-digest.novvicki.pl/o/os7CryscrDA?t=70&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Etyka korporacyjna",
       "world": "Gospodarka i pieniądze",
       "ring": "NEXT",
@@ -6258,6 +6244,29 @@
           "claim": "Formacja Rozwój Plus zbliża się niebezpiecznie do progu wyborczego",
           "t": "21:07",
           "url": "https://podcast-digest.novvicki.pl/o/5JjCyiKnVrA?t=1267&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Projekt atomowy Iranu",
+      "world": "Geopolityka i wojna",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2027-01-02T08:27:03+00:00",
+      "last": "2027-01-02T08:27:03+00:00",
+      "items": [
+        {
+          "id": "TwgKlMwnggY",
+          "channel": "Kanał Otwarty",
+          "title": "USA i Izrael atakują Iran 📱Paweł Rakowski - LIVE",
+          "published": "2027-01-02T08:27:03+00:00",
+          "claim": "Zniszczenie irańskiego projektu atomowego jest strategicznym celem USA",
+          "t": "7:28",
+          "url": "https://podcast-digest.novvicki.pl/o/TwgKlMwnggY?t=448&s=site&k=moment"
         }
       ],
       "hype": 2,

@@ -1,6 +1,53 @@
 {
-  "updated": "2027-01-02T08:53:13+00:00",
+  "updated": "2027-01-02T11:12:58+00:00",
   "items": [
+    {
+      "id": "TwgKlMwnggY",
+      "channel": "Kanał Otwarty",
+      "title": "USA i Izrael atakują Iran 📱Paweł Rakowski - LIVE",
+      "duration": 5254,
+      "url": "https://podcast-digest.novvicki.pl/o/TwgKlMwnggY?s=site&k=start",
+      "start": "1:26",
+      "start_s": 86,
+      "start_url": "https://podcast-digest.novvicki.pl/o/TwgKlMwnggY?t=86&s=site&k=start",
+      "summary": "Odcinek omawia potężny atak Stanów Zjednoczonych i Izraela na około 150 celów w Iranie oraz gwałtowną odpowiedź Teheranu na dziewięć państw regionu. Najważniejszym wnioskiem jest fakt, że celem strategicznym USA pozostaje zniszczenie irańskiego projektu atomowego, co może prowadzić do długotrwałego kryzysu gospodarczego na świecie.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura zapowiadają potężny atak, co znajduje potwierdzenie w opisie skali działań w odcinku.",
+      "thumbnail_text": "POTĘŻNY ATAK NA IRAN",
+      "thumbnail_answer": "Stany Zjednoczone i Izrael zaatakowały około 150 celów w 27 prowincjach, używając m.in. bomby GBU-43. W wyniku uderzeń zginął Saet Jalili, a celem były m.in. obiekty projektu atomowego.",
+      "thumbnail_t": "0:07",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/TwgKlMwnggY?t=7&s=site&k=thumb",
+      "published": "2027-01-02T08:27:03+00:00",
+      "highlights": [
+        {
+          "t": "2:13",
+          "url": "https://podcast-digest.novvicki.pl/o/TwgKlMwnggY?t=133&s=site&k=moment",
+          "topic": "Skala ataku objęła około 150 celów w 27 prowincjach irańskich.",
+          "replayed": false
+        },
+        {
+          "t": "5:23",
+          "url": "https://podcast-digest.novvicki.pl/o/TwgKlMwnggY?t=323&s=site&k=moment",
+          "topic": "Amerykanie użyli po raz drugi w historii bomby GBU-43.",
+          "replayed": false
+        },
+        {
+          "t": "7:28",
+          "url": "https://podcast-digest.novvicki.pl/o/TwgKlMwnggY?t=448&s=site&k=moment",
+          "topic": "Ataki mogły objąć projekt atomowy i tzw. górę kilofów.",
+          "replayed": false
+        },
+        {
+          "t": "1:01:01",
+          "url": "https://podcast-digest.novvicki.pl/o/TwgKlMwnggY?t=3661&s=site&k=moment",
+          "topic": "Iran odpowiedział atakami na obiekty w dziewięciu różnych państwach.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "0Tmsjvdkn50",
       "channel": "Kanał Otwarty",
