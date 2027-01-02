@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T17:09:29+00:00",
+  "updated": "2027-01-02T18:52:46+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -487,11 +487,20 @@
       "name": "Sztuczna inteligencja",
       "world": "Nauka i technologia",
       "ring": "NOW",
-      "episodes": 34,
+      "episodes": 35,
       "channels": 8,
       "first": "2026-11-17T15:20:25+00:00",
-      "last": "2027-01-01T18:03:43+00:00",
+      "last": "2027-01-02T17:52:31+00:00",
       "items": [
+        {
+          "id": "LcVNxDXc0C0",
+          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+          "title": "Kazaliście mi sprzedać SpaceX. Dzień później firma odniosła historyczny sukces! | PORTFEL WIDZÓW 05",
+          "published": "2027-01-02T17:52:31+00:00",
+          "claim": "Nvidia planuje budowę własnych modeli AI, stając się konkurentem dla swoich klientów",
+          "t": "10:33",
+          "url": "https://podcast-digest.novvicki.pl/o/LcVNxDXc0C0?t=633&s=site&k=moment"
+        },
         {
           "id": "SBHA8Ju47kY",
           "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
@@ -799,9 +808,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/UVm_wdJ1YLg?t=854&s=site&k=moment"
         }
       ],
-      "hype": 65,
+      "hype": 67,
       "impact": 62,
-      "description": "Sztuczna inteligencja wpływa na rynek pracy, naukę i cyberbezpieczeństwo, a jej rozwój opiera się na zapotrzebowaniu na moc obliczeniową GPU. Wskazano na korzyści w dowodzeniu hipotez oraz zagrożenia w postaci fałszywych danych i utraty zatrudnienia przez prawników i analityków."
+      "description": "Sztuczna inteligencja wpływa na rynek pracy, naukę oraz cyberbezpieczeństwo, a Nvidia rozwija własne modele AI. Wskazano na korzyści z GPU i dowody w hipotezie Riemanna, ale też na zagrożenia w postaci fałszywych danych i ataków w Francji."
     },
     {
       "name": "Obronność Polski",
@@ -5664,6 +5673,47 @@
       "description": "Polska dąży do budowy silnej armii, która ma być trudnym celem dla Putina. Podcasty różnią się w kwestii liczebności wojska, wskazując na cele od pół miliona żołnierzy do rezerwy przekraczającej milion."
     },
     {
+      "name": "S&P 500",
+      "world": "Gospodarka i pieniądze",
+      "ring": "NEW",
+      "episodes": 3,
+      "channels": 1,
+      "first": "2026-12-27T17:45:05+00:00",
+      "last": "2027-01-02T17:52:31+00:00",
+      "items": [
+        {
+          "id": "LcVNxDXc0C0",
+          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+          "title": "Kazaliście mi sprzedać SpaceX. Dzień później firma odniosła historyczny sukces! | PORTFEL WIDZÓW 05",
+          "published": "2027-01-02T17:52:31+00:00",
+          "claim": "Portfel widzów zarabia 6% i pokonuje indeks S&P 500",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/LcVNxDXc0C0?t=210&s=site&k=start"
+        },
+        {
+          "id": "yc_JU1jQ0us",
+          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+          "title": "Wykres S&P 500 Was okłamuje! Po czym naprawdę poznam bessę?",
+          "published": "2026-12-28T18:01:28+00:00",
+          "claim": "Linia wzrostów i spadków może wyprzedzić szczyt indeksu o 30 tygodni",
+          "t": "3:45",
+          "url": "https://podcast-digest.novvicki.pl/o/yc_JU1jQ0us?t=225&s=site&k=moment"
+        },
+        {
+          "id": "ytwu3MtUQ18",
+          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+          "title": "S&P500 na 10 000 punktów w 18 miesięcy? To mój scenariusz bazowy!",
+          "published": "2026-12-27T17:45:05+00:00",
+          "claim": "Indeks może osiągnąć 10 000 punktów w ciągu 18 do 24 miesięcy dzięki wzrostowi zysków spółek",
+          "t": "12:11",
+          "url": "https://podcast-digest.novvicki.pl/o/ytwu3MtUQ18?t=731&s=site&k=moment"
+        }
+      ],
+      "hype": 6,
+      "impact": 8,
+      "description": "Indeks S&P 500 może osiągnąć 10 000 punktów w ciągu 18 do 24 miesięcy, a linia wzrostów i spadków może wyprzedzić jego szczyt o 30 tygodni. Portfel widzów osiąga 6% zysku i pokonuje ten indeks."
+    },
+    {
       "name": "Amerykańska hegemonia",
       "world": "Geopolityka i wojna",
       "ring": "NEW",
@@ -5824,38 +5874,6 @@
       "description": "Podcasty wskazują na negatywny wpływ Rezerwy Federalnej, wspominając o spadku srebra po nominacji Kevina Warsha oraz uznaniu Fed za największego wroga gospodarki przez Donalda Trumpa."
     },
     {
-      "name": "S&P 500",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEW",
-      "episodes": 2,
-      "channels": 1,
-      "first": "2026-12-27T17:45:05+00:00",
-      "last": "2026-12-28T18:01:28+00:00",
-      "items": [
-        {
-          "id": "yc_JU1jQ0us",
-          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
-          "title": "Wykres S&P 500 Was okłamuje! Po czym naprawdę poznam bessę?",
-          "published": "2026-12-28T18:01:28+00:00",
-          "claim": "Linia wzrostów i spadków może wyprzedzić szczyt indeksu o 30 tygodni",
-          "t": "3:45",
-          "url": "https://podcast-digest.novvicki.pl/o/yc_JU1jQ0us?t=225&s=site&k=moment"
-        },
-        {
-          "id": "ytwu3MtUQ18",
-          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
-          "title": "S&P500 na 10 000 punktów w 18 miesięcy? To mój scenariusz bazowy!",
-          "published": "2026-12-27T17:45:05+00:00",
-          "claim": "Indeks może osiągnąć 10 000 punktów w ciągu 18 do 24 miesięcy dzięki wzrostowi zysków spółek",
-          "t": "12:11",
-          "url": "https://podcast-digest.novvicki.pl/o/ytwu3MtUQ18?t=731&s=site&k=moment"
-        }
-      ],
-      "hype": 4,
-      "impact": 8,
-      "description": "Indeks S&P 500 może osiągnąć 10 000 punktów w ciągu 18 do 24 miesięcy dzięki zyskom spółek. Linia wzrostów i spadków może wyprzedzić szczyt indeksu o 30 tygodni."
-    },
-    {
       "name": "Sygnały bessy",
       "world": "Gospodarka i pieniądze",
       "ring": "NEW",
@@ -5918,29 +5936,6 @@
       "hype": 4,
       "impact": 8,
       "description": "Presja ekonomiczna Donalda Trumpa nie osłabiła wpływów rządu Kuby. Brak energii elektrycznej prowadzi do zamykania szpitali i szkół."
-    },
-    {
-      "name": "Bessy na rynku nieruchomości",
-      "world": "Gospodarka i pieniądze",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-29T18:00:31+00:00",
-      "last": "2026-12-29T18:00:31+00:00",
-      "items": [
-        {
-          "id": "544j94DxaMM",
-          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
-          "title": "Mieszkania zawsze drożeją? Pokażę Wam największe bessy na rynku nieruchomości!",
-          "published": "2026-12-29T18:00:31+00:00",
-          "claim": "W Hongkongu ceny mieszkań w ciągu sześciu lat straciły 65% wartości",
-          "t": "12:42",
-          "url": "https://podcast-digest.novvicki.pl/o/544j94DxaMM?t=762&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
     },
     {
       "name": "Bezpieczeństwo pieszych",
@@ -6304,6 +6299,29 @@
           "claim": "Wejście Polski do Unii Europejskiej zostało porównane do zaciągnięcia kredytu bankowego z nowym zarządem",
           "t": "4:19",
           "url": "https://podcast-digest.novvicki.pl/o/huJKgU2j1ms?t=259&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "SpaceX",
+      "world": "Nauka i technologia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2027-01-02T17:52:31+00:00",
+      "last": "2027-01-02T17:52:31+00:00",
+      "items": [
+        {
+          "id": "LcVNxDXc0C0",
+          "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+          "title": "Kazaliście mi sprzedać SpaceX. Dzień później firma odniosła historyczny sukces! | PORTFEL WIDZÓW 05",
+          "published": "2027-01-02T17:52:31+00:00",
+          "claim": "Firma po raz pierwszy w historii odzyskała w całości rakietę orbitalną Starship",
+          "t": "13:14",
+          "url": "https://podcast-digest.novvicki.pl/o/LcVNxDXc0C0?t=794&s=site&k=moment"
         }
       ],
       "hype": 2,

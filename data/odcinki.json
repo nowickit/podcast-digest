@@ -1,6 +1,53 @@
 {
-  "updated": "2027-01-02T17:09:29+00:00",
+  "updated": "2027-01-02T18:52:46+00:00",
   "items": [
+    {
+      "id": "LcVNxDXc0C0",
+      "channel": "Piotr Cymcyk - Merytorycznie o Finansach",
+      "title": "Kazaliście mi sprzedać SpaceX. Dzień później firma odniosła historyczny sukces! | PORTFEL WIDZÓW 05",
+      "duration": 1364,
+      "url": "https://podcast-digest.novvicki.pl/o/LcVNxDXc0C0?s=site&k=start",
+      "start": "3:30",
+      "start_s": 210,
+      "start_url": "https://podcast-digest.novvicki.pl/o/LcVNxDXc0C0?t=210&s=site&k=start",
+      "summary": "Odcinek podsumowuje piątą odsłonę portfela widzów, który zarabia 6% i pokonuje indeks S&P 500. Autor omawia sprzedaż SpaceX tuż przed sukcesem Starshipa oraz analizuje wyceny spółek z sektora AI. Najważniejszym wnioskiem jest to, że portfel odnosi sukcesy mimo błędnego timingu niektórych transakcji.",
+      "title_answer": "",
+      "title_answer_t": "",
+      "title_answer_link": "",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie opisują przebieg zdarzeń oraz opinię autora.",
+      "thumbnail_text": "SPRZEDALIŚCIE SPACEX! JESTEM PRZECIW!",
+      "thumbnail_answer": "Autor nie zgadza się z decyzją o sprzedaży SpaceX, ponieważ krótko po transakcji firma w całości odzyskała rakietę Starship. Choć sprzedaż przyniosła 16% zysku w sześć tygodni, moment transakcji był niekorzystny z perspektywy fundamentalnej.",
+      "thumbnail_t": "12:55",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/LcVNxDXc0C0?t=775&s=site&k=thumb",
+      "published": "2027-01-02T17:52:31+00:00",
+      "highlights": [
+        {
+          "t": "6:50",
+          "url": "https://podcast-digest.novvicki.pl/o/LcVNxDXc0C0?t=410&s=site&k=moment",
+          "topic": "Rynek wycenia Antropika wyżej niż cały biznes Amazona bez udziałów w tej spółce",
+          "replayed": false
+        },
+        {
+          "t": "10:33",
+          "url": "https://podcast-digest.novvicki.pl/o/LcVNxDXc0C0?t=633&s=site&k=moment",
+          "topic": "Nvidia planuje budowę własnych modeli AI, co czyni ją konkurentem dla klientów",
+          "replayed": false
+        },
+        {
+          "t": "13:14",
+          "url": "https://podcast-digest.novvicki.pl/o/LcVNxDXc0C0?t=794&s=site&k=moment",
+          "topic": "SpaceX po raz pierwszy w historii odzyskał w całości rakietę orbitalną Starship",
+          "replayed": false
+        },
+        {
+          "t": "15:00",
+          "url": "https://podcast-digest.novvicki.pl/o/LcVNxDXc0C0?t=900&s=site&k=moment",
+          "topic": "Synektik zapowiedział rekordową dywidendę w wysokości 12 złotych na akcję",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "sSRfhOHd56M",
       "channel": "Kanał Otwarty",
