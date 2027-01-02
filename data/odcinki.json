@@ -1,6 +1,53 @@
 {
-  "updated": "2027-01-02T15:56:20+00:00",
+  "updated": "2027-01-02T17:09:29+00:00",
   "items": [
+    {
+      "id": "sSRfhOHd56M",
+      "channel": "Kanał Otwarty",
+      "title": "Polacy uznali go za wroga. Jak Dąbrowski odbudował polskie wojsko? Prof. Hieronim Grala",
+      "duration": 3126,
+      "url": "https://podcast-digest.novvicki.pl/o/sSRfhOHd56M?s=site&k=start",
+      "start": "1:24",
+      "start_s": 84,
+      "start_url": "https://podcast-digest.novvicki.pl/o/sSRfhOHd56M?t=84&s=site&k=start",
+      "summary": "Odcinek opisuje proces tworzenia Legionów Polskich we Włoszech przez Jana Henryka Dąbrowskiego oraz kluczową rolę Józefa Wybickiego. Najważniejszym wnioskiem jest fakt, że formacje te pozwoliły Polakom walczyć pod własnymi sztandarami, co utrwaliło autorytet polskiego oręża i przygotowało kadry dla przyszłego wojska.",
+      "title_answer": "Dąbrowski utworzył Legiony Polskie w północnej Italii pod egidą Republiki Czalpińskiej, rekrutując jeńców i uchodźców z armii austriackiej. W maju 1797 roku pod jego dowództwem służyło już 7000 żołnierzy.",
+      "title_answer_t": "36:42",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/sSRfhOHd56M?t=2202&s=site&k=answer",
+      "clickbait": "trochę",
+      "clickbait_note": "Tytuł i miniatura sugerują dramatyczny konflikt, podczas gdy odcinek wyjaśnia, że chodziło o spory polityczne wewnątrz środowisk emigracyjnych.",
+      "thumbnail_text": "POLAK CZY WRÓG?",
+      "thumbnail_answer": "Częściowo: Dąbrowski był uznawany za patriotę, lecz niektórzy Polacy w Paryżu oraz oficer Józef Sułkowski nazywali go obcym agentem, najemnikiem lub wrogiem narodowym.",
+      "thumbnail_t": "30:59",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/sSRfhOHd56M?t=1859&s=site&k=thumb",
+      "published": "2027-01-02T16:00:09+00:00",
+      "highlights": [
+        {
+          "t": "1:24",
+          "url": "https://podcast-digest.novvicki.pl/o/sSRfhOHd56M?t=84&s=site&k=moment",
+          "topic": "Dąbrowski proponował przebicie się resztek wojsk do rewolucyjnej Francji.",
+          "replayed": false
+        },
+        {
+          "t": "18:11",
+          "url": "https://podcast-digest.novvicki.pl/o/sSRfhOHd56M?t=1091&s=site&k=moment",
+          "topic": "Ojciec Dąbrowskiego służył w armii saskiej, a matka pochodziła z Niemiec.",
+          "replayed": false
+        },
+        {
+          "t": "37:02",
+          "url": "https://podcast-digest.novvicki.pl/o/sSRfhOHd56M?t=2222&s=site&k=moment",
+          "topic": "Legiony Polskie powstały w Italii pod egidą Republiki Czalpińskiej.",
+          "replayed": false
+        },
+        {
+          "t": "43:43",
+          "url": "https://podcast-digest.novvicki.pl/o/sSRfhOHd56M?t=2623&s=site&k=moment",
+          "topic": "Józef Wybicki napisał Pieśń Legionów Polskich, która stała się hymnem.",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "mKP6dGa7X5E",
       "channel": "Kanał Otwarty",

@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T15:56:20+00:00",
+  "updated": "2027-01-02T17:09:29+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -5920,29 +5920,6 @@
       "description": "Presja ekonomiczna Donalda Trumpa nie osłabiła wpływów rządu Kuby. Brak energii elektrycznej prowadzi do zamykania szpitali i szkół."
     },
     {
-      "name": "Autentyczność słów Jezusa",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-28T18:00:24+00:00",
-      "last": "2026-12-28T18:00:24+00:00",
-      "items": [
-        {
-          "id": "qjZwDnFdFGo",
-          "channel": "TERAZ WP",
-          "title": "Jaka jest prawda o biblijnych słowach Jezusa? I Terlikowski, Wiśniewski I Teraz Debata #13",
-          "published": "2026-12-28T18:00:24+00:00",
-          "claim": "Weryfikację autentyczności słów Jezusa przeprowadza się przez kryteria prawdopodobieństwa i kłopotliwości",
-          "t": "32:26",
-          "url": "https://podcast-digest.novvicki.pl/o/qjZwDnFdFGo?t=1946&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Bessy na rynku nieruchomości",
       "world": "Gospodarka i pieniądze",
       "ring": "NEXT",
@@ -6104,29 +6081,6 @@
       "description": ""
     },
     {
-      "name": "Dogmaty chrześcijańskie",
-      "world": "Historia",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-28T18:00:24+00:00",
-      "last": "2026-12-28T18:00:24+00:00",
-      "items": [
-        {
-          "id": "qjZwDnFdFGo",
-          "channel": "TERAZ WP",
-          "title": "Jaka jest prawda o biblijnych słowach Jezusa? I Terlikowski, Wiśniewski I Teraz Debata #13",
-          "published": "2026-12-28T18:00:24+00:00",
-          "claim": "Dogmaty powstawały w procesie reinterpretacji i wykorzystywania filozofii greckiej",
-          "t": "38:10",
-          "url": "https://podcast-digest.novvicki.pl/o/qjZwDnFdFGo?t=2290&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
       "name": "Etyka korporacyjna",
       "world": "Gospodarka i pieniądze",
       "ring": "NEXT",
@@ -6196,6 +6150,52 @@
       "description": ""
     },
     {
+      "name": "Jan Henryk Dąbrowski",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2027-01-02T16:00:09+00:00",
+      "last": "2027-01-02T16:00:09+00:00",
+      "items": [
+        {
+          "id": "sSRfhOHd56M",
+          "channel": "Kanał Otwarty",
+          "title": "Polacy uznali go za wroga. Jak Dąbrowski odbudował polskie wojsko? Prof. Hieronim Grala",
+          "published": "2027-01-02T16:00:09+00:00",
+          "claim": "Dąbrowski był uznawany za patriotę, choć niektórzy nazywali go obcym agentem lub wrogiem narodowym",
+          "t": "18:11",
+          "url": "https://podcast-digest.novvicki.pl/o/sSRfhOHd56M?t=1091&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Józef Wybicki",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2027-01-02T16:00:09+00:00",
+      "last": "2027-01-02T16:00:09+00:00",
+      "items": [
+        {
+          "id": "sSRfhOHd56M",
+          "channel": "Kanał Otwarty",
+          "title": "Polacy uznali go za wroga. Jak Dąbrowski odbudował polskie wojsko? Prof. Hieronim Grala",
+          "published": "2027-01-02T16:00:09+00:00",
+          "claim": "Józef Wybicki napisał Pieśń Legionów Polskich, która stała się hymnem",
+          "t": "43:43",
+          "url": "https://podcast-digest.novvicki.pl/o/sSRfhOHd56M?t=2623&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
       "name": "Konfederacja",
       "world": "Polityka w Polsce",
       "ring": "NEXT",
@@ -6212,6 +6212,29 @@
           "claim": "Rozbieżności programowe i rywalizacja o mandaty mogą doprowadzić do rozpadu formacji po wyborach",
           "t": "8:34",
           "url": "https://podcast-digest.novvicki.pl/o/5JjCyiKnVrA?t=514&s=site&k=moment"
+        }
+      ],
+      "hype": 2,
+      "impact": 8,
+      "description": ""
+    },
+    {
+      "name": "Legiony Polskie",
+      "world": "Historia",
+      "ring": "NEXT",
+      "episodes": 1,
+      "channels": 1,
+      "first": "2027-01-02T16:00:09+00:00",
+      "last": "2027-01-02T16:00:09+00:00",
+      "items": [
+        {
+          "id": "sSRfhOHd56M",
+          "channel": "Kanał Otwarty",
+          "title": "Polacy uznali go za wroga. Jak Dąbrowski odbudował polskie wojsko? Prof. Hieronim Grala",
+          "published": "2027-01-02T16:00:09+00:00",
+          "claim": "Dąbrowski utworzył Legiony Polskie w Italii pod egidą Republiki Czalpińskiej, rekrutując jeńców i uchodźców",
+          "t": "37:02",
+          "url": "https://podcast-digest.novvicki.pl/o/sSRfhOHd56M?t=2222&s=site&k=moment"
         }
       ],
       "hype": 2,
@@ -6281,29 +6304,6 @@
           "claim": "Wejście Polski do Unii Europejskiej zostało porównane do zaciągnięcia kredytu bankowego z nowym zarządem",
           "t": "4:19",
           "url": "https://podcast-digest.novvicki.pl/o/huJKgU2j1ms?t=259&s=site&k=moment"
-        }
-      ],
-      "hype": 2,
-      "impact": 8,
-      "description": ""
-    },
-    {
-      "name": "Siły specjalne",
-      "world": "Geopolityka i wojna",
-      "ring": "NEXT",
-      "episodes": 1,
-      "channels": 1,
-      "first": "2026-12-29T18:00:06+00:00",
-      "last": "2026-12-29T18:00:06+00:00",
-      "items": [
-        {
-          "id": "bQgregednz8",
-          "channel": "TERAZ WP",
-          "title": "Operator GROM o misji w Iraku i Afganistanie || Mjr rez. Krzysztof Puwalski I TERAZ Wyżga #14",
-          "published": "2026-12-29T18:00:06+00:00",
-          "claim": "W siłach specjalnych przyjście na czas jest traktowane jako spóźnienie.",
-          "t": "16:52",
-          "url": "https://podcast-digest.novvicki.pl/o/bQgregednz8?t=1012&s=site&k=moment"
         }
       ],
       "hype": 2,
