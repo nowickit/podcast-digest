@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T01:37:04+00:00",
+  "updated": "2027-01-02T08:53:13+00:00",
   "items": [
     {
       "channel": "Czasem czuły, czasem barbarzyńca",
@@ -60,19 +60,19 @@
     },
     {
       "channel": "Kanał Otwarty",
-      "episodes": 92,
-      "rated": 92,
+      "episodes": 93,
+      "rated": 93,
       "clickbait": {
-        "nie": 59,
+        "nie": 60,
         "trochę": 31,
         "tak": 2
       },
-      "tracked": 93,
+      "tracked": 95,
       "title_changed": 5,
-      "thumb_tracked": 93,
+      "thumb_tracked": 95,
       "thumb_changed": 4,
       "direct_starts": 0,
-      "last_published": "2027-01-01T16:00:32+00:00",
+      "last_published": "2027-01-02T07:00:35+00:00",
       "clickbait_index": 19,
       "avg_start_s": 88,
       "avg_duration_s": 2645

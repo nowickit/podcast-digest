@@ -1,6 +1,53 @@
 {
-  "updated": "2027-01-02T01:37:04+00:00",
+  "updated": "2027-01-02T08:53:13+00:00",
   "items": [
+    {
+      "id": "0Tmsjvdkn50",
+      "channel": "Kanał Otwarty",
+      "title": "Andrew Michta: Trump dogada się z Putinem kosztem Europy? Co czeka Polskę w 2027 roku? Fragment live",
+      "duration": 2637,
+      "url": "https://podcast-digest.novvicki.pl/o/0Tmsjvdkn50?s=site&k=start",
+      "start": "2:12",
+      "start_s": 132,
+      "start_url": "https://podcast-digest.novvicki.pl/o/0Tmsjvdkn50?t=132&s=site&k=start",
+      "summary": "Prof. Andrew Michta analizuje politykę Donalda Trumpa wobec Kuby oraz jego relacje z Władimirem Putinem. Wskazuje na konieczność budowy regionalnych struktur bezpieczeństwa przez Polskę w obliczu globalnej niestabilności i potencjalnych kryzysów wewnątrz NATO.",
+      "title_answer": "Raczej nie: porozumienie kosztem Europy Środkowej jest mało prawdopodobne, ponieważ państwa takie jak Polska czy Finlandia nie zgodziłyby się na taką transakcję. W 2027 roku świat będzie w okresie systemowej niestabilności z rozpadającą się regionalną równowagą sił.",
+      "title_answer_t": "22:34",
+      "title_answer_link": "https://podcast-digest.novvicki.pl/o/0Tmsjvdkn50?t=1354&s=site&k=answer",
+      "clickbait": "nie",
+      "clickbait_note": "Tytuł i miniatura uczciwie zapowiadają tematykę rozmowy o geopolityce i przyszłości bezpieczeństwa.",
+      "thumbnail_text": "CO Z POLSKĄ W 2027?",
+      "thumbnail_answer": "Polska powinna budować regionalną strukturę bezpieczeństwa w korytarzu nordycko-fińsko-bałtycko-środkowoeuropejskim jako zabezpieczenie na wypadek braku skuteczności sojuszu NATO.",
+      "thumbnail_t": "32:02",
+      "thumbnail_link": "https://podcast-digest.novvicki.pl/o/0Tmsjvdkn50?t=1922&s=site&k=thumb",
+      "published": "2027-01-02T07:00:35+00:00",
+      "highlights": [
+        {
+          "t": "2:16",
+          "url": "https://podcast-digest.novvicki.pl/o/0Tmsjvdkn50?t=136&s=site&k=moment",
+          "topic": "Trump atakuje Kubę, aby usunąć wpływy chińskie i rosyjskie oraz pokazać siłę",
+          "replayed": false
+        },
+        {
+          "t": "16:21",
+          "url": "https://podcast-digest.novvicki.pl/o/0Tmsjvdkn50?t=981&s=site&k=moment",
+          "topic": "Większość Amerykanów popiera obronę Europy w ramach NATO mimo retoryki Trumpa",
+          "replayed": false
+        },
+        {
+          "t": "24:08",
+          "url": "https://podcast-digest.novvicki.pl/o/0Tmsjvdkn50?t=1448&s=site&k=moment",
+          "topic": "Świat mierzy się z rozpadem czterech kluczowych regionalnych balansów sił",
+          "replayed": false
+        },
+        {
+          "t": "36:14",
+          "url": "https://podcast-digest.novvicki.pl/o/0Tmsjvdkn50?t=2174&s=site&k=moment",
+          "topic": "Prezydent Finlandii Aleksander Stubb skutecznie buduje relacje z Donaldem Trumpem",
+          "replayed": false
+        }
+      ]
+    },
     {
       "id": "SBHA8Ju47kY",
       "channel": "Piotr Cymcyk - Merytorycznie o Finansach",

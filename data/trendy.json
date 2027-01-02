@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T20:34:37+00:00",
+  "updated": "2027-01-02T08:53:13+00:00",
   "items": [
     {
       "name": "Wojna w Ukrainie",
@@ -1055,11 +1055,20 @@
       "name": "Obronność NATO",
       "world": "Geopolityka i wojna",
       "ring": "NOW",
-      "episodes": 23,
+      "episodes": 24,
       "channels": 4,
       "first": "2026-11-26T20:30:49+00:00",
-      "last": "2026-12-27T14:00:05+00:00",
+      "last": "2027-01-02T07:00:35+00:00",
       "items": [
+        {
+          "id": "0Tmsjvdkn50",
+          "channel": "Kanał Otwarty",
+          "title": "Andrew Michta: Trump dogada się z Putinem kosztem Europy? Co czeka Polskę w 2027 roku? Fragment live",
+          "published": "2027-01-02T07:00:35+00:00",
+          "claim": "Większość Amerykanów popiera obronę Europy w ramach sojuszu mimo retoryki Trumpa",
+          "t": "16:21",
+          "url": "https://podcast-digest.novvicki.pl/o/0Tmsjvdkn50?t=981&s=site&k=moment"
+        },
         {
           "id": "FNyp_5696GA",
           "channel": "Kanał Otwarty",
@@ -1268,9 +1277,9 @@
           "url": "https://podcast-digest.novvicki.pl/o/3YVkFFw1ycc?t=2205&s=site&k=moment"
         }
       ],
-      "hype": 44,
+      "hype": 46,
       "impact": 31,
-      "description": "Podcasty wskazują na dążenie USA do przerzucenia kosztów obrony na Europę oraz problemy z gotowością sił i walką z zagrożeniami hybrydowymi w Polsce. Wspominają o potencjale niszczenia sił rosyjskich przy jednoczesnym braku woli politycznej do zestrzeliwania pocisków nad Ukrainą."
+      "description": "Podcasty wskazują na dążenie USA do przerzucenia kosztów obrony na Europę oraz problemy z gotowością sił i wolą polityczną w kwestii zestrzeluwania pocisków. Zwracają uwagę na częste ataki na Polskę oraz potencjał niszczycielski uderzeń powietrznych NATO."
     },
     {
       "name": "Wojna hybrydowa Rosji",
@@ -1571,6 +1580,146 @@
       "description": "Podcasty skupiają się na obecności wojskowej USA w Polsce, różniąc się w ocenie jej wpływu na suwerenność i skuteczność odstraszania Rosji. Wspólnie wskazują na kwestie budowy stałej bazy oraz rolę relacji z Donaldem Trumpem."
     },
     {
+      "name": "Relacje USA i Rosji",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 14,
+      "channels": 4,
+      "first": "2026-12-07T09:48:52+00:00",
+      "last": "2027-01-02T07:00:35+00:00",
+      "items": [
+        {
+          "id": "0Tmsjvdkn50",
+          "channel": "Kanał Otwarty",
+          "title": "Andrew Michta: Trump dogada się z Putinem kosztem Europy? Co czeka Polskę w 2027 roku? Fragment live",
+          "published": "2027-01-02T07:00:35+00:00",
+          "claim": "Porozumienie Trumpa z Putinem kosztem Europy Środkowej jest mało prawdopodobne",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/0Tmsjvdkn50?t=132&s=site&k=start"
+        },
+        {
+          "id": "197Ujan7m-4",
+          "channel": "Kanał Otwarty",
+          "title": "Andrew Michta: Rozmowy o Ukrainie bez Polski? Trump atakuje Kubę a Rosja przetestuje NATO? LIVE",
+          "published": "2026-12-30T14:20:00+00:00",
+          "claim": "Większość Amerykanów popiera obronę Europy w przypadku ataku Rosji",
+          "t": "16:35",
+          "url": "https://podcast-digest.novvicki.pl/o/197Ujan7m-4?t=995&s=site&k=moment"
+        },
+        {
+          "id": "GdDxGGgEpe0",
+          "channel": "TERAZ WP",
+          "title": "Czy w 2027 r. Rosja zaatakuje NATO? || Zbigniew Parafianowicz Teraz WP",
+          "published": "2026-12-30T14:00:14+00:00",
+          "claim": "Jared Kushner daje Putinowi paliwo do negocjacji o nowej architekturze bezpieczeństwa",
+          "t": "19:27",
+          "url": "https://podcast-digest.novvicki.pl/o/GdDxGGgEpe0?t=1167&s=site&k=moment"
+        },
+        {
+          "id": "jeUeiiz2h58",
+          "channel": "HISTORIA REALNA",
+          "title": "Bomby na Hawanę! Dlaczego Trump to zrobił? Reżim upadnie? — Piotr Zychowicz LIVE",
+          "published": "2026-12-28T08:52:32+00:00",
+          "claim": "USA i Rosja stosują identyczną logikę mocarstw w zarządzaniu swoimi strefami wpływów",
+          "t": "15:17",
+          "url": "https://podcast-digest.novvicki.pl/o/jeUeiiz2h58?t=917&s=site&k=moment"
+        },
+        {
+          "id": "Ngu19oD1-ng",
+          "channel": "HISTORIA REALNA",
+          "title": "Polacy na Litwie! Czy to odstraszy Rosję? Ultimatum Kuschnera dla Europy!- Zychowicz LIVE ŚWIĄTECZNY",
+          "published": "2026-12-23T09:21:52+00:00",
+          "claim": "Jared Kushner uzależnia gwarancje dla Ukrainy od ustanowienia nowego ładu bezpieczeństwa z Rosją",
+          "t": "25:00",
+          "url": "https://podcast-digest.novvicki.pl/o/Ngu19oD1-ng?t=1500&s=site&k=moment"
+        },
+        {
+          "id": "dDDUuv0yE7Y",
+          "channel": "TERAZ WP",
+          "title": "Czy czeka nas \"nowa Jałta\" - o zbliżeniu Rosji i USA II Zychowicz, Parafianowicz II Teraz Debata #12",
+          "published": "2026-12-21T18:00:18+00:00",
+          "claim": "Zbliżenie USA i Rosji może przypominać nową Jałtę i zagrażać interesom Polski",
+          "t": "31:12",
+          "url": "https://podcast-digest.novvicki.pl/o/dDDUuv0yE7Y?t=1872&s=site&k=moment"
+        },
+        {
+          "id": "t7Ife4qD4VM",
+          "channel": "Strategy&Future",
+          "title": "Jacek Bartosiak & Albert Świdziński o przebiegu G20 | Strategy&Future",
+          "published": "2026-12-18T15:07:07+00:00",
+          "claim": "Stany Zjednoczone prowadzą politykę równoważenia sił i współpracują z Rosją przeciwko Chinom",
+          "t": "7:25",
+          "url": "https://podcast-digest.novvicki.pl/o/t7Ife4qD4VM?t=445&s=site&k=moment"
+        },
+        {
+          "id": "uTBCgkoT8cU",
+          "channel": "HISTORIA REALNA",
+          "title": "Cena pokoju? Zeleński ustąpi w zamian za zakończenie wojny? — Piotr Zychowicz",
+          "published": "2026-12-17T09:49:55+00:00",
+          "claim": "Istnieje ryzyko resetu relacji USA i Rosji kosztem Ukrainy oraz Polski",
+          "t": "15:49",
+          "url": "https://podcast-digest.novvicki.pl/o/uTBCgkoT8cU?t=949&s=site&k=moment"
+        },
+        {
+          "id": "lZ7BDAO6le0",
+          "channel": "HISTORIA REALNA",
+          "title": "Spotkanie z Trumpem! Czy możemy ufać USA? Podsumowanie szczytu G20 - Krzysztof Rak i Piotr Zychowicz",
+          "published": "2026-12-16T18:07:09+00:00",
+          "claim": "Donald Trump dąży do osłabienia związków łączących Pekin z Moskwą",
+          "t": "18:10",
+          "url": "https://podcast-digest.novvicki.pl/o/lZ7BDAO6le0?t=1090&s=site&k=moment"
+        },
+        {
+          "id": "onUlhmVnh7E",
+          "channel": "HISTORIA REALNA",
+          "title": "Nawrocki u Trumpa! Przemówienie Putina. Ławrow na bankiecie. Kulisy G20 — Piotr Zychowicz",
+          "published": "2026-12-15T09:54:24+00:00",
+          "claim": "Trump poinformował o zgodzie Putina na rozejm między 24 a 26 grudnia",
+          "t": "14:09",
+          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=849&s=site&k=moment"
+        },
+        {
+          "id": "t7i0FygoKPM",
+          "channel": "HISTORIA REALNA",
+          "title": "Ukraina w szoku! Krwawy atak dronów na cywilów. Trump załatwił rozejm? - Lachowski i Zychowicz",
+          "published": "2026-12-13T12:46:38+00:00",
+          "claim": "Donald Trump wynegocjował częściowe zawieszenie broni na Nowy Rok i święta prawosławne",
+          "t": "18:41",
+          "url": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?t=1121&s=site&k=moment"
+        },
+        {
+          "id": "U6YEqUROqB0",
+          "channel": "Kanał Otwarty",
+          "title": "Szef FBI w Moskwie. Co Amerykanie potajemnie ustalają z Rosją? ppłk rez. Maciej Korowaj",
+          "published": "2026-12-10T10:58:05+00:00",
+          "claim": "Wizyta szefa FBI w Moskwie mogła dotyczyć cyberbezpieczeństwa i wysłania sygnału do Chin",
+          "t": "",
+          "url": "https://podcast-digest.novvicki.pl/o/U6YEqUROqB0?t=68&s=site&k=start"
+        },
+        {
+          "id": "XtMrxqaQoQA",
+          "channel": "HISTORIA REALNA",
+          "title": "Wojna mocarstw? NATO porzuca Polskę? Tusk w Chinach. Gra Bartosiaka - Jacek Bartosiak i Zychowicz",
+          "published": "2026-12-10T08:45:22+00:00",
+          "claim": "Szef FBI odbył tajną wizytę w Moskwie",
+          "t": "6:47",
+          "url": "https://podcast-digest.novvicki.pl/o/XtMrxqaQoQA?t=407&s=site&k=moment"
+        },
+        {
+          "id": "1pqwbBRYAm4",
+          "channel": "HISTORIA REALNA",
+          "title": "Kolosalne straty! Co 4 minuty ginie Rosjanin! Tajemniczy lot z USA do Moskwy - Piotr Zychowicz",
+          "published": "2026-12-07T09:48:52+00:00",
+          "claim": "Amerykański rządowy samolot Boeing 757 wylądował w Moskwie na godzinę",
+          "t": "15:47",
+          "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=947&s=site&k=moment"
+        }
+      ],
+      "hype": 27,
+      "impact": 31,
+      "description": "Podcasty wskazują na ryzyko nowego ładu bezpieczeństwa i resetu relacji USA i Rosji kosztem Polski oraz Ukrainy. Pojawiają się jednak rozbieżności w ocenie prawdopodobieństwa porozumienia Trumpa z Putinem oraz roli współpracy przeciwko Chinom."
+    },
+    {
       "name": "Relacje z Chinami",
       "world": "Gospodarka i pieniądze",
       "ring": "NOW",
@@ -1700,137 +1849,6 @@
       "hype": 25,
       "impact": 38,
       "description": "Podcasty wskazują na ogromny deficyt handlowy Polski oraz uzależnienie Europy od chińskich surowców. Pojawiają się sprzeczne opinie o odcięciu technologicznym, które jedni uznają za konieczne dla bezpieczeństwa, a inni za impuls do rozwoju Chin."
-    },
-    {
-      "name": "Relacje USA i Rosji",
-      "world": "Geopolityka i wojna",
-      "ring": "NOW",
-      "episodes": 13,
-      "channels": 4,
-      "first": "2026-12-07T09:48:52+00:00",
-      "last": "2026-12-30T14:20:00+00:00",
-      "items": [
-        {
-          "id": "197Ujan7m-4",
-          "channel": "Kanał Otwarty",
-          "title": "Andrew Michta: Rozmowy o Ukrainie bez Polski? Trump atakuje Kubę a Rosja przetestuje NATO? LIVE",
-          "published": "2026-12-30T14:20:00+00:00",
-          "claim": "Większość Amerykanów popiera obronę Europy w przypadku ataku Rosji",
-          "t": "16:35",
-          "url": "https://podcast-digest.novvicki.pl/o/197Ujan7m-4?t=995&s=site&k=moment"
-        },
-        {
-          "id": "GdDxGGgEpe0",
-          "channel": "TERAZ WP",
-          "title": "Czy w 2027 r. Rosja zaatakuje NATO? || Zbigniew Parafianowicz Teraz WP",
-          "published": "2026-12-30T14:00:14+00:00",
-          "claim": "Jared Kushner daje Putinowi paliwo do negocjacji o nowej architekturze bezpieczeństwa",
-          "t": "19:27",
-          "url": "https://podcast-digest.novvicki.pl/o/GdDxGGgEpe0?t=1167&s=site&k=moment"
-        },
-        {
-          "id": "jeUeiiz2h58",
-          "channel": "HISTORIA REALNA",
-          "title": "Bomby na Hawanę! Dlaczego Trump to zrobił? Reżim upadnie? — Piotr Zychowicz LIVE",
-          "published": "2026-12-28T08:52:32+00:00",
-          "claim": "USA i Rosja stosują identyczną logikę mocarstw w zarządzaniu swoimi strefami wpływów",
-          "t": "15:17",
-          "url": "https://podcast-digest.novvicki.pl/o/jeUeiiz2h58?t=917&s=site&k=moment"
-        },
-        {
-          "id": "Ngu19oD1-ng",
-          "channel": "HISTORIA REALNA",
-          "title": "Polacy na Litwie! Czy to odstraszy Rosję? Ultimatum Kuschnera dla Europy!- Zychowicz LIVE ŚWIĄTECZNY",
-          "published": "2026-12-23T09:21:52+00:00",
-          "claim": "Jared Kushner uzależnia gwarancje dla Ukrainy od ustanowienia nowego ładu bezpieczeństwa z Rosją",
-          "t": "25:00",
-          "url": "https://podcast-digest.novvicki.pl/o/Ngu19oD1-ng?t=1500&s=site&k=moment"
-        },
-        {
-          "id": "dDDUuv0yE7Y",
-          "channel": "TERAZ WP",
-          "title": "Czy czeka nas \"nowa Jałta\" - o zbliżeniu Rosji i USA II Zychowicz, Parafianowicz II Teraz Debata #12",
-          "published": "2026-12-21T18:00:18+00:00",
-          "claim": "Zbliżenie USA i Rosji może przypominać nową Jałtę i zagrażać interesom Polski",
-          "t": "31:12",
-          "url": "https://podcast-digest.novvicki.pl/o/dDDUuv0yE7Y?t=1872&s=site&k=moment"
-        },
-        {
-          "id": "t7Ife4qD4VM",
-          "channel": "Strategy&Future",
-          "title": "Jacek Bartosiak & Albert Świdziński o przebiegu G20 | Strategy&Future",
-          "published": "2026-12-18T15:07:07+00:00",
-          "claim": "Stany Zjednoczone prowadzą politykę równoważenia sił i współpracują z Rosją przeciwko Chinom",
-          "t": "7:25",
-          "url": "https://podcast-digest.novvicki.pl/o/t7Ife4qD4VM?t=445&s=site&k=moment"
-        },
-        {
-          "id": "uTBCgkoT8cU",
-          "channel": "HISTORIA REALNA",
-          "title": "Cena pokoju? Zeleński ustąpi w zamian za zakończenie wojny? — Piotr Zychowicz",
-          "published": "2026-12-17T09:49:55+00:00",
-          "claim": "Istnieje ryzyko resetu relacji USA i Rosji kosztem Ukrainy oraz Polski",
-          "t": "15:49",
-          "url": "https://podcast-digest.novvicki.pl/o/uTBCgkoT8cU?t=949&s=site&k=moment"
-        },
-        {
-          "id": "lZ7BDAO6le0",
-          "channel": "HISTORIA REALNA",
-          "title": "Spotkanie z Trumpem! Czy możemy ufać USA? Podsumowanie szczytu G20 - Krzysztof Rak i Piotr Zychowicz",
-          "published": "2026-12-16T18:07:09+00:00",
-          "claim": "Donald Trump dąży do osłabienia związków łączących Pekin z Moskwą",
-          "t": "18:10",
-          "url": "https://podcast-digest.novvicki.pl/o/lZ7BDAO6le0?t=1090&s=site&k=moment"
-        },
-        {
-          "id": "onUlhmVnh7E",
-          "channel": "HISTORIA REALNA",
-          "title": "Nawrocki u Trumpa! Przemówienie Putina. Ławrow na bankiecie. Kulisy G20 — Piotr Zychowicz",
-          "published": "2026-12-15T09:54:24+00:00",
-          "claim": "Trump poinformował o zgodzie Putina na rozejm między 24 a 26 grudnia",
-          "t": "14:09",
-          "url": "https://podcast-digest.novvicki.pl/o/onUlhmVnh7E?t=849&s=site&k=moment"
-        },
-        {
-          "id": "t7i0FygoKPM",
-          "channel": "HISTORIA REALNA",
-          "title": "Ukraina w szoku! Krwawy atak dronów na cywilów. Trump załatwił rozejm? - Lachowski i Zychowicz",
-          "published": "2026-12-13T12:46:38+00:00",
-          "claim": "Donald Trump wynegocjował częściowe zawieszenie broni na Nowy Rok i święta prawosławne",
-          "t": "18:41",
-          "url": "https://podcast-digest.novvicki.pl/o/t7i0FygoKPM?t=1121&s=site&k=moment"
-        },
-        {
-          "id": "U6YEqUROqB0",
-          "channel": "Kanał Otwarty",
-          "title": "Szef FBI w Moskwie. Co Amerykanie potajemnie ustalają z Rosją? ppłk rez. Maciej Korowaj",
-          "published": "2026-12-10T10:58:05+00:00",
-          "claim": "Wizyta szefa FBI w Moskwie mogła dotyczyć cyberbezpieczeństwa i wysłania sygnału do Chin",
-          "t": "",
-          "url": "https://podcast-digest.novvicki.pl/o/U6YEqUROqB0?t=68&s=site&k=start"
-        },
-        {
-          "id": "XtMrxqaQoQA",
-          "channel": "HISTORIA REALNA",
-          "title": "Wojna mocarstw? NATO porzuca Polskę? Tusk w Chinach. Gra Bartosiaka - Jacek Bartosiak i Zychowicz",
-          "published": "2026-12-10T08:45:22+00:00",
-          "claim": "Szef FBI odbył tajną wizytę w Moskwie",
-          "t": "6:47",
-          "url": "https://podcast-digest.novvicki.pl/o/XtMrxqaQoQA?t=407&s=site&k=moment"
-        },
-        {
-          "id": "1pqwbBRYAm4",
-          "channel": "HISTORIA REALNA",
-          "title": "Kolosalne straty! Co 4 minuty ginie Rosjanin! Tajemniczy lot z USA do Moskwy - Piotr Zychowicz",
-          "published": "2026-12-07T09:48:52+00:00",
-          "claim": "Amerykański rządowy samolot Boeing 757 wylądował w Moskwie na godzinę",
-          "t": "15:47",
-          "url": "https://podcast-digest.novvicki.pl/o/1pqwbBRYAm4?t=947&s=site&k=moment"
-        }
-      ],
-      "hype": 25,
-      "impact": 31,
-      "description": "Podcasty wskazują na dążenia USA do zarządzania strefami wpływów oraz ryzyko nowego ładu bezpieczeństwa z Rosją kosztem Polski i Ukrainy. Pojawiają się rozbieżne opinie o współpracy z Rosją przeciwko Chinom oraz poparciu Amerykanów dla obrony Europy."
     },
     {
       "name": "Ekonomia Polski",
@@ -2190,6 +2208,119 @@
       "description": "Podcasty wskazują na udział Polski w szczycie G20 jako źródło prestiżu i relacji z liderami dzięki przekroczeniu biliona dolarów PKB. Pojawia się jednak opinia o braku wpływu Europy na komunikaty końcowe szczytu."
     },
     {
+      "name": "Interwencja USA na Kubie",
+      "world": "Geopolityka i wojna",
+      "ring": "NOW",
+      "episodes": 11,
+      "channels": 3,
+      "first": "2026-12-18T09:46:30+00:00",
+      "last": "2027-01-02T07:00:35+00:00",
+      "items": [
+        {
+          "id": "0Tmsjvdkn50",
+          "channel": "Kanał Otwarty",
+          "title": "Andrew Michta: Trump dogada się z Putinem kosztem Europy? Co czeka Polskę w 2027 roku? Fragment live",
+          "published": "2027-01-02T07:00:35+00:00",
+          "claim": "Trump atakuje Kubę w celu usunięcia wpływów chińskich i rosyjskich",
+          "t": "2:16",
+          "url": "https://podcast-digest.novvicki.pl/o/0Tmsjvdkn50?t=136&s=site&k=moment"
+        },
+        {
+          "id": "197Ujan7m-4",
+          "channel": "Kanał Otwarty",
+          "title": "Andrew Michta: Rozmowy o Ukrainie bez Polski? Trump atakuje Kubę a Rosja przetestuje NATO? LIVE",
+          "published": "2026-12-30T14:20:00+00:00",
+          "claim": "Trump zaatakował Kubę w celu usunięcia wpływów Chin i Rosji oraz zademonstrowania siły",
+          "t": "2:32",
+          "url": "https://podcast-digest.novvicki.pl/o/197Ujan7m-4?t=152&s=site&k=moment"
+        },
+        {
+          "id": "ibKbR-AsKrg",
+          "channel": "HISTORIA REALNA",
+          "title": "Atak na Mar-a-Lago? Izrael zachęcił Trumpa do uderzenia na Kubę?-Mariusz Borkowski i Piotr Zychowicz",
+          "published": "2026-12-30T12:30:38+00:00",
+          "claim": "Atak na Kubę mógł służyć jako pretekst do przejęcia jej gospodarki",
+          "t": "33:23",
+          "url": "https://podcast-digest.novvicki.pl/o/ibKbR-AsKrg?t=2003&s=site&k=moment"
+        },
+        {
+          "id": "ZCAV2vb4WG0",
+          "channel": "Kanał Otwarty",
+          "title": "30.12: Szef ONZ potępił atak USA na Kubę, Włochy nie przekażą Ukrainie nowej broni, Hiszpania",
+          "published": "2026-12-30T05:00:26+00:00",
+          "claim": "Szef ONZ potępił atak USA na Kubę za złamanie prawa międzynarodowego",
+          "t": "0:57",
+          "url": "https://podcast-digest.novvicki.pl/o/ZCAV2vb4WG0?t=57&s=site&k=moment"
+        },
+        {
+          "id": "3DRM3fU9x2c",
+          "channel": "HISTORIA REALNA",
+          "title": "Ściema Trumpa! Drony Kuby nie zagrażały USA? Dlaczego Putin nie dzwoni do Polski? - Piotr Zychowicz",
+          "published": "2026-12-29T15:03:27+00:00",
+          "claim": "Atak na Kubę oparto na fałszywym pretekście zagrożenia dronami, by uderzyć w bazy wywiadowcze Chin i Rosji",
+          "t": "21:57",
+          "url": "https://podcast-digest.novvicki.pl/o/3DRM3fU9x2c?t=1317&s=site&k=moment"
+        },
+        {
+          "id": "T2NDwbb45ak",
+          "channel": "Kanał Otwarty",
+          "title": "29.12: Wybory w Serbii, Słowacja a Rosja, Putin kontra Polska, USA atakuje Kubę, Trump vs Fed",
+          "published": "2026-12-29T05:00:28+00:00",
+          "claim": "USA zaatakowały cele wojskowe na Kubie, co spowodowało zerwanie stosunków dyplomatycznych",
+          "t": "0:54",
+          "url": "https://podcast-digest.novvicki.pl/o/T2NDwbb45ak?t=54&s=site&k=moment"
+        },
+        {
+          "id": "6Dilv8OZ7_k",
+          "channel": "Mateusz Lachowski - Korespondent PL",
+          "title": "USA zaatakowały Kubę. Trump rozpoczą kolejną wojnę? Dlaczego uderzył? Raport M. Lachowskiego.",
+          "published": "2026-12-28T19:29:09+00:00",
+          "claim": "USA przeprowadziły atak czterema myśliwcami F-35 w celu zniszczenia programu dronów bojowych",
+          "t": "0:01",
+          "url": "https://podcast-digest.novvicki.pl/o/6Dilv8OZ7_k?t=1&s=site&k=moment"
+        },
+        {
+          "id": "1dglFduDOoA",
+          "channel": "HISTORIA REALNA",
+          "title": "Nowa wojna Trumpa! Kuba zaatakuje Florydę? Polska (znowu) nie zestrzeliła drona! Budzisz i Zychowicz",
+          "published": "2026-12-28T19:00:09+00:00",
+          "claim": "Trump zaatakował port w Hawanie oraz fabrykę dronów z Rosji i Iranu",
+          "t": "6:15",
+          "url": "https://podcast-digest.novvicki.pl/o/1dglFduDOoA?t=375&s=site&k=moment"
+        },
+        {
+          "id": "KUMzc1psBno",
+          "channel": "Kanał Otwarty",
+          "title": "Trump uderzył w Hawanę. Czy to początek końca komunistycznej Kuby? Tomasz Surdel",
+          "published": "2026-12-28T16:00:09+00:00",
+          "claim": "Stany Zjednoczone zbombardowały port w Hawanie oraz fabrykę lub skład dronów",
+          "t": "0:51",
+          "url": "https://podcast-digest.novvicki.pl/o/KUMzc1psBno?t=51&s=site&k=moment"
+        },
+        {
+          "id": "jeUeiiz2h58",
+          "channel": "HISTORIA REALNA",
+          "title": "Bomby na Hawanę! Dlaczego Trump to zrobił? Reżim upadnie? — Piotr Zychowicz LIVE",
+          "published": "2026-12-28T08:52:32+00:00",
+          "claim": "USA przeprowadziły 32 precyzyjne uderzenia na kubańskie obiekty wojskowe i stocznię w Hawanie",
+          "t": "5:53",
+          "url": "https://podcast-digest.novvicki.pl/o/jeUeiiz2h58?t=353&s=site&k=moment"
+        },
+        {
+          "id": "_IDJ68FtmXo",
+          "channel": "HISTORIA REALNA",
+          "title": "USA szykują atak! Kuba nowym celem agresji? Most Krymski znowu w ogniu! - Piotr Zychowicz",
+          "published": "2026-12-18T09:46:30+00:00",
+          "claim": "Amerykanie przerzucają komandosów do bazy Guantanamo w celu zmiany reżimu na Kubie",
+          "t": "6:12",
+          "url": "https://podcast-digest.novvicki.pl/o/_IDJ68FtmXo?t=372&s=site&k=moment"
+        }
+      ],
+      "hype": 21,
+      "impact": 23,
+      "description": "Podcasty zgadzają się, że USA zaatakowały Kubę w celu uderzenia w wpływy Chin, Rosji oraz programy dronów. Różnią się w ocenie motywacji, wskazując na chęć demonstracji siły, przejęcie gospodarki lub fałszywe preteksty."
+    },
+    {
       "name": "Bezpieczeństwo w Polsce",
       "world": "Społeczeństwo i zdrowie",
       "ring": "NOW",
@@ -2292,110 +2423,6 @@
       "hype": 19,
       "impact": 46,
       "description": "Podcasty wskazują na niską przestępczość i wysoką czystość Polski, co potwierdzają zagraniczni influencerzy oraz Donald Trump. Pojawiają się jednak problemy z odpornością państwa na kryzysy, braki kadrowe w szpitalach oraz potrzeba poprawy bezpieczeństwa na drogach."
-    },
-    {
-      "name": "Interwencja USA na Kubie",
-      "world": "Geopolityka i wojna",
-      "ring": "NOW",
-      "episodes": 10,
-      "channels": 3,
-      "first": "2026-12-18T09:46:30+00:00",
-      "last": "2026-12-30T14:20:00+00:00",
-      "items": [
-        {
-          "id": "197Ujan7m-4",
-          "channel": "Kanał Otwarty",
-          "title": "Andrew Michta: Rozmowy o Ukrainie bez Polski? Trump atakuje Kubę a Rosja przetestuje NATO? LIVE",
-          "published": "2026-12-30T14:20:00+00:00",
-          "claim": "Trump zaatakował Kubę w celu usunięcia wpływów Chin i Rosji oraz zademonstrowania siły",
-          "t": "2:32",
-          "url": "https://podcast-digest.novvicki.pl/o/197Ujan7m-4?t=152&s=site&k=moment"
-        },
-        {
-          "id": "ibKbR-AsKrg",
-          "channel": "HISTORIA REALNA",
-          "title": "Atak na Mar-a-Lago? Izrael zachęcił Trumpa do uderzenia na Kubę?-Mariusz Borkowski i Piotr Zychowicz",
-          "published": "2026-12-30T12:30:38+00:00",
-          "claim": "Atak na Kubę mógł służyć jako pretekst do przejęcia jej gospodarki",
-          "t": "33:23",
-          "url": "https://podcast-digest.novvicki.pl/o/ibKbR-AsKrg?t=2003&s=site&k=moment"
-        },
-        {
-          "id": "ZCAV2vb4WG0",
-          "channel": "Kanał Otwarty",
-          "title": "30.12: Szef ONZ potępił atak USA na Kubę, Włochy nie przekażą Ukrainie nowej broni, Hiszpania",
-          "published": "2026-12-30T05:00:26+00:00",
-          "claim": "Szef ONZ potępił atak USA na Kubę za złamanie prawa międzynarodowego",
-          "t": "0:57",
-          "url": "https://podcast-digest.novvicki.pl/o/ZCAV2vb4WG0?t=57&s=site&k=moment"
-        },
-        {
-          "id": "3DRM3fU9x2c",
-          "channel": "HISTORIA REALNA",
-          "title": "Ściema Trumpa! Drony Kuby nie zagrażały USA? Dlaczego Putin nie dzwoni do Polski? - Piotr Zychowicz",
-          "published": "2026-12-29T15:03:27+00:00",
-          "claim": "Atak na Kubę oparto na fałszywym pretekście zagrożenia dronami, by uderzyć w bazy wywiadowcze Chin i Rosji",
-          "t": "21:57",
-          "url": "https://podcast-digest.novvicki.pl/o/3DRM3fU9x2c?t=1317&s=site&k=moment"
-        },
-        {
-          "id": "T2NDwbb45ak",
-          "channel": "Kanał Otwarty",
-          "title": "29.12: Wybory w Serbii, Słowacja a Rosja, Putin kontra Polska, USA atakuje Kubę, Trump vs Fed",
-          "published": "2026-12-29T05:00:28+00:00",
-          "claim": "USA zaatakowały cele wojskowe na Kubie, co spowodowało zerwanie stosunków dyplomatycznych",
-          "t": "0:54",
-          "url": "https://podcast-digest.novvicki.pl/o/T2NDwbb45ak?t=54&s=site&k=moment"
-        },
-        {
-          "id": "6Dilv8OZ7_k",
-          "channel": "Mateusz Lachowski - Korespondent PL",
-          "title": "USA zaatakowały Kubę. Trump rozpoczą kolejną wojnę? Dlaczego uderzył? Raport M. Lachowskiego.",
-          "published": "2026-12-28T19:29:09+00:00",
-          "claim": "USA przeprowadziły atak czterema myśliwcami F-35 w celu zniszczenia programu dronów bojowych",
-          "t": "0:01",
-          "url": "https://podcast-digest.novvicki.pl/o/6Dilv8OZ7_k?t=1&s=site&k=moment"
-        },
-        {
-          "id": "1dglFduDOoA",
-          "channel": "HISTORIA REALNA",
-          "title": "Nowa wojna Trumpa! Kuba zaatakuje Florydę? Polska (znowu) nie zestrzeliła drona! Budzisz i Zychowicz",
-          "published": "2026-12-28T19:00:09+00:00",
-          "claim": "Trump zaatakował port w Hawanie oraz fabrykę dronów z Rosji i Iranu",
-          "t": "6:15",
-          "url": "https://podcast-digest.novvicki.pl/o/1dglFduDOoA?t=375&s=site&k=moment"
-        },
-        {
-          "id": "KUMzc1psBno",
-          "channel": "Kanał Otwarty",
-          "title": "Trump uderzył w Hawanę. Czy to początek końca komunistycznej Kuby? Tomasz Surdel",
-          "published": "2026-12-28T16:00:09+00:00",
-          "claim": "Stany Zjednoczone zbombardowały port w Hawanie oraz fabrykę lub skład dronów",
-          "t": "0:51",
-          "url": "https://podcast-digest.novvicki.pl/o/KUMzc1psBno?t=51&s=site&k=moment"
-        },
-        {
-          "id": "jeUeiiz2h58",
-          "channel": "HISTORIA REALNA",
-          "title": "Bomby na Hawanę! Dlaczego Trump to zrobił? Reżim upadnie? — Piotr Zychowicz LIVE",
-          "published": "2026-12-28T08:52:32+00:00",
-          "claim": "USA przeprowadziły 32 precyzyjne uderzenia na kubańskie obiekty wojskowe i stocznię w Hawanie",
-          "t": "5:53",
-          "url": "https://podcast-digest.novvicki.pl/o/jeUeiiz2h58?t=353&s=site&k=moment"
-        },
-        {
-          "id": "_IDJ68FtmXo",
-          "channel": "HISTORIA REALNA",
-          "title": "USA szykują atak! Kuba nowym celem agresji? Most Krymski znowu w ogniu! - Piotr Zychowicz",
-          "published": "2026-12-18T09:46:30+00:00",
-          "claim": "Amerykanie przerzucają komandosów do bazy Guantanamo w celu zmiany reżimu na Kubie",
-          "t": "6:12",
-          "url": "https://podcast-digest.novvicki.pl/o/_IDJ68FtmXo?t=372&s=site&k=moment"
-        }
-      ],
-      "hype": 19,
-      "impact": 23,
-      "description": "USA zaatakowały port w Hawanie oraz fabrykę dronów, by uderzyć w wpływy Chin, Rosji i Iranu. Podcasty różnią się w ocenie motywów, wskazując na chęć przejęcia gospodarki lub demonstrację siły."
     },
     {
       "name": "Rosyjska propaganda",
